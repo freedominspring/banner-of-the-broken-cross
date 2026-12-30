@@ -6,6 +6,10 @@
 
 Play through three story missions or defend the Library of Barbelo in endless Horde mode. The game shares a TypeScript and WebGL2 engine across Windows and Android.
 
+## Read the novels
+
+[Download all three Word editions and read the sharing terms](novels/README.md). Joseph Leo Hickey III retains copyright. You may share complete, unchanged copies for free with attribution. The novels have separate terms from the game.
+
 ## Downloads
 
 Choose the Android APK, the Windows Setup ZIP for a managed installation, or the portable Windows ZIP for itch.io. Each Windows ZIP has two parts. Follow the instructions on the release page to join the matching parts and verify the file before extracting it. Both ZIPs include the complete developer source. The automatically generated GitHub source archives are for developers and may contain an LFS pointer in place of the Blender library.
