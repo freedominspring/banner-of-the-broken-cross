@@ -10,7 +10,7 @@ Three novels by Joseph Leo Hickey III. Select a title and use **Download raw fil
 
 Copyright © Joseph Leo Hickey III. You may copy and share these complete, unchanged Word editions free of charge with the author credit and all existing notices intact. Please include this notice or link to it when sharing.
 
-This permission applies to these three editions and supersedes any earlier family-only sharing request printed in them. Sales, paid distribution, translations and adaptations require separate permission unless allowed by law. All other rights are reserved. This permission leaves statutory exceptions and existing rights in separately licensed game material intact.
+Each Word file includes this permission in its front matter. Sales, paid distribution, translations and adaptations require separate permission unless allowed by law. All other rights are reserved. This permission leaves statutory exceptions and existing rights in separately licensed game material intact.
 
 The code licenses and the game's Creative Commons license exclude the three novels. Third-party credits remain in place.
 
