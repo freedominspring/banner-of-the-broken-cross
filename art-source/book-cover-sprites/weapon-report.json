@@ -1,0 +1,315 @@
+{
+  "schema": "book-cover-weapon-v1",
+  "source": "art-source/book-cover-sprites/cleaned/christian-weapon.png",
+  "sourceSha256": "d257ec5865cd8597671cf938d13eb06d0b0901735c982a7c962c6a762b4394ec",
+  "image": "modular-weapons/signature_christian_weapon.png",
+  "sha256": "34e27cfd8b4c3a49ebcde0eb509a5f0b33bb63fb809af76029696326bcb87332",
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "worldWidth": 1.6,
+  "worldHeight": 1.6,
+  "cells": [
+    {
+      "row": 0,
+      "direction": "S",
+      "sourceRect": [
+        0,
+        0,
+        514,
+        462
+      ],
+      "inkRect": [
+        131,
+        8,
+        220,
+        428
+      ],
+      "sourceGrip": [
+        307,
+        61
+      ],
+      "sourceBladeTip": [
+        132,
+        424
+      ],
+      "sourceToFrame": [
+        0.24,
+        0,
+        0,
+        0.24,
+        6.160000000000004,
+        10.719999999999999
+      ],
+      "grip": {
+        "x": 0.62375,
+        "y": 0.198125,
+        "rotation": 2.020016524027403
+      }
+    },
+    {
+      "row": 1,
+      "direction": "SW",
+      "sourceRect": [
+        514,
+        0,
+        514,
+        462
+      ],
+      "inkRect": [
+        605,
+        111,
+        358,
+        275
+      ],
+      "sourceGrip": [
+        909,
+        150
+      ],
+      "sourceBladeTip": [
+        611,
+        383
+      ],
+      "sourceToFrame": [
+        0.24,
+        0,
+        0,
+        0.24,
+        -124.16,
+        4.359999999999999
+      ],
+      "grip": {
+        "x": 0.734375,
+        "y": 0.3153125,
+        "rotation": 2.477999061333224
+      }
+    },
+    {
+      "row": 2,
+      "direction": "W",
+      "sourceRect": [
+        0,
+        462,
+        514,
+        330
+      ],
+      "inkRect": [
+        98,
+        484,
+        368,
+        239
+      ],
+      "sourceGrip": [
+        414,
+        521
+      ],
+      "sourceBladeTip": [
+        114,
+        717
+      ],
+      "sourceToFrame": [
+        0.24,
+        0,
+        0,
+        0.24,
+        -3.6799999999999926,
+        -80.84
+      ],
+      "grip": {
+        "x": 0.7475,
+        "y": 0.3453124999999999,
+        "rotation": 2.562877708676594
+      }
+    },
+    {
+      "row": 3,
+      "direction": "NW",
+      "sourceRect": [
+        514,
+        462,
+        514,
+        330
+      ],
+      "inkRect": [
+        672,
+        570,
+        200,
+        121
+      ],
+      "sourceGrip": [
+        835,
+        605
+      ],
+      "sourceBladeTip": [
+        678,
+        691
+      ],
+      "sourceToFrame": [
+        0.24,
+        0,
+        0,
+        0.24,
+        -121.28,
+        -87.32
+      ],
+      "grip": {
+        "x": 0.618125,
+        "y": 0.45218749999999996,
+        "rotation": 2.6404626078973257
+      }
+    },
+    {
+      "row": 4,
+      "direction": "N",
+      "sourceRect": [
+        0,
+        792,
+        514,
+        345
+      ],
+      "inkRect": [
+        156,
+        917,
+        198,
+        133
+      ],
+      "sourceGrip": [
+        313,
+        953
+      ],
+      "sourceBladeTip": [
+        163,
+        1045
+      ],
+      "sourceToFrame": [
+        0.24,
+        0,
+        0,
+        0.24,
+        2.8000000000000043,
+        -172.04
+      ],
+      "grip": {
+        "x": 0.6087499999999999,
+        "y": 0.44281250000000005,
+        "rotation": 2.591426873236613
+      }
+    },
+    {
+      "row": 5,
+      "direction": "NE",
+      "sourceRect": [
+        514,
+        792,
+        514,
+        345
+      ],
+      "inkRect": [
+        606,
+        837,
+        367,
+        259
+      ],
+      "sourceGrip": [
+        647,
+        875
+      ],
+      "sourceBladeTip": [
+        976,
+        1092
+      ],
+      "sourceToFrame": [
+        0.24,
+        0,
+        0,
+        0.24,
+        -125.47999999999999,
+        -167.95999999999998
+      ],
+      "grip": {
+        "x": 0.2328125000000001,
+        "y": 0.32843750000000016,
+        "rotation": 0.5830765350191446
+      }
+    },
+    {
+      "row": 6,
+      "direction": "E",
+      "sourceRect": [
+        0,
+        1137,
+        514,
+        403
+      ],
+      "inkRect": [
+        98,
+        1221,
+        394,
+        226
+      ],
+      "sourceGrip": [
+        148,
+        1262
+      ],
+      "sourceBladeTip": [
+        471,
+        1444
+      ],
+      "sourceToFrame": [
+        0.24,
+        0,
+        0,
+        0.24,
+        -6.799999999999997,
+        -256.15999999999997
+      ],
+      "grip": {
+        "x": 0.224375,
+        "y": 0.3650000000000002,
+        "rotation": 0.5131241060792496
+      }
+    },
+    {
+      "row": 7,
+      "direction": "SE",
+      "sourceRect": [
+        514,
+        1137,
+        514,
+        403
+      ],
+      "inkRect": [
+        644,
+        1171,
+        309,
+        352
+      ],
+      "sourceGrip": [
+        696,
+        1213
+      ],
+      "sourceBladeTip": [
+        942,
+        1530
+      ],
+      "sourceToFrame": [
+        0.24,
+        0,
+        0,
+        0.24,
+        -127.63999999999999,
+        -259.28
+      ],
+      "grip": {
+        "x": 0.30781250000000004,
+        "y": 0.24875000000000025,
+        "rotation": 0.910846053683947
+      }
+    }
+  ],
+  "reviewStatus": "approved-live-fit",
+  "reviewedBy": "MAIN",
+  "manifestSha256": "7b025a13f1f7743f7b681506d0523b7b0381fd9bf9a8eec44164247afee578f5",
+  "gallery": "screenshots/directional-review/live-fit/frozen-e4a3af1d30aab6e5/hero-christian-cycle-01.png",
+  "rollGallery": "screenshots/directional-review/live-fit/frozen-e4a3af1d30aab6e5/dodge-christian.png",
+  "review": "MAIN inspected composited production WebGL frames for all eight idle directions, each heavy/ranged pose at both camera headings, and all six roll poses. The transparent golden-orange blade follows the painted palm during combat and the corrected diagonal belt socket when stowed. No opaque matte or duplicate signature blade is present. This approval is separate from source/native inspection and automated joint calculations."
+}

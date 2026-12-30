@@ -1,0 +1,1338 @@
+[
+  {
+    "id": "bark_christian_round_start_01",
+    "speaker": "christian",
+    "trigger": "round_start",
+    "text": "Same line. Same stones. Hold."
+  },
+  {
+    "id": "bark_christian_round_start_02",
+    "speaker": "christian",
+    "trigger": "round_start",
+    "text": "Mark the turns. Nobody separates without a route.",
+    "sourceRef": "ab29b6.txt:L1425 (B1 ch7); paraphrase of Christian's line"
+  },
+  {
+    "id": "bark_christian_round_start_03",
+    "speaker": "christian",
+    "trigger": "round_start",
+    "text": "They keep coming. So do we."
+  },
+  {
+    "id": "bark_christian_round_start_04",
+    "speaker": "christian",
+    "trigger": "round_start",
+    "text": "Summon it. Don't panic it.",
+    "sourceRef": "ab29b6.txt:L935 (B1 ch4); paraphrase of the sword's rule"
+  },
+  {
+    "id": "bark_christian_round_start_05",
+    "speaker": "christian",
+    "trigger": "round_start",
+    "text": "Backs to the shelves. Make them come to us."
+  },
+  {
+    "id": "bark_christian_low_health_01",
+    "speaker": "christian",
+    "trigger": "low_health",
+    "text": "Flame's shortening. Focus.",
+    "sourceRef": "ab29b6.txt:L1839 (B1 ch11); Concentration Flame rule"
+  },
+  {
+    "id": "bark_christian_low_health_02",
+    "speaker": "christian",
+    "trigger": "low_health",
+    "text": "Bleeding. Still standing."
+  },
+  {
+    "id": "bark_christian_low_health_03",
+    "speaker": "christian",
+    "trigger": "low_health",
+    "text": "Not yet. Not to them."
+  },
+  {
+    "id": "bark_christian_low_health_04",
+    "speaker": "christian",
+    "trigger": "low_health",
+    "text": "I won't surrender to the demon.",
+    "sourceRef": "ab29b6.txt:L953 (B1 ch4); echoes the 'Surrender to God, not to the demon' passive; no prayer-for-effect"
+  },
+  {
+    "id": "bark_christian_low_health_05",
+    "speaker": "christian",
+    "trigger": "low_health",
+    "text": "Bread later. Fight now."
+  },
+  {
+    "id": "bark_christian_kill_01",
+    "speaker": "christian",
+    "trigger": "kill",
+    "text": "Down."
+  },
+  {
+    "id": "bark_christian_kill_02",
+    "speaker": "christian",
+    "trigger": "kill",
+    "text": "One less."
+  },
+  {
+    "id": "bark_christian_kill_03",
+    "speaker": "christian",
+    "trigger": "kill",
+    "text": "Monument stones weighed more.",
+    "sourceRef": "ab29b6.txt:L937 (B1 ch4); laborer background"
+  },
+  {
+    "id": "bark_christian_kill_04",
+    "speaker": "christian",
+    "trigger": "kill",
+    "text": "Smoke. Not a body.",
+    "sourceRef": "eaebe9.txt:L5900 (B2 ch23); servants dissolve; §23 gore rule"
+  },
+  {
+    "id": "bark_christian_kill_05",
+    "speaker": "christian",
+    "trigger": "kill",
+    "text": "Next."
+  },
+  {
+    "id": "bark_christian_buy_01",
+    "speaker": "christian",
+    "trigger": "buy",
+    "text": "Heavier than camp tools. Better balanced.",
+    "sourceRef": "ab29b6.txt:L937 (B1 ch4)"
+  },
+  {
+    "id": "bark_christian_buy_02",
+    "speaker": "christian",
+    "trigger": "buy",
+    "text": "Spend it. Valor's no use in a pocket."
+  },
+  {
+    "id": "bark_christian_buy_03",
+    "speaker": "christian",
+    "trigger": "buy",
+    "text": "A tool won't make us free. It'll keep us alive.",
+    "sourceRef": "ab29b6.txt:L935 (B1 ch4); paraphrase"
+  },
+  {
+    "id": "bark_christian_buy_04",
+    "speaker": "christian",
+    "trigger": "buy",
+    "text": "Lamp's lit. Keep it lit."
+  },
+  {
+    "id": "bark_christian_buy_05",
+    "speaker": "christian",
+    "trigger": "buy",
+    "text": "Good. Now hold."
+  },
+  {
+    "id": "bark_christian_door_open_01",
+    "speaker": "christian",
+    "trigger": "door_open",
+    "text": "Open. Tie a strip at the turn.",
+    "sourceRef": "ab29b6.txt:L1437 (B1 ch7)"
+  },
+  {
+    "id": "bark_christian_door_open_02",
+    "speaker": "christian",
+    "trigger": "door_open",
+    "text": "New ground, new thresholds. Watch both."
+  },
+  {
+    "id": "bark_christian_door_open_03",
+    "speaker": "christian",
+    "trigger": "door_open",
+    "text": "Through. Stay in sight.",
+    "sourceRef": "eaebe9.txt:L3822 (B2 ch15); paraphrase"
+  },
+  {
+    "id": "bark_christian_door_open_04",
+    "speaker": "christian",
+    "trigger": "door_open",
+    "text": "Remember the way back."
+  },
+  {
+    "id": "bark_christian_door_open_05",
+    "speaker": "christian",
+    "trigger": "door_open",
+    "text": "It's open. They'll use it too."
+  },
+  {
+    "id": "bark_christian_boss_intro_masked_eight_01",
+    "speaker": "christian",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Eight. Count them. Keep counting."
+  },
+  {
+    "id": "bark_christian_boss_intro_masked_eight_02",
+    "speaker": "christian",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Masks. Whatever's under them isn't a face."
+  },
+  {
+    "id": "bark_christian_boss_intro_masked_eight_03",
+    "speaker": "christian",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Spread the cuts. Drop one, the rest get worse.",
+    "sourceRef": "[EXTRAPOLATED] gameplay callout for §9.2 shared-HP rule"
+  },
+  {
+    "id": "bark_christian_boss_intro_masked_eight_04",
+    "speaker": "christian",
+    "trigger": "boss_intro_masked_eight",
+    "text": "They hunted a scholar through these stacks. Let them try us.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); non-canon nod to Bard-prophet's ambush"
+  },
+  {
+    "id": "bark_christian_boss_intro_ship_wrecked_soul_01",
+    "speaker": "christian",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "Don't eat anything he offers.",
+    "sourceRef": "ab29b6.txt:L1679 (B1 ch8)"
+  },
+  {
+    "id": "bark_christian_boss_intro_ship_wrecked_soul_02",
+    "speaker": "christian",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "True words. That doesn't make him good.",
+    "sourceRef": "ab29b6.txt:L1631 (B1 ch8); paraphrase"
+  },
+  {
+    "id": "bark_christian_boss_intro_ship_wrecked_soul_03",
+    "speaker": "christian",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "Some guide.",
+    "sourceRef": "ab29b6.txt:L1693 (B1 ch8)"
+  },
+  {
+    "id": "bark_wayward_round_start_01",
+    "speaker": "wayward",
+    "trigger": "round_start",
+    "text": "Another round! I'd call for ale, but the barman is an Orc."
+  },
+  {
+    "id": "bark_wayward_round_start_02",
+    "speaker": "wayward",
+    "trigger": "round_start",
+    "text": "Gentlemen of the horde, and I use both words loosely."
+  },
+  {
+    "id": "bark_wayward_round_start_03",
+    "speaker": "wayward",
+    "trigger": "round_start",
+    "text": "The most disappointing royal court in three worlds, and still they want an audience.",
+    "sourceRef": "ab29b6.txt:L1415 (B1 ch7); riff on his line"
+  },
+  {
+    "id": "bark_wayward_round_start_04",
+    "speaker": "wayward",
+    "trigger": "round_start",
+    "text": "Steel up, friends. History is watching, and history gossips."
+  },
+  {
+    "id": "bark_wayward_round_start_05",
+    "speaker": "wayward",
+    "trigger": "round_start",
+    "text": "Shall we? I stand by my chronology.",
+    "sourceRef": "ab29b6.txt:L1435 (B1 ch7)"
+  },
+  {
+    "id": "bark_wayward_low_health_01",
+    "speaker": "wayward",
+    "trigger": "low_health",
+    "text": "I've been swallowed by a serpent. This is merely rude.",
+    "sourceRef": "ab29b6.txt:L1963 (B1 ch12)"
+  },
+  {
+    "id": "bark_wayward_low_health_02",
+    "speaker": "wayward",
+    "trigger": "low_health",
+    "text": "A small hole. A dramatic hole, but small."
+  },
+  {
+    "id": "bark_wayward_low_health_03",
+    "speaker": "wayward",
+    "trigger": "low_health",
+    "text": "Grief's rising. It doesn't get to choose for me.",
+    "sourceRef": "[EXTRAPOLATED] Grief/Wrath/Mercy kit §5.2; mirrors ab29b6.txt:L1541 (B1 ch7)"
+  },
+  {
+    "id": "bark_wayward_low_health_04",
+    "speaker": "wayward",
+    "trigger": "low_health",
+    "text": "Could have been worse. Could have been shark-bait.",
+    "sourceRef": "ab29b6.txt:L1963 (B1 ch12); paraphrase"
+  },
+  {
+    "id": "bark_wayward_low_health_05",
+    "speaker": "wayward",
+    "trigger": "low_health",
+    "text": "Someone fetch my dignity. It's under that Orc."
+  },
+  {
+    "id": "bark_wayward_kill_01",
+    "speaker": "wayward",
+    "trigger": "kill",
+    "text": "My compliments to your armorer. All six eras of him.",
+    "sourceRef": "eaebe9.txt:L10856 (B2 ch40); riff"
+  },
+  {
+    "id": "bark_wayward_kill_02",
+    "speaker": "wayward",
+    "trigger": "kill",
+    "text": "And that, my friend, is called a riposte."
+  },
+  {
+    "id": "bark_wayward_kill_03",
+    "speaker": "wayward",
+    "trigger": "kill",
+    "text": "It's done. Lower the blade.",
+    "sourceRef": "[EXTRAPOLATED] mercy over wrath, §23; cf. ab29b6.txt:L1541 (B1 ch7)"
+  },
+  {
+    "id": "bark_wayward_kill_04",
+    "speaker": "wayward",
+    "trigger": "kill",
+    "text": "Poor manners, dying mid-sentence."
+  },
+  {
+    "id": "bark_wayward_kill_05",
+    "speaker": "wayward",
+    "trigger": "kill",
+    "text": "That's one. Applause may resume."
+  },
+  {
+    "id": "bark_wayward_buy_01",
+    "speaker": "wayward",
+    "trigger": "buy",
+    "text": "A tool whose principal defect is its enthusiasm.",
+    "sourceRef": "ab29b6.txt:L925 (B1 ch4)"
+  },
+  {
+    "id": "bark_wayward_buy_02",
+    "speaker": "wayward",
+    "trigger": "buy",
+    "text": "Charge it to my father. He'll adore that."
+  },
+  {
+    "id": "bark_wayward_buy_03",
+    "speaker": "wayward",
+    "trigger": "buy",
+    "text": "At last, something in this library I can afford."
+  },
+  {
+    "id": "bark_wayward_buy_04",
+    "speaker": "wayward",
+    "trigger": "buy",
+    "text": "Fine craftsmanship. Dreadful return policy."
+  },
+  {
+    "id": "bark_wayward_buy_05",
+    "speaker": "wayward",
+    "trigger": "buy",
+    "text": "Sold, to the exiled gentleman with excellent taste."
+  },
+  {
+    "id": "bark_wayward_door_open_01",
+    "speaker": "wayward",
+    "trigger": "door_open",
+    "text": "Ah, a door. The only thing in Barbelo honest enough to call itself an exit."
+  },
+  {
+    "id": "bark_wayward_door_open_02",
+    "speaker": "wayward",
+    "trigger": "door_open",
+    "text": "After you. No, truly, I insist. Orcs first."
+  },
+  {
+    "id": "bark_wayward_door_open_03",
+    "speaker": "wayward",
+    "trigger": "door_open",
+    "text": "I see the plan has achieved its promised simplicity.",
+    "sourceRef": "ab29b6.txt:L1017 (B1 ch4)"
+  },
+  {
+    "id": "bark_wayward_door_open_04",
+    "speaker": "wayward",
+    "trigger": "door_open",
+    "text": "Mind the step. And the shelf. And whatever lives on the shelf."
+  },
+  {
+    "id": "bark_wayward_door_open_05",
+    "speaker": "wayward",
+    "trigger": "door_open",
+    "text": "Every door here leads somewhere. Pity it's so rarely somewhere better."
+  },
+  {
+    "id": "bark_wayward_boss_intro_masked_eight_01",
+    "speaker": "wayward",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Eight masks and not one decent face among them."
+  },
+  {
+    "id": "bark_wayward_boss_intro_masked_eight_02",
+    "speaker": "wayward",
+    "trigger": "boss_intro_masked_eight",
+    "text": "A hare, a bull... is this an ambush or a menagerie?",
+    "sourceRef": "[EXTRAPOLATED] mask roles per design doc §9.2 (hare = speed, bull = guard); books give no species"
+  },
+  {
+    "id": "bark_wayward_boss_intro_masked_eight_03",
+    "speaker": "wayward",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Strike them evenly, friends. Favoritism makes them furious.",
+    "sourceRef": "[EXTRAPOLATED] callout for §9.2 'killing one empowers the rest'"
+  },
+  {
+    "id": "bark_wayward_boss_intro_masked_eight_04",
+    "speaker": "wayward",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Prophecy from a masked assassin mid-swing deserves poor manners.",
+    "sourceRef": "ab29b6.txt:L3165 (B1 ch32); riff on Bard-prophet's duel"
+  },
+  {
+    "id": "bark_wayward_boss_intro_ship_wrecked_soul_01",
+    "speaker": "wayward",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "My rescuer! Still tying knots from my father's fleet?",
+    "sourceRef": "ab29b6.txt:L2043 (B1 ch12)"
+  },
+  {
+    "id": "bark_wayward_boss_intro_ship_wrecked_soul_02",
+    "speaker": "wayward",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "A man who knows my dead before we meet? I leave by the nearest exit.",
+    "sourceRef": "ab29b6.txt:L2341 (B1 ch15); paraphrase"
+  },
+  {
+    "id": "bark_wayward_boss_intro_ship_wrecked_soul_03",
+    "speaker": "wayward",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "Keep your apples. I've seen what they do in water.",
+    "sourceRef": "ab29b6.txt:L2003 (B1 ch12)"
+  },
+  {
+    "id": "bark_natalie_round_start_01",
+    "speaker": "natalie",
+    "trigger": "round_start",
+    "text": "Until my dying breath. Let's go.",
+    "sourceRef": "ab29b6.txt:L1409 (B1 ch7)"
+  },
+  {
+    "id": "bark_natalie_round_start_02",
+    "speaker": "natalie",
+    "trigger": "round_start",
+    "text": "Books, wake up. We have company."
+  },
+  {
+    "id": "bark_natalie_round_start_03",
+    "speaker": "natalie",
+    "trigger": "round_start",
+    "text": "Watch the thresholds, not the voices."
+  },
+  {
+    "id": "bark_natalie_round_start_04",
+    "speaker": "natalie",
+    "trigger": "round_start",
+    "text": "They want obedience without judgment. They get neither.",
+    "sourceRef": "eaebe9.txt:L4008 (B2 ch15); paraphrase"
+  },
+  {
+    "id": "bark_natalie_round_start_05",
+    "speaker": "natalie",
+    "trigger": "round_start",
+    "text": "Page by page. Hold the hall."
+  },
+  {
+    "id": "bark_natalie_low_health_01",
+    "speaker": "natalie",
+    "trigger": "low_health",
+    "text": "Can't... breathe... still here.",
+    "sourceRef": "ab29b6.txt:L1553 (B1 ch7)"
+  },
+  {
+    "id": "bark_natalie_low_health_02",
+    "speaker": "natalie",
+    "trigger": "low_health",
+    "text": "The Lothen's shrieking. I need cover!",
+    "sourceRef": "ab29b6.txt:L551 (B1 ch1)"
+  },
+  {
+    "id": "bark_natalie_low_health_03",
+    "speaker": "natalie",
+    "trigger": "low_health",
+    "text": "Too much light. Not enough blood.",
+    "sourceRef": "[EXTRAPOLATED] Overload costs HP, §5.3"
+  },
+  {
+    "id": "bark_natalie_low_health_04",
+    "speaker": "natalie",
+    "trigger": "low_health",
+    "text": "Don't decide for me. I'm getting up.",
+    "sourceRef": "ab29b6.txt:L1705 (B1 ch8); paraphrase"
+  },
+  {
+    "id": "bark_natalie_low_health_05",
+    "speaker": "natalie",
+    "trigger": "low_health",
+    "text": "My voice will not be silenced.",
+    "sourceRef": "ab29b6.txt:L1409 (B1 ch7); paraphrase"
+  },
+  {
+    "id": "bark_natalie_kill_01",
+    "speaker": "natalie",
+    "trigger": "kill",
+    "text": "Back to the dark with you."
+  },
+  {
+    "id": "bark_natalie_kill_02",
+    "speaker": "natalie",
+    "trigger": "kill",
+    "text": "Binding cut.",
+    "sourceRef": "eaebe9.txt:L5900 (B2 ch23)"
+  },
+  {
+    "id": "bark_natalie_kill_03",
+    "speaker": "natalie",
+    "trigger": "kill",
+    "text": "Watch me.",
+    "sourceRef": "eaebe9.txt:L2886 (B2 ch12)"
+  },
+  {
+    "id": "bark_natalie_kill_04",
+    "speaker": "natalie",
+    "trigger": "kill",
+    "text": "Shelved."
+  },
+  {
+    "id": "bark_natalie_kill_05",
+    "speaker": "natalie",
+    "trigger": "kill",
+    "text": "Read that."
+  },
+  {
+    "id": "bark_natalie_buy_01",
+    "speaker": "natalie",
+    "trigger": "buy",
+    "text": "A few minutes where nothing decides for me. Worth it.",
+    "sourceRef": "ab29b6.txt:L1709 (B1 ch8); paraphrase"
+  },
+  {
+    "id": "bark_natalie_buy_02",
+    "speaker": "natalie",
+    "trigger": "buy",
+    "text": "Rescued from the pulp.",
+    "sourceRef": "[EXTRAPOLATED] her book-pulp factory work, §5.3"
+  },
+  {
+    "id": "bark_natalie_buy_03",
+    "speaker": "natalie",
+    "trigger": "buy",
+    "text": "Paid. And no priest writing down what I touched.",
+    "sourceRef": "ab29b6.txt:L879 (B1 ch4); paraphrase"
+  },
+  {
+    "id": "bark_natalie_buy_04",
+    "speaker": "natalie",
+    "trigger": "buy",
+    "text": "It answers me. Let's see what it shows."
+  },
+  {
+    "id": "bark_natalie_buy_05",
+    "speaker": "natalie",
+    "trigger": "buy",
+    "text": "Fine. Mine now."
+  },
+  {
+    "id": "bark_natalie_door_open_01",
+    "speaker": "natalie",
+    "trigger": "door_open",
+    "text": "The books are whispering on the other side.",
+    "sourceRef": "ab29b6.txt:L1179 (B1 ch5)"
+  },
+  {
+    "id": "bark_natalie_door_open_02",
+    "speaker": "natalie",
+    "trigger": "door_open",
+    "text": "Left after the statue, right where it smells of rain.",
+    "sourceRef": "ab29b6.txt:L1335 (B1 ch6); paraphrase"
+  },
+  {
+    "id": "bark_natalie_door_open_03",
+    "speaker": "natalie",
+    "trigger": "door_open",
+    "text": "Something in there is reading us back."
+  },
+  {
+    "id": "bark_natalie_door_open_04",
+    "speaker": "natalie",
+    "trigger": "door_open",
+    "text": "New aisle, new liars. Compare everything.",
+    "sourceRef": "ab29b6.txt:L1429 (B1 ch7); paraphrase of Bard-prophet"
+  },
+  {
+    "id": "bark_natalie_door_open_05",
+    "speaker": "natalie",
+    "trigger": "door_open",
+    "text": "It's open. Don't look for the ceiling.",
+    "sourceRef": "eaebe9.txt:L3850 (B2 ch15); Salome's warning"
+  },
+  {
+    "id": "bark_natalie_boss_intro_masked_eight_01",
+    "speaker": "natalie",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Eight masks. Light shows the bindings. Watch me.",
+    "sourceRef": "eaebe9.txt:L5900 (B2 ch23)"
+  },
+  {
+    "id": "bark_natalie_boss_intro_masked_eight_02",
+    "speaker": "natalie",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Corrupted creatures in black armor. Nobody's under there.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12)"
+  },
+  {
+    "id": "bark_natalie_boss_intro_masked_eight_03",
+    "speaker": "natalie",
+    "trigger": "boss_intro_masked_eight",
+    "text": "They always split. Watch both flanks, not just the masks.",
+    "sourceRef": "ab29b6.txt:L3169 (B1 ch32)"
+  },
+  {
+    "id": "bark_natalie_boss_intro_masked_eight_04",
+    "speaker": "natalie",
+    "trigger": "boss_intro_masked_eight",
+    "text": "You don't get this library."
+  },
+  {
+    "id": "bark_natalie_boss_intro_ship_wrecked_soul_01",
+    "speaker": "natalie",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "You. Your apples tasted ordinary. That was the trick.",
+    "sourceRef": "ab29b6.txt:L1677 (B1 ch8)"
+  },
+  {
+    "id": "bark_natalie_boss_intro_ship_wrecked_soul_02",
+    "speaker": "natalie",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "Your shadow points away from the light.",
+    "sourceRef": "ab29b6.txt:L1685 (B1 ch8)"
+  },
+  {
+    "id": "bark_natalie_boss_intro_ship_wrecked_soul_03",
+    "speaker": "natalie",
+    "trigger": "boss_intro_ship_wrecked_soul",
+    "text": "I'm ready to decide what I do. Not what you're owed.",
+    "sourceRef": "eaebe9.txt:L2898 (B2 ch12); paraphrase"
+  },
+  {
+    "id": "bark_narrator_boss_intro_masked_eight_01",
+    "speaker": "narrator",
+    "trigger": "boss_intro_masked_eight",
+    "text": "The Open Stacks fall silent. Somewhere in the dark, a golden goblet slides across the floor.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); adapted"
+  },
+  {
+    "id": "bark_narrator_boss_intro_masked_eight_02",
+    "speaker": "narrator",
+    "trigger": "boss_intro_masked_eight",
+    "text": "Eight figures walk out of the darkness: armored, robed almost wholly in black, wearing terrible animal masks of corrupted creatures.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); adapted from B1 ch12"
+  },
+  {
+    "id": "bark_narrator_boss_intro_masked_eight_03",
+    "speaker": "narrator",
+    "trigger": "boss_intro_masked_eight",
+    "text": "They close from both sides. They have a method, and they mean for no one to leave this place alive.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); adapted"
+  },
+  {
+    "id": "bark_narrator_boss_intro_masked_eight_04",
+    "speaker": "narrator",
+    "trigger": "boss_intro_masked_eight",
+    "text": "THE MASKED EIGHT. Servants of the Dreadful King. Not bodies. Strike the bindings.",
+    "sourceRef": "eaebe9.txt:L5900 (B2 ch23); title card; quote is Aseel's"
+  },
+  {
+    "id": "bark_narrator_boss_intro_masked_eight_05",
+    "speaker": "narrator",
+    "trigger": "boss_intro_masked_eight",
+    "text": "The hare-mask quickens. The bull-mask sets its guard. Fell one, and the others grow fiercer.",
+    "sourceRef": "[EXTRAPOLATED] mask roles and shared-HP rule from design doc §9.2"
+  },
+  {
+    "id": "bark_narrator_boss_phase_sky_machine_crash_01",
+    "speaker": "narrator",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "Above the stacks, one of the great flying machines tilts and falls.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); crash phase per design doc v0.6 §9.2"
+  },
+  {
+    "id": "bark_narrator_boss_phase_sky_machine_crash_02",
+    "speaker": "narrator",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "It strikes the Library. The grand bookshelf tumbles down, and fire floods the aisles.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); crash phase per design doc v0.6 §9.2"
+  },
+  {
+    "id": "bark_narrator_boss_phase_sky_machine_crash_03",
+    "speaker": "narrator",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "Run, and keep fighting. They are still coming from both sides.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); crash phase per design doc v0.6 §9.2"
+  },
+  {
+    "id": "bark_christian_boss_phase_sky_machine_crash_01",
+    "speaker": "christian",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "Down! Then move!"
+  },
+  {
+    "id": "bark_christian_boss_phase_sky_machine_crash_02",
+    "speaker": "christian",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "Fire's coming. Keep cutting."
+  },
+  {
+    "id": "bark_wayward_boss_phase_sky_machine_crash_01",
+    "speaker": "wayward",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "Who parked that there?"
+  },
+  {
+    "id": "bark_wayward_boss_phase_sky_machine_crash_02",
+    "speaker": "wayward",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "The ceiling has opinions! Run!"
+  },
+  {
+    "id": "bark_natalie_boss_phase_sky_machine_crash_01",
+    "speaker": "natalie",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "The shelf's coming down. Move!"
+  },
+  {
+    "id": "bark_natalie_boss_phase_sky_machine_crash_02",
+    "speaker": "natalie",
+    "trigger": "boss_phase_sky_machine_crash",
+    "text": "Stay ahead of the fire. Don't lose them."
+  },
+  {
+    "id": "bark_christian_ultimate_01",
+    "speaker": "christian",
+    "trigger": "ultimate",
+    "text": "Narrow passage. Nothing gets through.",
+    "sourceRef": "ab29b6.txt:L1337 (B1 ch6); Hold the Narrow Passage per design doc v0.6 §5.1"
+  },
+  {
+    "id": "bark_christian_ultimate_02",
+    "speaker": "christian",
+    "trigger": "ultimate",
+    "text": "Behind me. All of you.",
+    "sourceRef": "ab29b6.txt:L1337 (B1 ch6); Hold the Narrow Passage per design doc v0.6 §5.1"
+  },
+  {
+    "id": "bark_christian_ultimate_03",
+    "speaker": "christian",
+    "trigger": "ultimate",
+    "text": "Hold the passage.",
+    "sourceRef": "ab29b6.txt:L1337 (B1 ch6); Hold the Narrow Passage per design doc v0.6 §5.1"
+  },
+  {
+    "id": "bark_christian_devour_friendly_cast_01",
+    "speaker": "christian",
+    "trigger": "devour_friendly_cast",
+    "text": "Sorry. The sword ate that.",
+    "sourceRef": "Devour the Spell eats friendly casts within 4m per design doc v0.6 §5.1"
+  },
+  {
+    "id": "bark_christian_devour_friendly_cast_02",
+    "speaker": "christian",
+    "trigger": "devour_friendly_cast",
+    "text": "Step back. It's hungry.",
+    "sourceRef": "Devour the Spell eats friendly casts within 4m per design doc v0.6 §5.1"
+  },
+  {
+    "id": "bark_christian_summon_strike_fail_01",
+    "speaker": "christian",
+    "trigger": "summon_strike_fail",
+    "text": "Not in a panic. Breathe.",
+    "sourceRef": "Summon Strike fail rule per design doc v0.6 §5.1"
+  },
+  {
+    "id": "bark_christian_summon_strike_fail_02",
+    "speaker": "christian",
+    "trigger": "summon_strike_fail",
+    "text": "It won't come. Steady first.",
+    "sourceRef": "Summon Strike fail rule per design doc v0.6 §5.1"
+  },
+  {
+    "id": "bark_christian_last_stand_01",
+    "speaker": "christian",
+    "trigger": "last_stand",
+    "text": "Remembered or not. Here.",
+    "sourceRef": "last-stand lunge, not a revive, per design doc v0.6 §5.1; [FAITH RULE: FINAL, §23]"
+  },
+  {
+    "id": "bark_christian_last_stand_02",
+    "speaker": "christian",
+    "trigger": "last_stand",
+    "text": "One more step. One more cut.",
+    "sourceRef": "last-stand lunge, not a revive, per design doc v0.6 §5.1; [FAITH RULE: FINAL, §23]"
+  },
+  {
+    "id": "bark_wayward_ultimate_01",
+    "speaker": "wayward",
+    "trigger": "ultimate",
+    "text": "My father's road. Stay on our side of it.",
+    "sourceRef": "eaebe9.txt:L10576 (B2 ch40); The Remembered Road per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_ultimate_02",
+    "speaker": "wayward",
+    "trigger": "ultimate",
+    "text": "No one crosses. Not on foot, not by magic.",
+    "sourceRef": "eaebe9.txt:L10576 (B2 ch40); The Remembered Road per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_ultimate_03",
+    "speaker": "wayward",
+    "trigger": "ultimate",
+    "text": "Hold, old sword. Just this road.",
+    "sourceRef": "eaebe9.txt:L10576 (B2 ch40); The Remembered Road per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_turn_aside_01",
+    "speaker": "wayward",
+    "trigger": "turn_aside",
+    "text": "Not back at you. Up and away.",
+    "sourceRef": "ab29b6.txt:L2839 (B1 ch26); Turn Aside (mercy, default) per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_turn_aside_02",
+    "speaker": "wayward",
+    "trigger": "turn_aside",
+    "text": "Into the wall, where it can't hurt anyone.",
+    "sourceRef": "ab29b6.txt:L2839 (B1 ch26); Turn Aside (mercy, default) per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_turn_aside_03",
+    "speaker": "wayward",
+    "trigger": "turn_aside",
+    "text": "Nobody gets hit today. Well. Nobody else.",
+    "sourceRef": "ab29b6.txt:L2839 (B1 ch26); Turn Aside (mercy, default) per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_send_back_01",
+    "speaker": "wayward",
+    "trigger": "send_back",
+    "text": "Return to sender... ah. The arm.",
+    "sourceRef": "ab29b6.txt:L3479 (B1 ch36); Send Back (wrath, costs HP and attack speed) per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_send_back_02",
+    "speaker": "wayward",
+    "trigger": "send_back",
+    "text": "There. Yours. That cost me.",
+    "sourceRef": "ab29b6.txt:L3479 (B1 ch36); Send Back (wrath, costs HP and attack speed) per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_send_back_03",
+    "speaker": "wayward",
+    "trigger": "send_back",
+    "text": "Back to you, and the scar opens. Worth it? Ask me later.",
+    "sourceRef": "ab29b6.txt:L3479 (B1 ch36); Send Back (wrath, costs HP and attack speed) per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_consumed_01",
+    "speaker": "wayward",
+    "trigger": "consumed",
+    "text": "I'm hitting my own people. Stop. Stop.",
+    "sourceRef": "Consumed is self-defeating per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_consumed_02",
+    "speaker": "wayward",
+    "trigger": "consumed",
+    "text": "This anger isn't mine to keep. Let it go.",
+    "sourceRef": "Consumed is self-defeating per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_disarm_01",
+    "speaker": "wayward",
+    "trigger": "disarm",
+    "text": "I'll take that. You won't need it.",
+    "sourceRef": "ab29b6.txt:L3523 (B1 ch36); Disarm riposte per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_wayward_disarm_02",
+    "speaker": "wayward",
+    "trigger": "disarm",
+    "text": "Your sword, sir. Go home.",
+    "sourceRef": "ab29b6.txt:L3523 (B1 ch36); Disarm riposte per design doc v0.6 §5.2"
+  },
+  {
+    "id": "bark_natalie_ultimate_01",
+    "speaker": "natalie",
+    "trigger": "ultimate",
+    "text": "Until my dying breath! With me!",
+    "sourceRef": "ab29b6.txt:L1411 (B1 ch7); rally, not a reveal, per design doc v0.6 §5.3"
+  },
+  {
+    "id": "bark_natalie_ultimate_02",
+    "speaker": "natalie",
+    "trigger": "ultimate",
+    "text": "Get up. All of you. We're not done.",
+    "sourceRef": "ab29b6.txt:L1411 (B1 ch7); rally, not a reveal, per design doc v0.6 §5.3"
+  },
+  {
+    "id": "bark_natalie_ultimate_03",
+    "speaker": "natalie",
+    "trigger": "ultimate",
+    "text": "Their voices don't get you. Not now.",
+    "sourceRef": "ab29b6.txt:L1411 (B1 ch7); rally, not a reveal, per design doc v0.6 §5.3"
+  },
+  {
+    "id": "bark_natalie_strike_the_line_01",
+    "speaker": "natalie",
+    "trigger": "strike_the_line",
+    "text": "There's the line. Cut.",
+    "sourceRef": "eaebe9.txt:L6776 (B2 ch25); eaebe9.txt:L956 (B2 ch4); Strike the Line finisher per design doc v0.6 §5.3"
+  },
+  {
+    "id": "bark_natalie_strike_the_line_02",
+    "speaker": "natalie",
+    "trigger": "strike_the_line",
+    "text": "Not the body. The binding.",
+    "sourceRef": "eaebe9.txt:L6776 (B2 ch25); eaebe9.txt:L956 (B2 ch4); Strike the Line finisher per design doc v0.6 §5.3"
+  },
+  {
+    "id": "bark_natalie_strike_the_line_03",
+    "speaker": "natalie",
+    "trigger": "strike_the_line",
+    "text": "Hand and darkness. Apart.",
+    "sourceRef": "eaebe9.txt:L6776 (B2 ch25); eaebe9.txt:L956 (B2 ch4); Strike the Line finisher per design doc v0.6 §5.3"
+  },
+  {
+    "id": "bark_natalie_thread_sever_01",
+    "speaker": "natalie",
+    "trigger": "thread_sever",
+    "text": "Thread's through. Tether's gone.",
+    "sourceRef": "Thread of Blue Light per design doc v0.6 §4.12, §5.3"
+  },
+  {
+    "id": "bark_natalie_thread_sever_02",
+    "speaker": "natalie",
+    "trigger": "thread_sever",
+    "text": "Chain cut.",
+    "sourceRef": "Thread of Blue Light per design doc v0.6 §4.12, §5.3"
+  },
+  {
+    "id": "bark_natalie_fire_self_burn_01",
+    "speaker": "natalie",
+    "trigger": "fire_self_burn",
+    "text": "Ah! Hold on. Hold on.",
+    "sourceRef": "eaebe9.txt:L2924 (B2 ch12); Fire in the Hand self-burn per design doc v0.6 §5.3"
+  },
+  {
+    "id": "bark_natalie_fire_self_burn_02",
+    "speaker": "natalie",
+    "trigger": "fire_self_burn",
+    "text": "It's in my hand. I'm not letting go.",
+    "sourceRef": "eaebe9.txt:L2924 (B2 ch12); Fire in the Hand self-burn per design doc v0.6 §5.3"
+  },
+  {
+    "id": "bark_christian_buy_scouting_slip_01",
+    "speaker": "christian",
+    "trigger": "buy_scouting_slip",
+    "text": "Bird's off. We'll know.",
+    "sourceRef": "Scouting Slip per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_christian_buy_scouting_slip_02",
+    "speaker": "christian",
+    "trigger": "buy_scouting_slip",
+    "text": "Tell us what's coming.",
+    "sourceRef": "Scouting Slip per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_wayward_buy_scouting_slip_01",
+    "speaker": "wayward",
+    "trigger": "buy_scouting_slip",
+    "text": "Fly, little bird! Bring gossip.",
+    "sourceRef": "Scouting Slip per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_wayward_buy_scouting_slip_02",
+    "speaker": "wayward",
+    "trigger": "buy_scouting_slip",
+    "text": "Five hundred Valor for a paper bird. Cheaper than a herald.",
+    "sourceRef": "Scouting Slip per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_natalie_buy_scouting_slip_01",
+    "speaker": "natalie",
+    "trigger": "buy_scouting_slip",
+    "text": "Next round's name. Let's read it.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); Scouting Slip per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_natalie_buy_scouting_slip_02",
+    "speaker": "natalie",
+    "trigger": "buy_scouting_slip",
+    "text": "Right century this time, please.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); Scouting Slip per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_christian_shop_witness_copy_desk_01",
+    "speaker": "christian",
+    "trigger": "shop_witness_copy_desk",
+    "text": "Twice the price. Still worth it.",
+    "sourceRef": "Witness-Copy Desk per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_christian_shop_witness_copy_desk_02",
+    "speaker": "christian",
+    "trigger": "shop_witness_copy_desk",
+    "text": "Pay him. Don't ask.",
+    "sourceRef": "Witness-Copy Desk per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_wayward_shop_witness_copy_desk_01",
+    "speaker": "wayward",
+    "trigger": "shop_witness_copy_desk",
+    "text": "Double price! The custodian and I would get on.",
+    "sourceRef": "Witness-Copy Desk per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_wayward_shop_witness_copy_desk_02",
+    "speaker": "wayward",
+    "trigger": "shop_witness_copy_desk",
+    "text": "Does he ever speak? I like him already.",
+    "sourceRef": "Witness-Copy Desk per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_natalie_shop_witness_copy_desk_01",
+    "speaker": "natalie",
+    "trigger": "shop_witness_copy_desk",
+    "text": "That book survived the fire. I'm not touching it.",
+    "sourceRef": "eaebe9.txt:L1076 (B2 ch5); Witness-Copy Desk per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_natalie_shop_witness_copy_desk_02",
+    "speaker": "natalie",
+    "trigger": "shop_witness_copy_desk",
+    "text": "Pay and go. Let it keep its clasps.",
+    "sourceRef": "eaebe9.txt:L1076 (B2 ch5); Witness-Copy Desk per design doc v0.6 §11.1"
+  },
+  {
+    "id": "bark_christian_extract_01",
+    "speaker": "christian",
+    "trigger": "extract",
+    "text": "Doors are open. We go.",
+    "sourceRef": "extraction at the Bronze Doors per design doc v0.6 §9, §11.1"
+  },
+  {
+    "id": "bark_christian_extract_02",
+    "speaker": "christian",
+    "trigger": "extract",
+    "text": "Take what we carry. Leave.",
+    "sourceRef": "extraction at the Bronze Doors per design doc v0.6 §9, §11.1"
+  },
+  {
+    "id": "bark_wayward_extract_01",
+    "speaker": "wayward",
+    "trigger": "extract",
+    "text": "Exit, stage left, with the loot.",
+    "sourceRef": "extraction per design doc v0.6 §9, §11.1"
+  },
+  {
+    "id": "bark_wayward_extract_02",
+    "speaker": "wayward",
+    "trigger": "extract",
+    "text": "A tactical departure! My favorite kind.",
+    "sourceRef": "extraction per design doc v0.6 §9, §11.1"
+  },
+  {
+    "id": "bark_natalie_extract_01",
+    "speaker": "natalie",
+    "trigger": "extract",
+    "text": "Out. Now. Before the aisles move.",
+    "sourceRef": "extraction per design doc v0.6 §9, §11.1, §13.1"
+  },
+  {
+    "id": "bark_natalie_extract_02",
+    "speaker": "natalie",
+    "trigger": "extract",
+    "text": "Salome's holding the door. Go.",
+    "sourceRef": "extraction per design doc v0.6 §9, §11.1, §13.1"
+  },
+  {
+    "id": "bark_christian_font_relight_01",
+    "speaker": "christian",
+    "trigger": "font_relight",
+    "text": "Three breaths. Keep them off me.",
+    "sourceRef": "Tier III relight step per design doc v0.6 §10.5"
+  },
+  {
+    "id": "bark_wayward_font_relight_01",
+    "speaker": "wayward",
+    "trigger": "font_relight",
+    "text": "Count to three for me, friends. Out loud, if you love me.",
+    "sourceRef": "Tier III relight step per design doc v0.6 §10.5"
+  },
+  {
+    "id": "bark_natalie_font_relight_01",
+    "speaker": "natalie",
+    "trigger": "font_relight",
+    "text": "Three seconds. Don't let them reach the basin.",
+    "sourceRef": "Tier III relight step per design doc v0.6 §10.5"
+  },
+  {
+    "id": "bark_christian_spawn_hooded_servant_01",
+    "speaker": "christian",
+    "trigger": "spawn_hooded_servant",
+    "text": "Robes. Smoke inside.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_wayward_spawn_hooded_servant_01",
+    "speaker": "wayward",
+    "trigger": "spawn_hooded_servant",
+    "text": "Ah, the robed gentlemen. Nobody home, as usual.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_natalie_spawn_hooded_servant_01",
+    "speaker": "natalie",
+    "trigger": "spawn_hooded_servant",
+    "text": "Hooded ones. Shred the robes or they feed the rest.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_christian_kill_hooded_servant_01",
+    "speaker": "christian",
+    "trigger": "kill_hooded_servant",
+    "text": "Robe's cut. Nothing left.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_wayward_kill_hooded_servant_01",
+    "speaker": "wayward",
+    "trigger": "kill_hooded_servant",
+    "text": "And the cloak goes to the tailor, in strips.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_natalie_kill_hooded_servant_01",
+    "speaker": "natalie",
+    "trigger": "kill_hooded_servant",
+    "text": "Robe shredded. Nobody's getting taller.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_christian_spawn_hook_blade_elite_01",
+    "speaker": "christian",
+    "trigger": "spawn_hook_blade_elite",
+    "text": "Hook-blade. It's going for the tables.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_wayward_spawn_hook_blade_elite_01",
+    "speaker": "wayward",
+    "trigger": "spawn_hook_blade_elite",
+    "text": "That fellow wants the books, not me. I'm wounded.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_natalie_spawn_hook_blade_elite_01",
+    "speaker": "natalie",
+    "trigger": "spawn_hook_blade_elite",
+    "text": "Hook-blade! Guard the records!",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_christian_shadow_chain_bound_01",
+    "speaker": "christian",
+    "trigger": "shadow_chain_bound",
+    "text": "Chain. Walk into it.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_wayward_shadow_chain_bound_01",
+    "speaker": "wayward",
+    "trigger": "shadow_chain_bound",
+    "text": "Chained! Very well, I'll come closer, then.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_natalie_shadow_chain_bound_01",
+    "speaker": "natalie",
+    "trigger": "shadow_chain_bound",
+    "text": "It's binding my casts. Go toward it.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_christian_spawn_bead_thrower_01",
+    "speaker": "christian",
+    "trigger": "spawn_bead_thrower",
+    "text": "Beads. Lies. Step on them.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_wayward_spawn_bead_thrower_01",
+    "speaker": "wayward",
+    "trigger": "spawn_bead_thrower",
+    "text": "Fortune-telling mid-fight? Poor manners.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "bark_natalie_spawn_bead_thrower_01",
+    "speaker": "natalie",
+    "trigger": "spawn_bead_thrower",
+    "text": "Those futures are fake. Stomp the beads.",
+    "sourceRef": "servant host per design doc v0.6 §8.2"
+  },
+  {
+    "id": "wayward_taunt_joke_01",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Over here! I'm told I have a very punchable face. Mostly by my father.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L865 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_02",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Come, come! I've faced better armor at a costume ball.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_03",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Your armor is a triumph. Six centuries and not one tailor.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis eaebe9.txt:L10856 (B2 ch40)"
+  },
+  {
+    "id": "wayward_taunt_joke_04",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "I'd surrender, but I seem to have misplaced the paperwork.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_05",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Fear not, I'll go easy on you. I always do. It's a dreadful habit.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_06",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "This way, gentlemen! The prince is receiving visitors, and he has nothing to offer but steel.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_07",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "A sea serpent swallowed me once. Frankly, you're a step down.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L1961 (B1 ch12)"
+  },
+  {
+    "id": "wayward_taunt_joke_08",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Please, form an orderly queue. I'm exiled, not unreasonable.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_09",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "My father banished me for being insufferable. Allow me to demonstrate.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L865 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_10",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Is that a war cry, or did the ale disagree with you?",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_11",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "I've been insulted by finer swords and better grammar.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_12",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Yield now and I'll mention you kindly in my memoirs. It's a very short chapter.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_13",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Do your worst! I'm told my worst is already behind me.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_14",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Come along! I promise to stop the moment you do.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_15",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Put down the cleaver and walk away. No? Then dance with me.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_16",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "I'd tell you a joke about Orcs, but you'd only bring forty friends to hear it.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L2205 (B1 ch14)"
+  },
+  {
+    "id": "wayward_taunt_joke_17",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "I've lost a kingdom, a father and a perfectly good tankard. You'll find me hard to frighten.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L875 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_18",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Behold, the finest swordsman in three worlds! Two of them didn't vote.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_19",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Bring your masks! I collect them. Not literally. Mostly.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  },
+  {
+    "id": "wayward_taunt_joke_20",
+    "speaker": "wayward",
+    "trigger": "taunt_jokes",
+    "text": "Laugh with me, friends. It's that or weep, and I've wept enough for one lifetime.",
+    "sourceRef": "[ORIGINAL] taunt line in Wayward's voice for 'A Jest for the Occasion' (design doc §5.2); voice basis ab29b6.txt:L877 (B1 ch4)"
+  }
+]

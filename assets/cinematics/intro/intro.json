@@ -1,0 +1,391 @@
+[
+ {
+  "image": "frame_01_storm.png",
+  "durationMs": 1400,
+  "pan": {
+   "from": [
+    0.5,
+    0.55,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1.18
+   ]
+  },
+  "transition": "fade",
+  "sfx": [
+   {
+    "eventId": "amb.wind",
+    "offsetMs": 0
+   },
+   {
+    "eventId": "combat.explosion",
+    "offsetMs": 820
+   }
+  ],
+  "subtitle": {
+   "speaker": "The Bard-Prophet",
+   "text": "Its waves broke upon no coast. Its lightning opened doors."
+  },
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": 901,
+  "prompt": "a shoreless stormy sea between worlds under a sky split by lightning, huge dark waves breaking on no coast, bolts of lightning tearing open glowing doorways in the air, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "picked best of 4 (txt2img 1024x576, 2 steps), Lanczos upscale to 1920x1080 + unsharp mask"
+   }
+  ]
+ },
+ {
+  "image": "frame_02_library.png",
+  "durationMs": 1300,
+  "pan": {
+   "from": [
+    0.3,
+    0.5,
+    1.25
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1.25
+   ]
+  },
+  "transition": "fade",
+  "sfx": [
+   {
+    "eventId": "amb.library.deep",
+    "offsetMs": 70
+   }
+  ],
+  "subtitle": {
+   "speaker": "Narration",
+   "text": "The Library possessed its own weather."
+  },
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": 901,
+  "prompt": "an endless impossible library with mile-high bookshelves stretching up into haze as far as the eye can see, tiny ladders and bridges between towering shelves, golden dusty light beams, its own weather of mist and drifting clouds between the shelves, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "picked best of 4 (txt2img 1024x576, 2 steps), Lanczos upscale to 1920x1080 + unsharp mask"
+   }
+  ]
+ },
+ {
+  "image": "frame_03_paper_birds.png",
+  "durationMs": 1100,
+  "pan": {
+   "from": [
+    0.5,
+    0.5,
+    1.35
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  "transition": "cut",
+  "sfx": [
+   {
+    "eventId": "catalogue.roll",
+    "offsetMs": 110
+   }
+  ],
+  "subtitle": {
+   "speaker": "Narration",
+   "text": "Paper birds carried slips from distant desks, occasionally delivering a citation to the wrong century."
+  },
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": 901,
+  "prompt": "a flock of folded paper birds carrying paper slips flying between towering ancient library shelves, warm candlelight, dust motes, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "picked best of 4 (txt2img 1024x576, 2 steps), Lanczos upscale to 1920x1080 + unsharp mask"
+   }
+  ]
+ },
+ {
+  "image": "frame_04_burned_wing.png",
+  "durationMs": 1400,
+  "pan": {
+   "from": [
+    0.6,
+    0.35,
+    1.1
+   ],
+   "to": [
+    0.45,
+    0.6,
+    1.3
+   ]
+  },
+  "transition": "fade",
+  "sfx": [
+   {
+    "eventId": "amb.fire",
+    "offsetMs": 0
+   }
+  ],
+  "subtitle": {
+   "speaker": "Narration",
+   "text": "Half the roof had fallen. Rain from no visible sky hissed on buried coals. Shelves that once rose four stories ended in charred spears."
+  },
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": 903,
+  "prompt": "the burned wing of a vast library, half the roof fallen open, towering bookshelves ending in charred spears, rain from no visible sky hissing on buried glowing coals, smoke and ash, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "picked best of 4 (txt2img 1024x576, 2 steps), Lanczos upscale to 1920x1080 + unsharp mask"
+   }
+  ]
+ },
+ {
+  "image": "frame_05_bronze_doors.png",
+  "durationMs": 1300,
+  "pan": {
+   "from": [
+    0.5,
+    0.7,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.35,
+    1.2
+   ]
+  },
+  "transition": "fade",
+  "sfx": [
+   {
+    "eventId": "door.slam",
+    "offsetMs": 910
+   }
+  ],
+  "subtitle": {
+   "speaker": "Narration",
+   "text": "Beyond the burned wing stood two bronze doors, each taller than a house."
+  },
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": 901,
+  "prompt": "two colossal bronze doors each taller than a house standing at the end of a burned library hall, ash and embers drifting, faint light glowing at the seam, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "picked best of 4 (txt2img 1024x576, 2 steps), Lanczos upscale to 1920x1080 + unsharp mask"
+   }
+  ]
+ },
+ {
+  "image": "frame_06_horde.png",
+  "durationMs": 1200,
+  "pan": {
+   "from": [
+    0.5,
+    0.5,
+    1.4
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.1
+   ]
+  },
+  "transition": "flash",
+  "sfx": [
+   {
+    "eventId": "orc.roar",
+    "offsetMs": 50
+   }
+  ],
+  "subtitle": {
+   "speaker": "Narration",
+   "text": "Their armor carried no common history."
+  },
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": 901,
+  "prompt": "a horde of green-skinned tusked orcs in mismatched armor, dented modern steel plate over medieval mail, one dragging a banner burned clean of every symbol, emerging from thick smoke in a burned library, torches and cleavers, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "picked best of 4 (txt2img 1024x576, 2 steps), Lanczos upscale to 1920x1080 + unsharp mask"
+   }
+  ]
+ },
+ {
+  "image": "frame_07_heroes.png",
+  "durationMs": 1300,
+  "pan": {
+   "from": [
+    0.35,
+    0.5,
+    1.2
+   ],
+   "to": [
+    0.6,
+    0.48,
+    1.05
+   ]
+  },
+  "transition": "fade",
+  "sfx": [
+   {
+    "eventId": "melee.draw",
+    "offsetMs": 120
+   },
+   {
+    "eventId": "magic.hum.bluelight",
+    "offsetMs": 360
+   }
+  ],
+  "subtitle": {
+   "speaker": "Christian",
+   "text": "We do not separate without leaving a route."
+  },
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": [
+   1234,
+   903,
+   105,
+   101,
+   103
+  ],
+  "prompt": "three heroes standing ready in a burned library: a broad-shouldered laborer man with short red-brown hair raising a longsword wreathed in orange flame, a medieval prince with a thin gold crown and a blue-and-red patched coat holding a steel sword, a young woman with fiery red hair under a grey scarf with blue magical light in her hand and a short sword, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "composited the three AI hero concept cutouts onto the AI burned-wing frame, img2img unify pass (strength 0.30), Lanczos upscale to 1920x1080"
+   }
+  ]
+ },
+ {
+  "image": "frame_07b_heroes_strike.png",
+  "durationMs": 700,
+  "pan": {
+   "from": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1.2
+   ]
+  },
+  "transition": "flash",
+  "sfx": [
+   {
+    "eventId": "melee.swing.flame",
+    "offsetMs": 0
+   },
+   {
+    "eventId": "magic.cast.natalie",
+    "offsetMs": 90
+   }
+  ],
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": [
+   1235,
+   903,
+   105,
+   101,
+   103
+  ],
+  "prompt": "the laborer swinging his flaming longsword in a wide arc of fire, the red-haired woman casting a burst of blue light, the crowned prince lunging with his sword, three heroes standing ready in a burned library: a broad-shouldered laborer man with short red-brown hair raising a longsword wreathed in orange flame, a medieval prince with a thin gold crown and a blue-and-red patched coat holding a steel sword, a young woman with fiery red hair under a grey scarf with blue magical light in her hand and a short sword, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "action variant of frame_07: AI flame-arc and blue-burst VFX images added over frame_07, img2img integrate pass (strength 0.28), Lanczos upscale to 1920x1080"
+   }
+  ]
+ },
+ {
+  "image": "frame_08_title.png",
+  "durationMs": 1600,
+  "pan": {
+   "from": [
+    0.5,
+    0.5,
+    1.15
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  "transition": "flash",
+  "sfx": [
+   {
+    "eventId": "round.start",
+    "offsetMs": 80
+   }
+  ],
+  "subtitle": {
+   "speaker": "Natalie",
+   "text": "I will resist that Dreadful King of Hell, until my dying breath."
+  },
+  "aiGenerated": true,
+  "model": "stabilityai/sd-turbo",
+  "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+  "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+  "license": "own",
+  "seed": 902,
+  "prompt": "three small heroes silhouetted before two colossal open bronze doors with a burning library beyond and a horde of orcs in the smoke, epic composition with empty dark sky at the top, cinematic wide shot, hand-painted dark fantasy concept art illustration, painterly brush strokes, dramatic lighting, rich color, highly detailed, no text, no letters",
+  "humanEdits": [
+   {
+    "who": "art-worker (Grok Bot)",
+    "when": "2026-10-04",
+    "what": "picked best of 4 (txt2img 1024x576, 2 steps), Lanczos upscale to 1920x1080 + unsharp mask"
+   }
+  ]
+ }
+]

@@ -1,0 +1,273 @@
+{
+  "schema": "painted-dodge-receipts-v1",
+  "generator": "Built-in ChatGPT Images",
+  "date": "2026-10-10",
+  "files": [
+    {
+      "character": "christian",
+      "asset": "art-source/dodge-sprites/cleaned/christian.png",
+      "sha256": "f0261d10c27b0e93c2301f58e40e95099789330f182629c9bf7ed0250f3fdf1a",
+      "originalSource": "art-source/dodge-sprites/generated/christian.png",
+      "originalSha256": "aef105a650b134e6f2ed90839ed63463e9a154ceced691fab71946e23b4e8d0d",
+      "reference": "assets/sprites/directional/christian-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "wayward",
+      "asset": "art-source/dodge-sprites/cleaned/wayward.png",
+      "sha256": "c23735e3ea723518476b3e630f9f3081ec088dcf55ac1b4fe20cb9dc3c0e7a73",
+      "originalSource": "art-source/dodge-sprites/generated/wayward.png",
+      "originalSha256": "e528d659c61bf878e358a7c3e532185a046a1e8cec39f56181384d6217cdbeeb",
+      "reference": "assets/sprites/directional/wayward-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "natalie",
+      "asset": "art-source/dodge-sprites/cleaned/natalie.png",
+      "sha256": "b34cc6dcaba52ae6f36554c79d87c5addb9e2ec85d5b09f74ceef1fd4a514b31",
+      "originalSource": "art-source/dodge-sprites/generated/natalie.png",
+      "originalSha256": "63d92f3c66f438a77c2fb49b4c43dad3324f15175137d1668e81a19a94a724ae",
+      "reference": "assets/sprites/directional/natalie-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "edmund",
+      "asset": "art-source/dodge-sprites/cleaned/edmund.png",
+      "sha256": "88a20a330c19a4551676ffbd319beafd1938c7ef56a0ca3e5b67602afd3744db",
+      "originalSource": "art-source/dodge-sprites/generated/edmund.png",
+      "originalSha256": "670275b60b2d32f9d3db585fc602633f472d274b8331c98920fec2383b55195d",
+      "reference": "assets/sprites/directional/edmund-locomotion.png",
+      "sourceRows": 7,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        null,
+        6
+      ],
+      "rowOverride": {
+        "direction": "east",
+        "asset": "art-source/dodge-sprites/cleaned/edmund-east.png",
+        "sha256": "378545c89d0b3d9dc34475f86bd84862da2f6a61b421aea8f5380e51086e81b1",
+        "originalSource": "art-source/dodge-sprites/generated/edmund-east.png",
+        "originalSha256": "4ed987144c1239fdd192f4bd5c9147061fc1e1343a04f579d6782099d3f60d12"
+      },
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "kayfa",
+      "asset": "art-source/dodge-sprites/cleaned/kayfa.png",
+      "sha256": "59c17ffee7b2ccea48bac6587d8a45b8bf539e75b60b0bcd7ad40dd6454738ca",
+      "originalSource": "art-source/dodge-sprites/generated/kayfa.png",
+      "originalSha256": "0a329896d66a5242d26e4ad387e5c60c06f8097bdb7904d14bc116b1d8e52ab5",
+      "reference": "assets/sprites/directional/kayfa-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "bard",
+      "asset": "art-source/dodge-sprites/cleaned/bard.png",
+      "sha256": "40f3d89906aad80c46841442e46206cbaffc57d4cdeb6a8d1d267a60266c9c12",
+      "originalSource": "art-source/dodge-sprites/generated/bard.png",
+      "originalSha256": "4f6af566f11de875ff1e0ba8654e1669a03e00af509fb2053877029f69017131",
+      "reference": "assets/sprites/directional/bard-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "aseel",
+      "asset": "art-source/dodge-sprites/cleaned/aseel.png",
+      "sha256": "d5108477862f625a64f586002c056548894e27fb49f768a0e3d732248efe6441",
+      "originalSource": "art-source/dodge-sprites/generated/aseel.png",
+      "originalSha256": "1d75064fc480fd8e186b1b4c9f1aebb3a4aafbc7a9b400fe439c6b29b77550d6",
+      "reference": "assets/sprites/directional/aseel-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "stone",
+      "asset": "art-source/dodge-sprites/cleaned/stone.png",
+      "sha256": "85d2969b9821bdaa602a90b711802ed11330a29054ddc4afa8fe99ff108b2685",
+      "originalSource": "art-source/dodge-sprites/generated/stone.png",
+      "originalSha256": "01446886560b770c6f06c914908ae0af971e2aab236ce0319959680f1848c7bf",
+      "reference": "assets/sprites/directional/stone-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "amara",
+      "asset": "art-source/dodge-sprites/cleaned/amara.png",
+      "sha256": "7847baf11f7aace3ae8fe01908398568d788f4d324986cfdb946623f0b6280ec",
+      "originalSource": "art-source/dodge-sprites/generated/amara.png",
+      "originalSha256": "bb193eeb70fed648dde799a273da91094ff5a7d64d1d212961c9090b98ce0401",
+      "reference": "assets/sprites/directional/amara-locomotion.png",
+      "sourceRows": 7,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        null
+      ],
+      "rowOverride": {
+        "direction": "southeast",
+        "asset": "art-source/dodge-sprites/cleaned/amara-southeast.png",
+        "sha256": "e539af990eaae57a0c4aeba79da0e167996adad5164b4e57d825244bb30d48e9",
+        "originalSource": "art-source/dodge-sprites/generated/amara-southeast.png",
+        "originalSha256": "4756c23d91e317a3aa4953dab0cdb97dfdb7f0e3c688d236952f144ed83e3a06"
+      },
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "walter",
+      "asset": "art-source/dodge-sprites/cleaned/walter.png",
+      "sha256": "2a2b95dfc27d5920d34a507df3e43b462040d055ae273e7153b798ecbb83d899",
+      "originalSource": "art-source/dodge-sprites/generated/walter.png",
+      "originalSha256": "de448e63cb1767376d071c2e8dfe5bb92808a0fc1ef9d71d23faea9bd86cb5c2",
+      "reference": "assets/sprites/directional/walter-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "masked_eight",
+      "asset": "art-source/dodge-sprites/cleaned/masked_eight.png",
+      "sha256": "9a86118e777f087c14318659c97500349c60d3d3f0258d6986d64927e11c78f4",
+      "originalSource": "art-source/dodge-sprites/generated/masked_eight.png",
+      "originalSha256": "f7d3d3a70eee10fe9723cdb2997970702ab2fe04ab3dcd715f323d976ef77e2a",
+      "reference": "assets/sprites/directional/masked_eight-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    },
+    {
+      "character": "masked_eight_hare",
+      "asset": "art-source/dodge-sprites/cleaned/masked_eight_hare.png",
+      "sha256": "4b951c1aa405e0a977c910ea00de363363891194492280617e566998ee13defa",
+      "originalSource": "art-source/dodge-sprites/generated/masked_eight_hare.png",
+      "originalSha256": "044cc896cd6f36265548779aa6e450b55acc3fa003e931abc80302fa86f2d528",
+      "reference": "assets/sprites/directional/masked_eight_hare-locomotion.png",
+      "sourceRows": 8,
+      "rowMap": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewStatus": "approved",
+      "review": "Main inspected canonical reference and each six-pose authored row. Same face, hair, costume and props; real shoulder tuck/inversion/landing/recovery; back views retain costume back, not mirrored front. Weapons absent, supplied by live equipment. Two missing rows use new authored strips with whole-source physical calibration. Alpha-only removal of visually reviewed synthetic red/yellow edge matte and isolated flecks."
+    }
+  ]
+}

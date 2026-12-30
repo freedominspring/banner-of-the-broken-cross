@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "release": "0.15.0",
+  "generator": "Built-in ChatGPT Images image_gen tool",
+  "jobs": [
+    {
+      "id": "orc_spearman",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full",
+      "prompt": "Original detailed olive-skinned orc spearman in rust-brown leather and dull iron armor, long ashwood spear. Transparent 6-column ×8-row atlas: six frames each natural idle, walk, light thrust, heavy sweep, guard, spear throw, hit/knockback, non-gory death. Same full-body front-three-quarter-left design and consistent baseline; no background/grid/text.",
+      "promptRecord": "Prompt synopsis retained from initial tool call; exact expanded prompt was in the conversation."
+    },
+    {
+      "id": "orc_shieldbearer",
+      "desc": "Broad hulking olive-skinned tusked orc in battered dark iron breastplate, dull red-brown leather skirt and strapped boots, battered ROUND iron shield in left arm, short chipped sword right hand. Shield-led charge for heavy attack, sword slash light attack; row5 shield bash, not spell. Anatomically believable, ugly threatening face, readable armor layers.",
+      "prompt": "Create an ORIGINAL production sprite-animation atlas for Banner of the Broken Cross, painted 2000s dark-fantasy action-game aesthetic, crisp and detailed but readable small. Transparent RGBA background, NO text, labels, grid lines, floor, shadow or effects crossing cells. EXACTLY 6 equal columns and 8 equal rows (48cells), full character and weapon inside every cell, fixed elevated front-three-quarter view facing screen-left for all frames, same identity, scale and grounded baseline. Frames progress left to right. Strong distinct animation poses, not six duplicated poses. Row0: relaxed natural breathing/weight-shifting idle, weapon lowered. Row1: coherent six-frame in-place walking cycle with different leg positions. Row2: light attack anticipation, start, contact, followthrough, recover, ready. Row3: heavy attack windup, raise, contact, followthrough, settle, ready. Row4: guard raise, brace, deflect, ease, lower, ready. Row5: ranged/cast ability windup, gather, release, followthrough, recover, ready. Row6: struck recoil, pushed back, stumble, kneel, rising, ready. Row7: non-gory death starting upright, falling to knees, collapsing, body lying, body still, body still. No gore. Whole sheet 6:8 portrait aspect ratio, every cell same dimensions; body must stay within cell.\nCharacter: Broad hulking olive-skinned tusked orc in battered dark iron breastplate, dull red-brown leather skirt and strapped boots, battered ROUND iron shield in left arm, short chipped sword right hand. Shield-led charge for heavy attack, sword slash light attack; row5 shield bash, not spell. Anatomically believable, ugly threatening face, readable armor layers.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "cultist_invoker",
+      "desc": "Sinister adult human cultist with pale face partly hidden by crimson hood, long worn red robe with charcoal trim and bronze clasp, gnarled dark wooden staff with tiny violet crystal. Light attack staff thrust, heavy attack overhead staff blow, row5 purple curse-casting hand motion. Consistent realistic hands, expressive cloth folds. Original design.",
+      "prompt": "Create an ORIGINAL production sprite-animation atlas for Banner of the Broken Cross, painted 2000s dark-fantasy action-game aesthetic, crisp and detailed but readable small. Transparent RGBA background, NO text, labels, grid lines, floor, shadow or effects crossing cells. EXACTLY 6 equal columns and 8 equal rows (48cells), full character and weapon inside every cell, fixed elevated front-three-quarter view facing screen-left for all frames, same identity, scale and grounded baseline. Frames progress left to right. Strong distinct animation poses, not six duplicated poses. Row0: relaxed natural breathing/weight-shifting idle, weapon lowered. Row1: coherent six-frame in-place walking cycle with different leg positions. Row2: light attack anticipation, start, contact, followthrough, recover, ready. Row3: heavy attack windup, raise, contact, followthrough, settle, ready. Row4: guard raise, brace, deflect, ease, lower, ready. Row5: ranged/cast ability windup, gather, release, followthrough, recover, ready. Row6: struck recoil, pushed back, stumble, kneel, rising, ready. Row7: non-gory death starting upright, falling to knees, collapsing, body lying, body still, body still. No gore. Whole sheet 6:8 portrait aspect ratio, every cell same dimensions; body must stay within cell.\nCharacter: Sinister adult human cultist with pale face partly hidden by crimson hood, long worn red robe with charcoal trim and bronze clasp, gnarled dark wooden staff with tiny violet crystal. Light attack staff thrust, heavy attack overhead staff blow, row5 purple curse-casting hand motion. Consistent realistic hands, expressive cloth folds. Original design.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "masked_servant",
+      "desc": "Lean menacing human servant in black cloth and worn bronze shoulder armor, plain ivory expressionless full face mask with narrow eye slits, dark hood, twin short curved daggers. Light attack dagger cut, heavy attack crossed twin-dagger sweep; row5 dagger throw. Readable long limbs, stealthy silhouette, not a skull mask.",
+      "prompt": "Create an ORIGINAL production sprite-animation atlas for Banner of the Broken Cross, painted 2000s dark-fantasy action-game aesthetic, crisp and detailed but readable small. Transparent RGBA background, NO text, labels, grid lines, floor, shadow or effects crossing cells. EXACTLY 6 equal columns and 8 equal rows (48cells), full character and weapon inside every cell, fixed elevated front-three-quarter view facing screen-left for all frames, same identity, scale and grounded baseline. Frames progress left to right. Strong distinct animation poses, not six duplicated poses. Row0: relaxed natural breathing/weight-shifting idle, weapon lowered. Row1: coherent six-frame in-place walking cycle with different leg positions. Row2: light attack anticipation, start, contact, followthrough, recover, ready. Row3: heavy attack windup, raise, contact, followthrough, settle, ready. Row4: guard raise, brace, deflect, ease, lower, ready. Row5: ranged/cast ability windup, gather, release, followthrough, recover, ready. Row6: struck recoil, pushed back, stumble, kneel, rising, ready. Row7: non-gory death starting upright, falling to knees, collapsing, body lying, body still, body still. No gore. Whole sheet 6:8 portrait aspect ratio, every cell same dimensions; body must stay within cell.\nCharacter: Lean menacing human servant in black cloth and worn bronze shoulder armor, plain ivory expressionless full face mask with narrow eye slits, dark hood, twin short curved daggers. Light attack dagger cut, heavy attack crossed twin-dagger sweep; row5 dagger throw. Readable long limbs, stealthy silhouette, not a skull mask.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "borrowed_courier",
+      "desc": "Gaunt human enemy disguised as weary medieval messenger, sickly gray skin, short black hair, dirty mustard-brown long coat with orange lining and crossbody satchel, bottle of dark oil in hand, small knife in belt. Light attack slash small knife, heavy attack overhead bottle strike, row5 throws oil flask; consistent satchel and face. Threatening but not grotesque.",
+      "prompt": "Create an ORIGINAL production sprite-animation atlas for Banner of the Broken Cross, painted 2000s dark-fantasy action-game aesthetic, crisp and detailed but readable small. Transparent RGBA background, NO text, labels, grid lines, floor, shadow or effects crossing cells. EXACTLY 6 equal columns and 8 equal rows (48cells), full character and weapon inside every cell, fixed elevated front-three-quarter view facing screen-left for all frames, same identity, scale and grounded baseline. Frames progress left to right. Strong distinct animation poses, not six duplicated poses. Row0: relaxed natural breathing/weight-shifting idle, weapon lowered. Row1: coherent six-frame in-place walking cycle with different leg positions. Row2: light attack anticipation, start, contact, followthrough, recover, ready. Row3: heavy attack windup, raise, contact, followthrough, settle, ready. Row4: guard raise, brace, deflect, ease, lower, ready. Row5: ranged/cast ability windup, gather, release, followthrough, recover, ready. Row6: struck recoil, pushed back, stumble, kneel, rising, ready. Row7: non-gory death starting upright, falling to knees, collapsing, body lying, body still, body still. No gore. Whole sheet 6:8 portrait aspect ratio, every cell same dimensions; body must stay within cell.\nCharacter: Gaunt human enemy disguised as weary medieval messenger, sickly gray skin, short black hair, dirty mustard-brown long coat with orange lining and crossbody satchel, bottle of dark oil in hand, small knife in belt. Light attack slash small knife, heavy attack overhead bottle strike, row5 throws oil flask; consistent satchel and face. Threatening but not grotesque.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "gray_hound",
+      "desc": "Monstrous but anatomically believable lean gray wolfhound on FOUR legs, shaggy charcoal-gray fur with pale muzzle, bright amber eyes, scarred leather collar, long tail. NOT a humanoid. Natural canine poses. Row0 breathing and alert ear movements; row1 quadruped walk; row2 bite lunge; row3 pouncing swipe; row4 crouch and snarl; row5 howl; row6 canine flinch and stumble; row7 non-gory quadruped death curling onto its side. Each frame entire dog contained in same square cell, no accessories.",
+      "prompt": "Create an ORIGINAL production sprite-animation atlas for Banner of the Broken Cross, painted 2000s dark-fantasy action-game aesthetic, crisp and detailed but readable small. Transparent RGBA background, NO text, labels, grid lines, floor, shadow or effects crossing cells. EXACTLY 6 equal columns and 8 equal rows (48cells), full character and weapon inside every cell, fixed elevated front-three-quarter view facing screen-left for all frames, same identity, scale and grounded baseline. Frames progress left to right. Strong distinct animation poses, not six duplicated poses. Row0: relaxed natural breathing/weight-shifting idle, weapon lowered. Row1: coherent six-frame in-place walking cycle with different leg positions. Row2: light attack anticipation, start, contact, followthrough, recover, ready. Row3: heavy attack windup, raise, contact, followthrough, settle, ready. Row4: guard raise, brace, deflect, ease, lower, ready. Row5: ranged/cast ability windup, gather, release, followthrough, recover, ready. Row6: struck recoil, pushed back, stumble, kneel, rising, ready. Row7: non-gory death starting upright, falling to knees, collapsing, body lying, body still, body still. No gore. Whole sheet 6:8 portrait aspect ratio, every cell same dimensions; body must stay within cell.\nCharacter: Monstrous but anatomically believable lean gray wolfhound on FOUR legs, shaggy charcoal-gray fur with pale muzzle, bright amber eyes, scarred leather collar, long tail. NOT a humanoid. Natural canine poses. Row0 breathing and alert ear movements; row1 quadruped walk; row2 bite lunge; row3 pouncing swipe; row4 crouch and snarl; row5 howl; row6 canine flinch and stumble; row7 non-gory quadruped death curling onto its side. Each frame entire dog contained in same square cell, no accessories.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "ash_witch",
+      "desc": "Powerful adult witch with ash-gray wavy hair, pale angular face, charcoal and deep violet layered dress with gold-thread hem, thorn-shaped obsidian crown, burned wood staff with ember crystal. Elegant threatening original design. Light staff slash, heavy thorn-spell staff sweep, row5 dramatic ember spellcasting gestures; greenish-black thorn magic compact within cell. Never elderly hag caricature; same recognizable woman every frame.",
+      "prompt": "Create an ORIGINAL production sprite-animation atlas for Banner of the Broken Cross, painted 2000s dark-fantasy action-game aesthetic, crisp and detailed but readable small. Transparent RGBA background, NO text, labels, grid lines, floor, shadow or effects crossing cells. EXACTLY 6 equal columns and 8 equal rows (48cells), full character and weapon inside every cell, fixed elevated front-three-quarter view facing screen-left for all frames, same identity, scale and grounded baseline. Frames progress left to right. Strong distinct animation poses, not six duplicated poses. Row0: relaxed natural breathing/weight-shifting idle, weapon lowered. Row1: coherent six-frame in-place walking cycle with different leg positions. Row2: light attack anticipation, start, contact, followthrough, recover, ready. Row3: heavy attack windup, raise, contact, followthrough, settle, ready. Row4: guard raise, brace, deflect, ease, lower, ready. Row5: ranged/cast ability windup, gather, release, followthrough, recover, ready. Row6: struck recoil, pushed back, stumble, kneel, rising, ready. Row7: non-gory death starting upright, falling to knees, collapsing, body lying, body still, body still. No gore. Whole sheet 6:8 portrait aspect ratio, every cell same dimensions; body must stay within cell.\nCharacter: Powerful adult witch with ash-gray wavy hair, pale angular face, charcoal and deep violet layered dress with gold-thread hem, thorn-shaped obsidian crown, burned wood staff with ember crystal. Elegant threatening original design. Light staff slash, heavy thorn-spell staff sweep, row5 dramatic ember spellcasting gestures; greenish-black thorn magic compact within cell. Never elderly hag caricature; same recognizable woman every frame.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full",
+      "sourceBands": [
+        [
+          7,
+          176
+        ],
+        [
+          188,
+          357
+        ],
+        [
+          373,
+          546
+        ],
+        [
+          553,
+          735
+        ],
+        [
+          751,
+          927
+        ],
+        [
+          955,
+          1136
+        ],
+        [
+          1153,
+          1347
+        ]
+      ]
+    },
+    {
+      "id": "masked_eight_bull",
+      "prompt": "Original painted dark-fantasy GAME SPRITE ATLAS for Banner of the Broken Cross, detailed retro 2000s aesthetic, NOT a 3D render. TRANSPARENT RGBA, no text, labels, grid, background or shadow. EXACTLY SIX COLUMNS and EIGHT ROWS, 48 equally spaced cells, full body and weapons completely inside eachcell. Fixed elevated front-three-quarter facing LEFT in every frame, SAME face/costume/scale and feet baseline. Every row is a smooth SIX-frame animation left to right, visibly different connected poses, never repeated standing portraits. Row0 relaxed breathing and weight-shifting idle, lowered weapons. Row1 six-phase in-place walking cycle. Row2 light dagger strike: anticipation, start, contact, followthrough, recover, ready. Row3 heavier twin-dagger cross slash with pronounced windup/contact/recovery. Row4 guard raise, brace, deflect, ease, lower, ready. Row5 knife throw windup/release/followthrough/recovery. Row6 flinch, knockback, stagger, kneel, regain footing, ready. Row7 non-gory death: upright to knees to falling to lying dead, ending still. Original readable menacing design, consistent realistic proportions. Character: Adult HUMAN assassin wearing heavy bronze BULL mask with broad curved horns, dark russet-black combat robes, muscular shoulders. This is a HUMAN body wearing an animal-shaped mask, not an animal. Twin curved daggers in hands, leather boots, same mask/outfit every frame.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "masked_eight_owl",
+      "prompt": "Original painted dark-fantasy GAME SPRITE ATLAS for Banner of the Broken Cross, detailed retro 2000s aesthetic, NOT a 3D render. TRANSPARENT RGBA, no text, labels, grid, background or shadow. EXACTLY SIX COLUMNS and EIGHT ROWS, 48 equally spaced cells, full body and weapons completely inside eachcell. Fixed elevated front-three-quarter facing LEFT in every frame, SAME face/costume/scale and feet baseline. Every row is a smooth SIX-frame animation left to right, visibly different connected poses, never repeated standing portraits. Row0 relaxed breathing and weight-shifting idle, lowered weapons. Row1 six-phase in-place walking cycle. Row2 light dagger strike: anticipation, start, contact, followthrough, recover, ready. Row3 heavier twin-dagger cross slash with pronounced windup/contact/recovery. Row4 guard raise, brace, deflect, ease, lower, ready. Row5 knife throw windup/release/followthrough/recovery. Row6 flinch, knockback, stagger, kneel, regain footing, ready. Row7 non-gory death: upright to knees to falling to lying dead, ending still. Original readable menacing design, consistent realistic proportions. Character: Adult HUMAN assassin wearing ivory OWL mask with round bronze eye sockets and short hooked beak, long feather-like dark purple hooded mantle. This is a HUMAN body wearing an animal-shaped mask, not an animal. Twin curved daggers in hands, leather boots, same mask/outfit every frame.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "masked_eight_wolf",
+      "prompt": "Original painted dark-fantasy GAME SPRITE ATLAS for Banner of the Broken Cross, detailed retro 2000s aesthetic, NOT a 3D render. TRANSPARENT RGBA, no text, labels, grid, background or shadow. EXACTLY SIX COLUMNS and EIGHT ROWS, 48 equally spaced cells, full body and weapons completely inside eachcell. Fixed elevated front-three-quarter facing LEFT in every frame, SAME face/costume/scale and feet baseline. Every row is a smooth SIX-frame animation left to right, visibly different connected poses, never repeated standing portraits. Row0 relaxed breathing and weight-shifting idle, lowered weapons. Row1 six-phase in-place walking cycle. Row2 light dagger strike: anticipation, start, contact, followthrough, recover, ready. Row3 heavier twin-dagger cross slash with pronounced windup/contact/recovery. Row4 guard raise, brace, deflect, ease, lower, ready. Row5 knife throw windup/release/followthrough/recovery. Row6 flinch, knockback, stagger, kneel, regain footing, ready. Row7 non-gory death: upright to knees to falling to lying dead, ending still. Original readable menacing design, consistent realistic proportions. Character: Adult HUMAN assassin wearing steel-gray WOLF mask with long canine muzzle and pointed ears, charcoal fitted leather armor and gray ragged cloak. This is a HUMAN body wearing an animal-shaped mask, not an animal. Twin curved daggers in hands, leather boots, same mask/outfit every frame.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "masked_eight_ram",
+      "prompt": "Original painted dark-fantasy GAME SPRITE ATLAS for Banner of the Broken Cross, detailed retro 2000s aesthetic, NOT a 3D render. TRANSPARENT RGBA, no text, labels, grid, background or shadow. EXACTLY SIX COLUMNS and EIGHT ROWS, 48 equally spaced cells, full body and weapons completely inside eachcell. Fixed elevated front-three-quarter facing LEFT in every frame, SAME face/costume/scale and feet baseline. Every row is a smooth SIX-frame animation left to right, visibly different connected poses, never repeated standing portraits. Row0 relaxed breathing and weight-shifting idle, lowered weapons. Row1 six-phase in-place walking cycle. Row2 light dagger strike: anticipation, start, contact, followthrough, recover, ready. Row3 heavier twin-dagger cross slash with pronounced windup/contact/recovery. Row4 guard raise, brace, deflect, ease, lower, ready. Row5 knife throw windup/release/followthrough/recovery. Row6 flinch, knockback, stagger, kneel, regain footing, ready. Row7 non-gory death: upright to knees to falling to lying dead, ending still. Original readable menacing design, consistent realistic proportions. Character: Adult HUMAN assassin wearing aged-gold RAM mask with large tightly curled side horns, dark brown robe and bronze bracers. This is a HUMAN body wearing an animal-shaped mask, not an animal. Twin curved daggers in hands, leather boots, same mask/outfit every frame.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "masked_eight_serpent",
+      "prompt": "Original painted dark-fantasy GAME SPRITE ATLAS for Banner of the Broken Cross, detailed retro 2000s aesthetic, NOT a 3D render. TRANSPARENT RGBA, no text, labels, grid, background or shadow. EXACTLY SIX COLUMNS and EIGHT ROWS, 48 equally spaced cells, full body and weapons completely inside eachcell. Fixed elevated front-three-quarter facing LEFT in every frame, SAME face/costume/scale and feet baseline. Every row is a smooth SIX-frame animation left to right, visibly different connected poses, never repeated standing portraits. Row0 relaxed breathing and weight-shifting idle, lowered weapons. Row1 six-phase in-place walking cycle. Row2 light dagger strike: anticipation, start, contact, followthrough, recover, ready. Row3 heavier twin-dagger cross slash with pronounced windup/contact/recovery. Row4 guard raise, brace, deflect, ease, lower, ready. Row5 knife throw windup/release/followthrough/recovery. Row6 flinch, knockback, stagger, kneel, regain footing, ready. Row7 non-gory death: upright to knees to falling to lying dead, ending still. Original readable menacing design, consistent realistic proportions. Character: Adult HUMAN assassin wearing green-bronze SERPENT mask with narrow elongated snout and scale markings, black and deep emerald robes. This is a HUMAN body wearing an animal-shaped mask, not an animal. Twin curved daggers in hands, leather boots, same mask/outfit every frame.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "masked_eight_raven",
+      "prompt": "Original painted dark-fantasy GAME SPRITE ATLAS for Banner of the Broken Cross, detailed retro 2000s aesthetic, NOT a 3D render. TRANSPARENT RGBA, no text, labels, grid, background or shadow. EXACTLY SIX COLUMNS and EIGHT ROWS, 48 equally spaced cells, full body and weapons completely inside eachcell. Fixed elevated front-three-quarter facing LEFT in every frame, SAME face/costume/scale and feet baseline. Every row is a smooth SIX-frame animation left to right, visibly different connected poses, never repeated standing portraits. Row0 relaxed breathing and weight-shifting idle, lowered weapons. Row1 six-phase in-place walking cycle. Row2 light dagger strike: anticipation, start, contact, followthrough, recover, ready. Row3 heavier twin-dagger cross slash with pronounced windup/contact/recovery. Row4 guard raise, brace, deflect, ease, lower, ready. Row5 knife throw windup/release/followthrough/recovery. Row6 flinch, knockback, stagger, kneel, regain footing, ready. Row7 non-gory death: upright to knees to falling to lying dead, ending still. Original readable menacing design, consistent realistic proportions. Character: Adult HUMAN assassin wearing black iron RAVEN mask with long sharp bird beak, layered charcoal feather cloak and blue highlights. This is a HUMAN body wearing an animal-shaped mask, not an animal. Twin curved daggers in hands, leather boots, same mask/outfit every frame.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "masked_eight_boar",
+      "prompt": "Original painted dark-fantasy GAME SPRITE ATLAS for Banner of the Broken Cross, detailed retro 2000s aesthetic, NOT a 3D render. TRANSPARENT RGBA, no text, labels, grid, background or shadow. EXACTLY SIX COLUMNS and EIGHT ROWS, 48 equally spaced cells, full body and weapons completely inside eachcell. Fixed elevated front-three-quarter facing LEFT in every frame, SAME face/costume/scale and feet baseline. Every row is a smooth SIX-frame animation left to right, visibly different connected poses, never repeated standing portraits. Row0 relaxed breathing and weight-shifting idle, lowered weapons. Row1 six-phase in-place walking cycle. Row2 light dagger strike: anticipation, start, contact, followthrough, recover, ready. Row3 heavier twin-dagger cross slash with pronounced windup/contact/recovery. Row4 guard raise, brace, deflect, ease, lower, ready. Row5 knife throw windup/release/followthrough/recovery. Row6 flinch, knockback, stagger, kneel, regain footing, ready. Row7 non-gory death: upright to knees to falling to lying dead, ending still. Original readable menacing design, consistent realistic proportions. Character: Adult HUMAN assassin wearing dark bronze BOAR mask with broad snout and two upturned ivory tusks, burgundy-black leather armor. This is a HUMAN body wearing an animal-shaped mask, not an animal. Twin curved daggers in hands, leather boots, same mask/outfit every frame.",
+      "columns": 6,
+      "rows": 8,
+      "kind": "full"
+    },
+    {
+      "id": "thorn_bound",
+      "kind": "full",
+      "columns": 6,
+      "rows": 8,
+      "prompt": "Original detailed painterly retro dark-fantasy GAME SPRITE ANIMATION ATLAS, transparent RGBA, no text/labels/grid/floor/shadow. Exactly SIX columns and EIGHT rows,48 equal cells, same creature in all cells, whole body inside eachcell, consistent scale and baseline, fixed elevated front-three-quarter facing LEFT. Six distinct coherent frames per row left-to-right. Row0 breathing idle. Row1 locomotion cycle. Row2 quick attack anticipation/contact/followthrough/recovery. Row3 powerful attack windup/contact/followthrough/recovery. Row4 defensive crouch/brace/relax. Row5 special ability windup/release/recover. Row6 hit recoil and regain footing. Row7 non-gory collapse into still death. This is game-ready animation art, no cinematic background. Creature: A terrifying QUADRUPED hound-like creature woven of dark green thorn vines, bark plates and twisted woody roots, amber eyes, pointed muzzle and long vine tail. Low strong canine anatomy, four legs, NOT humanoid. Light bitinglunge, heavy leapingclaws, row5 thorn eruption contained within cell. No gore."
+    },
+    {
+      "id": "leviathan",
+      "kind": "full",
+      "columns": 6,
+      "rows": 8,
+      "prompt": "Original detailed painterly retro dark-fantasy GAME SPRITE ANIMATION ATLAS, transparent RGBA, no text/labels/grid/floor/shadow. Exactly SIX columns and EIGHT rows,48 equal cells, same creature in all cells, whole body inside eachcell, consistent scale and baseline, fixed elevated front-three-quarter facing LEFT. Six distinct coherent frames per row left-to-right. Row0 breathing idle. Row1 locomotion cycle. Row2 quick attack anticipation/contact/followthrough/recovery. Row3 powerful attack windup/contact/followthrough/recovery. Row4 defensive crouch/brace/relax. Row5 special ability windup/release/recover. Row6 hit recoil and regain footing. Row7 non-gory collapse into still death. This is game-ready animation art, no cinematic background. Creature: A vast terrifying SEA SERPENT in miniature full-body sprite scale, long sinuous teal-black scaled body curled into a readable S-shape, pale armored underbelly, horned draconic head, gaping toothy mouth, broad ragged sea fins, glowing amber eyes. Awe-inspiring ancient sea monster, not a cute dragon. Row1 undulating swimming cycle, row2 jaw snap, row3 coiled lunging bite, row4 coiling defense, row5 roaring head lift, row6 wounded thrash, row7 collapsing into still coil. Do NOT include water plane, all visible body belongs inside eachcell, transparent around it."
+    },
+    {
+      "id": "sparrow",
+      "kind": "full",
+      "columns": 6,
+      "rows": 8,
+      "prompt": "Original detailed painterly retro dark-fantasy GAME SPRITE ANIMATION ATLAS, transparent RGBA, no text/labels/grid/floor/shadow. Exactly SIX columns and EIGHT rows,48 equal cells, same creature in all cells, whole body inside eachcell, consistent scale and baseline, fixed elevated front-three-quarter facing LEFT. Six distinct coherent frames per row left-to-right. Row0 breathing idle. Row1 locomotion cycle. Row2 quick attack anticipation/contact/followthrough/recovery. Row3 powerful attack windup/contact/followthrough/recovery. Row4 defensive crouch/brace/relax. Row5 special ability windup/release/recover. Row6 hit recoil and regain footing. Row7 non-gory collapse into still death. This is game-ready animation art, no cinematic background. Creature: A small ordinary BROWN SPARROW, warm chestnut wings, cream breast, dark beak, realistic tinybird proportions. NOT monster or humanoid. Row0 perchedbreathing/looking; row1 hopping; row2 wings opening/flapping; row3 takingflight/flapping; row4 wingsfolding; row5 headtilt/chirping; row6 startledhop; row7 wingsfolded/sitting/resting, NO death injury. Fullbird centered."
+    },
+    {
+      "id": "lothen",
+      "kind": "full",
+      "columns": 6,
+      "rows": 8,
+      "prompt": "Original detailed painterly retro dark-fantasy GAME SPRITE ANIMATION ATLAS, transparent RGBA, no text/labels/grid/floor/shadow. Exactly SIX columns and EIGHT rows,48 equal cells, same creature in all cells, whole body inside eachcell, consistent scale and baseline, fixed elevated front-three-quarter facing LEFT. Six distinct coherent frames per row left-to-right. Row0 breathing idle. Row1 locomotion cycle. Row2 quick attack anticipation/contact/followthrough/recovery. Row3 powerful attack windup/contact/followthrough/recovery. Row4 defensive crouch/brace/relax. Row5 special ability windup/release/recover. Row6 hit recoil and regain footing. Row7 non-gory collapse into still death. This is game-ready animation art, no cinematic background. Creature: Lothen: a small beautiful unsettling RED GLASS surveillance/concealment LAMP DEVICE, single pale circular lens, engraved bronze oval cage, handle ring, tiny inner light, no body or limbs and never a human. Sixframe light animation, object same size/shape allframes. Row0 quiet idle pulse, row1 active lens scanning, row2 rising turquoise innerlight, row3 radiant protective pulse, row4 expanding thin gold halo within cell, row5 bright blue-white concealment shimmer, row6 red warning flicker, row7 light gently dims off with lamp intact. Backgroundtransparent, luminous glass/cage gorgeous and clear.",
+      "sourceBands": [
+        [
+          0,
+          181
+        ],
+        [
+          181,
+          362
+        ],
+        [
+          362,
+          543
+        ],
+        [
+          543,
+          724
+        ],
+        [
+          724,
+          905
+        ],
+        [
+          905,
+          1086
+        ],
+        [
+          1086,
+          1267
+        ],
+        [
+          1267,
+          1448
+        ]
+      ]
+    }
+  ]
+}

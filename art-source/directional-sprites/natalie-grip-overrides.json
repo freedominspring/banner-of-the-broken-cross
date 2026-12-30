@@ -1,0 +1,86 @@
+{
+  "sourceSha256": "b82b3aceb23550cd6f261ecb0061b253367c76d26695c39e3f11a175416ac0c2",
+  "review": "Main personally inspected all five native source-pixel missing-grip galleries on 2026-10-09. Visible palms and the actual direction batons were registered in their own source pixels; rear held hands completely hidden by torsos/capes are explicitly occluded rather than replaced by the visible empty hand. No body drawing, pose synthesis, mirroring or rescaling.",
+  "cells": [
+    {
+      "row": 3,
+      "column": 1,
+      "grip": [
+        210,
+        446
+      ],
+      "rotation": -0.15,
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "grip": [
+        341,
+        441
+      ],
+      "rotation": 0,
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "grip": [
+        595,
+        441
+      ],
+      "rotation": 0,
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "grip": [
+        213,
+        571
+      ],
+      "rotation": -0.12,
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "grip": [
+        342,
+        570
+      ],
+      "rotation": 0.16,
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "grip": [
+        596,
+        568
+      ],
+      "rotation": -0.1,
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "grip": [
+        729,
+        570
+      ],
+      "rotation": 0.18,
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "grip": [
+        1111,
+        571
+      ],
+      "rotation": -0.03,
+      "behind": true
+    }
+  ]
+}

@@ -1,0 +1,881 @@
+{
+ "version": 1,
+ "icons": {
+  "arc_repeater": {
+   "image": "icons/arc_repeater.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 302,
+   "prompt": "a strange brass and crystal energy rifle with glowing blue coils, sci-fi fantasy, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "axe_haft": {
+   "image": "icons/axe_haft.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 701,
+   "prompt": "a broken wooden axe handle with a splintered top, rough wood with a leather wrap, diagonal, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "bell_lance": {
+   "image": "icons/bell_lance.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 302,
+   "prompt": "a long lance with a hooked blade and a small bronze bell, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "catalog_chains": {
+   "image": "icons/catalog_chains.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 302,
+   "prompt": "a coil of glowing golden chains with old paper slips tied to the links, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "checkpoint_shotgun": {
+   "image": "icons/checkpoint_shotgun.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 900,
+   "prompt": "a long black pump-action shotgun with a wooden stock and wooden pump grip, side view, horizontal, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "great_bow": {
+   "image": "icons/great_bow.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 900,
+   "prompt": "a tall dark wooden longbow bent in a curve with a taut bowstring, vertical, simple shape, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "iron_maul": {
+   "image": "icons/iron_maul.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 902,
+   "prompt": "a heavy iron war hammer with a big square iron head and a long wooden handle, diagonal, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "magisterium_carbine": {
+   "image": "icons/magisterium_carbine.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 901,
+   "prompt": "a black military carbine rifle with a wooden stock, side view, horizontal, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "monument_sledge": {
+   "image": "icons/monument_sledge.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 300,
+   "prompt": "a heavy iron sledgehammer with a long worn handle, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "oil_flasks": {
+   "image": "icons/oil_flasks.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 300,
+   "prompt": "a corked glass flask of black oil with a cloth wick, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "orc_cleaver": {
+   "image": "icons/orc_cleaver.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 300,
+   "prompt": "a crude rusty heavy orc cleaver blade with a leather-wrapped grip, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "pilgrim_staff": {
+   "image": "icons/pilgrim_staff.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 701,
+   "prompt": "a single tall wooden walking staff with leather wraps and a curved top, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "ration_smg": {
+   "image": "icons/ration_smg.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 302,
+   "prompt": "a compact grey military submachine gun with a drum magazine, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "service_pistol": {
+   "image": "icons/service_pistol.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 301,
+   "prompt": "a grey military semi-automatic service pistol, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "silver_blade": {
+   "image": "icons/silver_blade.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 300,
+   "prompt": "a slender gleaming silver blade dagger-sword, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "stone_dagger": {
+   "image": "icons/stone_dagger.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 302,
+   "prompt": "a dagger with a blade of carved grey stone with faint purple glow, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "throwing_knives": {
+   "image": "icons/throwing_knives.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 302,
+   "prompt": "three steel throwing knives fanned out with a leather strap, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "warden_sword": {
+   "image": "icons/warden_sword.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 300,
+   "prompt": "an elegant short sword with a white and gold hilt, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  },
+  "word_of_heat": {
+   "image": "icons/word_of_heat.png",
+   "size": [
+    128,
+    128
+   ],
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 900,
+   "prompt": "a swirling ribbon of bright orange fire and embers flowing from glowing lips, magic spell symbol, single game inventory icon, one object centered and fully visible, isolated on plain flat white background, hand-painted dark fantasy game item art, clean silhouette, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg u2net), trimmed, fitted to 128px, 1px outline"
+    }
+   ]
+  }
+ },
+ "fx": {
+  "proj_arc_bolt": {
+   "image": "fx/proj_arc_bolt.png",
+   "frameWidth": 128,
+   "frameHeight": 64,
+   "frames": 1,
+   "fps": 0,
+   "loop": false,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "points +x (screen right)",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 502,
+   "prompt": "a jagged bolt of blue-white electric lightning arc, horizontal, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted"
+    }
+   ]
+  },
+  "proj_arrow": {
+   "image": "fx/proj_arrow.png",
+   "frameWidth": 128,
+   "frameHeight": 64,
+   "frames": 1,
+   "fps": 0,
+   "loop": false,
+   "directions": 1,
+   "blend": "alpha",
+   "orientation": "points +x (screen right)",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "a single black arrow with dark feathers, side view, horizontal, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg), trimmed/fitted"
+    }
+   ]
+  },
+  "proj_blue_bolt": {
+   "image": "fx/proj_blue_bolt.png",
+   "frameWidth": 128,
+   "frameHeight": 64,
+   "frames": 1,
+   "fps": 0,
+   "loop": false,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "points +x (screen right)",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 502,
+   "prompt": "a bolt of bright blue magic light energy, horizontal streak with glowing core, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted"
+    }
+   ]
+  },
+  "proj_dark_sphere": {
+   "image": "fx/proj_dark_sphere.png",
+   "frameWidth": 96,
+   "frameHeight": 96,
+   "frames": 1,
+   "fps": 0,
+   "loop": false,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "points +x (screen right)",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 502,
+   "prompt": "a sphere of dark purple-black magic force with red crackles, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted"
+    }
+   ]
+  },
+  "proj_knife": {
+   "image": "fx/proj_knife.png",
+   "frameWidth": 128,
+   "frameHeight": 64,
+   "frames": 1,
+   "fps": 0,
+   "loop": false,
+   "directions": 1,
+   "blend": "alpha",
+   "orientation": "points +x (screen right)",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 502,
+   "prompt": "a single steel throwing knife flying horizontally, side view, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg), trimmed/fitted"
+    }
+   ]
+  },
+  "proj_oil": {
+   "image": "fx/proj_oil.png",
+   "frameWidth": 96,
+   "frameHeight": 96,
+   "frames": 1,
+   "fps": 0,
+   "loop": false,
+   "directions": 1,
+   "blend": "alpha",
+   "orientation": "points +x (screen right)",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "a spinning glass flask of black oil with a burning wick, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg), trimmed/fitted"
+    }
+   ]
+  },
+  "proj_rubble": {
+   "image": "fx/proj_rubble.png",
+   "frameWidth": 96,
+   "frameHeight": 96,
+   "frames": 1,
+   "fps": 0,
+   "loop": false,
+   "directions": 1,
+   "blend": "alpha",
+   "orientation": "points +x (screen right)",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 500,
+   "prompt": "a chunk of black stone rubble rock, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg), trimmed/fitted"
+    }
+   ]
+  },
+  "proj_tankard": {
+   "image": "fx/proj_tankard.png",
+   "frameWidth": 96,
+   "frameHeight": 96,
+   "frames": 1,
+   "fps": 0,
+   "loop": false,
+   "directions": 1,
+   "blend": "alpha",
+   "orientation": "points +x (screen right)",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 500,
+   "prompt": "a pewter tankard mug spilling ale, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg), trimmed/fitted"
+    }
+   ]
+  },
+  "vfx_blood_splat": {
+   "image": "fx/vfx_blood_splat.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 4,
+   "fps": 16,
+   "loop": false,
+   "directions": 1,
+   "blend": "alpha",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "a dark red blood splatter, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft edge falloff, red tint + alpha boost, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_chain_bind": {
+   "image": "fx/vfx_chain_bind.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 6,
+   "fps": 16,
+   "loop": true,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "glowing golden chains circling in a ring, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_death_smoke": {
+   "image": "fx/vfx_death_smoke.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 8,
+   "fps": 16,
+   "loop": false,
+   "directions": 1,
+   "blend": "alpha",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 500,
+   "prompt": "a puff of dark grey smoke with fading embers, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "background removed (rembg), trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_fire_burst": {
+   "image": "fx/vfx_fire_burst.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 6,
+   "fps": 16,
+   "loop": false,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "a burst of orange flames and embers, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_fire_zone": {
+   "image": "fx/vfx_fire_zone.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 6,
+   "fps": 16,
+   "loop": true,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "a pool of burning flames on the ground, top view, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_heal": {
+   "image": "fx/vfx_heal.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 6,
+   "fps": 16,
+   "loop": false,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "soft green-gold healing light sparkles rising, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_hit_spark": {
+   "image": "fx/vfx_hit_spark.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 5,
+   "fps": 16,
+   "loop": false,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "a burst of bright orange sparks from a sword impact, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_lothen_glow": {
+   "image": "fx/vfx_lothen_glow.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 6,
+   "fps": 16,
+   "loop": true,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "a soft golden-white radiant light glow from a crystal, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_magic_impact": {
+   "image": "fx/vfx_magic_impact.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 6,
+   "fps": 16,
+   "loop": false,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 502,
+   "prompt": "a bright blue magical impact burst with rings of light, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_sonic_ring": {
+   "image": "fx/vfx_sonic_ring.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 6,
+   "fps": 16,
+   "loop": false,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 501,
+   "prompt": "a golden glowing ring shockwave of sound with musical notes shapes, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  },
+  "vfx_sword_slash": {
+   "image": "fx/vfx_sword_slash.png",
+   "frameWidth": 128,
+   "frameHeight": 128,
+   "frames": 5,
+   "fps": 16,
+   "loop": true,
+   "directions": 1,
+   "blend": "additive",
+   "orientation": "centered",
+   "aiGenerated": true,
+   "model": "stabilityai/sd-turbo (txt2img)",
+   "modelVersion": "hf commit b261bac6fd2cf515557d5d0707481eafa0485ec2; unet sha256 40ec400881e27d13\u2026",
+   "modelLicense": "Stability AI Community License (outputs owned by licensee; free non-commercial use)",
+   "license": "own",
+   "seed": 500,
+   "prompt": "a curved arc slash trail of orange fire, crescent shape, game visual effect sprite, centered, isolated on pure black background, glowing, hand-painted, no text",
+   "humanEdits": [
+    {
+     "who": "art-worker (Grok Bot)",
+     "when": "2026-10-04",
+     "what": "luminance->alpha key from black bg, soft elliptical edge falloff, trimmed/fitted, procedural scale/fade/rotate frames"
+    }
+   ]
+  }
+ }
+}

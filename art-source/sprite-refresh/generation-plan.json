@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "release": "0.15.0",
+  "created": "2026-10-08",
+  "generator": "Built-in ChatGPT Images image_gen tool",
+  "modelVersion": "Not exposed by tool",
+  "seed": "Not exposed by tool",
+  "jobs": [
+    {
+      "id": "noncombat-01",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "christian",
+          "description": "Broad-shouldered young laborer, short brown hair and short beard, rough earth-brown work coat with ember-orange trim, dark trousers and heavy boots, soot-marked hands, burn brand on forearm; sword SHEATHED throughout these peaceful clips.",
+          "sourceRow": 0
+        },
+        {
+          "id": "wayward",
+          "description": "Roguish young medieval prince, brown hair and trimmed beard, long royal-blue coat patched in three fabrics, red mantle, cream trousers, brown boots, slender gold circlet; sword SHEATHED.",
+          "sourceRow": 3
+        },
+        {
+          "id": "natalie",
+          "description": "Slim young woman with distinctive copper-red hair under loose gray factory headscarf, blue-gray work coat with small orange details, brown skirt and black boots, tiny glass lantern at belt; no drawn weapon.",
+          "sourceRow": 6
+        },
+        {
+          "id": "bard",
+          "description": "Elderly wandering prophet, silver-white hair and full beard, muted violet traveling robe and coat with pale-blue trim, leather boots, lute strapped on back and sheathed sword at belt, gentle expressive hands.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Broad-shouldered young laborer, short brown hair and short beard, rough earth-brown work coat with ember-orange trim, dark trousers and heavy boots, soot-marked hands, burn brand on forearm; sword SHEATHED throughout these peaceful clips.\nRows 4-6: Roguish young medieval prince, brown hair and trimmed beard, long royal-blue coat patched in three fabrics, red mantle, cream trousers, brown boots, slender gold circlet; sword SHEATHED.\nRows 7-9: Slim young woman with distinctive copper-red hair under loose gray factory headscarf, blue-gray work coat with small orange details, brown skirt and black boots, tiny glass lantern at belt; no drawn weapon.\nRows 10-12: Elderly wandering prophet, silver-white hair and full beard, muted violet traveling robe and coat with pale-blue trim, leather boots, lute strapped on back and sheathed sword at belt, gentle expressive hands."
+    },
+    {
+      "id": "noncombat-02",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "edmund",
+          "description": "Sturdy middle-aged mechanic and former priest, short gray-brown hair and beard, worn brown leather work apron over dark shirt, canvas repair bag, wrench at belt; no drawn hammer.",
+          "sourceRow": 0
+        },
+        {
+          "id": "kayfa",
+          "description": "Thoughtful brown-skinned male engineer, short black hair and beard, olive khaki long work coat with blue trim, tall wooden walking staff with small amber brass lamp held naturally like walking stick.",
+          "sourceRow": 3
+        },
+        {
+          "id": "aseel",
+          "description": "Dignified brown-skinned woman steward, dark hair under purple headscarf, purple-gray long tunic coat, small violet crystal cross necklace, short sword sheathed.",
+          "sourceRow": 6
+        },
+        {
+          "id": "stone",
+          "description": "Old storyteller man, white hair and white beard, long slate-gray coat, deep-blue small hip lamp, sword sheathed.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Sturdy middle-aged mechanic and former priest, short gray-brown hair and beard, worn brown leather work apron over dark shirt, canvas repair bag, wrench at belt; no drawn hammer.\nRows 4-6: Thoughtful brown-skinned male engineer, short black hair and beard, olive khaki long work coat with blue trim, tall wooden walking staff with small amber brass lamp held naturally like walking stick.\nRows 7-9: Dignified brown-skinned woman steward, dark hair under purple headscarf, purple-gray long tunic coat, small violet crystal cross necklace, short sword sheathed.\nRows 10-12: Old storyteller man, white hair and white beard, long slate-gray coat, deep-blue small hip lamp, sword sheathed."
+    },
+    {
+      "id": "noncombat-03",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "amara",
+          "description": "Lean adult woman relief volunteer, black hair tied in knot, plain black jacket and dark trousers, two black glass knives sheathed at belt, alert but relaxed.",
+          "sourceRow": 0
+        },
+        {
+          "id": "walter",
+          "description": "Adult man, short brown hair, long dark slate-blue coat, gray stone dagger sheathed, subtle violet folded-space glow at left hand, natural relaxed fingers.",
+          "sourceRow": 3
+        },
+        {
+          "id": "thomas",
+          "description": "Young English man, chestnut hair, plain charcoal-brown wool tunic, belt and boots, no armor or weapon.",
+          "sourceRow": 6
+        },
+        {
+          "id": "tavern_seamstress",
+          "description": "Middle-aged woman in linen head covering and muted brown medieval dress, small sewing pouch, hands mending a folded sleeve in talk frames.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Lean adult woman relief volunteer, black hair tied in knot, plain black jacket and dark trousers, two black glass knives sheathed at belt, alert but relaxed.\nRows 4-6: Adult man, short brown hair, long dark slate-blue coat, gray stone dagger sheathed, subtle violet folded-space glow at left hand, natural relaxed fingers.\nRows 7-9: Young English man, chestnut hair, plain charcoal-brown wool tunic, belt and boots, no armor or weapon.\nRows 10-12: Middle-aged woman in linen head covering and muted brown medieval dress, small sewing pouch, hands mending a folded sleeve in talk frames."
+    },
+    {
+      "id": "noncombat-04",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "tavern_watchman",
+          "description": "Adult man in dark-green wool cape with simple leather belt, brown boots, small iron cap, practical guardsman; weapon sheathed.",
+          "sourceRow": 0
+        },
+        {
+          "id": "tavern_drunk",
+          "description": "Red-faced stocky local in rumpled russet tunic, scruffy hair, mug at belt, comic bravado and slightly unsteady weight shifts, no weapon.",
+          "sourceRow": 3
+        },
+        {
+          "id": "merchant",
+          "description": "Middle-aged medieval merchant, dark cropped hair and beard, mustard-brown travel robe, leather coin pouch and parchment roll, no weapon.",
+          "sourceRow": 6
+        },
+        {
+          "id": "king_charles",
+          "description": "Older English king, ivory-white hair and beard, deep forest-green mantle and modest gold circlet, dignified natural stance.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Adult man in dark-green wool cape with simple leather belt, brown boots, small iron cap, practical guardsman; weapon sheathed.\nRows 4-6: Red-faced stocky local in rumpled russet tunic, scruffy hair, mug at belt, comic bravado and slightly unsteady weight shifts, no weapon.\nRows 7-9: Middle-aged medieval merchant, dark cropped hair and beard, mustard-brown travel robe, leather coin pouch and parchment roll, no weapon.\nRows 10-12: Older English king, ivory-white hair and beard, deep forest-green mantle and modest gold circlet, dignified natural stance."
+    },
+    {
+      "id": "noncombat-05",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "egyptian_queen",
+          "description": "Composed Egyptian queen, warm medium-brown skin, dark braided hair, white linen dress, lapis-blue and restrained gold collar, historically inspired dignified stance.",
+          "sourceRow": 0
+        },
+        {
+          "id": "arabian_king",
+          "description": "Arabian king with warm brown skin and neatly trimmed beard, cream robe, indigo turban, restrained gold trim, composed posture.",
+          "sourceRow": 3
+        },
+        {
+          "id": "english_lord",
+          "description": "English lord, fair skin, close-cropped dark hair, charcoal chainmail beneath burgundy cloak, sword sheathed.",
+          "sourceRow": 6
+        },
+        {
+          "id": "councilor",
+          "description": "Elderly male councilor, gray hair and short beard, parchment-colored robe, plain wooden staff, thoughtful expression.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Composed Egyptian queen, warm medium-brown skin, dark braided hair, white linen dress, lapis-blue and restrained gold collar, historically inspired dignified stance.\nRows 4-6: Arabian king with warm brown skin and neatly trimmed beard, cream robe, indigo turban, restrained gold trim, composed posture.\nRows 7-9: English lord, fair skin, close-cropped dark hair, charcoal chainmail beneath burgundy cloak, sword sheathed.\nRows 10-12: Elderly male councilor, gray hair and short beard, parchment-colored robe, plain wooden staff, thoughtful expression."
+    },
+    {
+      "id": "noncombat-06",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "tomas",
+          "description": "Older Ontario laborer, weathered face, soot-gray work clothes, wrapped hands, heavy work boots, no weapon.",
+          "sourceRow": 0
+        },
+        {
+          "id": "dominion_guard",
+          "description": "Authoritarian Dominion guard, black iron-and-leather uniform, narrow red insignia, closed dark helmet; long spear held at rest, not attacking.",
+          "sourceRow": 3
+        },
+        {
+          "id": "magisterium_priest",
+          "description": "Severe male Magisterium preacher, dark robe, narrow red stole, small closed book held close, pale stern face.",
+          "sourceRow": 6
+        },
+        {
+          "id": "basement_machinist",
+          "description": "Middle-aged Black machinist, brass spectacles, indigo work shirt with rolled sleeves, work trousers and boots, grease-marked hands, no weapon.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Older Ontario laborer, weathered face, soot-gray work clothes, wrapped hands, heavy work boots, no weapon.\nRows 4-6: Authoritarian Dominion guard, black iron-and-leather uniform, narrow red insignia, closed dark helmet; long spear held at rest, not attacking.\nRows 7-9: Severe male Magisterium preacher, dark robe, narrow red stole, small closed book held close, pale stern face.\nRows 10-12: Middle-aged Black machinist, brass spectacles, indigo work shirt with rolled sleeves, work trousers and boots, grease-marked hands, no weapon."
+    },
+    {
+      "id": "noncombat-07",
+      "columns": 6,
+      "rows": 11,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "basement_elder",
+          "description": "Older woman with silver hair beneath russet scarf, patched umber coat and worn boots, kind lined face.",
+          "sourceRow": 0
+        },
+        {
+          "id": "basement_youth",
+          "description": "Teenage worker with close dark curls, faded teal jacket, work trousers, alert eyes, no weapon.",
+          "sourceRow": 3
+        },
+        {
+          "id": "teacher",
+          "description": "Jesus as adult Middle Eastern man with dark shoulder-length hair and beard, undyed cream robe, gentle open-handed posture, plain sandals; respectful, no halo or weapon.",
+          "sourceRow": 8
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Older woman with silver hair beneath russet scarf, patched umber coat and worn boots, kind lined face.\nRows 4-6: Teenage worker with close dark curls, faded teal jacket, work trousers, alert eyes, no weapon.\nRows 7-9: Young adult worker, olive-brown jacket, dark cropped hair, ink-stained fingers, no weapon.\nRows 10-12: Jesus as adult Middle Eastern man with dark shoulder-length hair and beard, undyed cream robe, gentle open-handed posture, plain sandals; respectful, no halo or weapon.",
+      "ingestionNote": "Generator supplied eleven rows and omitted the friend's walk, shifting Teacher's three rows up. Friend replaced by dedicated noncombat-17 atlas; original preserved.",
+      "sourceBands": [
+        [
+          5,
+          124
+        ],
+        [
+          128,
+          250
+        ],
+        [
+          256,
+          375
+        ],
+        [
+          383,
+          508
+        ],
+        [
+          512,
+          637
+        ],
+        [
+          643,
+          762
+        ],
+        [
+          767,
+          897
+        ],
+        [
+          903,
+          1026
+        ],
+        [
+          1031,
+          1180
+        ],
+        [
+          1185,
+          1343
+        ],
+        [
+          1350,
+          1516
+        ]
+      ]
+    },
+    {
+      "id": "noncombat-08",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "disciple_peter",
+          "description": "Broad-shouldered Galilean fisherman, dark curled hair and beard, weathered blue-gray mantle, rough tunic and sandals.",
+          "sourceRow": 0
+        },
+        {
+          "id": "disciple_john",
+          "description": "Young Galilean disciple, shoulder-length dark hair, muted olive robe and cream sash, sandals.",
+          "sourceRow": 3
+        },
+        {
+          "id": "disciple_andrew",
+          "description": "Lean middle-aged Galilean fisherman, close dark beard, rust-brown robe and faded green wrap, sandals.",
+          "sourceRow": 6
+        },
+        {
+          "id": "disciple_james",
+          "description": "Sturdy Galilean disciple, dark hair and beard, ochre tunic beneath deep brown mantle, sandals.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Broad-shouldered Galilean fisherman, dark curled hair and beard, weathered blue-gray mantle, rough tunic and sandals.\nRows 4-6: Young Galilean disciple, shoulder-length dark hair, muted olive robe and cream sash, sandals.\nRows 7-9: Lean middle-aged Galilean fisherman, close dark beard, rust-brown robe and faded green wrap, sandals.\nRows 10-12: Sturdy Galilean disciple, dark hair and beard, ochre tunic beneath deep brown mantle, sandals."
+    },
+    {
+      "id": "noncombat-09",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "disciple_philip",
+          "description": "Middle Eastern male disciple, dark wavy hair, sand-colored robe and muted blue shoulder cloth.",
+          "sourceRow": 0
+        },
+        {
+          "id": "disciple_matthew",
+          "description": "Neatly bearded Middle Eastern disciple, muted plum-brown robe, leather writing pouch at belt.",
+          "sourceRow": 3
+        },
+        {
+          "id": "disciple_thomas",
+          "description": "Thoughtful dark-bearded Middle Eastern disciple in charcoal-teal robe and sandals.",
+          "sourceRow": 6
+        },
+        {
+          "id": "disciple_mary",
+          "description": "Mary Magdalene, Middle Eastern woman, dark auburn hair beneath muted wine-red veil, earth-colored robe, sandals.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Middle Eastern male disciple, dark wavy hair, sand-colored robe and muted blue shoulder cloth.\nRows 4-6: Neatly bearded Middle Eastern disciple, muted plum-brown robe, leather writing pouch at belt.\nRows 7-9: Thoughtful dark-bearded Middle Eastern disciple in charcoal-teal robe and sandals.\nRows 10-12: Mary Magdalene, Middle Eastern woman, dark auburn hair beneath muted wine-red veil, earth-colored robe, sandals."
+    },
+    {
+      "id": "noncombat-10",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "dream_crowd_1",
+          "description": "Galilean male listener with sandy brown beard, plain tan robe, olive shoulder wrap, sandals.",
+          "sourceRow": 0
+        },
+        {
+          "id": "dream_crowd_2",
+          "description": "Galilean woman listener, dark hair under faded blue headscarf, cream robe and brown shawl.",
+          "sourceRow": 3
+        },
+        {
+          "id": "dream_crowd_3",
+          "description": "Elderly Galilean man with gray beard, dark rust robe, walking stick, brown wrap.",
+          "sourceRow": 6
+        },
+        {
+          "id": "dream_crowd_4",
+          "description": "Young Galilean woman, tightly curled dark hair, muted teal robe and cream headcloth.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Galilean male listener with sandy brown beard, plain tan robe, olive shoulder wrap, sandals.\nRows 4-6: Galilean woman listener, dark hair under faded blue headscarf, cream robe and brown shawl.\nRows 7-9: Elderly Galilean man with gray beard, dark rust robe, walking stick, brown wrap.\nRows 10-12: Young Galilean woman, tightly curled dark hair, muted teal robe and cream headcloth."
+    },
+    {
+      "id": "noncombat-11",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "dream_crowd_5",
+          "description": "Middle-aged Galilean man with dark beard, deep green mantle and sand-colored tunic.",
+          "sourceRow": 0
+        },
+        {
+          "id": "salome",
+          "description": "Middle-aged woman, dark brown hair under linen head covering, muted plum-purple medieval dress with beige-gold trim, plain shoes.",
+          "sourceRow": 3
+        },
+        {
+          "id": "nicanor",
+          "description": "Older soldierly man with gray-brown hair, dark teal-green medieval coat, restrained bronze trim, no weapon drawn.",
+          "sourceRow": 6
+        },
+        {
+          "id": "copyist",
+          "description": "Elderly male scribe, gray hair, tan-brown parchment robe, cream scarf, writing pouch and small rolled paper.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Middle-aged Galilean man with dark beard, deep green mantle and sand-colored tunic.\nRows 4-6: Middle-aged woman, dark brown hair under linen head covering, muted plum-purple medieval dress with beige-gold trim, plain shoes.\nRows 7-9: Older soldierly man with gray-brown hair, dark teal-green medieval coat, restrained bronze trim, no weapon drawn.\nRows 10-12: Elderly male scribe, gray hair, tan-brown parchment robe, cream scarf, writing pouch and small rolled paper."
+    },
+    {
+      "id": "noncombat-12",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "crowned_child",
+          "description": "Young child with brown cropped hair, ivory tunic, two mismatched halves of a gold crown, solemn dreamlike posture; no weapon or injury.",
+          "sourceRow": 0
+        },
+        {
+          "id": "modern_parent",
+          "description": "Modern mother with brown hair, dusty-blue casual coat, cream scarf, slacks and simple shoes; ordinary warm demeanor.",
+          "sourceRow": 3
+        },
+        {
+          "id": "modern_child",
+          "description": "Modern child with dark curls, burnt-orange sweater with mustard detail, jeans and sneakers; no weapon.",
+          "sourceRow": 6
+        },
+        {
+          "id": "modern_shopper",
+          "description": "Modern adult man, muted green jacket, cream shirt, dark trousers, small reusable shopping bag.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Young child with brown cropped hair, ivory tunic, two mismatched halves of a gold crown, solemn dreamlike posture; no weapon or injury.\nRows 4-6: Modern mother with brown hair, dusty-blue casual coat, cream scarf, slacks and simple shoes; ordinary warm demeanor.\nRows 7-9: Modern child with dark curls, burnt-orange sweater with mustard detail, jeans and sneakers; no weapon.\nRows 10-12: Modern adult man, muted green jacket, cream shirt, dark trousers, small reusable shopping bag."
+    },
+    {
+      "id": "noncombat-13",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "modern_driver",
+          "description": "Modern stocky man, short brown hair, navy-blue casual jacket, gray shirt and trousers.",
+          "sourceRow": 0
+        },
+        {
+          "id": "cafe_server",
+          "description": "Young adult cafe server, dark cropped hair, brown shirt and cream apron, simple trousers, small tray kept close.",
+          "sourceRow": 3
+        },
+        {
+          "id": "cafe_barista",
+          "description": "Middle-aged Black male barista, brass spectacles, forest-green shirt and tan apron, rolled sleeves, no weapon.",
+          "sourceRow": 6
+        },
+        {
+          "id": "roofer",
+          "description": "Weathered middle-aged medieval roofer, gray-brown work tunic, leather belt with measuring tool, wrapped hands and boots.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Modern stocky man, short brown hair, navy-blue casual jacket, gray shirt and trousers.\nRows 4-6: Young adult cafe server, dark cropped hair, brown shirt and cream apron, simple trousers, small tray kept close.\nRows 7-9: Middle-aged Black male barista, brass spectacles, forest-green shirt and tan apron, rolled sleeves, no weapon.\nRows 10-12: Weathered middle-aged medieval roofer, gray-brown work tunic, leather belt with measuring tool, wrapped hands and boots."
+    },
+    {
+      "id": "noncombat-14",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "baker",
+          "description": "Middle-aged medieval baker, dark hair and beard, cream flour-dusted apron over brown tunic, small folded cloth in hand.",
+          "sourceRow": 0
+        },
+        {
+          "id": "onion_seller",
+          "description": "Medieval woman vendor, linen head covering, muted olive-green dress with ochre trim, small onion basket at hip.",
+          "sourceRow": 3
+        },
+        {
+          "id": "medieval_child",
+          "description": "Medieval child with dark curls, ochre-brown tunic, cream belt and worn shoes; no weapon.",
+          "sourceRow": 6
+        },
+        {
+          "id": "medieval_mother",
+          "description": "Medieval mother in muted mauve-brown dress and cream linen head covering, caring but practical.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Middle-aged medieval baker, dark hair and beard, cream flour-dusted apron over brown tunic, small folded cloth in hand.\nRows 4-6: Medieval woman vendor, linen head covering, muted olive-green dress with ochre trim, small onion basket at hip.\nRows 7-9: Medieval child with dark curls, ochre-brown tunic, cream belt and worn shoes; no weapon.\nRows 10-12: Medieval mother in muted mauve-brown dress and cream linen head covering, caring but practical."
+    },
+    {
+      "id": "noncombat-15",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "widow",
+          "description": "Older medieval widow, silver hair under pale linen scarf, earth-brown dress and faded beige shawl, weathered kind face.",
+          "sourceRow": 0
+        },
+        {
+          "id": "refugee_worker",
+          "description": "Weathered male refugee, graying brown hair, patched olive-gray work coat, wrapped hands, dusty boots.",
+          "sourceRow": 3
+        },
+        {
+          "id": "refugee_vendor",
+          "description": "Middle-aged male refugee trader, short dark beard, gray-green robe, worn ochre sash, coin pouch.",
+          "sourceRow": 6
+        },
+        {
+          "id": "gate_soldier",
+          "description": "Adult gate soldier, blue-gray quilted tunic and light mail, dull bronze trim, small helmet; sword sheathed.",
+          "sourceRow": 9
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Older medieval widow, silver hair under pale linen scarf, earth-brown dress and faded beige shawl, weathered kind face.\nRows 4-6: Weathered male refugee, graying brown hair, patched olive-gray work coat, wrapped hands, dusty boots.\nRows 7-9: Middle-aged male refugee trader, short dark beard, gray-green robe, worn ochre sash, coin pouch.\nRows 10-12: Adult gate soldier, blue-gray quilted tunic and light mail, dull bronze trim, small helmet; sword sheathed."
+    },
+    {
+      "id": "noncombat-16",
+      "columns": 6,
+      "rows": 12,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "gate_medic",
+          "description": "Young dark-haired male medic, cream-olive robe with green shoulder wrap, linen bandage satchel, no weapon.",
+          "sourceRow": 0
+        },
+        {
+          "id": "injured_scout",
+          "description": "Adult scout with dark hair, green-gray leather tunic, tan bandage on forearm, limping subtly, no gore.",
+          "sourceRow": 3
+        },
+        {
+          "id": "mourner",
+          "description": "Middle-aged woman with auburn hair beneath gray-purple veil, dark gray dress and muted pale sash, grief expressed subtly.",
+          "sourceRow": 6
+        }
+      ],
+      "prompt": "Make an ORIGINAL game animation SPRITE ATLAS, detailed painterly retro dark-fantasy action RPG aesthetic, readable at small game size. Transparent RGBA background, no text/labels/grid/shadows/scene. EXACTLY 6 columns and 12 rows, 72 equal cells. Four DIFFERENT original characters grouped vertically, THREE ROWS per character, not mixed. All frames full body inside same-size cell, same identity/clothes/scale within each group, feet on same baseline. Fixed slightly elevated front-three-quarter facing LEFT, never change camera. In each group first row is six-frame natural unarmed idle loop: breathing, subtle weight shift, glance, cloth settling, relaxed hands; second row six-frame in-place peaceful WALK with visibly different leg and arm positions; third row six-frame expressive TALK/WORK gesture: quiet hands at rest, gesture rising, palm open, explanation, gesture lowering, rest. Clearly animated coherent distinct frames, not repeated portraits. Weapons always sheathed or carried naturally if specified. No attack poses. Arrange characters as follows:\nRows 1-3: Young dark-haired male medic, cream-olive robe with green shoulder wrap, linen bandage satchel, no weapon.\nRows 4-6: Adult scout with dark hair, green-gray leather tunic, tan bandage on forearm, limping subtly, no gore.\nRows 7-9: Middle-aged woman with auburn hair beneath gray-purple veil, dark gray dress and muted pale sash, grief expressed subtly.\nUnused bottom three rows must remain completely transparent."
+    },
+    {
+      "id": "noncombat-17",
+      "columns": 6,
+      "rows": 3,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "basement_friend",
+          "description": "Young adult worker, olive-brown jacket, dark cropped hair, ink-stained fingers, no weapon.",
+          "sourceRow": 0
+        }
+      ],
+      "prompt": "Original detailed painterly retro GAME SPRITE ANIMATION sheet on true transparent RGBA background. EXACTLY SIX columns and THREE rows, 18 equal square cells, no text, labels, grid, floor or shadow. Same full-body young adult male worker in ALL eighteen cells: olive-brown jacket, dark cropped hair, ink-stained fingers, cream shirt and dark trousers, no weapon. Fixed elevated front-three-quarter facing LEFT, feet consistent baseline, whole body inside every cell with generous transparent margins. First row SIX different connected natural breathing/weightshift idle frames. Second row SIX different WALK cycle frames, alternate planted feet, strong visible arm and leg motion, in-place not moving across cells. Third row SIX different TALK handgesture frames rising from relaxed stance to open palms/explanation and back to rest. Only this ONE man, no other characters. Horizontal6:3aspectratio."
+    }
+  ]
+}

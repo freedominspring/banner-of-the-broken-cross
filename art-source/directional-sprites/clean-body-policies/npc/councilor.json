@@ -1,0 +1,2854 @@
+{
+  "schema": "reviewed-clean-body-v1",
+  "approved": true,
+  "review": "MAIN reviewed all96 crops/body pages. Displayed palms, axes/depth and original N C9 held-palm occlusion approved.",
+  "character": "councilor",
+  "sourceHash": "0e639e018c7d3317b2a2d0715f8f90357f1fbf30a9352b80e0ef5f00b8aff11d",
+  "parentHash": "0e639e018c7d3317b2a2d0715f8f90357f1fbf30a9352b80e0ef5f00b8aff11d",
+  "actualbodyHash": "f6a4f688a104dd31255ac182dcf000d38db73dcea8c91679b3405fa0feaa53a3",
+  "geometryHash": "9b6968d04f3922f368691d9323642148d6d65cb425a20de0ce4cc7264f8c6f27",
+  "padding": 0,
+  "bodyImage": "art-source/directional-sprites/hand-repaired/councilor-clean-hands-v0170.png",
+  "parentImage": "art-source/directional-sprites/generated/councilor-modular-body-9bedc25d-d6ca-47dc-b931-ed82687f951b.png",
+  "originalSource": "art-source/directional-sprites/generated/councilor-modular-body-9bedc25d-d6ca-47dc-b931-ed82687f951b.png",
+  "registration": "art-source/directional-sprites/modular-bodies/councilor-modular-body-9bedc25d-d6ca-47dc-b931-ed82687f951b.json",
+  "originalRegistrationSha256": "e3d1354f1554f2716998cdf4afa29ad29aea9d947bfd12c2649049f5afae250d",
+  "runtimeColumnMap": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "reviewedRuntimeCells": 96,
+  "parentProvenanceReceipt": {
+    "file": "art-source/directional-sprites/clean-hand-artwork.json",
+    "sha256": "e3bb046bb006c908f558a0daf399e0b4607c4c60df0a3163850345fb5a6b07c7",
+    "character": "councilor",
+    "relationship": "Exact immediate AI-edit parent explicitly supplied in selected artwork receipt; file bytes SHA-256 verified."
+  },
+  "coordinateSpace": {
+    "units": "un-padded repaired-source PNG pixel coordinates",
+    "width": 1536,
+    "height": 1024,
+    "pixelCenters": "x+0.5,y+0.5",
+    "packingApplied": false,
+    "offsetApplied": [
+      0,
+      0
+    ],
+    "plannedPadding": 0,
+    "sourceRectUnits": "original immutable registration source PNG pixel coordinates; unchanged",
+    "angleUnits": "radians from original immutable baton; provisional only"
+  },
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "runtimeColumn": 0,
+      "selected": true,
+      "sourceRect": [
+        0,
+        0,
+        127,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        45.5,
+        59.5
+      ],
+      "rotation": 2.771016733267542,
+      "handBounds": [
+        38,
+        52,
+        15,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "runtimeColumn": 1,
+      "selected": true,
+      "sourceRect": [
+        127,
+        0,
+        126,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        168.5,
+        47.5
+      ],
+      "rotation": -2.0053009864052505,
+      "handBounds": [
+        163,
+        40,
+        14,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "runtimeColumn": 2,
+      "selected": true,
+      "sourceRect": [
+        253,
+        0,
+        129,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        302.5,
+        60.5
+      ],
+      "rotation": 2.720951485627187,
+      "handBounds": [
+        295,
+        53,
+        14,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "runtimeColumn": 3,
+      "selected": true,
+      "sourceRect": [
+        382,
+        0,
+        129,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        422.5,
+        46.5
+      ],
+      "rotation": -2.1174957725916155,
+      "handBounds": [
+        416,
+        39,
+        13,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "runtimeColumn": 4,
+      "selected": true,
+      "sourceRect": [
+        511,
+        0,
+        129,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        552.5,
+        46.5
+      ],
+      "rotation": -1.9524320139765008,
+      "handBounds": [
+        546,
+        39,
+        13,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "runtimeColumn": 5,
+      "selected": true,
+      "sourceRect": [
+        640,
+        0,
+        128,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        687.5,
+        60.5
+      ],
+      "rotation": 2.7120632455811657,
+      "handBounds": [
+        680,
+        54,
+        14,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "runtimeColumn": 6,
+      "selected": true,
+      "sourceRect": [
+        768,
+        0,
+        126,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        808.5,
+        48.5
+      ],
+      "rotation": -1.9380321675568506,
+      "handBounds": [
+        802,
+        43,
+        14,
+        11
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "runtimeColumn": 7,
+      "selected": true,
+      "sourceRect": [
+        894,
+        0,
+        130,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        935.5,
+        47.5
+      ],
+      "rotation": -1.6742537372922175,
+      "handBounds": [
+        929,
+        40,
+        14,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "runtimeColumn": 8,
+      "selected": true,
+      "sourceRect": [
+        1024,
+        0,
+        123,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1083.5,
+        59.5
+      ],
+      "rotation": -0.30153993152383857,
+      "handBounds": [
+        1076,
+        52,
+        15,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "runtimeColumn": 9,
+      "selected": true,
+      "sourceRect": [
+        1147,
+        0,
+        119,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1183.5,
+        46.5
+      ],
+      "rotation": -1.2612173388890138,
+      "handBounds": [
+        1177,
+        40,
+        14,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 10,
+      "runtimeColumn": 10,
+      "selected": true,
+      "sourceRect": [
+        1266,
+        0,
+        125,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1298.5,
+        93.5
+      ],
+      "rotation": -2.696479475568765,
+      "handBounds": [
+        1295,
+        86,
+        8,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 0,
+      "column": 11,
+      "runtimeColumn": 11,
+      "selected": true,
+      "sourceRect": [
+        1391,
+        0,
+        145,
+        138
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1425.5,
+        110.5
+      ],
+      "rotation": -2.7649724790988164,
+      "handBounds": [
+        1422,
+        103,
+        8,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "runtimeColumn": 0,
+      "selected": true,
+      "sourceRect": [
+        0,
+        138,
+        129,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        42.5,
+        184.5
+      ],
+      "rotation": 2.7088857634116716,
+      "handBounds": [
+        35,
+        177,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "runtimeColumn": 1,
+      "selected": true,
+      "sourceRect": [
+        129,
+        138,
+        129,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        165.5,
+        181.5
+      ],
+      "rotation": -2.461472516222153,
+      "handBounds": [
+        159,
+        175,
+        14,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "runtimeColumn": 2,
+      "selected": true,
+      "sourceRect": [
+        258,
+        138,
+        126,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        298.5,
+        187.5
+      ],
+      "rotation": 2.907180692545163,
+      "handBounds": [
+        291,
+        181,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "runtimeColumn": 3,
+      "selected": true,
+      "sourceRect": [
+        384,
+        138,
+        130,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        421.5,
+        167.5
+      ],
+      "rotation": -2.0285600714255394,
+      "handBounds": [
+        414,
+        161,
+        14,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "runtimeColumn": 4,
+      "selected": true,
+      "sourceRect": [
+        514,
+        138,
+        127,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        552.5,
+        188.5
+      ],
+      "rotation": -2.5341645445999754,
+      "handBounds": [
+        545,
+        181,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "runtimeColumn": 5,
+      "selected": true,
+      "sourceRect": [
+        641,
+        138,
+        122,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        682.5,
+        187.5
+      ],
+      "rotation": 2.9432140043554287,
+      "handBounds": [
+        675,
+        181,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "runtimeColumn": 6,
+      "selected": true,
+      "sourceRect": [
+        763,
+        138,
+        128,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        796.5,
+        174.5
+      ],
+      "rotation": -2.509555720469712,
+      "handBounds": [
+        790,
+        168,
+        14,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "runtimeColumn": 7,
+      "selected": true,
+      "sourceRect": [
+        891,
+        138,
+        132,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        924.5,
+        172.5
+      ],
+      "rotation": -2.392880054961621,
+      "handBounds": [
+        918,
+        165,
+        13,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "runtimeColumn": 8,
+      "selected": true,
+      "sourceRect": [
+        1023,
+        138,
+        127,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1065.5,
+        184.5
+      ],
+      "rotation": -2.693176975572945,
+      "handBounds": [
+        1058,
+        178,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "runtimeColumn": 9,
+      "selected": true,
+      "sourceRect": [
+        1150,
+        138,
+        122,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1186.5,
+        187.5
+      ],
+      "rotation": -1.755097136702126,
+      "handBounds": [
+        1180,
+        180,
+        13,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 10,
+      "runtimeColumn": 10,
+      "selected": true,
+      "sourceRect": [
+        1272,
+        138,
+        120,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1309.5,
+        206.5
+      ],
+      "rotation": -2.2375705601153326,
+      "handBounds": [
+        1304,
+        198,
+        11,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 1,
+      "column": 11,
+      "runtimeColumn": 11,
+      "selected": true,
+      "sourceRect": [
+        1392,
+        138,
+        144,
+        127
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1424.5,
+        233.5
+      ],
+      "rotation": -2.3604707987016558,
+      "handBounds": [
+        1420,
+        227,
+        9,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "runtimeColumn": 0,
+      "selected": true,
+      "sourceRect": [
+        0,
+        265,
+        128,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        50.5,
+        306.5
+      ],
+      "rotation": -2.459472391929367,
+      "handBounds": [
+        43,
+        299,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "runtimeColumn": 1,
+      "selected": true,
+      "sourceRect": [
+        128,
+        265,
+        126,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        167.5,
+        313.5
+      ],
+      "rotation": -2.3255064384229556,
+      "handBounds": [
+        160,
+        306,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "runtimeColumn": 2,
+      "selected": true,
+      "sourceRect": [
+        254,
+        265,
+        130,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        298.5,
+        317.5
+      ],
+      "rotation": -2.5369157311158985,
+      "handBounds": [
+        291,
+        311,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "runtimeColumn": 3,
+      "selected": true,
+      "sourceRect": [
+        384,
+        265,
+        122,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        429.5,
+        304.5
+      ],
+      "rotation": -2.267293072115651,
+      "handBounds": [
+        423,
+        298,
+        13,
+        12
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "runtimeColumn": 4,
+      "selected": true,
+      "sourceRect": [
+        506,
+        265,
+        133,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        542.5,
+        323.5
+      ],
+      "rotation": -2.850370040676295,
+      "handBounds": [
+        535,
+        317,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "runtimeColumn": 5,
+      "selected": true,
+      "sourceRect": [
+        639,
+        265,
+        122,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        681.5,
+        324.5
+      ],
+      "rotation": -2.5765829508349456,
+      "handBounds": [
+        674,
+        318,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "runtimeColumn": 6,
+      "selected": true,
+      "sourceRect": [
+        761,
+        265,
+        132,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        798.5,
+        299.5
+      ],
+      "rotation": -2.540738520880299,
+      "handBounds": [
+        793,
+        295,
+        12,
+        11
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "runtimeColumn": 7,
+      "selected": true,
+      "sourceRect": [
+        893,
+        265,
+        129,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        932.5,
+        294.5
+      ],
+      "rotation": -2.4674495445741953,
+      "handBounds": [
+        927,
+        289,
+        12,
+        12
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "runtimeColumn": 8,
+      "selected": true,
+      "sourceRect": [
+        1022,
+        265,
+        128,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1061.5,
+        305.5
+      ],
+      "rotation": -2.0156319591195153,
+      "handBounds": [
+        1055,
+        299,
+        14,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "runtimeColumn": 9,
+      "selected": true,
+      "sourceRect": [
+        1150,
+        265,
+        132,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1190.5,
+        317.5
+      ],
+      "rotation": -1.9419477176096565,
+      "handBounds": [
+        1184,
+        311,
+        14,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 10,
+      "runtimeColumn": 10,
+      "selected": true,
+      "sourceRect": [
+        1282,
+        265,
+        125,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1336.5,
+        317.5
+      ],
+      "rotation": -2.209887221563488,
+      "handBounds": [
+        1330,
+        310,
+        12,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 2,
+      "column": 11,
+      "runtimeColumn": 11,
+      "selected": true,
+      "sourceRect": [
+        1407,
+        265,
+        129,
+        132
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1448.5,
+        358.5
+      ],
+      "rotation": -2.461688052727044,
+      "handBounds": [
+        1442,
+        352,
+        14,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "runtimeColumn": 0,
+      "selected": true,
+      "sourceRect": [
+        0,
+        397,
+        126,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        44.5,
+        440.5
+      ],
+      "rotation": -2.0951702863488113,
+      "handBounds": [
+        37,
+        434,
+        15,
+        12
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "runtimeColumn": 1,
+      "selected": true,
+      "sourceRect": [
+        126,
+        397,
+        128,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        219.5,
+        428.5
+      ],
+      "rotation": -0.8631012567463362,
+      "handBounds": [
+        212,
+        421,
+        14,
+        15
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "runtimeColumn": 2,
+      "selected": true,
+      "sourceRect": [
+        254,
+        397,
+        132,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        347.5,
+        428.5
+      ],
+      "rotation": -0.9046033881497096,
+      "handBounds": [
+        341,
+        422,
+        13,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "runtimeColumn": 3,
+      "selected": true,
+      "sourceRect": [
+        386,
+        397,
+        123,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        425.5,
+        424.5
+      ],
+      "rotation": -1.8718599301675716,
+      "handBounds": [
+        420,
+        417,
+        12,
+        15
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "runtimeColumn": 4,
+      "selected": true,
+      "sourceRect": [
+        509,
+        397,
+        129,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        603.5,
+        428.5
+      ],
+      "rotation": -0.8635592779386093,
+      "handBounds": [
+        596,
+        422,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "runtimeColumn": 5,
+      "selected": true,
+      "sourceRect": [
+        638,
+        397,
+        127,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        732.5,
+        428.5
+      ],
+      "rotation": -0.8621737990435694,
+      "handBounds": [
+        725,
+        421,
+        14,
+        15
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "runtimeColumn": 6,
+      "selected": true,
+      "sourceRect": [
+        765,
+        397,
+        126,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        799.5,
+        442.5
+      ],
+      "rotation": -2.9779248368498967,
+      "handBounds": [
+        792,
+        435,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "runtimeColumn": 7,
+      "selected": true,
+      "sourceRect": [
+        891,
+        397,
+        128,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        929.5,
+        438.5
+      ],
+      "rotation": -2.628763878919749,
+      "handBounds": [
+        922,
+        432,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "runtimeColumn": 8,
+      "selected": true,
+      "sourceRect": [
+        1019,
+        397,
+        127,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1057.5,
+        436.5
+      ],
+      "rotation": -1.948440583071908,
+      "handBounds": [
+        1050,
+        429,
+        15,
+        15
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "runtimeColumn": 9,
+      "selected": true,
+      "sourceRect": [
+        1146,
+        397,
+        131,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1184.5,
+        451.5
+      ],
+      "rotation": -2.019358194917048,
+      "handBounds": [
+        1177,
+        445,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 10,
+      "runtimeColumn": 10,
+      "selected": true,
+      "sourceRect": [
+        1277,
+        397,
+        126,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1334.5,
+        458.5
+      ],
+      "rotation": -3.059552141927723,
+      "handBounds": [
+        1327,
+        452,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 3,
+      "column": 11,
+      "runtimeColumn": 11,
+      "selected": true,
+      "sourceRect": [
+        1403,
+        397,
+        133,
+        126
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1446.5,
+        482.5
+      ],
+      "rotation": -3.041903060831124,
+      "handBounds": [
+        1441,
+        474,
+        11,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "runtimeColumn": 0,
+      "selected": true,
+      "sourceRect": [
+        0,
+        523,
+        134,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        97.5,
+        566.5
+      ],
+      "rotation": -0.8435943152849006,
+      "handBounds": [
+        90,
+        559,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "runtimeColumn": 1,
+      "selected": true,
+      "sourceRect": [
+        134,
+        523,
+        126,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        222.5,
+        557.5
+      ],
+      "rotation": -1.012291660231472,
+      "handBounds": [
+        215,
+        550,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "runtimeColumn": 2,
+      "selected": true,
+      "sourceRect": [
+        260,
+        523,
+        126,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        352.5,
+        565.5
+      ],
+      "rotation": -0.8195318887055111,
+      "handBounds": [
+        344,
+        558,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "runtimeColumn": 3,
+      "selected": true,
+      "sourceRect": [
+        386,
+        523,
+        130,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        420.5,
+        551.5
+      ],
+      "rotation": -2.3049530661044333,
+      "handBounds": [
+        415,
+        544,
+        13,
+        15
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "runtimeColumn": 4,
+      "selected": true,
+      "sourceRect": [
+        516,
+        523,
+        130,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        608.5,
+        566.5
+      ],
+      "rotation": -0.7793921041140157,
+      "handBounds": [
+        601,
+        560,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "runtimeColumn": 5,
+      "selected": true,
+      "sourceRect": [
+        646,
+        523,
+        127,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        737.5,
+        567.5
+      ],
+      "rotation": -0.7657989017783372,
+      "handBounds": [
+        729,
+        560,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "runtimeColumn": 6,
+      "selected": true,
+      "sourceRect": [
+        773,
+        523,
+        126,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        858.5,
+        549.5
+      ],
+      "rotation": -1.3131547295010575,
+      "handBounds": [
+        852,
+        543,
+        13,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "runtimeColumn": 7,
+      "selected": true,
+      "sourceRect": [
+        899,
+        523,
+        126,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        983.5,
+        550.5
+      ],
+      "rotation": -1.3589349949279295,
+      "handBounds": [
+        976,
+        543,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "runtimeColumn": 8,
+      "selected": true,
+      "sourceRect": [
+        1025,
+        523,
+        128,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1121.5,
+        562.5
+      ],
+      "rotation": -1.1890737880605684,
+      "handBounds": [
+        1114,
+        555,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "runtimeColumn": 9,
+      "selected": true,
+      "sourceRect": [
+        1153,
+        523,
+        128,
+        133
+      ],
+      "originalHidden": true,
+      "action": "hidden",
+      "review": "MAIN ALL96 review confirms original held-palm occlusion; preserve hidden with no invented substitute.",
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 10,
+      "runtimeColumn": 10,
+      "selected": true,
+      "sourceRect": [
+        1281,
+        523,
+        121,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1341.5,
+        593.5
+      ],
+      "rotation": 2.8826890974722357,
+      "handBounds": [
+        1334,
+        586,
+        15,
+        15
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 4,
+      "column": 11,
+      "runtimeColumn": 11,
+      "selected": true,
+      "sourceRect": [
+        1402,
+        523,
+        134,
+        133
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1482.5,
+        607.5
+      ],
+      "rotation": -2.9359198984772763,
+      "handBounds": [
+        1475,
+        602,
+        14,
+        11
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "runtimeColumn": 0,
+      "selected": true,
+      "sourceRect": [
+        0,
+        656,
+        130,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        94.5,
+        697.5
+      ],
+      "rotation": -0.7354942666999219,
+      "handBounds": [
+        87,
+        690,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "runtimeColumn": 1,
+      "selected": true,
+      "sourceRect": [
+        130,
+        656,
+        126,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        215.5,
+        695.5
+      ],
+      "rotation": -0.8231235105505766,
+      "handBounds": [
+        208,
+        689,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "runtimeColumn": 2,
+      "selected": true,
+      "sourceRect": [
+        256,
+        656,
+        127,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        343.5,
+        695.5
+      ],
+      "rotation": -0.7830067260798116,
+      "handBounds": [
+        335,
+        689,
+        15,
+        13
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "runtimeColumn": 3,
+      "selected": true,
+      "sourceRect": [
+        383,
+        656,
+        131,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        426.5,
+        678.5
+      ],
+      "rotation": -1.447329169778389,
+      "handBounds": [
+        420,
+        671,
+        13,
+        15
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "runtimeColumn": 4,
+      "selected": true,
+      "sourceRect": [
+        514,
+        656,
+        127,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        603.5,
+        698.5
+      ],
+      "rotation": -0.810208040886309,
+      "handBounds": [
+        595,
+        691,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "runtimeColumn": 5,
+      "selected": true,
+      "sourceRect": [
+        641,
+        656,
+        129,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        730.5,
+        699.5
+      ],
+      "rotation": -0.8117588953302256,
+      "handBounds": [
+        723,
+        693,
+        15,
+        13
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "runtimeColumn": 6,
+      "selected": true,
+      "sourceRect": [
+        770,
+        656,
+        133,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        867.5,
+        687.5
+      ],
+      "rotation": -0.738401354939854,
+      "handBounds": [
+        860,
+        680,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "runtimeColumn": 7,
+      "selected": true,
+      "sourceRect": [
+        903,
+        656,
+        126,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        994.5,
+        680.5
+      ],
+      "rotation": -0.8534432586701516,
+      "handBounds": [
+        988,
+        674,
+        13,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 8,
+      "runtimeColumn": 8,
+      "selected": true,
+      "sourceRect": [
+        1029,
+        656,
+        128,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1119.5,
+        696.5
+      ],
+      "rotation": -0.9547923537737267,
+      "handBounds": [
+        1111,
+        690,
+        15,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 9,
+      "runtimeColumn": 9,
+      "selected": true,
+      "sourceRect": [
+        1157,
+        656,
+        125,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1240.5,
+        711.5
+      ],
+      "rotation": -0.9958397863156585,
+      "handBounds": [
+        1233,
+        704,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 10,
+      "runtimeColumn": 10,
+      "selected": true,
+      "sourceRect": [
+        1282,
+        656,
+        121,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1334.5,
+        741.5
+      ],
+      "rotation": 2.6952918291941974,
+      "handBounds": [
+        1328,
+        735,
+        14,
+        14
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 5,
+      "column": 11,
+      "runtimeColumn": 11,
+      "selected": true,
+      "sourceRect": [
+        1403,
+        656,
+        133,
+        128
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1478.5,
+        748.5
+      ],
+      "rotation": -2.877890768064814,
+      "handBounds": [
+        1471,
+        741,
+        15,
+        15
+      ],
+      "behind": true,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "runtimeColumn": 0,
+      "selected": true,
+      "sourceRect": [
+        0,
+        784,
+        121,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        81.5,
+        823.5
+      ],
+      "rotation": -0.7709276773930481,
+      "handBounds": [
+        74,
+        816,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "runtimeColumn": 1,
+      "selected": true,
+      "sourceRect": [
+        121,
+        784,
+        138,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        216.5,
+        825.5
+      ],
+      "rotation": -0.5038043838600698,
+      "handBounds": [
+        209,
+        820,
+        13,
+        12
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "runtimeColumn": 2,
+      "selected": true,
+      "sourceRect": [
+        259,
+        784,
+        120,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        337.5,
+        823.5
+      ],
+      "rotation": -0.7924576419578097,
+      "handBounds": [
+        330,
+        817,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "runtimeColumn": 3,
+      "selected": true,
+      "sourceRect": [
+        379,
+        784,
+        127,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        465.5,
+        821.5
+      ],
+      "rotation": -0.7603844028057756,
+      "handBounds": [
+        458,
+        815,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "runtimeColumn": 4,
+      "selected": true,
+      "sourceRect": [
+        506,
+        784,
+        136,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        602.5,
+        824.5
+      ],
+      "rotation": -0.5141205209660061,
+      "handBounds": [
+        595,
+        818,
+        14,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "runtimeColumn": 5,
+      "selected": true,
+      "sourceRect": [
+        642,
+        784,
+        124,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        721.5,
+        825.5
+      ],
+      "rotation": -0.659625977046479,
+      "handBounds": [
+        714,
+        818,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "runtimeColumn": 6,
+      "selected": true,
+      "sourceRect": [
+        766,
+        784,
+        134,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        859.5,
+        820.5
+      ],
+      "rotation": -0.5163681007416225,
+      "handBounds": [
+        852,
+        814,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "runtimeColumn": 7,
+      "selected": true,
+      "sourceRect": [
+        900,
+        784,
+        128,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        988.5,
+        814.5
+      ],
+      "rotation": -0.52021580479453,
+      "handBounds": [
+        981,
+        809,
+        14,
+        12
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 8,
+      "runtimeColumn": 8,
+      "selected": true,
+      "sourceRect": [
+        1028,
+        784,
+        126,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1114.5,
+        814.5
+      ],
+      "rotation": -1.0179790914108415,
+      "handBounds": [
+        1107,
+        809,
+        14,
+        12
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 9,
+      "runtimeColumn": 9,
+      "selected": true,
+      "sourceRect": [
+        1154,
+        784,
+        125,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1231.5,
+        825.5
+      ],
+      "rotation": -0.8888792873074666,
+      "handBounds": [
+        1225,
+        819,
+        14,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 10,
+      "runtimeColumn": 10,
+      "selected": true,
+      "sourceRect": [
+        1279,
+        784,
+        127,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1356.5,
+        867.5
+      ],
+      "rotation": -0.6288271830106978,
+      "handBounds": [
+        1350,
+        860,
+        14,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 6,
+      "column": 11,
+      "runtimeColumn": 11,
+      "selected": true,
+      "sourceRect": [
+        1406,
+        784,
+        130,
+        122
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1481.5,
+        885.5
+      ],
+      "rotation": -0.5237705155462171,
+      "handBounds": [
+        1474,
+        877,
+        14,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "runtimeColumn": 0,
+      "selected": true,
+      "sourceRect": [
+        0,
+        906,
+        124,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        87.5,
+        940.5
+      ],
+      "rotation": -0.8328102781081715,
+      "handBounds": [
+        80,
+        933,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "runtimeColumn": 1,
+      "selected": true,
+      "sourceRect": [
+        124,
+        906,
+        128,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        215.5,
+        946.5
+      ],
+      "rotation": -0.8220266884870535,
+      "handBounds": [
+        208,
+        940,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "runtimeColumn": 2,
+      "selected": true,
+      "sourceRect": [
+        252,
+        906,
+        131,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        345.5,
+        947.5
+      ],
+      "rotation": -0.8043698854726896,
+      "handBounds": [
+        338,
+        941,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "runtimeColumn": 3,
+      "selected": true,
+      "sourceRect": [
+        383,
+        906,
+        124,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        467.5,
+        930.5
+      ],
+      "rotation": -0.8689906175612553,
+      "handBounds": [
+        460,
+        924,
+        15,
+        12
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "runtimeColumn": 4,
+      "selected": true,
+      "sourceRect": [
+        507,
+        906,
+        133,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        603.5,
+        950.5
+      ],
+      "rotation": -0.7420741611294603,
+      "handBounds": [
+        596,
+        944,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "runtimeColumn": 5,
+      "selected": true,
+      "sourceRect": [
+        640,
+        906,
+        129,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        729.5,
+        942.5
+      ],
+      "rotation": -0.7768355547383402,
+      "handBounds": [
+        722,
+        936,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "runtimeColumn": 6,
+      "selected": true,
+      "sourceRect": [
+        769,
+        906,
+        130,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        861.5,
+        953.5
+      ],
+      "rotation": -0.3942611326325922,
+      "handBounds": [
+        854,
+        947,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "runtimeColumn": 7,
+      "selected": true,
+      "sourceRect": [
+        899,
+        906,
+        129,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        989.5,
+        952.5
+      ],
+      "rotation": -0.39315362092813905,
+      "handBounds": [
+        982,
+        947,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 8,
+      "runtimeColumn": 8,
+      "selected": true,
+      "sourceRect": [
+        1028,
+        906,
+        123,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1112.5,
+        944.5
+      ],
+      "rotation": -0.9009900815988473,
+      "handBounds": [
+        1105,
+        938,
+        15,
+        14
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 9,
+      "runtimeColumn": 9,
+      "selected": true,
+      "sourceRect": [
+        1151,
+        906,
+        125,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1242.5,
+        952.5
+      ],
+      "rotation": -0.8182487138121195,
+      "handBounds": [
+        1235,
+        946,
+        15,
+        13
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 10,
+      "runtimeColumn": 10,
+      "selected": true,
+      "sourceRect": [
+        1276,
+        906,
+        126,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1309.5,
+        981.5
+      ],
+      "rotation": -2.169973496980388,
+      "handBounds": [
+        1305,
+        976,
+        10,
+        11
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    },
+    {
+      "row": 7,
+      "column": 11,
+      "runtimeColumn": 11,
+      "selected": true,
+      "sourceRect": [
+        1402,
+        906,
+        134,
+        118
+      ],
+      "originalHidden": false,
+      "action": "override",
+      "review": "MAIN ALL96 review approves this displayed actual fresh skin/glove palm, bounds, authored action axis/depth and genuinely independent secondary evidence.",
+      "grip": [
+        1471.5,
+        1003.5
+      ],
+      "rotation": -0.1875237449310023,
+      "handBounds": [
+        1463,
+        997,
+        15,
+        15
+      ],
+      "behind": false,
+      "secondary": [],
+      "mainApproved": true
+    }
+  ],
+  "historicalDraftPadding": 2,
+  "paddingHeaderCorrection": "Final padding comes from unchanged original selected-layout registration (0 normally,2 Hooded/Owl). The older draft header said2 globally; all reviewed coordinates were and remain un-padded source pixels.",
+  "humanApproval": {
+    "approvedBy": "MAIN",
+    "scope": "ALL96-runtime-cells",
+    "approvedAt": "2026-10-09T10:06:54.918Z",
+    "source": "Explicit human approval messages in the current task on 2026-10-09",
+    "primary": true,
+    "independentSecondary": true,
+    "originalHidden": true,
+    "authoredAxesAndDepth": true,
+    "newHiddenRuntimeCells": [],
+    "reviewedProposal": "screenshots/directional-review/npc-clean-body-proposals/councilor-f6a4f688a104/proposal.json",
+    "reviewedProposalSha256": "9df673a97526a97097b5d0ee210c084a7851b2ad011e8edb7d0e45112cd1ca38",
+    "contactPages": [
+      "screenshots/directional-review/npc-clean-body-proposals/councilor-f6a4f688a104/proposed-all-S-NW.png",
+      "screenshots/directional-review/npc-clean-body-proposals/councilor-f6a4f688a104/proposed-all-N-SE.png"
+    ],
+    "overviewPages": [
+      "screenshots/directional-review/npc-clean-body-proposals/councilor-f6a4f688a104/anchor-overview-S-NW.png",
+      "screenshots/directional-review/npc-clean-body-proposals/councilor-f6a4f688a104/anchor-overview-N-SE.png"
+    ]
+  },
+  "finalFullCycleGPUReviewRequired": true,
+  "legacyCleanupAllowed": false,
+  "packingPaddingApplications": 0,
+  "inherentProsthesisPreserved": false,
+  "sourcePixelEdits": 0,
+  "runtimeManifestWrites": 0
+}

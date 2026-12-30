@@ -1,0 +1,6128 @@
+{
+  "version": 1,
+  "release": "0.15.0",
+  "provenance": "Offline PNG render bakes of preserved original Blender assets; not AI-generated. Shared sword-grip poses and gun firing/reload poses retain attachment alignment. Four sampled frames, eight views, per action. No runtime model loading.",
+  "archive": "art/characters/model-archive.json",
+  "characters": [
+    {
+      "id": "christian",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/christian-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3e9dc8e35601d576253d40dd7c774314c72374372b56898c9363f7c7f157ff0d"
+    },
+    {
+      "id": "christian",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/christian-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d75d0b56a411c19b5b8cf0e797670b63df9207d5df444a8833809571701625ce"
+    },
+    {
+      "id": "christian",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/christian-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4d6abfb8a6f92173e226ba9d668ca2bc9dc2eaef3416901bcdb56414a3db6bed"
+    },
+    {
+      "id": "christian",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/christian-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a0001240ee4f253d66c3c12b1f396b2b099a769e96a37bbe019c86b065c566f0"
+    },
+    {
+      "id": "christian",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/christian-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fe1fd9960a82f41c20e5e5ac909c8c2e49d69b4ce904cda2780025ebe33db665"
+    },
+    {
+      "id": "christian",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/christian-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e1442041d09c9bca2045bbb50a306b2f8c55c72151adab6fe4e89bb27534ebac"
+    },
+    {
+      "id": "christian",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/christian-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e1442041d09c9bca2045bbb50a306b2f8c55c72151adab6fe4e89bb27534ebac"
+    },
+    {
+      "id": "christian",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/christian-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "307b9ebe93b6f447e8965d48b3c1d42eea9d9af4378a35cfc68b30161e4b506b"
+    },
+    {
+      "id": "christian",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/christian-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "307b9ebe93b6f447e8965d48b3c1d42eea9d9af4378a35cfc68b30161e4b506b"
+    },
+    {
+      "id": "christian",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/christian-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "31645e8449f4d95386582768538e9a69e1dfaab383122570a2c4fd117694cba0"
+    },
+    {
+      "id": "christian",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/christian-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9421f23a2cbf4dc33785a36d60cec9cac9a3bef26aad209f6c2d6e02baaf00c1"
+    },
+    {
+      "id": "christian",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/christian-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d3d7bdef6b4b811a2f1d2cd23af864ce919999ae0d0f72f1fb604c94bf60a115"
+    },
+    {
+      "id": "christian",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/christian-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "705d7d3cfc66ca94fbe933229eb5b40b08844a4014f4354a0c3eb94fb7937be8"
+    },
+    {
+      "id": "christian",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/christian-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fe1fd9960a82f41c20e5e5ac909c8c2e49d69b4ce904cda2780025ebe33db665"
+    },
+    {
+      "id": "christian",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/christian-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a2f829ef7139c0e614aafe96c809baa2bd5da4c6ad418465381dd99c79f230d6"
+    },
+    {
+      "id": "christian",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/christian-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a2f829ef7139c0e614aafe96c809baa2bd5da4c6ad418465381dd99c79f230d6"
+    },
+    {
+      "id": "christian",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/christian-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b10884a2003b63f05df13887567f49a70e01230c96bcc889abb0076c8652f20d"
+    },
+    {
+      "id": "wayward",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/wayward-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "266712df630713b3279f8f5d61cd807a1a9ba3df2ce9eac31d80b5d84004fed0"
+    },
+    {
+      "id": "wayward",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/wayward-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "86bd8a7e1f3a7614f5dd84297d92a6612b7f45ad5886efcd61458c1df28999fb"
+    },
+    {
+      "id": "wayward",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/wayward-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5d3f65bd081db34c131d22ae9ca12358943e31bb5ac9c8758dd475e64d425727"
+    },
+    {
+      "id": "wayward",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/wayward-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "de1c6de13d5e60d28d1c3816e2e2b91577f685930148d353d958df2043919b68"
+    },
+    {
+      "id": "wayward",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/wayward-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3a37ebca35ecb2365e8bf0f4fce39072c48f3b080f9b877a6eaddb39820931be"
+    },
+    {
+      "id": "wayward",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/wayward-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "597d2f6a7aec10c820061372d0db274f5385d0ebd2d0f0356eec595d2f5edbb6"
+    },
+    {
+      "id": "wayward",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/wayward-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "865f87f9a30a9b4622852475968fe7b4c962f5f7202f25db4e35aa2755cd3291"
+    },
+    {
+      "id": "wayward",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/wayward-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "42efd104791f1c38cd6c7f3e1e8086ad9923eadab81d94a75056dce1f29f59b5"
+    },
+    {
+      "id": "wayward",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/wayward-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "42efd104791f1c38cd6c7f3e1e8086ad9923eadab81d94a75056dce1f29f59b5"
+    },
+    {
+      "id": "wayward",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/wayward-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d490d2a1cb158e7fbe9c07dbd04a250ee6c016e0f2c90a9f2a4a051a71f2caeb"
+    },
+    {
+      "id": "wayward",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/wayward-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "75d150f838d7bd2bdc0f2cee89fb30afba990e2540fe3f5e9023a91e4bdc6486"
+    },
+    {
+      "id": "wayward",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/wayward-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d5e43a4afd8f349b1a4661278b19e93bb58045f76cae2116e3009ff4a05caba4"
+    },
+    {
+      "id": "wayward",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/wayward-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9f62d63c15fc2f134101768918b886f61ae4b1fce75267135b976d7ce218dd3a"
+    },
+    {
+      "id": "wayward",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/wayward-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3a37ebca35ecb2365e8bf0f4fce39072c48f3b080f9b877a6eaddb39820931be"
+    },
+    {
+      "id": "wayward",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/wayward-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "abca5bfed5bd9848ac80694c8d7f0060a84facb559966fe0b6877c75f7ef29e0"
+    },
+    {
+      "id": "wayward",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/wayward-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "abca5bfed5bd9848ac80694c8d7f0060a84facb559966fe0b6877c75f7ef29e0"
+    },
+    {
+      "id": "wayward",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/wayward-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4ed55c7fb4b76d51d864c93d09d6b032eb97e6277f7301e07cb99ff3597203b3"
+    },
+    {
+      "id": "natalie",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/natalie-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b353efd7c784a02cac9ca9e838eb26c7bad0e304a5cd91866abba67a3f46d75d"
+    },
+    {
+      "id": "natalie",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/natalie-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5ee98b4e19519c4b6b986eb08a73067a90515b2fd6825dc3c4d85853e0ea599f"
+    },
+    {
+      "id": "natalie",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/natalie-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4e6a143b59becf98dfcfdc14611e1d72b4efafcf4cafb4e86554e44a74a9f511"
+    },
+    {
+      "id": "natalie",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/natalie-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b56a4e733ec34cc63d3e34b09c14fb034f5bf5c9623ae512d28de770fa9803dc"
+    },
+    {
+      "id": "natalie",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/natalie-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ccb834d32aff1e59e8b4cc218451df6405be1dece62c80ce6510ae91a9d926c4"
+    },
+    {
+      "id": "natalie",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/natalie-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "166e338b551d4e4349ac42e9b9abd38b0ef6705932a3935d9deda7a5d3783163"
+    },
+    {
+      "id": "natalie",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/natalie-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "166e338b551d4e4349ac42e9b9abd38b0ef6705932a3935d9deda7a5d3783163"
+    },
+    {
+      "id": "natalie",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/natalie-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d761060229397678f11da63d010ef40b222fa7317f56bf277fc8f78c5df99603"
+    },
+    {
+      "id": "natalie",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/natalie-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d761060229397678f11da63d010ef40b222fa7317f56bf277fc8f78c5df99603"
+    },
+    {
+      "id": "natalie",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/natalie-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3e76c42368fe1f0d05912e88db0bfd42e1e3942c300100aedc24e30e9d56493a"
+    },
+    {
+      "id": "natalie",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/natalie-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "38e16f723b25f8336d20225554910dc0526ab7523280516e3fe45ab6de5661e6"
+    },
+    {
+      "id": "natalie",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/natalie-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "01a672945c211df0fb8a4953ae8f2115c0308e3869a9059e3fbb2586278b9f51"
+    },
+    {
+      "id": "natalie",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/natalie-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "218e3bbef9883a63f8853d1d35589a5ee4cccb4e7fe94ac35bb56dbb2d8d2437"
+    },
+    {
+      "id": "natalie",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/natalie-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ccb834d32aff1e59e8b4cc218451df6405be1dece62c80ce6510ae91a9d926c4"
+    },
+    {
+      "id": "natalie",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/natalie-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f5130b9262c5c0b67484c7b715ec5ea075869fcf30df4b6f0e4c04837b6395d7"
+    },
+    {
+      "id": "natalie",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/natalie-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f5130b9262c5c0b67484c7b715ec5ea075869fcf30df4b6f0e4c04837b6395d7"
+    },
+    {
+      "id": "natalie",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/natalie-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "bb97ae88ab6ebde8e2b266468067d53e6dc8557d6c2c4c86f2ed1cf56981ea8b"
+    },
+    {
+      "id": "edmund",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/edmund-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0714a58ed604c0ac569663021a7f89a720af75c8d340a535e06173262d16f5e2"
+    },
+    {
+      "id": "edmund",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/edmund-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2a35274b40f6ff132a746e4f0c6d28efbd8f286016caaec97363661fa8345ace"
+    },
+    {
+      "id": "edmund",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/edmund-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5e6ac92d36f9d9490e541c2c80a814548fb746a4e979fc839a6022a2881c0874"
+    },
+    {
+      "id": "edmund",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/edmund-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7a89ab66361d5a44d8552073fd7ec6c73cbf394c88328f5062854fd3cc4b781b"
+    },
+    {
+      "id": "edmund",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/edmund-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "819087acf922f67c5e527c848c0ba698af4b03173fb6362e32bfca38ec57f7c7"
+    },
+    {
+      "id": "edmund",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/edmund-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8e4c6f0e91a2300aecb5ab160a7d18fefdb3f61f1c72b67965663a920c4014dd"
+    },
+    {
+      "id": "edmund",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/edmund-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8e4c6f0e91a2300aecb5ab160a7d18fefdb3f61f1c72b67965663a920c4014dd"
+    },
+    {
+      "id": "edmund",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/edmund-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4eabc9dbcdf8d51c5c16bdc4b4529c222f90f52cee79e3b39ae20724b7b5fbc8"
+    },
+    {
+      "id": "edmund",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/edmund-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4eabc9dbcdf8d51c5c16bdc4b4529c222f90f52cee79e3b39ae20724b7b5fbc8"
+    },
+    {
+      "id": "edmund",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/edmund-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "36cc70f32be8b9dc87c6927a015f6e1d5e544e01c1fe2753db57548a504c61e9"
+    },
+    {
+      "id": "edmund",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/edmund-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0a7ab83fa06c5520acdfecf6c1b1a28a45a06fdc82518c48209c5a005e2c2a03"
+    },
+    {
+      "id": "edmund",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/edmund-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f6a3147fd0c498770a616400f3e2e40b3dd31f1f2f9b3de0cb33c335af492604"
+    },
+    {
+      "id": "edmund",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/edmund-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "52d471d3b6b67150b98a74c4c7a5dbc6f87f97b9676c10a877f8061725e1d8e3"
+    },
+    {
+      "id": "edmund",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/edmund-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "819087acf922f67c5e527c848c0ba698af4b03173fb6362e32bfca38ec57f7c7"
+    },
+    {
+      "id": "edmund",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/edmund-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2a26cfd98da0f84b3f14e0cbd5d4c840e1e5626afe2cf3e4053b644864badb7b"
+    },
+    {
+      "id": "edmund",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/edmund-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2a26cfd98da0f84b3f14e0cbd5d4c840e1e5626afe2cf3e4053b644864badb7b"
+    },
+    {
+      "id": "edmund",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/edmund-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fecbb44136411a91d699b296c4c8968078daa9f053040e13f1e45d391a2e040e"
+    },
+    {
+      "id": "kayfa",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/kayfa-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c292aaf7643bad1718a924066dcfbc9b5b01c5057f59e50444fbca62f215c9d9"
+    },
+    {
+      "id": "kayfa",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/kayfa-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a8d452143414ed987c83dbbf94b525fce07bf034b5f5ae4ea5804de440af93ef"
+    },
+    {
+      "id": "kayfa",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/kayfa-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "72f4acab80951e359308843ae0dc85ebed3cbae51c71125ac90e2b23b6d5cf17"
+    },
+    {
+      "id": "kayfa",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/kayfa-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c07051d3cb0c9cc9eaf0f31b4a7b1059d52a22e383dc45430183d3b4f3435374"
+    },
+    {
+      "id": "kayfa",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/kayfa-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "62cd967214cabc760822266ff78f01565d4dfbd8bad4e317495a9f0efe64e4fd"
+    },
+    {
+      "id": "kayfa",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/kayfa-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e232f15b8de778f4af174b463d1cf529b7d3db163424701a5efc4d4d5047fd69"
+    },
+    {
+      "id": "kayfa",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/kayfa-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fa96db60a7625e9f4270e8fbb9649ae7f2f25863c510ee18f28464406062cf55"
+    },
+    {
+      "id": "kayfa",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/kayfa-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4ec2fae30017ddd36cc5597a1b042bca4e501fee5bb8afc507d991ebdc3cb253"
+    },
+    {
+      "id": "kayfa",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/kayfa-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4ec2fae30017ddd36cc5597a1b042bca4e501fee5bb8afc507d991ebdc3cb253"
+    },
+    {
+      "id": "kayfa",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/kayfa-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0f20978fce68ab23d210a0d2a67c8f3db4b9ab666338202637529898e4869b4d"
+    },
+    {
+      "id": "kayfa",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/kayfa-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c80f743e1b5e04d3f3e3f619c743256491622686cd82d8566784f95e694d6bac"
+    },
+    {
+      "id": "kayfa",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/kayfa-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4154f57456b7ada92a1ac46077fe4a81a8ab8fccf457ff5fdd3245ba5ff38063"
+    },
+    {
+      "id": "kayfa",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/kayfa-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "741e3abcad5b2f03b4e3a884fba5f446474b2c667b566149f652620787183f3e"
+    },
+    {
+      "id": "kayfa",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/kayfa-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "62cd967214cabc760822266ff78f01565d4dfbd8bad4e317495a9f0efe64e4fd"
+    },
+    {
+      "id": "kayfa",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/kayfa-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ca10be59d76b350d9cbb520f51ccdd7c681e01148757c1dbd3f4798c02c701f3"
+    },
+    {
+      "id": "kayfa",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/kayfa-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ca10be59d76b350d9cbb520f51ccdd7c681e01148757c1dbd3f4798c02c701f3"
+    },
+    {
+      "id": "kayfa",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/kayfa-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "707f7342688273ca1df93eaa93a5fb5f42ef853ea8feddb846af7261df74e3ce"
+    },
+    {
+      "id": "bard",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/bard-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2510f9437eeb30a7a4ef44c4fe0cab719cd13f54137bea5f9dbc005d8c38d101"
+    },
+    {
+      "id": "bard",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/bard-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "244e1dd7781ef36ac7f622971dc2d30146a791a145fa3a3c53bef77472e0242f"
+    },
+    {
+      "id": "bard",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/bard-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f1b95cb30fe96e3d7d69368f9cb105e9e477f2722b6f54d82934430f4812ee83"
+    },
+    {
+      "id": "bard",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/bard-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8539acda505c39c2eb0945d831cb1ce79655ffd98c4442962c10961c835bb3af"
+    },
+    {
+      "id": "bard",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/bard-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "69245b200ba525cf74651219cbcb029199d2a8e17822299ed73f7314c9ff173e"
+    },
+    {
+      "id": "bard",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/bard-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d4ebbff359a43ae6a182afbe7add1a797bcec2436b4cb38863a8bc24f21b6659"
+    },
+    {
+      "id": "bard",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/bard-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "edee7978d293a51a2edddcd27d346c7d3dfee5f40b00b6631f295dff6e9956c4"
+    },
+    {
+      "id": "bard",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/bard-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3abce90c209a4c1441cc974ea4cd4a18880ce1a5155d7399e59c9b23ff02fb03"
+    },
+    {
+      "id": "bard",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/bard-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3abce90c209a4c1441cc974ea4cd4a18880ce1a5155d7399e59c9b23ff02fb03"
+    },
+    {
+      "id": "bard",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/bard-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "36939c1e9ad0c8d555fcbd83ed60db816f70f20ec4c49bb6681b17e8728550d8"
+    },
+    {
+      "id": "bard",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/bard-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b1448ac49b2eb263757a391e8224e1f17e8a69d7c460a0ce47338b927d923556"
+    },
+    {
+      "id": "bard",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/bard-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "db2aa1452eb1c9f3f912c1e0a9c66068c32cae626596262d4e846e7a86d58d6a"
+    },
+    {
+      "id": "bard",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/bard-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3b662b63ee0e0beca49dcd7500f88dcec6f6385a92a1acaf7d6c970b59f02254"
+    },
+    {
+      "id": "bard",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/bard-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "69245b200ba525cf74651219cbcb029199d2a8e17822299ed73f7314c9ff173e"
+    },
+    {
+      "id": "bard",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/bard-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "62b64384c92a0de47f149c987cec9c7a599ad14338d923d494c6e30e9cf1c046"
+    },
+    {
+      "id": "bard",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/bard-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "62b64384c92a0de47f149c987cec9c7a599ad14338d923d494c6e30e9cf1c046"
+    },
+    {
+      "id": "bard",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/bard-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b765b10c51499f89c6a1082bf75df1347844be2754b7afbf8d9ae2b7c554cb6a"
+    },
+    {
+      "id": "aseel",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/aseel-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8ff5e871889b31ab3d312032701c8fe25f8e5681561578ed1cc9a2f24c626f70"
+    },
+    {
+      "id": "aseel",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/aseel-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "511c2fcdb88786a412ab4fe45a6acc41d0378d896abf62028c8a90d8e46b81ef"
+    },
+    {
+      "id": "aseel",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/aseel-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "af38f970ea90b31eb366ed3a2e5382338b571006fb7323373fa05b06e7b527c7"
+    },
+    {
+      "id": "aseel",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/aseel-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b21b9e9ac399c241ee1f79fc341a4d6ead94af14714f2058062893614cddef44"
+    },
+    {
+      "id": "aseel",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/aseel-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "85dc9c89232a6c1b2b05e9f813e8a1650b6739487f12e016fbb60091ef523a0c"
+    },
+    {
+      "id": "aseel",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/aseel-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "97e6cd12ba3fb7d6a6f21032226aa7f3d0a4b48d0f90977ee1b2cd40d53550d9"
+    },
+    {
+      "id": "aseel",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/aseel-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "cfdef7e02b61722d746a8a57a108ebaa8b5707577b4971b5f9a4b6249932f986"
+    },
+    {
+      "id": "aseel",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/aseel-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4ed7aaf948171bdbef8afc03ec70c88617b5dce3028b590fc91369a33fddd49a"
+    },
+    {
+      "id": "aseel",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/aseel-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4ed7aaf948171bdbef8afc03ec70c88617b5dce3028b590fc91369a33fddd49a"
+    },
+    {
+      "id": "aseel",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/aseel-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2289f45f791e308d84490bf03ebfb6b70932e0d06ad8e86866a71e5689aed23d"
+    },
+    {
+      "id": "aseel",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/aseel-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a04f8eaee661279f30247b7b461259f7531349b8c0816a5bd741e28470ba7c8a"
+    },
+    {
+      "id": "aseel",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/aseel-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fee8a9c550c606b1b127d2e4c04ce5c7bc85649f7fcbfdfa1d0fd5091c31755c"
+    },
+    {
+      "id": "aseel",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/aseel-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "45fa99845fa848c8de687bf1cc8f444a18825abec9ec7c55156abe4a1be29d4e"
+    },
+    {
+      "id": "aseel",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/aseel-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "85dc9c89232a6c1b2b05e9f813e8a1650b6739487f12e016fbb60091ef523a0c"
+    },
+    {
+      "id": "aseel",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/aseel-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4a14caca49c827ba92ed9d87356b3ade8bfa88159b553d1c64fba817a0cd59f0"
+    },
+    {
+      "id": "aseel",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/aseel-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4a14caca49c827ba92ed9d87356b3ade8bfa88159b553d1c64fba817a0cd59f0"
+    },
+    {
+      "id": "aseel",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/aseel-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "04e185b90fa0afa0ee7ff6869f6a47b0f29a02ddd58ed9ed95337acc9a77b241"
+    },
+    {
+      "id": "stone",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/stone-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5660660cef4c2e2b4ba2bf95b1af41a7c1c44fc14d72e29d9d5db8e8896a5b80"
+    },
+    {
+      "id": "stone",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/stone-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "178cc73fd3f6d2e1a311e0effb8081bede7ce9430cdaf92895f270445a442a03"
+    },
+    {
+      "id": "stone",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/stone-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "af3cdbdfaba709540672e5237387a621b785784200fc1a0dfd3ac57df85cf17d"
+    },
+    {
+      "id": "stone",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/stone-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c969eac005aff134dfd1fdfa0911d24f05a533c580220316d4f6ed66f73577e5"
+    },
+    {
+      "id": "stone",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/stone-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "db992b81249baa2b15ea4d5f404bc2492626294fa911b89353ea5489e70147fb"
+    },
+    {
+      "id": "stone",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/stone-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6b66337cc9809c92bf15b7361f307f9a871042ce724dccbe0263a5356c084b9e"
+    },
+    {
+      "id": "stone",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/stone-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7ac194217842da7ac88b6c6d90db76e60d18fa5e63539f7e09d1e33f44243314"
+    },
+    {
+      "id": "stone",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/stone-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "dfb2cb9ec720098cacaf1350cfe9be607db34c9ed0b50bb42757dfe6f1e3f3a6"
+    },
+    {
+      "id": "stone",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/stone-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "dfb2cb9ec720098cacaf1350cfe9be607db34c9ed0b50bb42757dfe6f1e3f3a6"
+    },
+    {
+      "id": "stone",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/stone-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2c94d5c1227822b0c84da0f0de3d4d522fc20bf373c655259af6dac1cd144ac9"
+    },
+    {
+      "id": "stone",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/stone-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "93105d8cf1f5fb3621d37b0815b2b305678d6e8be3cedf0524748e4b79771f9a"
+    },
+    {
+      "id": "stone",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/stone-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d9fad043c29f4df491247e5046847da7217ea390edfcfa1996ce53a395308742"
+    },
+    {
+      "id": "stone",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/stone-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "77e0f9f36d87dbae7d758af48dcc8ea42e8a3492b8e4e274890fa17ab9b6104a"
+    },
+    {
+      "id": "stone",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/stone-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "db992b81249baa2b15ea4d5f404bc2492626294fa911b89353ea5489e70147fb"
+    },
+    {
+      "id": "stone",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/stone-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "641b4187e83e46113a0d7a604649f99f1b6f94572cdd9bada4386941f5260765"
+    },
+    {
+      "id": "stone",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/stone-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "641b4187e83e46113a0d7a604649f99f1b6f94572cdd9bada4386941f5260765"
+    },
+    {
+      "id": "stone",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/stone-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "483305bbf92b9d085d9aa68c29b0c2142de342f38e3b97d5d0b700e5f3b95f83"
+    },
+    {
+      "id": "amara",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/amara-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fed4da3f4af2bac125a0935117ed0acac181fc4ef4a60f88be4cc0f141aa3f60"
+    },
+    {
+      "id": "amara",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/amara-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9108340b5f5276fe2cff320e150dd587091c7dde7de9a4d32b25a9e5920da382"
+    },
+    {
+      "id": "amara",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/amara-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d16b675f10dce2fdf9b6844c82ff42c437ceeb4906a1b336f72b4f825ab84da8"
+    },
+    {
+      "id": "amara",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/amara-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7d9b6e6fe62e0cdf70d3bd242c55676fbc64e58d42d462ee07930c0d712276cd"
+    },
+    {
+      "id": "amara",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/amara-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "372df7b2b1862c68137c8d921ca5818e5ab1ee0aa20082c10a2d5771481ceff4"
+    },
+    {
+      "id": "amara",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/amara-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "716bf76208652bfa7aaceace1a265da3757b31f6af2b930b958cafad73ffa3e4"
+    },
+    {
+      "id": "amara",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/amara-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "02c0aff5cba41d4f563041a2e4be6fd9b14cc8165e3ef88d3773382f2757726a"
+    },
+    {
+      "id": "amara",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/amara-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "203d4a68b54fe8964d1a1e320304cc90a4cffd3f9def99548dd9f0a45859799c"
+    },
+    {
+      "id": "amara",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/amara-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "203d4a68b54fe8964d1a1e320304cc90a4cffd3f9def99548dd9f0a45859799c"
+    },
+    {
+      "id": "amara",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/amara-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "abcdca56c8f3aa03809316655e0b5e62e47a1f848c8e0ab0247846965124542f"
+    },
+    {
+      "id": "amara",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/amara-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b84fade4d77958d47de7e4be6a6b8c2c5a3399938e5e81d6329bd1124f4b425c"
+    },
+    {
+      "id": "amara",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/amara-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "65600dd9df3471f2865e810dbf6224030c440f092d5c62f71eedb9353c0893dc"
+    },
+    {
+      "id": "amara",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/amara-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1ceeefa1b91f412ddc24ddb22904937eb291fd2f502e8a2e6953fa5961116124"
+    },
+    {
+      "id": "amara",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/amara-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "372df7b2b1862c68137c8d921ca5818e5ab1ee0aa20082c10a2d5771481ceff4"
+    },
+    {
+      "id": "amara",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/amara-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e6a6d3c0da3bace91e5262dc3a955434b3921910c45e7a8d4027a95904ffb671"
+    },
+    {
+      "id": "amara",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/amara-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e6a6d3c0da3bace91e5262dc3a955434b3921910c45e7a8d4027a95904ffb671"
+    },
+    {
+      "id": "amara",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/amara-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "32cc5a40de37f6260d0a53a545dd4026cca2aec6fcba6844440fc6894e0fb8b4"
+    },
+    {
+      "id": "walter",
+      "action": "idle",
+      "weapon": false,
+      "image": "equipment/walter-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "393e66d97714fd798f37bd67d09ec7c5ff5d3a1dad37cebdfa1cb87dcbd15285"
+    },
+    {
+      "id": "walter",
+      "action": "ready",
+      "weapon": false,
+      "image": "equipment/walter-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "193b6dfa9640098ebaa68c41bb4eedd9cb230f67a4a3f319e300561e40981c56"
+    },
+    {
+      "id": "walter",
+      "action": "run",
+      "weapon": false,
+      "image": "equipment/walter-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c9f4eea3a0a27c42e6fe099941bd4795b1a4e162c1457b29ed5c7c3d390c46de"
+    },
+    {
+      "id": "walter",
+      "action": "light1",
+      "weapon": false,
+      "image": "equipment/walter-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "81d0679eb2f5344953121d4cca9e93adcc852abdc13c549e9145e5c4b1b3bca4"
+    },
+    {
+      "id": "walter",
+      "action": "heavy",
+      "weapon": false,
+      "image": "equipment/walter-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "69254ed4672f3efe487934bc4401965736ce6a52e65f31ed44f21c42e075bdb3"
+    },
+    {
+      "id": "walter",
+      "action": "block",
+      "weapon": false,
+      "image": "equipment/walter-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "408bbc387d898363708c1ed682f8f8cc9751e5cf4c28949bae78c6575d6bc7c5"
+    },
+    {
+      "id": "walter",
+      "action": "parry",
+      "weapon": false,
+      "image": "equipment/walter-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7e8d11cd241bc0b27045d074d850219b26ee9f195c08c409c0f99eec0c9014e9"
+    },
+    {
+      "id": "walter",
+      "action": "cast",
+      "weapon": false,
+      "image": "equipment/walter-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b3a5a1d2b16842b77120a8cd126d8e0b0edf2453871cad7be5143116a6a90643"
+    },
+    {
+      "id": "walter",
+      "action": "ranged",
+      "weapon": false,
+      "image": "equipment/walter-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b3a5a1d2b16842b77120a8cd126d8e0b0edf2453871cad7be5143116a6a90643"
+    },
+    {
+      "id": "walter",
+      "action": "shoot",
+      "weapon": false,
+      "image": "equipment/walter-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2417775e0b16bcc06a547c8c85e1a9f2bafd3e31f2dc310377717cab94c58939"
+    },
+    {
+      "id": "walter",
+      "action": "hit",
+      "weapon": false,
+      "image": "equipment/walter-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "905b184b93b7cae2c5c7ce5124cf185fdf5b0e30d7492b574236e5770bdf2e84"
+    },
+    {
+      "id": "walter",
+      "action": "death",
+      "weapon": false,
+      "image": "equipment/walter-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d58766ae2642d96423ebd01c754787eeff6ad6b61eefd75b07f042df35163e24"
+    },
+    {
+      "id": "walter",
+      "action": "dodge",
+      "weapon": false,
+      "image": "equipment/walter-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1e7b37d7f1080d715eb0dcd71581dec8885620f4d665ed17faa5923ec72ce223"
+    },
+    {
+      "id": "walter",
+      "action": "finisher",
+      "weapon": false,
+      "image": "equipment/walter-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "69254ed4672f3efe487934bc4401965736ce6a52e65f31ed44f21c42e075bdb3"
+    },
+    {
+      "id": "walter",
+      "action": "charge",
+      "weapon": false,
+      "image": "equipment/walter-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b3740e760fcd4fa5d87a72a2b17c124b5050b85b85d2bfcc93d2473816656b46"
+    },
+    {
+      "id": "walter",
+      "action": "font",
+      "weapon": false,
+      "image": "equipment/walter-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b3740e760fcd4fa5d87a72a2b17c124b5050b85b85d2bfcc93d2473816656b46"
+    },
+    {
+      "id": "walter",
+      "action": "reload",
+      "weapon": false,
+      "image": "equipment/walter-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7d77886341de0b033617953eb419a1ac5c8c749cd7c94e8b67df97841c1ec05e"
+    },
+    {
+      "id": "weapon_short",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_short-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "897b5d6e46763dbdc1b0ba5d6852927a05a2a361ba89212724caa4e4126d1e80"
+    },
+    {
+      "id": "weapon_short",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_short-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9f7bec0dc1680f4c9704250aa1c9215922a79321b919e14182516f86f93fefdd"
+    },
+    {
+      "id": "weapon_short",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_short-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "525455731e238111c82ed265c737e67253033a01610b95c645d3d6e3fcbd1cc5"
+    },
+    {
+      "id": "weapon_short",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_short-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1b54147806fb444747e5a35a29b973297b7857bbdfedea27cab9d00fe0040c50"
+    },
+    {
+      "id": "weapon_short",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_short-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d1e1be8f42f8ba52a4385ace84e8a700bbc9d166d9491a8df473aef34483714e"
+    },
+    {
+      "id": "weapon_short",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_short-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "87363217d77330babaa4784b4833e51a59fe0f42fe00bd6180a90510d8c728f8"
+    },
+    {
+      "id": "weapon_short",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_short-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "87363217d77330babaa4784b4833e51a59fe0f42fe00bd6180a90510d8c728f8"
+    },
+    {
+      "id": "weapon_short",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_short-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "169ef61a8b42a2312b572da72c99d9a5d689960d4530f34efa1632caed092a40"
+    },
+    {
+      "id": "weapon_short",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_short-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "169ef61a8b42a2312b572da72c99d9a5d689960d4530f34efa1632caed092a40"
+    },
+    {
+      "id": "weapon_short",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_short-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c9fc665004428f79c6c13e85ed6605098e2a95c9b80404bbc8391389f0843e7f"
+    },
+    {
+      "id": "weapon_short",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_short-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "27adaa3dffbc2649496fb994934ffe3b9ce8840251949869466f56245f6c9fdd"
+    },
+    {
+      "id": "weapon_short",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_short-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e90e398baa3dbd7ef416fd9ea7df5a4d4df378db89a7d8ea79507cfdbebc8364"
+    },
+    {
+      "id": "weapon_short",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_short-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c0dff682f25fec56e696e0c19c6f4c30b86a4a8190aea660cf4292854e619c0d"
+    },
+    {
+      "id": "weapon_short",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_short-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d1e1be8f42f8ba52a4385ace84e8a700bbc9d166d9491a8df473aef34483714e"
+    },
+    {
+      "id": "weapon_short",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_short-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "863c14a7af1b29656d739f3f0c219d5fdf465f0ee38c14d331459234fa191874"
+    },
+    {
+      "id": "weapon_short",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_short-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "863c14a7af1b29656d739f3f0c219d5fdf465f0ee38c14d331459234fa191874"
+    },
+    {
+      "id": "weapon_short",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_short-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "161e7c73cda7b1151a1682cb3d9f69c964ced4de38d24e14755c3ae222474fc4"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_sword-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5171d1f5e5479c1050244dbe9e6af6b0441ef23197fb8efbaac5c1ad8d955798"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_sword-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ed41f94a235cca35301ed0cf45fdffbf1feaa95f1891ab8af39f5ff9fd7215fa"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_sword-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4c9507911292d243120852e869dcfa8c26554d2d069ddec637953a8af2bf4123"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_sword-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "aa10302f28b6deec13b7d3b6a3446df4c021985727af7b236a2e29c89c215ca0"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_sword-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7c84993588f25d5a8cbb6cdded2d8a63c82b263092bc237da1a3732902397305"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_sword-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6f25dd330bf4905406802465d7bfd64a878049b5f4ada8e6e4b07ba91816adc3"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_sword-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6f25dd330bf4905406802465d7bfd64a878049b5f4ada8e6e4b07ba91816adc3"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_sword-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a9a7a3cf7f04961a095089f1ce9a0508752f55d418bacbe9e6f044c756f54291"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_sword-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a9a7a3cf7f04961a095089f1ce9a0508752f55d418bacbe9e6f044c756f54291"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_sword-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f4da52e57220e79a352c1de8e7321e6e8f48e80bdb7552d7ae20391c7481a436"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_sword-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fbc448bc4dd9ebd511b906e87753b23dbe42957da09b4e463e9c17e1310686ee"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_sword-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4c7cd3c2c5ebf7789d3e042984d894d23b07beab969073d8b318993a43c574d8"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_sword-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9ba5f3d38006d70e8c7e0924f59a3eb48e7a067d76791691d4fc21322813a3a4"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_sword-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7c84993588f25d5a8cbb6cdded2d8a63c82b263092bc237da1a3732902397305"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_sword-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4659ed51b520ef66a40cc85138d0d100448c750a4083c4903d13830930f545c8"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_sword-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4659ed51b520ef66a40cc85138d0d100448c750a4083c4903d13830930f545c8"
+    },
+    {
+      "id": "weapon_sword",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_sword-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4f92dd929c2eb7a69103a1a134a2c71290e9c635afaf3e5c50b73528d2d63ee4"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_maul-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "33ee9c9b1a92b4766716921fb8f20770f36793e7051a9cbbb852723b50b56888"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_maul-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "df3f963d86274520f19b728419809db53b50c56fc5e2be90b5f78fa8cfa569fc"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_maul-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "805fdf82e01fc847f514f60f069dfea23303dba585975f277cffa77b6ced6948"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_maul-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "50ada274019e07154f74c3dc003362eb9f8010b8f1699f5131d2356cb5f128f0"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_maul-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0b4e3a8fcda265cd91f8bd9644a47e7281e4f179910c098b33af537e63b23f92"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_maul-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d899bc708ff866871737fe1aef3bca0c2db51af486797a0c7ba2f7aaff70fc6f"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_maul-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d899bc708ff866871737fe1aef3bca0c2db51af486797a0c7ba2f7aaff70fc6f"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_maul-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b22c9cf1f4d5d9f216ac23348ab947e34fc0d96e32ebf27307638c8f089a373d"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_maul-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b22c9cf1f4d5d9f216ac23348ab947e34fc0d96e32ebf27307638c8f089a373d"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_maul-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c6e701cfc38639276cbdc4e80c49672365ec6ff68ae63b443bffbdb3409f7d15"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_maul-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1137bd78ad4e5e4dd0b356258a793199a5d696c801d1fd30f4d9f56e9f2c8753"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_maul-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a7c1d59d09757610daaaa45a3a64770d3b855abc86c716782abb5172a11ed15a"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_maul-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ec6b2743b468bea93add335aed557b0d9ceec125dd693f3222a1a242962afdb5"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_maul-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0b4e3a8fcda265cd91f8bd9644a47e7281e4f179910c098b33af537e63b23f92"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_maul-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3844ef24cc9b05433189f3b062461070e305d863477567999a0600374c90bb7e"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_maul-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3844ef24cc9b05433189f3b062461070e305d863477567999a0600374c90bb7e"
+    },
+    {
+      "id": "weapon_maul",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_maul-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6479d8f0904ba86208e2fbe4df18164fd2a91be5dc1412553d308c77c0795ed3"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_staff-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6266950f3e808d6de94ee1542b3b29e56f9a182c76cd9e138975d90afcc865f0"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_staff-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ea63f6a9937d12e97a94e417ca7522942ce03089b4b049b047d5820c40069936"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_staff-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "731c4f4ba75799b584102fd09d80374775340cdd3bcaee4062dd4a4d952fecab"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_staff-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "de5faa059f04c65e95c67b50866c56e81e6e937176033548bcb544f18491deee"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_staff-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1c91eb1ca3762572033ab4c389f5ee69b8e8a61ae5458c6ba949e7753986a034"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_staff-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1021b50a1a383dd12860f6ce9462e70687fd8b0d08eff95de94feac02c00e0e3"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_staff-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1021b50a1a383dd12860f6ce9462e70687fd8b0d08eff95de94feac02c00e0e3"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_staff-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8bbb0c78921617fa7a2f47aa2990d687a402c42cca12a59eafae9af6497accbb"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_staff-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8bbb0c78921617fa7a2f47aa2990d687a402c42cca12a59eafae9af6497accbb"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_staff-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "bff2fd628d27b0d42199fcdb54b954be6800a0754f11ea5731edfb4a20b9d574"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_staff-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1e038ad4db1966121681d7f0d8eefcc1b3b18a369580ccd7caa01a17fe39cd08"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_staff-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "674ab63b4e1a3f6ea234943ea7dd5232313c449f52b141545646e5a8f250a671"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_staff-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "612205a0dfc19fa4502a8ef9daf8ba47d1edd65bdad80a71abdfd24b02cda4a6"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_staff-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1c91eb1ca3762572033ab4c389f5ee69b8e8a61ae5458c6ba949e7753986a034"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_staff-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fa513870787b683e4e04bdf5d54e776460345f987ecb506a493effbf80f387ee"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_staff-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fa513870787b683e4e04bdf5d54e776460345f987ecb506a493effbf80f387ee"
+    },
+    {
+      "id": "weapon_staff",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_staff-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d968ce7689fd7815dba95ee4fafd5e7400505e22399d2d537beb1242ce5a38cc"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_spear-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "45f8320625ae46303bf31f16b672338f83b13d12560fe47ff81daf5e2bb1f5ff"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_spear-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "054b269e6c712d5a55ac2367b9d03f3570285bb762ce1433e74615f7aa28d1de"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_spear-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9a8d007160ba6322e79c58231969f5246e96fda176611e27c277ee18361318d3"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_spear-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "feb46b7a6daf77c5e094cca5b151a44fafb6c43f7d6afd0f0e1040365341111c"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_spear-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3bde7dcfe6d30b2fc7d206f390981c6bcb066d6fd0d8913f3e108ab81c9ad368"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_spear-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8772afe810c5382b84679cff90e4980291c8169ed18ef40443283e43c67254cd"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_spear-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8772afe810c5382b84679cff90e4980291c8169ed18ef40443283e43c67254cd"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_spear-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "97c8b5b501485d0b00056a4480eec4ceb4bff6b5d43656498da6a94897c9bc75"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_spear-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "97c8b5b501485d0b00056a4480eec4ceb4bff6b5d43656498da6a94897c9bc75"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_spear-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "df0730b95b540447b6a62961387cae55d2af12ea3ca5d93421f86d459a807148"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_spear-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6d5ef87c2a9fd2c039d24d7d85f2ae563dd3daf93aa0fe4c7d613a330b110ca3"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_spear-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "41424729fdd4cd0c19d3dbe9e7d4add82eba4223e71b6d52eead1d97ad43d915"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_spear-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0130b9f509ea83ba787598207b60919a625a19134428b6c3be55fe9a24e8cbdb"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_spear-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3bde7dcfe6d30b2fc7d206f390981c6bcb066d6fd0d8913f3e108ab81c9ad368"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_spear-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "283c294789cb65346ba5c6ab051724bc6fcf30431f3bcf464f9f192678a621a2"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_spear-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "283c294789cb65346ba5c6ab051724bc6fcf30431f3bcf464f9f192678a621a2"
+    },
+    {
+      "id": "weapon_spear",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_spear-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "03f9e3b9f88d2001687d215aa7969bd753c0d123653cfd7a98c319d657aea8a5"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_bow-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2357177cf8497b4460e08ea61032ec2042d328841f65e90355e053c2fc0c1e62"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_bow-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "33fa1679203387f5f624af5cab90efbd330b63d2df81ab1260d7e811f4ede1dc"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_bow-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "635601431b2f5f58129e638d81495dfdc02d37c3428d2afd6745e82465004a5f"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_bow-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "19b8fb0e43580464c4bebf2a8c2628b212a0c67f44b7980e3c3534747fa946e3"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_bow-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ed43e84ff117d3515347780d2660d53f122632f1d66c0a39182241e90308187e"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_bow-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0f48022deac214bad2601c68149eec288df9a23aa50f7e3b6196a6edb36d9c0d"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_bow-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0f48022deac214bad2601c68149eec288df9a23aa50f7e3b6196a6edb36d9c0d"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_bow-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fc3c236bde20dbff3cb38c6cfd2ba6ae097b0a5cbe41ec2cf81e66abfe2d55db"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_bow-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fc3c236bde20dbff3cb38c6cfd2ba6ae097b0a5cbe41ec2cf81e66abfe2d55db"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_bow-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4e10c4e62078253cbd5822ad0e2413154b8c4d712bce34a02f04b6888cb8a3d8"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_bow-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d59b56c216f375458fc188d87e308727208c6732b043b56037aa8f50cdfb46af"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_bow-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9e1402ab1833329629c5ca1afbe5d80b597563bb1a3dcaaaf454cf1172a2db93"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_bow-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c4cbefecacab374f136805fd9861801bd940482a06b5d9d9f914b46aabc554ce"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_bow-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ed43e84ff117d3515347780d2660d53f122632f1d66c0a39182241e90308187e"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_bow-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "bbb7fe6f69df2615578d83cbc5f128f1386855ed738110d2dfe75add10c625eb"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_bow-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "bbb7fe6f69df2615578d83cbc5f128f1386855ed738110d2dfe75add10c625eb"
+    },
+    {
+      "id": "weapon_bow",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_bow-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b5e438225328483b995e76ac95ea8007d118c987abda0eed295f6d148b5116df"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_knives-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "cf2fa03fd47f187b1472cfd1569f853a35d23ea2abbfbb846d6befcf66d48298"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_knives-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "907b6bc1f7309bdc574ea2d3a2a02ee017ca8da274b8df28bb4adeb4fd82bb05"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_knives-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "be84e1b1b01f72a384aa98cefd4e6a382ec35d99b69253539b0b657fa25e1b20"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_knives-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6b25f78b70abe64a089642a30908170472352ea9a9ec4ca4e763088a091ffccf"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_knives-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f23b7eaad0ae28dd6eda4c7e40e94513562354fa11bc9b5889f7076d64d7b5a7"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_knives-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a7f98126245ee9e964ba37b0f5f9c920af1b8565a91cc5559cc1bf9b8206d591"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_knives-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a7f98126245ee9e964ba37b0f5f9c920af1b8565a91cc5559cc1bf9b8206d591"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_knives-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6512f1f7c42435e5936a407bc8354db0db51cd7cdeb84c6b9db233d5a182c436"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_knives-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6512f1f7c42435e5936a407bc8354db0db51cd7cdeb84c6b9db233d5a182c436"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_knives-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e52ebff13f459bf04a692ff40849b6b78533a5df0fb9393f793812565089a765"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_knives-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "bea1c331eebbd6d64eef11094d6ae5c217665fca86af6a9eeb5adb4da75b4ec9"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_knives-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c3e1db8cef38b7adfbd13f5b5f52dea9469f0dd7276b6b8b11d280c22afcef7e"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_knives-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "63e834cfcad5758e973f03d4d3f5c2e6488e6389179da6a5cde1d956ca2061e8"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_knives-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f23b7eaad0ae28dd6eda4c7e40e94513562354fa11bc9b5889f7076d64d7b5a7"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_knives-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9648259b05a80a4be3e81dae3f3785f634b373c030b312e4cea8cba12131afaf"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_knives-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "9648259b05a80a4be3e81dae3f3785f634b373c030b312e4cea8cba12131afaf"
+    },
+    {
+      "id": "weapon_knives",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_knives-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "93da315f8409bec805c9f0335b7dfe70bd16527a40bd661a7010d4374f5af00d"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_oil-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ad320e36b167422561a1377ca96515dedbf2b672588157231bdd6221c06c4a59"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_oil-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a1a962558983bf265d0201609b70eaffe51d0a90cc5b59ce1af63ca79239ab88"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_oil-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1d098307947b1feebc543fe72288d116f7275b62fa1d4f2e053cc89b084abfb5"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_oil-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "21d9170bcf111e56fba5ac2d0c9fe448e5f9113281fa016462fcba39e1281cf6"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_oil-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4ce84749d80fbf459f63304a9cf709915b21cbbb5fd1c772f57bd29dc62c32fe"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_oil-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "84fd890891457420a2e1c15be67125ba3290e2be584aad4fb7bb2f71399965ed"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_oil-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "84fd890891457420a2e1c15be67125ba3290e2be584aad4fb7bb2f71399965ed"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_oil-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6ab551fb42779b90ee280c198330695034a00533b1dad2384ea4384ff934ce58"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_oil-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6ab551fb42779b90ee280c198330695034a00533b1dad2384ea4384ff934ce58"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_oil-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5922d9382710434f6fb7e84c4a30db92aca226e3507ea9d00f26e084510967da"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_oil-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b7672b5db92b6f679e61a8ca288ab74da4361eb45c1cc1fdfa04c2dd5700b235"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_oil-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "335c8cb2a0298c50369c872e5ebab4d8770da61f42b7b7f94f6750427d9be418"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_oil-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a7c0b6a60a5a6a34f31b3a2b4222f0f1b7aa531ddf1f2dd4b7c4ef083ade685b"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_oil-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4ce84749d80fbf459f63304a9cf709915b21cbbb5fd1c772f57bd29dc62c32fe"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_oil-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "55a77e07cec6bd9583aed8ae293d19bc9e81f9d83926ce4e4b9bca959b6f593e"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_oil-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "55a77e07cec6bd9583aed8ae293d19bc9e81f9d83926ce4e4b9bca959b6f593e"
+    },
+    {
+      "id": "weapon_oil",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_oil-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "cb7dcfbb4173396e140ebd2700178c2fbb2b5dc888097f17c1b93e4af75d551b"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "745b072f99e224730ec63387b86f0b19a3b8ae237d00e1587670754ff7cd66c1"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "519efef1a30b14e3190b1ad7d02c40506dee230d7e2dd22e7d99ab925896c152"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7ebbdee5b4dbdd084a66346fdee28471b9b3f84e22f59ad64da2d3fe53334d2b"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "925e49ef4bc55389f93765549caeeffc5471a9f4daea8d83d79d7ff441ab5598"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "907f79ea5d7e0ada3b08f976f14128b4fe16a20123e76950548ab3d5b9038706"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f0031a69c560c493e9f8b2d6bb965d41e43f4f53ab872c807cfd10e86015a1e4"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "f0031a69c560c493e9f8b2d6bb965d41e43f4f53ab872c807cfd10e86015a1e4"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1dfd4990fbf17527842401cabdbae3b704297e57baed6681070fce679ee0563c"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1dfd4990fbf17527842401cabdbae3b704297e57baed6681070fce679ee0563c"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d8e8a64c4c73622e8f1d4fe743033f53cc3907df16cd9722001bafbc9f9406ea"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "808d9656a2f1ea3826a9a9623b875d4596434e569892a07ea1dcb98e72977c10"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8e1f2319c422ef43c1fc9392ed605e833d077437e230f6d8e9f059561e845ba1"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a4f8b626903c8c4c807bb47e6fe5d228e77dfe0104e3292fa07b74eaa2af8193"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "907f79ea5d7e0ada3b08f976f14128b4fe16a20123e76950548ab3d5b9038706"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0527d49ab65c4e5934023d68c91701c91ca150ccd38ae422ccfbf7099ce30f62"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0527d49ab65c4e5934023d68c91701c91ca150ccd38ae422ccfbf7099ce30f62"
+    },
+    {
+      "id": "weapon_pistol",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_pistol-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6d333e9455660bcdd2ad596d1a7ed0090448804240e0dce3e7a1b523683dccc9"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_smg-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7a301d4373aa8a48a265c6d74899702c659cda5c255c5755144458454f064893"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_smg-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "3e4722295b37b933ea577f2572d2c15efe4ab0167ec2207e858682e46554d195"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_smg-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "69bfad30b9fc3be73b533890abf33cc6bae5b8f62cf659e39ccacb18ec2bbf3c"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_smg-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "293ea20e08099b669ed65d0df4668068e0c4bbb58bf7fd8241b134f1068590c1"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_smg-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "550811580fae0eadca9125b761d46226dfd29538c6ac6cd73ca1005e11cb20ce"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_smg-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "32ec254ca075be8c95b1effbd9ba59dbadb24a09cd2e948b335266e82d224e0e"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_smg-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "32ec254ca075be8c95b1effbd9ba59dbadb24a09cd2e948b335266e82d224e0e"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_smg-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "18cc2e3050bf9ade6800d49a52651da2c5c7347f76053248d8d701cee9cc2ff0"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_smg-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "18cc2e3050bf9ade6800d49a52651da2c5c7347f76053248d8d701cee9cc2ff0"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_smg-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b943d2dbb6dc11aa54f3698ec7247996ffa8c8da3dafc1bcb7d4b9a7cc06b35a"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_smg-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8b321945fc5988e9f29dc400c2c5b81b414511b3d7693ec4fde62c8190f4aac6"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_smg-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "2dd7cab4c9d4670546334ad5a1bb9243ccf60a7febb1632f5d23bbc9a0c34391"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_smg-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a323dc1d134bfff60a757877fa0147a79a1ef621ee78ead61760949e23645018"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_smg-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "550811580fae0eadca9125b761d46226dfd29538c6ac6cd73ca1005e11cb20ce"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_smg-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8141ca2c559b7ab182544447aa26f31988e1501b8c2b84567fcca875dcb897ff"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_smg-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "8141ca2c559b7ab182544447aa26f31988e1501b8c2b84567fcca875dcb897ff"
+    },
+    {
+      "id": "weapon_smg",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_smg-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6136963c1750ec885ca253a6575c7303a80035c3c0954ea64c0125bbc40a25f5"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "62ac92532d21e0348b7df4029d05a2e4253e7eddfe4134ebbf380e180cf75d2d"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a2853dfac60b7fa374c3a939d1a6683e7baa241fc2600e7d3911e4b54907e673"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5515ea83ff912b61ab0e89fb8992af207dc6efef337c7c82cbcff3876959105f"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "82d8347a164a23f9fa79329b92248551bbd7aa82e82308b21c85ea05632815e9"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "36aa33c6bf9850fe2fa7fa7501f5fe48d563e827b94a7833bde0578fb737de06"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ea5115836df03cbc314684ae588168ccd6107e3aa2f395332cfe4c9864b67a1a"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ea5115836df03cbc314684ae588168ccd6107e3aa2f395332cfe4c9864b67a1a"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "10f66e01f4785e29ebab7299e9bfa2309048c13eb157be50b2121ae3237db023"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "10f66e01f4785e29ebab7299e9bfa2309048c13eb157be50b2121ae3237db023"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1dcc9330bdee21062c3ab506d416f91398a2fa3ff3c1ca1413f13b5b16399283"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ff39aa560f7ebd929643faed737dbd870254855b71d9e9db92438106f068ad4f"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "dc2492ffc0ab3542e70bde8b3ec2ec93b78bfda877b8e0c6ea397c01d8c2d89b"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "aa44be71d4814e10749760e345071059f457cd2d22ecb77d0160126a4cb05074"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "36aa33c6bf9850fe2fa7fa7501f5fe48d563e827b94a7833bde0578fb737de06"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1e53c5c44913ad9090633701477d35feaf09dc3f96d62fe2a4862f27d5632177"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1e53c5c44913ad9090633701477d35feaf09dc3f96d62fe2a4862f27d5632177"
+    },
+    {
+      "id": "weapon_rifle",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_rifle-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b67e91a2e35c3491f5c8f56ea033007e5ef5c3b831f2fc06c78471750bcc8cb0"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "62ac92532d21e0348b7df4029d05a2e4253e7eddfe4134ebbf380e180cf75d2d"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a2853dfac60b7fa374c3a939d1a6683e7baa241fc2600e7d3911e4b54907e673"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5515ea83ff912b61ab0e89fb8992af207dc6efef337c7c82cbcff3876959105f"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "82d8347a164a23f9fa79329b92248551bbd7aa82e82308b21c85ea05632815e9"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "36aa33c6bf9850fe2fa7fa7501f5fe48d563e827b94a7833bde0578fb737de06"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ea5115836df03cbc314684ae588168ccd6107e3aa2f395332cfe4c9864b67a1a"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ea5115836df03cbc314684ae588168ccd6107e3aa2f395332cfe4c9864b67a1a"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "10f66e01f4785e29ebab7299e9bfa2309048c13eb157be50b2121ae3237db023"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "10f66e01f4785e29ebab7299e9bfa2309048c13eb157be50b2121ae3237db023"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1dcc9330bdee21062c3ab506d416f91398a2fa3ff3c1ca1413f13b5b16399283"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ff39aa560f7ebd929643faed737dbd870254855b71d9e9db92438106f068ad4f"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "dc2492ffc0ab3542e70bde8b3ec2ec93b78bfda877b8e0c6ea397c01d8c2d89b"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "aa44be71d4814e10749760e345071059f457cd2d22ecb77d0160126a4cb05074"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "36aa33c6bf9850fe2fa7fa7501f5fe48d563e827b94a7833bde0578fb737de06"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1e53c5c44913ad9090633701477d35feaf09dc3f96d62fe2a4862f27d5632177"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "1e53c5c44913ad9090633701477d35feaf09dc3f96d62fe2a4862f27d5632177"
+    },
+    {
+      "id": "weapon_shotgun",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_shotgun-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b67e91a2e35c3491f5c8f56ea033007e5ef5c3b831f2fc06c78471750bcc8cb0"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "ed6e10d567d04270d1fde3acdb142de1b530ae0c41b6df45f11ba5b27e0716e0"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "b0b80ab160446723470ef46d02cef8f6e379a7cc210f4e9f3a4fe97af336171c"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "aacc18ad49b7f23c8051dcff221b44d6bc2cb1f06997dc37343523d52a25a7bb"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "21c839255c63e4c77f198c5786e2aca67bdcd6d5a5b83fc2e78e0963d3d677a3"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "bb1e96ea352aa24187d9afe9ef983395777283addbace09c1002349671953347"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a995c7a62accf52552dd81d8c600556e5a94570ec639cab8fc9aac9b464e20ee"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a995c7a62accf52552dd81d8c600556e5a94570ec639cab8fc9aac9b464e20ee"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "194a74da59c0fbf1d51c9a335dd602473f8d201d775b3c13861967700d19b7c6"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "194a74da59c0fbf1d51c9a335dd602473f8d201d775b3c13861967700d19b7c6"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "64cd4eb60c3a39f77b856cf45bed943af7422b802134583bddeee7134a8da71a"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d4271b41e7c7342d14589db2cf49c8ec0cda72970b427b7c918d06d8a76cc0fe"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a00ead0064795dbfd3068f0c689cb3ece990204e88e0e176503dc5279349cc16"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "6a8d05ef3710cb5930352eda918868e8841fba5285058f5e2502963f9f545bfc"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "bb1e96ea352aa24187d9afe9ef983395777283addbace09c1002349671953347"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "82fcd6712b888997c1d4422d9fe23ea4a59075ecaacf8bde2a86b5626b757fb0"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "82fcd6712b888997c1d4422d9fe23ea4a59075ecaacf8bde2a86b5626b757fb0"
+    },
+    {
+      "id": "weapon_lmg",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_lmg-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a0f95ec35c3c899c3084e058545c056507823d209a6f1112d517fe1bc9f6c9d3"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "idle",
+      "weapon": true,
+      "image": "equipment/weapon_energy-idle.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0002170800f082a62f38340144687af45ca77c7aa7571bc6b760d936ffe2c2da"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "ready",
+      "weapon": true,
+      "image": "equipment/weapon_energy-ready.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "5c709f72dedf73deaa5347af9f1c10cf1c6318b470f2250283100e7682aaae13"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "run",
+      "weapon": true,
+      "image": "equipment/weapon_energy-run.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7a83df1485e88234f650276b93eab9e86be65a5b7bee1dac5cf01447f8d9a23d"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "light1",
+      "weapon": true,
+      "image": "equipment/weapon_energy-light1.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "a57230d69bf44b509379f051c44b1411a8ae6dff75d53926d4529b3720282ad6"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "heavy",
+      "weapon": true,
+      "image": "equipment/weapon_energy-heavy.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e576c9f17fc14e9c9c078ddfdda4dd4bc399476a25a730cccce645f082a6a5a0"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "block",
+      "weapon": true,
+      "image": "equipment/weapon_energy-block.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d34d2907d60ed9542be1efa1ebbf4b355e1d6c7fbfa704e32a71f32f13a1542d"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "parry",
+      "weapon": true,
+      "image": "equipment/weapon_energy-parry.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "d34d2907d60ed9542be1efa1ebbf4b355e1d6c7fbfa704e32a71f32f13a1542d"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "cast",
+      "weapon": true,
+      "image": "equipment/weapon_energy-cast.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e36d9791a660f67ba1783d4f5d1846aaa0af35b562b6911f32c0258d9c82ea59"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "ranged",
+      "weapon": true,
+      "image": "equipment/weapon_energy-ranged.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e36d9791a660f67ba1783d4f5d1846aaa0af35b562b6911f32c0258d9c82ea59"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "shoot",
+      "weapon": true,
+      "image": "equipment/weapon_energy-shoot.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "fdbd3df4cd615d23daadb3a87fee17837bdfdfd276a0a3581807ad2b578695d5"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "hit",
+      "weapon": true,
+      "image": "equipment/weapon_energy-hit.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "c2db34e1633c93ca3c09304e40833ad4c05737b4fca98678bc45dd02f026d76e"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "death",
+      "weapon": true,
+      "image": "equipment/weapon_energy-death.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "7f15b3e8f0b3d7d1a6c918e6992c0bb999db39acc057c73356d342d2071e2337"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "dodge",
+      "weapon": true,
+      "image": "equipment/weapon_energy-dodge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "225f36faf9cf3f634eae9969b4ce6e444d1aaaa03df7144be4aaf85a5ad857a8"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "finisher",
+      "weapon": true,
+      "image": "equipment/weapon_energy-finisher.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "e576c9f17fc14e9c9c078ddfdda4dd4bc399476a25a730cccce645f082a6a5a0"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "charge",
+      "weapon": true,
+      "image": "equipment/weapon_energy-charge.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0bce8c81d3de5aff15617c3bceb97f7c6cb80d561a086eba90cb41613704f405"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "font",
+      "weapon": true,
+      "image": "equipment/weapon_energy-font.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "0bce8c81d3de5aff15617c3bceb97f7c6cb80d561a086eba90cb41613704f405"
+    },
+    {
+      "id": "weapon_energy",
+      "action": "reload",
+      "weapon": true,
+      "image": "equipment/weapon_energy-reload.png",
+      "tile": 96,
+      "frames": 4,
+      "worldHeight": 3.6,
+      "pivot": [
+        0.5,
+        0.8230793476104736
+      ],
+      "directions": 8,
+      "sha256": "4b04d8de12622b0e2b5d00d4d22bbad547bdf341148b34f542f2f4949bfd9cd9"
+    }
+  ]
+}

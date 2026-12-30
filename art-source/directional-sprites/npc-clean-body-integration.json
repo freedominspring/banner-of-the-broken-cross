@@ -1,0 +1,3468 @@
+{
+  "schema": "reviewed-clean-body-integration-v1",
+  "generatedAt": "2026-10-09T10:27:04.343Z",
+  "dryRun": false,
+  "approvedIdentities": 22,
+  "approvedRuntimeCells": 2112,
+  "newHumanHidden": 28,
+  "legacyCleanupApplications": 0,
+  "originalRegistrationWrites": 0,
+  "originalSourceWrites": 0,
+  "planWrites": 0,
+  "combinedReceiptWrites": 0,
+  "runtimeManifestWrites": 0,
+  "runtimePNGWrites": 0,
+  "packingRuns": 0,
+  "receiptRedirectsApplied": false,
+  "finalPackerPixelFitRequired": true,
+  "records": [
+    {
+      "character": "ash_witch",
+      "jobId": "ash_witch-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/ash_witch.json",
+      "policySha256": "215116336dada9ccb5480d7600eff508d292780f65391ef1931dca70dd0242e2",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/ash_witch-clean-body-31be0ee622c9.png",
+      "assetSha256": "31be0ee622c90fcc31d363bd0a987df6912785e5b9f5abb85ec1a10fd7161f26",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/ash_witch-clean-body-31be0ee622c9.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/ash_witch-modular-body-69a5cde5-d88f-48b3-9b42-b8aadc41d6fd.json",
+      "originalRegistrationSha256": "200ade75dd8f6f4294e9b9c575c8f6f1edb3577ff306b83eca0bc3ee3fb52202",
+      "sourceHash": "c56ff417645fdd9b97a4307dd350a619987b73982e195ea2f6a7d34d6d75074d",
+      "parentHash": "c56ff417645fdd9b97a4307dd350a619987b73982e195ea2f6a7d34d6d75074d",
+      "actualbodyHash": "31be0ee622c90fcc31d363bd0a987df6912785e5b9f5abb85ec1a10fd7161f26",
+      "geometryHash": "41f5372c10da780d59f6431197e7ddfbefdc16516c2e9925a737db59eacc9b6d",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 96,
+      "hiddenPrimary": 0,
+      "newHumanHidden": 0,
+      "independentSecondary": 6,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 13,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "ash_witch-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/ash_witch-clean-body-31be0ee622c9.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/ash_witch-clean-body-31be0ee622c9.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/ash_witch.json",
+        "reviewedSha256": "31be0ee622c90fcc31d363bd0a987df6912785e5b9f5abb85ec1a10fd7161f26",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "ab8ec017ff50ceb498c625700bf6f81c171b12da9d8edc0cc1836c4052cd1b82"
+    },
+    {
+      "character": "bead_thrower",
+      "jobId": "bead_thrower-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/bead_thrower.json",
+      "policySha256": "27621457dcb0576fc0086a350bdb236a0f5c4829b412697527b6450cedcb5270",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/bead_thrower-clean-body-a2d74cf6a170.png",
+      "assetSha256": "a2d74cf6a1707fb3f29df2603a9b9af7a611083b647dab5ac15a29fcba39f0aa",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/bead_thrower-clean-body-a2d74cf6a170.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/bead_thrower-modular-body-60589697-78af-4be4-9cd0-7becdc2c32eb.json",
+      "originalRegistrationSha256": "18c2aea5ce25b97473384831519f78030dd0f06498ec7718f6e68f23f3a4d7b3",
+      "sourceHash": "7f8834211281be2bff1a181781855438f7cb6daabe078b7e39b32338a545c983",
+      "parentHash": "7f8834211281be2bff1a181781855438f7cb6daabe078b7e39b32338a545c983",
+      "actualbodyHash": "a2d74cf6a1707fb3f29df2603a9b9af7a611083b647dab5ac15a29fcba39f0aa",
+      "geometryHash": "cfac04fb5a9e3f8467904d1f04a3b0b0fb1930ed8fe6f0146a7e17ec89532120",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 94,
+      "hiddenPrimary": 2,
+      "newHumanHidden": 0,
+      "independentSecondary": 21,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "bead_thrower-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/bead_thrower-clean-body-a2d74cf6a170.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/bead_thrower-clean-body-a2d74cf6a170.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/bead_thrower.json",
+        "reviewedSha256": "a2d74cf6a1707fb3f29df2603a9b9af7a611083b647dab5ac15a29fcba39f0aa",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "c7a345ddce4574a3e82795d6c83a5d96ed4238137eeb320380f2c3b678dcbfd1"
+    },
+    {
+      "character": "borrowed_courier",
+      "jobId": "borrowed_courier-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/borrowed_courier.json",
+      "policySha256": "51ba1565bd2d91583bfe54a41f8b6e5c5b97a3a10a29796c6ef9c274f39d3ee1",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/borrowed_courier-clean-body-1370cf6a29ca.png",
+      "assetSha256": "1370cf6a29ca4c3d8270e0efee0c2a244333add7c60b440587acf22739c437b6",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/borrowed_courier-clean-body-1370cf6a29ca.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/borrowed_courier-modular-body-08536109-c8ce-4ca1-8900-20d4e7954b21.json",
+      "originalRegistrationSha256": "04d73058355921b508f9bde888524f0677d2e9d532cf4d13e1a3192145d53590",
+      "sourceHash": "d581339671ee951e8537991aae513de2070e3164169d23458b0c987858240e17",
+      "parentHash": "d581339671ee951e8537991aae513de2070e3164169d23458b0c987858240e17",
+      "actualbodyHash": "1370cf6a29ca4c3d8270e0efee0c2a244333add7c60b440587acf22739c437b6",
+      "geometryHash": "6e872501358c9fc48810d02da1ca3ee7655da34075bc5cd2149a07c3491abc6c",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 94,
+      "hiddenPrimary": 2,
+      "newHumanHidden": 1,
+      "independentSecondary": 8,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [
+          {
+            "row": 0,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 0,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 3
+          },
+          {
+            "row": 0,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 0,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 1,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 1,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 1,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 2,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 2,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 2,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 2,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 3,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 3,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 3,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 3,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 18
+          },
+          {
+            "row": 4,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 4,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 4,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 4,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 5,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 5,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 5,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 5,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 5,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 6,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 6,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 7,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 7,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 7,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 7,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 7,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 9
+          }
+        ],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "borrowed_courier-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/borrowed_courier-clean-body-1370cf6a29ca.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/borrowed_courier-clean-body-1370cf6a29ca.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/borrowed_courier.json",
+        "reviewedSha256": "1370cf6a29ca4c3d8270e0efee0c2a244333add7c60b440587acf22739c437b6",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "910096f93e1e21e25be264b75638ab70a719cbcacb85df4fc5bf886b77378aa4"
+    },
+    {
+      "character": "councilor",
+      "jobId": "councilor-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/councilor.json",
+      "policySha256": "c931a4b46e7caa066bae880db612d58b1ad446a813bd898d42caa7c9bb4dfab7",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/councilor-clean-body-f6a4f688a104.png",
+      "assetSha256": "f6a4f688a104dd31255ac182dcf000d38db73dcea8c91679b3405fa0feaa53a3",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/councilor-clean-body-f6a4f688a104.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/councilor-modular-body-9bedc25d-d6ca-47dc-b931-ed82687f951b.json",
+      "originalRegistrationSha256": "e3d1354f1554f2716998cdf4afa29ad29aea9d947bfd12c2649049f5afae250d",
+      "sourceHash": "0e639e018c7d3317b2a2d0715f8f90357f1fbf30a9352b80e0ef5f00b8aff11d",
+      "parentHash": "0e639e018c7d3317b2a2d0715f8f90357f1fbf30a9352b80e0ef5f00b8aff11d",
+      "actualbodyHash": "f6a4f688a104dd31255ac182dcf000d38db73dcea8c91679b3405fa0feaa53a3",
+      "geometryHash": "9b6968d04f3922f368691d9323642148d6d65cb425a20de0ce4cc7264f8c6f27",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 95,
+      "hiddenPrimary": 1,
+      "newHumanHidden": 0,
+      "independentSecondary": 0,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "councilor-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/councilor-clean-body-f6a4f688a104.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/councilor-clean-body-f6a4f688a104.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/councilor.json",
+        "reviewedSha256": "f6a4f688a104dd31255ac182dcf000d38db73dcea8c91679b3405fa0feaa53a3",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "6466798a7b3611f1b874d2ad517aac42d964205cb3531fe94bf1a53552414a29"
+    },
+    {
+      "character": "cultist_invoker",
+      "jobId": "cultist_invoker-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/cultist_invoker.json",
+      "policySha256": "015a0866abb6663d0036a65e580c349fd991fd9b0d83fc72de41dee5ef488ccf",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/cultist_invoker-clean-body-e5ca922f1f7e.png",
+      "assetSha256": "e5ca922f1f7ef822a3a38a8585d92544a8c78f02e088bc3ef752afd3ded141a5",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/cultist_invoker-clean-body-e5ca922f1f7e.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/cultist_invoker-modular-body-b7af0053-652a-43ae-8e4e-c3f7371fe0ec.json",
+      "originalRegistrationSha256": "22a990a45536baf399ef2300dabb6fa76676963aad3d3856721881771c08deb9",
+      "sourceHash": "53d225bd2a557664803bd87978ad7022032e5f8b1afdd9394252576f61d7636b",
+      "parentHash": "53d225bd2a557664803bd87978ad7022032e5f8b1afdd9394252576f61d7636b",
+      "actualbodyHash": "e5ca922f1f7ef822a3a38a8585d92544a8c78f02e088bc3ef752afd3ded141a5",
+      "geometryHash": "a18fb560ede9157a76abdc8f28cff08a10aaeae149c60656d86a1ad6bbf0990a",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 96,
+      "hiddenPrimary": 0,
+      "newHumanHidden": 0,
+      "independentSecondary": 6,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "cultist_invoker-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/cultist_invoker-clean-body-e5ca922f1f7e.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/cultist_invoker-clean-body-e5ca922f1f7e.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/cultist_invoker.json",
+        "reviewedSha256": "e5ca922f1f7ef822a3a38a8585d92544a8c78f02e088bc3ef752afd3ded141a5",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "edb658e01996346da5a89b0d14d3dd8719b0fa98f02638c927703279bc2e7eee"
+    },
+    {
+      "character": "hooded_servant",
+      "jobId": "hooded_servant-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/hooded_servant.json",
+      "policySha256": "7545d6a659dd26eccf87d9aa4c6d768323b06089c18d568c7ac99c40ea93a6cb",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/hooded_servant-clean-body-1a5e4f5f73be.png",
+      "assetSha256": "996ac0abf57bf0e9820c4d40a964c47f55afead01403a10c1169bdaf32f09b05",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/hooded_servant-clean-body-1a5e4f5f73be.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/hooded_servant-modular-body-0d178ce9-c96e-440a-bdf6-cc12b2cdb98e.json",
+      "originalRegistrationSha256": "f700c4e04c672bc94fd507a2291ad7e50afc8135edb7cf62f994caf95824ee6b",
+      "sourceHash": "ebb02d850ab219e6bddc49d2ea64d655065b77a892a4e04e04e37f74903ec67e",
+      "parentHash": "ebb02d850ab219e6bddc49d2ea64d655065b77a892a4e04e04e37f74903ec67e",
+      "actualbodyHash": "1a5e4f5f73beb3ba175ee161a5a7f6f548affe77240bc4d6d30811db77204b2a",
+      "geometryHash": "a9124ad85d8d54d87cf420b9406c1dd01a0c7ec3cc13448ad180ed97938a41d4",
+      "padding": 2,
+      "sourceToPackingOffset": [
+        2,
+        2
+      ],
+      "outputWidth": 1540,
+      "outputHeight": 1028,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 91,
+      "hiddenPrimary": 5,
+      "newHumanHidden": 0,
+      "independentSecondary": 13,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          2,
+          2
+        ],
+        "paddingApplications": 1,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1540,
+        "outputHeight": 1028,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          2,
+          2
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [
+          {
+            "row": 7,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 14
+          }
+        ],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "hooded_servant-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/hooded_servant-clean-body-1a5e4f5f73be.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/hooded_servant-clean-body-1a5e4f5f73be.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/hooded_servant.json",
+        "reviewedSha256": "996ac0abf57bf0e9820c4d40a964c47f55afead01403a10c1169bdaf32f09b05",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "1568be23ea506e4c878902dcae27fa91f07914ec1dd8da5a807a7ecca523164a"
+    },
+    {
+      "character": "hook_blade",
+      "jobId": "hook_blade-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/hook_blade.json",
+      "policySha256": "8e4707ffb9d5c1cab1ce9d248eeef1849fd55532ea2c228e877e6c1343abb054",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/hook_blade-clean-body-aed6bcb89f34.png",
+      "assetSha256": "aed6bcb89f341dc42002a98a46d82480e89564f8f9a237902437de1e6673c75b",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/hook_blade-clean-body-aed6bcb89f34.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/hook_blade-modular-body-4b729c59-e145-4e08-8c28-329d10cfea68.json",
+      "originalRegistrationSha256": "3a834c6b0945eb151413d33c08217f120aecd722d32c5c5a2616b50ab0615449",
+      "sourceHash": "db18358717982fb1cc4cd61fc307722ca1ee64426435d17714a3890e6f8d1790",
+      "parentHash": "db18358717982fb1cc4cd61fc307722ca1ee64426435d17714a3890e6f8d1790",
+      "actualbodyHash": "aed6bcb89f341dc42002a98a46d82480e89564f8f9a237902437de1e6673c75b",
+      "geometryHash": "ec518522fe04f1f2b085ca83b18b27ec8875b8be4e2c71f6116f32c9640a7f9d",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 90,
+      "hiddenPrimary": 6,
+      "newHumanHidden": 4,
+      "independentSecondary": 17,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "hook_blade-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/hook_blade-clean-body-aed6bcb89f34.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/hook_blade-clean-body-aed6bcb89f34.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/hook_blade.json",
+        "reviewedSha256": "aed6bcb89f341dc42002a98a46d82480e89564f8f9a237902437de1e6673c75b",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "2fb24b421cb3b8edde805f052ce9c16cbe6bc958d7c9e527dc9fece62f923e3a"
+    },
+    {
+      "character": "masked_eight",
+      "jobId": "masked_eight-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight.json",
+      "policySha256": "f9172a77fd971c87f9e338485756e135d20fd148f27d3f1aa5a39edbba2d06a2",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight-clean-body-5d633e433936.png",
+      "assetSha256": "5d633e433936ef18869e982982b5e821372be35450e47df741775a3001a50dbb",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight-clean-body-5d633e433936.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight-modular-body-fc16ff06-f905-48ce-b5bc-38ee29c3b5cc.json",
+      "originalRegistrationSha256": "cdd9d69d285b57320815c8e85938140a64c6c23dbd5ab61e44681ca08238275d",
+      "sourceHash": "e239eeb12ce9268eb53e672a779f65e97fcda0c40a1e85e53db4a696348ea399",
+      "parentHash": "e239eeb12ce9268eb53e672a779f65e97fcda0c40a1e85e53db4a696348ea399",
+      "actualbodyHash": "5d633e433936ef18869e982982b5e821372be35450e47df741775a3001a50dbb",
+      "geometryHash": "3e70b72936126f9083649d14ff8e1aef2d4a7e862e59718ba57940c6d57019eb",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 93,
+      "hiddenPrimary": 3,
+      "newHumanHidden": 0,
+      "independentSecondary": 10,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight-clean-body-5d633e433936.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight-clean-body-5d633e433936.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight.json",
+        "reviewedSha256": "5d633e433936ef18869e982982b5e821372be35450e47df741775a3001a50dbb",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "25b9a60178b8ee157930e48ef7b97a959903c790066e7bb74abd6490135af961"
+    },
+    {
+      "character": "masked_eight_boar",
+      "jobId": "masked_eight_boar-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_boar.json",
+      "policySha256": "2c5b547aaec07396f1483d4fe88064453a3551c561ec4324ed6cbaff6d056313",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_boar-clean-body-a6f7145ad0b8.png",
+      "assetSha256": "a6f7145ad0b871410c7a32cd3e9126a4cb2e1ad00f87cda4611e44bccb766e6d",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_boar-clean-body-a6f7145ad0b8.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight_boar-modular-body-048c0038-d638-4f59-b34b-e2c1c1605325.json",
+      "originalRegistrationSha256": "d7d8d99225eb586269752fa2fa0c8e69e882734a72138219507d4b1d56aeaa77",
+      "sourceHash": "763a0798bd971f55f0832b56925226a66bbeb99732e67301df9709f122116180",
+      "parentHash": "763a0798bd971f55f0832b56925226a66bbeb99732e67301df9709f122116180",
+      "actualbodyHash": "a6f7145ad0b871410c7a32cd3e9126a4cb2e1ad00f87cda4611e44bccb766e6d",
+      "geometryHash": "c1022a200b328b3b20562274cd4b9b08cd1c6ee01f8bd409cd415720ca9a0f77",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 95,
+      "hiddenPrimary": 1,
+      "newHumanHidden": 0,
+      "independentSecondary": 22,
+      "withheldSecondary": 1,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [
+          {
+            "row": 0,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 0,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 0,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 0,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 0,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 0,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 0,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 1,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 1,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 1,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 1,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 1,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 1,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 1,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 2,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 2,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 2,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 2,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 2,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 2,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 2,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 2,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 2,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 3,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 3,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 4,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 4,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 4,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 5,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 5,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 5,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 5,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 5,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 6,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 6,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 6,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 6,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 6,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 6,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 6,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 14
+          },
+          {
+            "row": 6,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 6,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 6,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 6,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 7,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 7,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 7,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 7,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 7,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 7,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 7,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 7,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 14
+          },
+          {
+            "row": 7,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 12
+          }
+        ],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight_boar-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_boar-clean-body-a6f7145ad0b8.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_boar-clean-body-a6f7145ad0b8.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_boar.json",
+        "reviewedSha256": "a6f7145ad0b871410c7a32cd3e9126a4cb2e1ad00f87cda4611e44bccb766e6d",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "a04bcc42a034a7de0f3a4f55ece5fcc106756c53220d66b37d448225c9b1ae82"
+    },
+    {
+      "character": "masked_eight_bull",
+      "jobId": "masked_eight_bull-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_bull.json",
+      "policySha256": "9e4cb798bb780f7b065d230d9c6f6c58e48717a349376039f4480e829f4ae1b7",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_bull-clean-body-5f6fd077f0ce.png",
+      "assetSha256": "5f6fd077f0cef8e48eedfcda719c7664a6ad4ed485064ec43d6499258e5a41ef",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_bull-clean-body-5f6fd077f0ce.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight_bull-modular-body-515d0930-0d2a-415d-ad0c-d07c32347442.json",
+      "originalRegistrationSha256": "ae3e64691164b122103b081e52ad6e7729ecba1533ed39b98a7a1a34a454fd34",
+      "sourceHash": "ab675235e26c088f959f9de3927a1c8da76e8dbf3c082fe85f7e5ae809735bb4",
+      "parentHash": "ab675235e26c088f959f9de3927a1c8da76e8dbf3c082fe85f7e5ae809735bb4",
+      "actualbodyHash": "5f6fd077f0cef8e48eedfcda719c7664a6ad4ed485064ec43d6499258e5a41ef",
+      "geometryHash": "178dc837f1bcfd66a15a73aafbc9c35e7e48c25bddb604431ff6a8e05f3b008f",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 93,
+      "hiddenPrimary": 3,
+      "newHumanHidden": 0,
+      "independentSecondary": 14,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight_bull-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_bull-clean-body-5f6fd077f0ce.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_bull-clean-body-5f6fd077f0ce.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_bull.json",
+        "reviewedSha256": "5f6fd077f0cef8e48eedfcda719c7664a6ad4ed485064ec43d6499258e5a41ef",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "80f32a9b3e9fb5fa45ecfa22e2032121000e94fbababd7deeb93b783b6a430df"
+    },
+    {
+      "character": "masked_eight_hare",
+      "jobId": "masked_eight_hare-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_hare.json",
+      "policySha256": "3d3e12c3f9a68bc7b92de03ec6d9bc16ba338a850e7a87f5028a74205392f7ca",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_hare-clean-body-a0ce00dff2f9.png",
+      "assetSha256": "a0ce00dff2f9c7a8e08385a3093bb99ac2e360fb9a5f1869bd08a7f97cd53b80",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_hare-clean-body-a0ce00dff2f9.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight_hare-modular-body-efa726a9-8c40-4e3d-84e8-85f3e8a64049.json",
+      "originalRegistrationSha256": "226df55eebb190cfcbab4ce1a95e23640505e373ea7cd4d34589c1d1605405de",
+      "sourceHash": "80332f5b5125ba901c583d1576e4c779dbdad0bb94c82671a89f406a7b85e8ba",
+      "parentHash": "80332f5b5125ba901c583d1576e4c779dbdad0bb94c82671a89f406a7b85e8ba",
+      "actualbodyHash": "a0ce00dff2f9c7a8e08385a3093bb99ac2e360fb9a5f1869bd08a7f97cd53b80",
+      "geometryHash": "8d646bee25d1a3c213c8f06a2d161e1670d49b0fc28ca55294e374e96f9ef22b",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 93,
+      "hiddenPrimary": 3,
+      "newHumanHidden": 0,
+      "independentSecondary": 23,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight_hare-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_hare-clean-body-a0ce00dff2f9.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_hare-clean-body-a0ce00dff2f9.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_hare.json",
+        "reviewedSha256": "a0ce00dff2f9c7a8e08385a3093bb99ac2e360fb9a5f1869bd08a7f97cd53b80",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "0d753ecb380e002624d4286907db275f72a1b250aa5d472aa64eac36e3894de2"
+    },
+    {
+      "character": "masked_eight_owl",
+      "jobId": "masked_eight_owl-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_owl.json",
+      "policySha256": "d840b56a543fbc9537ff8ab72aa10af6e751013f73638dd162072f7989bd6d72",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_owl-clean-body-c4c7e3a20c62.png",
+      "assetSha256": "4ce2aa68cb5a04b185bb3d805bbe1949028991bf2ff21582bcb74b333a776cff",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_owl-clean-body-c4c7e3a20c62.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight_owl-modular-body-c87c6059-02f4-4e53-8e41-acadfeba4da3.json",
+      "originalRegistrationSha256": "d7dedb8766ca9f672812279df67b25acb55f1a86425e0718f32b063b5d4c6acd",
+      "sourceHash": "35b5d12029350194a8321670a9b24127dac682c2a4321e49d29c60ebd881952f",
+      "parentHash": "35b5d12029350194a8321670a9b24127dac682c2a4321e49d29c60ebd881952f",
+      "actualbodyHash": "c4c7e3a20c62a9f415eb00db3cb8726490bf4fb173ac5ce3f7dd2c2787d66fed",
+      "geometryHash": "1a1573b3e57fb8d49ffd169ee113dad812dca43b530c1f08b7f0c26d888f0b3e",
+      "padding": 2,
+      "sourceToPackingOffset": [
+        2,
+        2
+      ],
+      "outputWidth": 1540,
+      "outputHeight": 1028,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 90,
+      "hiddenPrimary": 6,
+      "newHumanHidden": 5,
+      "independentSecondary": 10,
+      "withheldSecondary": 2,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          2,
+          2
+        ],
+        "paddingApplications": 1,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1540,
+        "outputHeight": 1028,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          2,
+          2
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [
+          {
+            "row": 7,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 7,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 29
+          }
+        ],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight_owl-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_owl-clean-body-c4c7e3a20c62.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_owl-clean-body-c4c7e3a20c62.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_owl.json",
+        "reviewedSha256": "4ce2aa68cb5a04b185bb3d805bbe1949028991bf2ff21582bcb74b333a776cff",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "c88f456c6da633cf3a0849e47d730a9fa7c01c6353328d14f2d89929742d3a80"
+    },
+    {
+      "character": "masked_eight_ram",
+      "jobId": "masked_eight_ram-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_ram.json",
+      "policySha256": "a978a6e625c24d829670cb7ce70d3547c7241a42091e75797b22f5d5ab944e2a",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_ram-clean-body-90fde61e0a7e.png",
+      "assetSha256": "90fde61e0a7e3617a6114e99b2e4b670aa84354aceec3a38c5949ccb0fa69021",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_ram-clean-body-90fde61e0a7e.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight_ram-modular-body-61fa4421-2a03-41aa-8b93-361a861a8741.json",
+      "originalRegistrationSha256": "d5893c23a1db03f2e8957889c8aaabdbf1fd360b332e54054b82f7aff38989d7",
+      "sourceHash": "ccfb74f1d512519cfa63c2fa2ca8b156b1688ef3f2210a1e97decdc6d9a9efc0",
+      "parentHash": "ccfb74f1d512519cfa63c2fa2ca8b156b1688ef3f2210a1e97decdc6d9a9efc0",
+      "actualbodyHash": "90fde61e0a7e3617a6114e99b2e4b670aa84354aceec3a38c5949ccb0fa69021",
+      "geometryHash": "f69c9946519aa7dde516b97cc5cb1091d8f962f8ba748f547ef91fa255e37ae2",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 87,
+      "hiddenPrimary": 9,
+      "newHumanHidden": 8,
+      "independentSecondary": 9,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [
+          {
+            "row": 0,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 14
+          },
+          {
+            "row": 0,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 0,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 0,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 1
+          },
+          {
+            "row": 0,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 0,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 0,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 0,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 3
+          },
+          {
+            "row": 1,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 1,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 1,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 1
+          },
+          {
+            "row": 1,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 2,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 3
+          },
+          {
+            "row": 2,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 2,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 2,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 3,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 3,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 3,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 3,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 3,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 3,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 4,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 4,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 5,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 5,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 5,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 5,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 5,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 5,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 5,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 5,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 16
+          },
+          {
+            "row": 6,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 6,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 6,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 6,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 6,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 7,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 3
+          },
+          {
+            "row": 7,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 7,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 7,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 7,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 7,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 7,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 9
+          }
+        ],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight_ram-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_ram-clean-body-90fde61e0a7e.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_ram-clean-body-90fde61e0a7e.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_ram.json",
+        "reviewedSha256": "90fde61e0a7e3617a6114e99b2e4b670aa84354aceec3a38c5949ccb0fa69021",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "a6b16b95729ae067e6eacf010a70596c70e709106ef899905749ee61e4f352f1"
+    },
+    {
+      "character": "masked_eight_raven",
+      "jobId": "masked_eight_raven-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_raven.json",
+      "policySha256": "bfc344bc622a6f695df354a3e3a5b88605f49b0884deefb6ee1413f69dc0fce5",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_raven-clean-body-f39951ab9fd3.png",
+      "assetSha256": "f39951ab9fd3e790cbfc526e5dd3df6466ef018e77ede627adc1bee8e9b32e13",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_raven-clean-body-f39951ab9fd3.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight_raven-modular-body-ccc4e0fd-6f30-4bfb-88be-52e8c9a70026.json",
+      "originalRegistrationSha256": "38bfe7c353f3357198a4eb7b263cae988fa3ce8426190915af6191ae0e8ee86d",
+      "sourceHash": "8d7dd3c9857056ecf188f9ac87544fe479931445c5fd6a80f807ebdd3a6cccfe",
+      "parentHash": "8d7dd3c9857056ecf188f9ac87544fe479931445c5fd6a80f807ebdd3a6cccfe",
+      "actualbodyHash": "f39951ab9fd3e790cbfc526e5dd3df6466ef018e77ede627adc1bee8e9b32e13",
+      "geometryHash": "224ac2a2e0cfb8f9c3e897a6f12d4e177ff7e32c353cc9e663fd6da9ce821eb6",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 87,
+      "hiddenPrimary": 9,
+      "newHumanHidden": 6,
+      "independentSecondary": 4,
+      "withheldSecondary": 1,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [
+          {
+            "row": 0,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 36
+          },
+          {
+            "row": 0,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 16
+          },
+          {
+            "row": 0,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 35
+          },
+          {
+            "row": 0,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 0,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 26
+          },
+          {
+            "row": 0,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 0,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 0,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 93
+          },
+          {
+            "row": 0,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 105
+          },
+          {
+            "row": 0,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 95
+          },
+          {
+            "row": 0,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 28
+          },
+          {
+            "row": 0,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 1,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 18
+          },
+          {
+            "row": 1,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 19
+          },
+          {
+            "row": 1,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 22
+          },
+          {
+            "row": 1,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 17
+          },
+          {
+            "row": 1,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 26
+          },
+          {
+            "row": 1,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 36
+          },
+          {
+            "row": 1,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 1,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 43
+          },
+          {
+            "row": 1,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 84
+          },
+          {
+            "row": 1,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 88
+          },
+          {
+            "row": 1,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 19
+          },
+          {
+            "row": 1,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 2,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 26
+          },
+          {
+            "row": 2,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 2,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 29
+          },
+          {
+            "row": 2,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 21
+          },
+          {
+            "row": 2,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 21
+          },
+          {
+            "row": 2,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 27
+          },
+          {
+            "row": 2,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 26
+          },
+          {
+            "row": 2,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 54
+          },
+          {
+            "row": 2,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 78
+          },
+          {
+            "row": 2,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 117
+          },
+          {
+            "row": 2,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 74
+          },
+          {
+            "row": 2,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 16
+          },
+          {
+            "row": 3,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 17
+          },
+          {
+            "row": 3,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 3,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 3,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 16
+          },
+          {
+            "row": 3,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 3,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 17
+          },
+          {
+            "row": 3,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 24
+          },
+          {
+            "row": 3,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 50
+          },
+          {
+            "row": 3,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 100
+          },
+          {
+            "row": 3,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 90
+          },
+          {
+            "row": 3,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 3,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 4,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 21
+          },
+          {
+            "row": 4,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 27
+          },
+          {
+            "row": 4,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 37
+          },
+          {
+            "row": 4,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 20
+          },
+          {
+            "row": 4,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 22
+          },
+          {
+            "row": 4,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 24
+          },
+          {
+            "row": 4,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 62
+          },
+          {
+            "row": 4,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 118
+          },
+          {
+            "row": 4,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 77
+          },
+          {
+            "row": 4,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 116
+          },
+          {
+            "row": 4,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 4,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 5,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 5,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 22
+          },
+          {
+            "row": 5,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 5,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 5,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 16
+          },
+          {
+            "row": 5,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 20
+          },
+          {
+            "row": 5,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 5,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 48
+          },
+          {
+            "row": 5,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 106
+          },
+          {
+            "row": 5,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 107
+          },
+          {
+            "row": 5,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 30
+          },
+          {
+            "row": 5,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 1
+          },
+          {
+            "row": 6,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 6,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 6,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 6,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 6,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 6,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 6,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 28
+          },
+          {
+            "row": 6,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 28
+          },
+          {
+            "row": 6,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 39
+          },
+          {
+            "row": 6,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 116
+          },
+          {
+            "row": 6,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 52
+          },
+          {
+            "row": 6,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 28
+          },
+          {
+            "row": 7,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 17
+          },
+          {
+            "row": 7,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 32
+          },
+          {
+            "row": 7,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 21
+          },
+          {
+            "row": 7,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 21
+          },
+          {
+            "row": 7,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 7,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 17
+          },
+          {
+            "row": 7,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 7,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 23
+          },
+          {
+            "row": 7,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 49
+          },
+          {
+            "row": 7,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 77
+          },
+          {
+            "row": 7,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 36
+          },
+          {
+            "row": 7,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 11
+          }
+        ],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight_raven-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_raven-clean-body-f39951ab9fd3.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_raven-clean-body-f39951ab9fd3.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_raven.json",
+        "reviewedSha256": "f39951ab9fd3e790cbfc526e5dd3df6466ef018e77ede627adc1bee8e9b32e13",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "40d3266979a2cbf5528781820a3e7c1c4f9a5d12edfab21c642d9b26eb099b06"
+    },
+    {
+      "character": "masked_eight_serpent",
+      "jobId": "masked_eight_serpent-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_serpent.json",
+      "policySha256": "b994bd72e2c6327e36eecf05f6fb008b78276f7def9dbdbc62074e679ee508c5",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_serpent-clean-body-0602835b54be.png",
+      "assetSha256": "0602835b54be5f67207a9cb0d4738830bedf79efdb35d89b99476cc0952632b9",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_serpent-clean-body-0602835b54be.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight_serpent-modular-body-9359f8f5-a1f0-47d2-99b9-2839fee025c1.json",
+      "originalRegistrationSha256": "ac01a209d2112a545ba230f239bf00d874378b3238debc260de2efc49acc3756",
+      "sourceHash": "ed224cd789b8e36ae83fedd368802a0cc94025c9f4378464dfbf00d18fcf41eb",
+      "parentHash": "ed224cd789b8e36ae83fedd368802a0cc94025c9f4378464dfbf00d18fcf41eb",
+      "actualbodyHash": "0602835b54be5f67207a9cb0d4738830bedf79efdb35d89b99476cc0952632b9",
+      "geometryHash": "349d8860067f558ad8d21deca15cc3856b50a3b54d5449fe068b52cb329b39ec",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 91,
+      "hiddenPrimary": 5,
+      "newHumanHidden": 4,
+      "independentSecondary": 7,
+      "withheldSecondary": 4,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight_serpent-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_serpent-clean-body-0602835b54be.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_serpent-clean-body-0602835b54be.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_serpent.json",
+        "reviewedSha256": "0602835b54be5f67207a9cb0d4738830bedf79efdb35d89b99476cc0952632b9",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "e5d36e0a96695ba360f54dfa147d353684181e99a0c46cf7b4dd296a82ae290d"
+    },
+    {
+      "character": "masked_eight_wolf",
+      "jobId": "masked_eight_wolf-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_wolf.json",
+      "policySha256": "259530b5c5f7ce6413c5b6e29015850aa9b3c68bfbbccd637c62004020f739a9",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_wolf-clean-body-2c7b12d55940.png",
+      "assetSha256": "2c7b12d559404e3b08072f274250f9d567e777bca536180fd058a09d24b91d47",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_wolf-clean-body-2c7b12d55940.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_eight_wolf-modular-body-b4ed4cf8-8e1d-4fa0-8056-13971e4b9c16.json",
+      "originalRegistrationSha256": "37f9174c237b5dba5e634005a942b514377b21d3980d4a1adc36a4e8809a177f",
+      "sourceHash": "2890fd7cf4c88a8d50a9dc74b6b311ada911fd05febf6b4166ae4fe312d02058",
+      "parentHash": "2890fd7cf4c88a8d50a9dc74b6b311ada911fd05febf6b4166ae4fe312d02058",
+      "actualbodyHash": "2c7b12d559404e3b08072f274250f9d567e777bca536180fd058a09d24b91d47",
+      "geometryHash": "2c24ade3fb02befa9d30900fbc6bb1c3bb8c622642adbf388f89fe94d3b4d040",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 95,
+      "hiddenPrimary": 1,
+      "newHumanHidden": 0,
+      "independentSecondary": 5,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_eight_wolf-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_wolf-clean-body-2c7b12d55940.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_wolf-clean-body-2c7b12d55940.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_eight_wolf.json",
+        "reviewedSha256": "2c7b12d559404e3b08072f274250f9d567e777bca536180fd058a09d24b91d47",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "27b0b45ed52977da8c5d398e5983f70385e1821e7fc2002918c09474d7597d02"
+    },
+    {
+      "character": "masked_servant",
+      "jobId": "masked_servant-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/masked_servant.json",
+      "policySha256": "0da4d9d0a896c4141ed292324584a4d7be3fe39314b45f3a36dd716986e0853c",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_servant-clean-body-142c923b0381.png",
+      "assetSha256": "142c923b0381ce4ffffa5165296a9fcb7871ea47a9ee4bf979fc77f7c5562914",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_servant-clean-body-142c923b0381.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/masked_servant-modular-body-208cb2f9-2970-4672-b6a1-2878aff2a7ca.json",
+      "originalRegistrationSha256": "9e588c07637f326943ac697ef9fca4586a7fd783baf5ac7a2ac9616b42078e2f",
+      "sourceHash": "6421391694ac752e636dc5196eec684e5b5c497c7599214ddfe9ee0ce79a52e8",
+      "parentHash": "6421391694ac752e636dc5196eec684e5b5c497c7599214ddfe9ee0ce79a52e8",
+      "actualbodyHash": "142c923b0381ce4ffffa5165296a9fcb7871ea47a9ee4bf979fc77f7c5562914",
+      "geometryHash": "789b2ae74feeda188a5c5c025a7479ca0846167d61b80ee5bb1881ab01f122a9",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 96,
+      "hiddenPrimary": 0,
+      "newHumanHidden": 0,
+      "independentSecondary": 8,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [
+          {
+            "row": 0,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 0,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 0,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 0,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 20
+          },
+          {
+            "row": 0,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 0,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 0,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 20
+          },
+          {
+            "row": 0,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 0,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 0,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 16
+          },
+          {
+            "row": 0,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 1,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 1,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 1,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 3
+          },
+          {
+            "row": 1,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 1,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 1,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 1,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 1,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 1,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 2,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 4
+          },
+          {
+            "row": 2,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 2,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 2,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 2,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 2,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 2,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 2,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 2,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 2,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 3,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 3,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 3,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 3,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 3,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 3,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 18
+          },
+          {
+            "row": 3,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 28
+          },
+          {
+            "row": 3,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 3,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 35
+          },
+          {
+            "row": 4,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 3
+          },
+          {
+            "row": 4,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 4,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 4,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 2
+          },
+          {
+            "row": 4,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 5
+          },
+          {
+            "row": 4,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 3
+          },
+          {
+            "row": 4,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 14
+          },
+          {
+            "row": 4,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 22
+          },
+          {
+            "row": 4,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 4,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 4,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 24
+          },
+          {
+            "row": 5,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 3
+          },
+          {
+            "row": 5,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 5,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 5,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 5,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 5,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 17
+          },
+          {
+            "row": 5,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 5,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 5,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 5,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 5,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 29
+          },
+          {
+            "row": 5,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 6,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 21
+          },
+          {
+            "row": 6,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 16
+          },
+          {
+            "row": 6,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 6,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 23
+          },
+          {
+            "row": 6,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 8
+          },
+          {
+            "row": 6,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 6,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 14
+          },
+          {
+            "row": 6,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 18
+          },
+          {
+            "row": 6,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 6,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 11
+          },
+          {
+            "row": 6,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 14
+          },
+          {
+            "row": 6,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 12
+          },
+          {
+            "row": 7,
+            "sourceColumn": 0,
+            "alphaAbove16OnOriginalCellEdge": 6
+          },
+          {
+            "row": 7,
+            "sourceColumn": 1,
+            "alphaAbove16OnOriginalCellEdge": 25
+          },
+          {
+            "row": 7,
+            "sourceColumn": 2,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 7,
+            "sourceColumn": 3,
+            "alphaAbove16OnOriginalCellEdge": 13
+          },
+          {
+            "row": 7,
+            "sourceColumn": 4,
+            "alphaAbove16OnOriginalCellEdge": 10
+          },
+          {
+            "row": 7,
+            "sourceColumn": 5,
+            "alphaAbove16OnOriginalCellEdge": 15
+          },
+          {
+            "row": 7,
+            "sourceColumn": 6,
+            "alphaAbove16OnOriginalCellEdge": 17
+          },
+          {
+            "row": 7,
+            "sourceColumn": 7,
+            "alphaAbove16OnOriginalCellEdge": 7
+          },
+          {
+            "row": 7,
+            "sourceColumn": 8,
+            "alphaAbove16OnOriginalCellEdge": 9
+          },
+          {
+            "row": 7,
+            "sourceColumn": 9,
+            "alphaAbove16OnOriginalCellEdge": 20
+          },
+          {
+            "row": 7,
+            "sourceColumn": 10,
+            "alphaAbove16OnOriginalCellEdge": 35
+          },
+          {
+            "row": 7,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 26
+          }
+        ],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "masked_servant-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_servant-clean-body-142c923b0381.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_servant-clean-body-142c923b0381.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/masked_servant.json",
+        "reviewedSha256": "142c923b0381ce4ffffa5165296a9fcb7871ea47a9ee4bf979fc77f7c5562914",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "1db4832824286f7d4da0b4cd113471ae9218bf9afe117fbe5c2991a8b9f679ff"
+    },
+    {
+      "character": "orc_archer",
+      "jobId": "orc_archer-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/orc_archer.json",
+      "policySha256": "0b7837ce64f694ea0be525fa29589b29f91da5bb5fbed6e4179354860674449e",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_archer-clean-body-15eed43ffa0f.png",
+      "assetSha256": "15eed43ffa0f70f954b6408f9ca5fa5beacb0b1bc3b32a92ef8dfad1a52b43e3",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_archer-clean-body-15eed43ffa0f.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/orc_archer-modular-body-8cb34aec-1966-4a9b-b4e1-815f4fd5bc52.json",
+      "originalRegistrationSha256": "8ee6e78a3b051ac26df7677ca85e04afc897af3163cb926025af266cacabe15d",
+      "sourceHash": "a457f46780b4ab67d4f92063e912251aa284e478273dbf5fe1822b0183ec984e",
+      "parentHash": "a457f46780b4ab67d4f92063e912251aa284e478273dbf5fe1822b0183ec984e",
+      "actualbodyHash": "15eed43ffa0f70f954b6408f9ca5fa5beacb0b1bc3b32a92ef8dfad1a52b43e3",
+      "geometryHash": "f164b520932440b50908e2c2e5844e9d1c3fe5617d49604a0783bfb40d2f8158",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 96,
+      "hiddenPrimary": 0,
+      "newHumanHidden": 0,
+      "independentSecondary": 0,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "orc_archer-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_archer-clean-body-15eed43ffa0f.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_archer-clean-body-15eed43ffa0f.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/orc_archer.json",
+        "reviewedSha256": "15eed43ffa0f70f954b6408f9ca5fa5beacb0b1bc3b32a92ef8dfad1a52b43e3",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "4720497cc13b99a55b24c9ad7991e4c2d021274f1f5048f01b5185789e772399"
+    },
+    {
+      "character": "orc_brute",
+      "jobId": "orc_brute-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/orc_brute.json",
+      "policySha256": "f96f00fc5d4f4bd2bd603ee9c51efaa242a66f64d296207c2bdb882111b3ad7b",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_brute-clean-body-ebfb56bfecb5.png",
+      "assetSha256": "ebfb56bfecb55fe8af6a821da381ddce16ed35be7c04e96185c9c7f8d3a0e4ad",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_brute-clean-body-ebfb56bfecb5.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/orc_brute-modular-body-76f09332-a4fc-4ea2-9377-3267eaca3ec2.json",
+      "originalRegistrationSha256": "3917ac8fb5cb417eba2945ac020ac0dfa38c328d201d682823b5d6b7d5db2115",
+      "sourceHash": "58de8536b329d3ebf0da9260b555899275fae16ce4cc823cf12a31f57a0038ad",
+      "parentHash": "58de8536b329d3ebf0da9260b555899275fae16ce4cc823cf12a31f57a0038ad",
+      "actualbodyHash": "ebfb56bfecb55fe8af6a821da381ddce16ed35be7c04e96185c9c7f8d3a0e4ad",
+      "geometryHash": "7c07ee713bed31d12cbcae6eab4f397f510ae69bb30060278f89c2630b243185",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 88,
+      "hiddenPrimary": 8,
+      "newHumanHidden": 0,
+      "independentSecondary": 12,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "orc_brute-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_brute-clean-body-ebfb56bfecb5.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_brute-clean-body-ebfb56bfecb5.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/orc_brute.json",
+        "reviewedSha256": "ebfb56bfecb55fe8af6a821da381ddce16ed35be7c04e96185c9c7f8d3a0e4ad",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "d7ef87d82fa40973434428775d7ab29f963ff104812f0d9a1ba06f8443f7749a"
+    },
+    {
+      "character": "orc_shieldbearer",
+      "jobId": "orc_shieldbearer-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/orc_shieldbearer.json",
+      "policySha256": "9901c6423afb768b96a84256ebb1a1a2e02769c8442b3fdefba2c12f88fcfe4c",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_shieldbearer-clean-body-457d341599e2.png",
+      "assetSha256": "457d341599e288044320e746e3f473a281ec8eb9fbddc71e196451c09e8a7a77",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_shieldbearer-clean-body-457d341599e2.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/orc_shieldbearer-modular-body-8fa0624e-5c03-446c-9bdd-f6577776d685.json",
+      "originalRegistrationSha256": "be5fb672215944ad73c20c83bbad6a9b41f0bdb87fe4381a3c60fd4489d4ce7b",
+      "sourceHash": "eebc71b75faaead95e84b4c0a5f7d9ae930b118147693d598f8e8cceede964a0",
+      "parentHash": "eebc71b75faaead95e84b4c0a5f7d9ae930b118147693d598f8e8cceede964a0",
+      "actualbodyHash": "457d341599e288044320e746e3f473a281ec8eb9fbddc71e196451c09e8a7a77",
+      "geometryHash": "c95ef1f8b72d716579536caeba14587d3c426f6b388e30d892bf35d67b5520ca",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 95,
+      "hiddenPrimary": 1,
+      "newHumanHidden": 0,
+      "independentSecondary": 0,
+      "withheldSecondary": 8,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "orc_shieldbearer-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_shieldbearer-clean-body-457d341599e2.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_shieldbearer-clean-body-457d341599e2.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/orc_shieldbearer.json",
+        "reviewedSha256": "457d341599e288044320e746e3f473a281ec8eb9fbddc71e196451c09e8a7a77",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "35975c32c9c50e037598606d7f06217f66dae4e32c783ce717494d3d232b678a"
+    },
+    {
+      "character": "orc_spearman",
+      "jobId": "orc_spearman-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/orc_spearman.json",
+      "policySha256": "46fac5b4f9623eaa9737128a6f1bba03520ac1f6b47a8328f40aece5ea12dce0",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_spearman-clean-body-c61e26f6eca8.png",
+      "assetSha256": "c61e26f6eca82667cd5ac643ea09fd4c64cba503eeb6ea1c8c661d6e44899b81",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_spearman-clean-body-c61e26f6eca8.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/orc_spearman-modular-body-8a1659d4-acfe-480a-859c-69bfe5db9f01.json",
+      "originalRegistrationSha256": "68bec8c95255105aa5d36a46bc816b9c7532f6a4ece9c90aaec2d20790981dee",
+      "sourceHash": "feb66b7f60c89f37a3cd97c9930180f4dc73d7438fc467b73bf0a794ff8d4268",
+      "parentHash": "feb66b7f60c89f37a3cd97c9930180f4dc73d7438fc467b73bf0a794ff8d4268",
+      "actualbodyHash": "c61e26f6eca82667cd5ac643ea09fd4c64cba503eeb6ea1c8c661d6e44899b81",
+      "geometryHash": "aac4ace212e6f7e65c0d3de57cc26cf1275f09107c654f7499bd81e07ff4d742",
+      "padding": 0,
+      "sourceToPackingOffset": [
+        0,
+        0
+      ],
+      "outputWidth": 1536,
+      "outputHeight": 1024,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 91,
+      "hiddenPrimary": 5,
+      "newHumanHidden": 0,
+      "independentSecondary": 9,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          0,
+          0
+        ],
+        "paddingApplications": 0,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1536,
+        "outputHeight": 1024,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          0,
+          0
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "orc_spearman-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_spearman-clean-body-c61e26f6eca8.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_spearman-clean-body-c61e26f6eca8.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/orc_spearman.json",
+        "reviewedSha256": "c61e26f6eca82667cd5ac643ea09fd4c64cba503eeb6ea1c8c661d6e44899b81",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "f71e649573a2525ef3f289f8f30f6d5b5cf71cd446c83e739d3c6c457371db0f"
+    },
+    {
+      "character": "shadow_binder",
+      "jobId": "shadow_binder-combat",
+      "policy": "art-source/directional-sprites/clean-body-policies/npc/shadow_binder.json",
+      "policySha256": "aa2399d70fe1599c208e0e60eef06cb25e3b56130edc83389c1472e58550ff6d",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/shadow_binder-clean-body-b6c67594cac1.png",
+      "assetSha256": "564550e8943cd280b1da0897fba487a2eae41d6f8e210bc0d3d9a87cc8afe473",
+      "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/shadow_binder-clean-body-b6c67594cac1.json",
+      "originalRegistration": "art-source/directional-sprites/modular-bodies/shadow_binder-modular-body-e7d41cfa-16a6-4e3f-9fca-cf2220f89339.json",
+      "originalRegistrationSha256": "ee9b8b5f35fcbbbbd18dca0d381da2bc33aaa3cbd2edd34aa596614140a700d8",
+      "sourceHash": "a47c46be0f995e1740034eb34f475e9cc4005e387d8199ab5c4d7794d4ed36b4",
+      "parentHash": "a47c46be0f995e1740034eb34f475e9cc4005e387d8199ab5c4d7794d4ed36b4",
+      "actualbodyHash": "b6c67594cac1275e8b9ccf7325f956ae97eb14ab705674729da32d9ba9ec8dca",
+      "geometryHash": "e109a71fd5371b076f4febb9fc2b958a50d082d469eb01d64308149c2266e0a9",
+      "padding": 2,
+      "sourceToPackingOffset": [
+        2,
+        2
+      ],
+      "outputWidth": 1540,
+      "outputHeight": 1028,
+      "reviewedRuntimeCells": 96,
+      "visiblePrimary": 94,
+      "hiddenPrimary": 2,
+      "newHumanHidden": 0,
+      "independentSecondary": 34,
+      "withheldSecondary": 0,
+      "packingCompatibility": {
+        "passed": true,
+        "sourceGeometryHashUnchanged": true,
+        "authoredSourceColumns": 12,
+        "authoredSourceRows": 8,
+        "selectedRuntimeCells": 96,
+        "runtimeColumnMap": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "originalSourceRectsUnchanged": true,
+        "originalMarkerRawCellsUnchanged": true,
+        "coordinateSpace": "Original un-padded source PNG pixels",
+        "sourceToPackingOffset": [
+          2,
+          2
+        ],
+        "paddingApplications": 1,
+        "innerRGBAExact": true,
+        "originalWidth": 1536,
+        "originalHeight": 1024,
+        "outputWidth": 1540,
+        "outputHeight": 1028,
+        "sourceScalingApplied": 1,
+        "translationOnly": [
+          2,
+          2
+        ],
+        "legacyCleanupApplied": false,
+        "actualPackerRun": false,
+        "finalPixelFitPreflightRequired": true,
+        "originalCellEdgeDiagnostics": [
+          {
+            "row": 7,
+            "sourceColumn": 11,
+            "alphaAbove16OnOriginalCellEdge": 13
+          }
+        ],
+        "note": "Structural/coordinate compatibility only. Actual final-source gutter/edge/pivot/physical-size packer gates remain mandatory; edge observations are not waived or approved by this integration."
+      },
+      "originalHiddenPreserved": true,
+      "approved": true,
+      "runtimeInstalled": false,
+      "receiptRedirectProposal": {
+        "id": "shadow_binder-combat",
+        "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/shadow_binder-clean-body-b6c67594cac1.png",
+        "gripRegistration": "art-source/directional-sprites/modular-bodies/reviewed-clean/shadow_binder-clean-body-b6c67594cac1.json",
+        "cleanBodyPolicy": "art-source/directional-sprites/clean-body-policies/npc/shadow_binder.json",
+        "reviewedSha256": "564550e8943cd280b1da0897fba487a2eae41d6f8e210bc0d3d9a87cc8afe473",
+        "reviewStatus": "approved",
+        "cleanBodyApproved": true
+      },
+      "gripRegistrationSha256": "841e137dd47f37682ee90974e7bb49677d927160a06f2cd6d44951137551ff22"
+    }
+  ]
+}

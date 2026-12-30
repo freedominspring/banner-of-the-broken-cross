@@ -1,0 +1,88 @@
+Unicode true
+; Tauri data interface pinned to tauri-cli-v2.12.1 (MIT/Apache-2.0):
+; https://github.com/tauri-apps/tauri/blob/tauri-cli-v2.12.1/crates/tauri-bundler/src/bundle/windows/nsis/installer.nsi
+; Banner current-user native launcher. Shared Oct 14 policy replaces destructive
+; reinstall/app-data UI. Canonical BUNDLEID and primary install path stay fixed.
+ManifestDPIAware true
+ManifestDPIAwareness PerMonitorV2
+!if "{{install_mode}}" != "currentUser"
+  !error "Banner safety policy supports currentUser only"
+!endif
+!define INSTALL_KIND "desktop"
+!define PRODUCT_NAME "{{product_name}}"
+!define PUBLISHER "{{manufacturer}}"
+!define APP_VERSION "{{version}}"
+!define BUNDLEID "{{bundle_id}}"
+!define MAIN_BINARY "{{main_binary_name}}.exe"
+!define /ifndef INSTALL_ROOT "$LOCALAPPDATA\${PRODUCT_NAME}"
+!define OUTFILE "{{out_file}}"
+!define /ifndef COMPONENT_KEY "Software\${PUBLISHER}\${PRODUCT_NAME}\DesktopSetup"
+!define /ifndef DESKTOP_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\${PRODUCT_NAME}"
+!define /ifndef OWNERSHIP_SCRIPT "$%BANNER_OWNERSHIP_SCRIPT%"
+!define /ifndef OWNERSHIP_INCLUDE "$%BANNER_OWNERSHIP_INCLUDE%"
+!define /ifndef DESKTOP_MANIFEST "$%BANNER_DESKTOP_MANIFEST%"
+!if "$%BANNER_LEGACY_DESKTOP_MANIFEST%" != ""
+  !define /ifndef LEGACY_DESKTOP_MANIFEST "$%BANNER_LEGACY_DESKTOP_MANIFEST%"
+!endif
+!if "$%BANNER_SOURCE_DIR%" != ""
+  !define /ifndef SOURCE_DIR "$%BANNER_SOURCE_DIR%"
+  !define /ifndef SOURCE_MANIFEST "$%BANNER_SOURCE_MANIFEST%"
+!endif
+!if "{{installer_icon}}" != ""
+  !define ICON_FILE "{{installer_icon}}"
+!endif
+!if "{{license}}" != ""
+  !define LICENSE_FILE "{{license}}"
+!endif
+!if "{{uninstaller_sign_cmd}}" != ""
+  !uninstfinalize '{{uninstaller_sign_cmd}}'
+!endif
+; Preserve the pinned launcher's WebView2 prerequisite handling. Payload safety
+; preflight runs before this macro; fixture render uses mode skip and no network.
+!macro BannerDesktopPrerequisites
+  ReadRegStr $4 HKCU "Software\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" "pv"
+  ${If} $4 == ""
+    ReadRegStr $4 HKLM "Software\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" "pv"
+  ${EndIf}
+  ${If} $4 == ""
+    !if "{{install_webview2_mode}}" == "downloadBootstrapper"
+      NSISdl::download "https://go.microsoft.com/fwlink/p/?LinkId=2124703" "$PLUGINSDIR\WebView2Setup.exe"
+      Pop $4
+      ${If} $4 != "success"
+        SetErrorLevel 5
+        Abort "Unable to download the required Microsoft WebView2 runtime."
+      ${EndIf}
+    !else if "{{install_webview2_mode}}" == "embedBootstrapper"
+      SetOutPath "$PLUGINSDIR"
+      File /oname=WebView2Setup.exe "{{webview2_bootstrapper_path}}"
+    !else if "{{install_webview2_mode}}" == "offlineInstaller"
+      SetOutPath "$PLUGINSDIR"
+      File /oname=WebView2Setup.exe "{{webview2_installer_path}}"
+    !endif
+    !if "{{install_webview2_mode}}" != "skip"
+      ClearErrors
+      ExecWait '"$PLUGINSDIR\WebView2Setup.exe" {{webview2_installer_args}} /install' $4
+      ${If} ${Errors}
+        StrCpy $4 5
+      ${EndIf}
+      ${If} $4 != 0
+      ${AndIf} $4 != 3010
+        SetErrorLevel 5
+        Abort "The required Microsoft WebView2 runtime did not install successfully."
+      ${EndIf}
+    !endif
+  ${EndIf}
+!macroend
+!macro BannerExtractDesktop
+  File /oname=${MAIN_BINARY} "{{main_binary_path}}"
+  {{#each resources_dirs}}
+    CreateDirectory "$INSTDIR\\{{this}}"
+  {{/each}}
+  {{#each resources}}
+    File /a "/oname={{this.[1]}}" "{{no-escape @key}}"
+  {{/each}}
+  {{#each binaries}}
+    File /a "/oname={{this}}" "{{no-escape @key}}"
+  {{/each}}
+!macroend
+!include "${OWNERSHIP_INCLUDE}"

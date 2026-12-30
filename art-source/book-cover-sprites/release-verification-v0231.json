@@ -1,0 +1,66 @@
+{
+  "schema": "book-cover-release-verification-v1",
+  "version": "0.23.1",
+  "reviewedAt": "2026-10-10",
+  "reviewer": "MAIN",
+  "baselineCommit": "1eeffe49ec2054882b9daa982c7dabacfa5eab78",
+  "manifestSha256": "7b025a13f1f7743f7b681506d0523b7b0381fd9bf9a8eec44164247afee578f5",
+  "assetFingerprint": "e4a3af1d30aab6e5c12ded3795d6a9847f60c33a76c2692389bb7e0bd30248be",
+  "scope": {
+    "characters": ["christian", "natalie"],
+    "bodyAtlases": 8,
+    "bodyPoses": 484,
+    "garmentMasks": 6,
+    "independentFlamingWeapon": "signature_christian_weapon",
+    "paintedPortraits": 2,
+    "otherActorDescriptorsUnchanged": 88,
+    "archive": "All retained model meshes, materials, animations, portraits and licences unchanged.",
+    "gameplay": "No save schema, ownership, currency, progression, mission scripting, movement or combat/contact timing changes."
+  },
+  "sourceReceipts": [
+    {"path": "generated-files.json", "sha256": "83e2d1365e9705d703e8a1672127ad77e71b560bb9ff5f12e779ec7f5a491c97"},
+    {"path": "packing-report.json", "sha256": "8e8f189430e903356347ee105c2b3a1d2977c6a1e70ad7081ed70fd044d99336"},
+    {"path": "equipment-registration.json", "sha256": "666b975300b47a59fbc54c2391f973b148774ba1513b5e4e2a2c660289d5bbc7"},
+    {"path": "garment-mask-report.json", "sha256": "72ad41e9f9b69cba05f38cc2f29e008109e5ac86c311970694c11849751acd36"},
+    {"path": "portrait-report.json", "sha256": "8d0caf95a4102a0777940befe23f93181f9574fd90e0c6446b5d6142e072e11a"},
+    {"path": "native-review.json", "sha256": "7d46dd34852b8f2c4ba2ab9c70e063d98c385a1c7c1d6b1be51da8c5b428856b"},
+    {"path": "weapon-report.json", "sha256": "0e9e9e44cd1998b77bed53c6c682cf958b74d0d91e4abd516f954d14bb6d6dfe"}
+  ],
+  "mechanicalVerification": {
+    "fullStrictSuite": {"passed": 1774, "failed": 0, "skipped": 13, "testFilesPassed": 80, "testFilesSkipped": 8, "note": "Complete suite before final belt-socket adjustment. Two belt regressions were then added and all five affected suites rerun on the final assets."},
+    "finalAffectedSuite": {"passed": 316, "failed": 0, "files": 5, "tests": ["book-cover-sprites", "actor-portrait", "sprite-assets", "sprite-dodge-consistency", "sprite-modular-roster"]},
+    "productionBuild": "TypeScript and Vite passed after the final socket adjustment.",
+    "strictGPU": {
+      "reportDirectory": "screenshots/directional-review/live-fit/frozen-e4a3af1d30aab6e5",
+      "reportSha256": "de409aaf0eae1b8c5c3346f275710288464d787a8819378c2b87b3cb9a6cbbba",
+      "mechanicalPass": true,
+      "roster": 90,
+      "directionalClips": 358,
+      "equipmentSubmissions": 4480,
+      "combatActors": 32,
+      "combatActions": ["light1", "heavy", "ranged", "block", "hit", "death"],
+      "combatSubmissions": 6144,
+      "views": 8,
+      "cameraHeadings": 2,
+      "maximumJointError": 2.383509523085081e-7,
+      "movementWallCoopPauseChecks": "passed",
+      "assetFailures": 0,
+      "archiveRequests": 0
+    },
+    "campaignSmoke": {"exitCode": 0, "note": "All 90 custom identities, seven independent story cells, inventory/shop/exchange, essential-sale warning, Lothen followers, choices, controller, co-op and on-foot doorway objectives passed."},
+    "hordeSmoke": {"exitCode": 0, "checksPassed": 23, "note": "Automatic rounds and 22-second breaks, no Campaign guidance/gating, both physical stair flights and reversal, danger scaling, maps, training, treasure and persistent match rewards passed."}
+  },
+  "mainLiveFitReview": {
+    "approved": true,
+    "method": "MAIN personally inspected final production WebGL framebuffer galleries, separately from native-source approval and mechanical tests.",
+    "sheets": ["hero-christian-cycle-01", "hero-natalie-cycle-01", "dodge-christian", "dodge-natalie"],
+    "findings": [
+      "Christian remains clean-shaven with dark swept-back hair, cream sleeves and a dark olive vest.",
+      "Natalie retains uncovered loose auburn hair, blue dress and cream accents.",
+      "All eight directions and six roll poses return to the same identity; no mirrored views or 3D-model bakes.",
+      "Transparent flaming sword follows the actual painted palm. Corrected diagonal belt attachment no longer hangs below the standing feet.",
+      "No opaque blade matte, duplicate default weapon or nonfinite layer in the reviewed two-character galleries.",
+      "Other actors remain unchanged; this scoped human review does not claim new art approval for their retained artwork."
+    ]
+  }
+}

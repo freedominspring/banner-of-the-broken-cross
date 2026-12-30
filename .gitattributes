@@ -1,0 +1,15 @@
+.githooks/* text eol=lf
+*.mjs text eol=lf
+# Preserve licensed upstream data byte-for-byte so provenance hashes survive clones.
+art/characters/source/makehuman/** -text -whitespace
+# Preserve generated-source receipts and equipment sidecars used by SHA-256 QA.
+art-source/directional-sprites/** -text -whitespace
+art-source/dodge-sprites/** -text -whitespace
+art-source/book-cover-sprites/** -text -whitespace
+assets/sprites/manifest.json -text -whitespace
+assets/sprites/modular-accessories/** -text -whitespace
+assets/sprites/modular-weapons/** -text -whitespace
+# Voice metadata and recordings carry byte-level SHA bindings across checkouts.
+assets/audio/voices/** -text -whitespace
+THIRD_PARTY_LICENSES.txt text eol=lf
+art/characters/banner-character-library.blend filter=lfs diff=lfs merge=lfs -text

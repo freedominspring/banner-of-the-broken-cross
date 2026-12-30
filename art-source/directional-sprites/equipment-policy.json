@@ -1,0 +1,32 @@
+{
+  "schema": "modular-equipment-policy-v1",
+  "review": "Main viewed canonical/new locomotion artwork, material-mask contacts and actual GPU default idle/run galleries on 2026-10-09. The listed signature staff, bow, spear, club, knives, beads or bombs are already painted into these locomotion poses and must not receive duplicate default storage layers. New weapon-free combat poses retain the joint weapon; generic inventory swaps are not suppressed. Hook Blade's inherent hand hook is a prosthesis, not a duplicate of the separate weapon. Rejected generic creature collars are unavailable. No arbitrary NPC accessory defaults or inferred hand/foot pairs.",
+  "characters": {
+    "ash_witch": {"hideAnimations":{"signature_ash_witch_weapon":["idle","ready","run","walk","talk"]}},
+    "bead_thrower": {"hideAnimations":{"signature_bead_thrower_weapon":["idle","ready","run","walk","talk"]}},
+    "borrowed_courier": {"hideAnimations":{"signature_borrowed_courier_weapon":["idle","ready","run","walk","talk"]}},
+    "orc_brute": {"hideAnimations":{"signature_orc_brute_weapon":["idle","ready","run","walk","talk"]}},
+    "orc_spearman": {"hideAnimations":{"signature_orc_spearman_weapon":["idle","ready","run","walk","talk"]}},
+    "masked_servant": {"hideAnimations":{"signature_masked_servant_weapon":["idle","ready","run","walk","talk"],"signature_masked_servant_weapon_offhand":["idle","ready","run","walk","talk"]}},
+    "masked_eight_boar": {"hideAnimations":{"signature_masked_eight_boar_weapon":["idle","ready","run","walk","talk"],"signature_masked_eight_boar_weapon_offhand":["idle","ready","run","walk","talk"]}},
+    "masked_eight_bull": {"hideAnimations":{"signature_masked_eight_bull_weapon":["idle","ready","run","walk","talk"],"signature_masked_eight_bull_weapon_offhand":["idle","ready","run","walk","talk"]}},
+    "masked_eight_owl": {"hideAnimations":{"signature_masked_eight_owl_weapon":["idle","ready","run","walk","talk"],"signature_masked_eight_owl_weapon_offhand":["idle","ready","run","walk","talk"]}},
+    "masked_eight_ram": {"hideAnimations":{"signature_masked_eight_ram_weapon":["idle","ready","run","walk","talk"],"signature_masked_eight_ram_weapon_offhand":["idle","ready","run","walk","talk"]}},
+    "masked_eight_raven": {"hideAnimations":{"signature_masked_eight_raven_weapon":["idle","ready","run","walk","talk"],"signature_masked_eight_raven_weapon_offhand":["idle","ready","run","walk","talk"]}},
+    "masked_eight_serpent": {"hideAnimations":{"signature_masked_eight_serpent_weapon":["idle","ready","run","walk","talk"],"signature_masked_eight_serpent_weapon_offhand":["idle","ready","run","walk","talk"]}},
+    "masked_eight_wolf": {"hideAnimations":{"signature_masked_eight_wolf_weapon":["idle","ready","run","walk","talk"],"signature_masked_eight_wolf_weapon_offhand":["idle","ready","run","walk","talk"]}},
+    "councilor": {"hideAnimations":{"signature_councilor_weapon":["idle","ready","run","walk","talk"]}},
+    "gray_hound": {"disabledSlots":["neck"]},
+    "thorn_bound": {"disabledSlots":["neck"]},
+    "leviathan": {"disabledSlots":["neck"]},
+    "sparrow": {"disabledSlots":["neck"]},
+    "lothen": {"disabledSlots":["neck"]},
+    "kayfa": {"hideAnimations":{"signature_kayfa_weapon":["idle","ready","run","walk","talk"]}},
+    "cultist_invoker": {"hideAnimations":{"signature_cultist_invoker_weapon":["idle","ready","run","walk","talk"]}},
+    "orc_archer": {"hideAnimations":{"signature_orc_archer_weapon":["idle","ready","run","walk","talk"]}},
+    "orc_shieldbearer": {
+      "hiddenOffhand":true,
+      "hideAnimations":{"signature_orc_shieldbearer_weapon":["idle","ready","run","walk","talk"]}
+    }
+  }
+}

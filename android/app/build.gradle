@@ -1,0 +1,133 @@
+plugins { id 'com.android.application' }
+def gameRoot = rootProject.projectDir.parentFile
+def windowsLauncherIcon = new File(gameRoot, 'src-tauri/icons/icon.ico')
+def launcherIconResources = layout.buildDirectory.dir('generated/android-launcher-icon')
+def launcherIcon = launcherIconResources.map { it.file('mipmap-nodpi/ic_banner.png') }
+def releaseVersion = new groovy.json.JsonSlurper().parse(new File(gameRoot, 'package.json')).version
+def releaseIdentity = new groovy.json.JsonSlurper().parse(new File(rootProject.projectDir, 'release-identity.json'))
+def components = releaseVersion.tokenize('.').collect { it as int }
+if (components.size() != 3 || components[1] > 999 || components[2] > 999) throw new GradleException('Android versionCode requires minor/patch components below 1000')
+def signingOverride = System.getenv('BARBELO_ANDROID_SIGNING_DIR')
+if (signingOverride != null && (signingOverride.trim().isEmpty() || !new File(signingOverride).isAbsolute())) throw new GradleException('Android signing directory must be an explicit absolute path')
+def signingDirectory = signingOverride == null ? new File(gameRoot, 'backups/android-signing') : new File(signingOverride)
+def signingFile = new File(signingDirectory, 'signing.json')
+def signingKey = new File(signingDirectory, 'release.keystore')
+def signing = null
+if (signingFile.exists() && signingKey.exists()) {
+    try {
+        if (!signingDirectory.isDirectory() || !signingFile.isFile() || !signingKey.isFile() || signingFile.length() <= 0 || signingFile.length() > 65536 || signingKey.length() <= 0
+            || signingDirectory.canonicalFile != signingDirectory.absoluteFile || signingFile.canonicalFile != signingFile.absoluteFile || signingKey.canonicalFile != signingKey.absoluteFile) throw new IllegalStateException()
+        signing = new groovy.json.JsonSlurper().parse(signingFile)
+        if (!(signing.storePassword instanceof String) || signing.storePassword.isEmpty()) throw new IllegalStateException()
+    } catch (Exception ignored) { throw new GradleException('Existing Android signing material is invalid or linked; restore the original private key/metadata') }
+}
+// Direct Gradle calls must not quietly package an unsigned release. Debug-only
+// native checks remain possible without the production private key.
+gradle.taskGraph.whenReady { graph ->
+    def releasePackaging = graph.allTasks.any { it.project == project && it.name ==~ /(?i)(assemble|bundle|package|sign|validateSigning).*Release.*/ }
+    if (releasePackaging && signing == null) throw new GradleException('Original Android signing material is required; never generate a replacement identity for this update')
+}
+def debugKeyOverride = System.getenv('BARBELO_ANDROID_DEBUG_KEYSTORE')
+def debugKey = debugKeyOverride == null ? null : new File(debugKeyOverride)
+if (debugKey != null && (!debugKey.isAbsolute() || !debugKey.isFile() || debugKey.length() <= 0 || debugKey.canonicalFile != debugKey.absoluteFile)) throw new GradleException('Original explicit Android debug keystore is missing or linked; no replacement identity')
+android {
+    namespace 'com.barbelo.horde.android'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId releaseIdentity.packageId
+        minSdk 29
+        targetSdk 35
+        versionCode components[0] * 1000000 + components[1] * 1000 + components[2]
+        versionName releaseVersion
+    }
+    buildFeatures { buildConfig true }
+    signingConfigs {
+        if (debugKey != null) debug { storeFile debugKey }
+        if (signing != null) release {
+            storeFile signingKey
+            storePassword signing.storePassword
+            keyAlias 'broken-cross'
+            keyPassword signing.storePassword
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (signing != null) signingConfig signingConfigs.release
+            resValue 'string', 'app_name', 'Banner of the Broken Cross'
+        }
+        debug {
+            applicationIdSuffix '.test'
+            resValue 'string', 'app_name', 'Banner of the Broken Cross (Test)'
+        }
+    }
+    // Both platforms read the SAME built tree; no second maintained game copy.
+    sourceSets.main.res.srcDir(launcherIconResources)
+    sourceSets.main.assets.srcDirs = [new File(gameRoot, 'dist'), layout.buildDirectory.dir('generated/android-notices')]
+    androidResources { ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~:!*.map'; noCompress += ['png','ogg','mp3','woff2'] }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    testOptions { unitTests.returnDefaultValues = true }
+}
+dependencies { implementation 'androidx.webkit:webkit:1.12.1'; testImplementation 'junit:junit:4.13.2' }
+
+// Reuse the Windows icon's largest square PNG frame at its original pixel size.
+tasks.register('generateAndroidLauncherIcon') {
+    inputs.file(windowsLauncherIcon)
+    outputs.file(launcherIcon)
+    doLast {
+        byte[] art = windowsLauncherIcon.bytes
+        def ico = java.nio.ByteBuffer.wrap(art).order(java.nio.ByteOrder.LITTLE_ENDIAN)
+        if (art.length < 6 || ico.getShort(0) != 0 || ico.getShort(2) != 1)
+            throw new GradleException('Expected the desktop launcher ICO')
+        int count = Short.toUnsignedInt(ico.getShort(4))
+        int directoryEnd = 6 + count * 16
+        if (count == 0 || directoryEnd > art.length)
+            throw new GradleException('Invalid desktop launcher ICO directory')
+
+        byte[] signature = [-119, 80, 78, 71, 13, 10, 26, 10]
+        def pixels = { int at -> Byte.toUnsignedInt(art[at]) ?: 256 }
+        def offset = (0..<count).collect { 6 + it * 16 }.findAll { int entry ->
+            int start = ico.getInt(entry + 12)
+            int length = ico.getInt(entry + 8)
+            pixels(entry) == pixels(entry + 1) && start >= directoryEnd && length >= signature.length &&
+                start <= art.length - length &&
+                java.util.Arrays.equals(art, start, start + signature.length, signature, 0, signature.length)
+        }.max { int entry -> pixels(entry) }
+        if (offset == null)
+            throw new GradleException('Provide a square PNG frame in the desktop launcher ICO')
+
+        int start = ico.getInt(offset + 12)
+        int length = ico.getInt(offset + 8)
+        def out = launcherIcon.get().asFile
+        out.parentFile.mkdirs()
+        out.bytes = java.util.Arrays.copyOfRange(art, start, start + length)
+    }
+}
+
+// AGP removes META-INF licenses from dex libraries. Preserve runtime authors'
+// original notices as an APK asset instead; never include test/build libraries.
+tasks.register('generateAndroidNotices') {
+    inputs.files { configurations.getByName('releaseRuntimeClasspath') }
+    inputs.file(new File(gameRoot, 'LICENSE-APACHE'))
+    outputs.file(layout.buildDirectory.file('generated/android-notices/ANDROID-THIRD-PARTY-LICENSES.txt'))
+    doLast {
+        def out = layout.buildDirectory.file('generated/android-notices/ANDROID-THIRD-PARTY-LICENSES.txt').get().asFile
+        def text = new StringBuilder('Android runtime library notices\n===============================\n\nAndroid System WebView is supplied separately by the device, not bundled by this APK.\n\n')
+        configurations.getByName('releaseRuntimeClasspath').resolvedConfiguration.resolvedArtifacts.sort { it.moduleVersion.id.toString() }.each { artifact ->
+            text.append('\n--- ').append(artifact.moduleVersion.id.toString()).append('\n')
+            def notices = zipTree(artifact.file).matching { include '**/LICENSE*', '**/NOTICE*', '**/license*', '**/notice*' }.files.sort { it.path }
+            if (notices) notices.each { text.append(it.getText('UTF-8')).append('\n') }
+            else {
+                // Metadata is the resolved publisher's POM, not an assumption
+                // based on a package name. Refuse unknown/missing licenses.
+                def poms = fileTree(artifact.file.parentFile.parentFile) { include '**/*.pom' }.files
+                def apache = poms.any { it.getText('UTF-8') =~ /(?s)<licenses>.*apache\.org\/licenses\/LICENSE-2\.0.*<\/licenses>/ }
+                if (!apache) throw new GradleException('Review missing runtime license for ' + artifact.moduleVersion.id)
+                text.append(new File(gameRoot, 'LICENSE-APACHE').getText('UTF-8')).append('\n')
+            }
+        }
+        out.parentFile.mkdirs(); out.setText(text.toString(), 'UTF-8')
+    }
+}
+tasks.named('preBuild').configure { dependsOn 'generateAndroidNotices', 'generateAndroidLauncherIcon' }

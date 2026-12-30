@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "release": "0.15.0",
+  "generator": "Built-in ChatGPT Images",
+  "jobs": [
+    {
+      "id": "ash_witch_peaceful",
+      "kind": "noncombat",
+      "columns": 6,
+      "rows": 3,
+      "characters": [
+        {
+          "id": "ash_witch_peaceful",
+          "target": "ash_witch",
+          "sourceRow": 0
+        }
+      ],
+      "clipNames": [
+        "idle",
+        "run",
+        "talk"
+      ],
+      "prompt": "Create an original game sprite animation sheet matching exactly the witch character in the supplied reference: tall adult witch, long silver-gray hair, thorn crown, charcoal-black full-length dress with gold vine trim, glowing ember-headed wooden staff. Same detailed painterly retro dark fantasy style, anatomical adult proportions, elevated front-three-quarter LEFT view. TRUE TRANSPARENT RGBA background. EXACTLY 6 columns and 3 equal rows, eighteen complete full-body figures, generous transparent margins, consistent scale and baseline, no text or labels. Row1 six different relaxed standing/breathing idle frames, staff planted beside her rather than attacking. Row2 six distinct coherent walking cycle frames, feet alternate and long dress sways, carrying staff at side. Row3 six distinct noncombat dialogue gesture frames, free hand opens, points thoughtfully, draws back to chest, then relaxes, mouth/head subtly speaking. No spell rings, attacks, huge effects or scene background. Only this same witch all cells. Preserve exact costume and facial identity from reference."
+    }
+  ]
+}

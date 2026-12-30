@@ -1,0 +1,767 @@
+{
+  "revision": "grounded-retro-1",
+  "characters": 90,
+  "attachments": 14,
+  "textureSize": [
+    4096,
+    4096
+  ],
+  "sources": [
+    {
+      "path": "art/characters/source/makehuman/base.obj",
+      "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c"
+    },
+    {
+      "path": "art/characters/source/makehuman/female-old.target",
+      "sha256": "6560982486c4b1a7a0b1d82b0ad3f09770c16b4f87c8f949537dc9cfc941a0b0"
+    },
+    {
+      "path": "art/characters/source/makehuman/female-young.target",
+      "sha256": "118379f6e8ba9266247fdb8788a20e1df40a239f97ced0b9905bcbcc74f6e820"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/long01/long01.mhclo",
+      "sha256": "94ecbebfd834da2cbee2ce90b730972590eb22a252ecd9592038ea736e063646"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/long01/long01.mhmat",
+      "sha256": "74ec88267e679d316f8037a074511ffc887b27e198ea381d0ae4a3f180f96760"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/long01/long01.obj",
+      "sha256": "7f1d6dadbdf9e96435251955d6657e77ea5433c9bc7c85a5c5f5e4eae0cb9a8c"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/long01/long01_diffuse.png",
+      "sha256": "e8dc25d90f8f62467e8630420e1240a400d070054fb7c3f1d3f7bf3e457d6c2c"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/ponytail01/ponytail01.mhclo",
+      "sha256": "97fc50b12bcb3b1c7b33edddd8d427a2604ffb06fe79b31132bf47f82d7afbac"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/ponytail01/ponytail01.mhmat",
+      "sha256": "b145f5a7c9606859ad523f5113482a1cf989cf0e26dccc2ea95c377cb1c2557f"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/ponytail01/ponytail01.obj",
+      "sha256": "d9f5fe96fbedbc8006220d87aad0e4a33d15286eb6b21f5929661cdc490ebf5a"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/ponytail01/ponytail01_diffuse.png",
+      "sha256": "dcb364300cac06ce8bef91b2f7c0970baf310898bbdd06b0c6b884ee9306eb97"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/short01/short01.mhclo",
+      "sha256": "ae1ffaa98da5753b803b3a173bede4895d2215e6bb94763f3765a71f0e984f35"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/short01/short01.mhmat",
+      "sha256": "01e2e12ce3f3d3c859225456660acadcdd27d4f4b4d888bcbd6f11998cadd975"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/short01/short01.obj",
+      "sha256": "d998d8416f9b5d5591f1d756f4d292288d000a6951bc0f4d2e8e72727bbc44fa"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/short01/short01_diffuse.png",
+      "sha256": "f34a0957184e3d1e911ed59245f874f8d4843f61ee44ff49f43edb4be0196949"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/short02/short02.mhclo",
+      "sha256": "625736cdb73e6d094df6e5a2df18f371781f1d2cd37b0ae15795c5d7051c3ec2"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/short02/short02.mhmat",
+      "sha256": "2ed04c8aad9c1a35d858ca72091525d32b1da3b61b5a031634dd528fd8530f6d"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/short02/short02.obj",
+      "sha256": "48f979114adfa712165a69cc55c45a70831af1fb3cba8e2a89120f0c87407b64"
+    },
+    {
+      "path": "art/characters/source/makehuman/hair/short02/short02_diffuse.png",
+      "sha256": "47fe33831a3929567c733356dd66243116e05df2ace1f884ddca0080b728229f"
+    },
+    {
+      "path": "art/characters/source/makehuman/LICENSE.ASSETS.md",
+      "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c"
+    },
+    {
+      "path": "art/characters/source/makehuman/male-child.target",
+      "sha256": "401b9b0349c88dc7aacb81e71f67daf747fecde0f7fd7f3f6e10fb2ce5586d1e"
+    },
+    {
+      "path": "art/characters/source/makehuman/male-old.target",
+      "sha256": "b0d2b1d58cba0358af59833740e70229265f7da1c20a11240f4123b7192cfd6d"
+    },
+    {
+      "path": "art/characters/source/makehuman/male-young.target",
+      "sha256": "70e228ba7164737dae664454394536fc5935fa48d333c1a97d77e2dc6eacc5f5"
+    },
+    {
+      "path": "art/characters/source/makehuman/skins/old_caucasian_female/old_caucasian_female.mhmat",
+      "sha256": "a88440d9f1225d3b4c963259e6f434eb3be7d3a2932e46ea88cfc675ed20c387"
+    },
+    {
+      "path": "art/characters/source/makehuman/skins/old_caucasian_female/old_lightskinned_female_diffuse.png",
+      "sha256": "00c45246c145562b917371e92de44a1fe394bc5f4bd91418addf24b6adff5e9d"
+    },
+    {
+      "path": "art/characters/source/makehuman/skins/old_caucasian_male/old_caucasian_male.mhmat",
+      "sha256": "001eccec34180d4eb7369933360116a7ea1022c72674c1b012b988af65002600"
+    },
+    {
+      "path": "art/characters/source/makehuman/skins/old_caucasian_male/old_lightskinned_male_diffuse.png",
+      "sha256": "dfb2310ed3e0ad024ea7a3ad321215e2e9e2994cca64043d9f3d07c6543ec847"
+    },
+    {
+      "path": "art/characters/source/makehuman/skins/young_caucasian_female/young_caucasian_female.mhmat",
+      "sha256": "0bdea7786201f0b1132a24088336a97496ccdc54e9984db65d253a6a6d66f24f"
+    },
+    {
+      "path": "art/characters/source/makehuman/skins/young_caucasian_female/young_lightskinned_female_diffuse.png",
+      "sha256": "b2a6ac8cd4f9febdb447368e29c76cd68410bb66e46d9dcfa2d5f75126eea8fc"
+    },
+    {
+      "path": "art/characters/source/makehuman/skins/young_caucasian_male/young_caucasian_male.mhmat",
+      "sha256": "6eda60b07ff2afbde078a2535ef3913593d84e9de92b2eb76c30f396a181fe2e"
+    },
+    {
+      "path": "art/characters/source/makehuman/skins/young_caucasian_male/young_lightskinned_male_diffuse.png",
+      "sha256": "862a26e335e958b70534cb5f0d7c47ef30ab148a56c42b3e9da969cf76f12963"
+    }
+  ],
+  "generatedMaterial": {
+    "path": "art/characters/retro-material-atlas.png",
+    "sha256": "3fc3794b628acf835452e93a8c9a3e88784cb23e4de09bff433dfbef506f3bf6",
+    "specification": "art/characters/material-texture-prompt.md",
+    "mode": "built-in image_gen"
+  },
+  "models": {
+    "christian": {
+      "rig": "humanoid",
+      "objects": 51,
+      "triangles": 24128,
+      "costume": "traveler"
+    },
+    "wayward": {
+      "rig": "humanoid",
+      "objects": 74,
+      "triangles": 26806,
+      "costume": "armored"
+    },
+    "bard": {
+      "rig": "humanoid",
+      "objects": 57,
+      "triangles": 28408,
+      "costume": "robe"
+    },
+    "aseel": {
+      "rig": "humanoid",
+      "objects": 70,
+      "triangles": 26512,
+      "costume": "armored"
+    },
+    "kayfa": {
+      "rig": "humanoid",
+      "objects": 47,
+      "triangles": 25344,
+      "costume": "traveler"
+    },
+    "stone": {
+      "rig": "humanoid",
+      "objects": 70,
+      "triangles": 26058,
+      "costume": "armored"
+    },
+    "amara": {
+      "rig": "humanoid",
+      "objects": 49,
+      "triangles": 25224,
+      "costume": "traveler"
+    },
+    "walter": {
+      "rig": "humanoid",
+      "objects": 48,
+      "triangles": 25104,
+      "costume": "traveler"
+    },
+    "edmund": {
+      "rig": "humanoid",
+      "objects": 49,
+      "triangles": 26576,
+      "costume": "traveler"
+    },
+    "natalie": {
+      "rig": "humanoid",
+      "objects": 48,
+      "triangles": 25896,
+      "costume": "traveler"
+    },
+    "thomas": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "king_charles": {
+      "rig": "humanoid",
+      "objects": 48,
+      "triangles": 27262,
+      "costume": "traveler"
+    },
+    "egyptian_queen": {
+      "rig": "humanoid",
+      "objects": 48,
+      "triangles": 25256,
+      "costume": "robe"
+    },
+    "arabian_king": {
+      "rig": "humanoid",
+      "objects": 49,
+      "triangles": 27960,
+      "costume": "robe"
+    },
+    "english_lord": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "councilor": {
+      "rig": "humanoid",
+      "objects": 47,
+      "triangles": 24710,
+      "costume": "robe"
+    },
+    "tomas": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23488,
+      "costume": "traveler"
+    },
+    "dominion_guard": {
+      "rig": "humanoid",
+      "objects": 75,
+      "triangles": 26578,
+      "costume": "armored"
+    },
+    "magisterium_priest": {
+      "rig": "humanoid",
+      "objects": 47,
+      "triangles": 24326,
+      "costume": "robe"
+    },
+    "basement_machinist": {
+      "rig": "humanoid",
+      "objects": 39,
+      "triangles": 23430,
+      "costume": "modern"
+    },
+    "basement_elder": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 24396,
+      "costume": "traveler"
+    },
+    "basement_youth": {
+      "rig": "humanoid",
+      "objects": 39,
+      "triangles": 23526,
+      "costume": "modern"
+    },
+    "basement_friend": {
+      "rig": "humanoid",
+      "objects": 39,
+      "triangles": 23430,
+      "costume": "modern"
+    },
+    "teacher": {
+      "rig": "humanoid",
+      "objects": 48,
+      "triangles": 27428,
+      "costume": "robe"
+    },
+    "disciple_peter": {
+      "rig": "humanoid",
+      "objects": 44,
+      "triangles": 26502,
+      "costume": "traveler"
+    },
+    "disciple_john": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "disciple_andrew": {
+      "rig": "humanoid",
+      "objects": 44,
+      "triangles": 26542,
+      "costume": "traveler"
+    },
+    "disciple_james": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "disciple_philip": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "disciple_matthew": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "disciple_thomas": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "disciple_mary": {
+      "rig": "humanoid",
+      "objects": 44,
+      "triangles": 24520,
+      "costume": "robe"
+    },
+    "dream_crowd_1": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "dream_crowd_2": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "dream_crowd_3": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "dream_crowd_4": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "dream_crowd_5": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "tavern_drunk": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "tavern_watchman": {
+      "rig": "humanoid",
+      "objects": 67,
+      "triangles": 25290,
+      "costume": "armored"
+    },
+    "tavern_seamstress": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 24264,
+      "costume": "traveler"
+    },
+    "merchant": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "lothen": {
+      "rig": "instrument",
+      "objects": 51,
+      "triangles": 4012,
+      "costume": "creature"
+    },
+    "orc_grunt": {
+      "rig": "humanoid",
+      "objects": 78,
+      "triangles": 25950,
+      "costume": "armored"
+    },
+    "orc_spearman": {
+      "rig": "humanoid",
+      "objects": 76,
+      "triangles": 25650,
+      "costume": "armored"
+    },
+    "orc_shieldbearer": {
+      "rig": "humanoid",
+      "objects": 81,
+      "triangles": 26814,
+      "costume": "armored"
+    },
+    "orc_archer": {
+      "rig": "humanoid",
+      "objects": 82,
+      "triangles": 25888,
+      "costume": "armored"
+    },
+    "cultist_invoker": {
+      "rig": "humanoid",
+      "objects": 47,
+      "triangles": 24690,
+      "costume": "robe"
+    },
+    "masked_servant": {
+      "rig": "humanoid",
+      "objects": 78,
+      "triangles": 26986,
+      "costume": "armored"
+    },
+    "gray_hound": {
+      "rig": "hound",
+      "objects": 91,
+      "triangles": 6980,
+      "costume": "creature"
+    },
+    "borrowed_courier": {
+      "rig": "humanoid",
+      "objects": 45,
+      "triangles": 24146,
+      "costume": "traveler"
+    },
+    "hooded_servant": {
+      "rig": "humanoid",
+      "objects": 48,
+      "triangles": 24450,
+      "costume": "robe"
+    },
+    "hook_blade": {
+      "rig": "humanoid",
+      "objects": 49,
+      "triangles": 24506,
+      "costume": "robe"
+    },
+    "shadow_binder": {
+      "rig": "humanoid",
+      "objects": 57,
+      "triangles": 24882,
+      "costume": "robe"
+    },
+    "bead_thrower": {
+      "rig": "humanoid",
+      "objects": 57,
+      "triangles": 24882,
+      "costume": "robe"
+    },
+    "masked_eight": {
+      "rig": "humanoid",
+      "objects": 78,
+      "triangles": 26986,
+      "costume": "armored"
+    },
+    "orc_brute": {
+      "rig": "humanoid",
+      "objects": 78,
+      "triangles": 25938,
+      "costume": "armored"
+    },
+    "masked_eight_hare": {
+      "rig": "humanoid",
+      "objects": 78,
+      "triangles": 26986,
+      "costume": "armored"
+    },
+    "masked_eight_bull": {
+      "rig": "humanoid",
+      "objects": 78,
+      "triangles": 27106,
+      "costume": "armored"
+    },
+    "masked_eight_owl": {
+      "rig": "humanoid",
+      "objects": 76,
+      "triangles": 26946,
+      "costume": "armored"
+    },
+    "masked_eight_wolf": {
+      "rig": "humanoid",
+      "objects": 78,
+      "triangles": 26986,
+      "costume": "armored"
+    },
+    "masked_eight_ram": {
+      "rig": "humanoid",
+      "objects": 78,
+      "triangles": 27154,
+      "costume": "armored"
+    },
+    "masked_eight_serpent": {
+      "rig": "humanoid",
+      "objects": 76,
+      "triangles": 26898,
+      "costume": "armored"
+    },
+    "masked_eight_raven": {
+      "rig": "humanoid",
+      "objects": 76,
+      "triangles": 26946,
+      "costume": "armored"
+    },
+    "masked_eight_boar": {
+      "rig": "humanoid",
+      "objects": 80,
+      "triangles": 27074,
+      "costume": "armored"
+    },
+    "leviathan": {
+      "rig": "serpent",
+      "objects": 134,
+      "triangles": 11248,
+      "costume": "creature"
+    },
+    "salome": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 24264,
+      "costume": "traveler"
+    },
+    "nicanor": {
+      "rig": "humanoid",
+      "objects": 44,
+      "triangles": 26514,
+      "costume": "traveler"
+    },
+    "copyist": {
+      "rig": "humanoid",
+      "objects": 45,
+      "triangles": 26754,
+      "costume": "robe"
+    },
+    "ash_witch": {
+      "rig": "humanoid",
+      "objects": 55,
+      "triangles": 25752,
+      "costume": "robe"
+    },
+    "thorn_bound": {
+      "rig": "hound",
+      "objects": 100,
+      "triangles": 7232,
+      "costume": "creature"
+    },
+    "crowned_child": {
+      "rig": "humanoid",
+      "objects": 47,
+      "triangles": 24654,
+      "costume": "traveler"
+    },
+    "sparrow": {
+      "rig": "bird",
+      "objects": 44,
+      "triangles": 2424,
+      "costume": "creature"
+    },
+    "modern_parent": {
+      "rig": "humanoid",
+      "objects": 39,
+      "triangles": 23872,
+      "costume": "modern"
+    },
+    "modern_child": {
+      "rig": "humanoid",
+      "objects": 39,
+      "triangles": 23526,
+      "costume": "modern"
+    },
+    "modern_shopper": {
+      "rig": "humanoid",
+      "objects": 39,
+      "triangles": 23430,
+      "costume": "modern"
+    },
+    "modern_driver": {
+      "rig": "humanoid",
+      "objects": 39,
+      "triangles": 23430,
+      "costume": "modern"
+    },
+    "cafe_server": {
+      "rig": "humanoid",
+      "objects": 40,
+      "triangles": 23442,
+      "costume": "modern"
+    },
+    "cafe_barista": {
+      "rig": "humanoid",
+      "objects": 40,
+      "triangles": 23442,
+      "costume": "modern"
+    },
+    "roofer": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "baker": {
+      "rig": "humanoid",
+      "objects": 44,
+      "triangles": 23834,
+      "costume": "traveler"
+    },
+    "onion_seller": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 24264,
+      "costume": "traveler"
+    },
+    "medieval_child": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23918,
+      "costume": "traveler"
+    },
+    "medieval_mother": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 24264,
+      "costume": "traveler"
+    },
+    "widow": {
+      "rig": "humanoid",
+      "objects": 44,
+      "triangles": 24652,
+      "costume": "robe"
+    },
+    "refugee_worker": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "refugee_vendor": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "gate_soldier": {
+      "rig": "humanoid",
+      "objects": 69,
+      "triangles": 25590,
+      "costume": "armored"
+    },
+    "gate_medic": {
+      "rig": "humanoid",
+      "objects": 43,
+      "triangles": 23822,
+      "costume": "traveler"
+    },
+    "injured_scout": {
+      "rig": "humanoid",
+      "objects": 65,
+      "triangles": 25218,
+      "costume": "armored"
+    },
+    "mourner": {
+      "rig": "humanoid",
+      "objects": 44,
+      "triangles": 24520,
+      "costume": "robe"
+    },
+    "weapon_short": {
+      "rig": "humanoid",
+      "objects": 4,
+      "triangles": 372,
+      "costume": "creature"
+    },
+    "weapon_sword": {
+      "rig": "humanoid",
+      "objects": 4,
+      "triangles": 372,
+      "costume": "creature"
+    },
+    "weapon_maul": {
+      "rig": "humanoid",
+      "objects": 4,
+      "triangles": 360,
+      "costume": "creature"
+    },
+    "weapon_staff": {
+      "rig": "humanoid",
+      "objects": 3,
+      "triangles": 612,
+      "costume": "creature"
+    },
+    "weapon_spear": {
+      "rig": "humanoid",
+      "objects": 2,
+      "triangles": 72,
+      "costume": "creature"
+    },
+    "weapon_bow": {
+      "rig": "humanoid",
+      "objects": 8,
+      "triangles": 310,
+      "costume": "creature"
+    },
+    "weapon_knives": {
+      "rig": "humanoid",
+      "objects": 5,
+      "triangles": 480,
+      "costume": "creature"
+    },
+    "weapon_oil": {
+      "rig": "humanoid",
+      "objects": 2,
+      "triangles": 324,
+      "costume": "creature"
+    },
+    "weapon_pistol": {
+      "rig": "humanoid",
+      "objects": 5,
+      "triangles": 404,
+      "costume": "creature"
+    },
+    "weapon_smg": {
+      "rig": "humanoid",
+      "objects": 8,
+      "triangles": 728,
+      "costume": "creature"
+    },
+    "weapon_rifle": {
+      "rig": "humanoid",
+      "objects": 8,
+      "triangles": 728,
+      "costume": "creature"
+    },
+    "weapon_shotgun": {
+      "rig": "humanoid",
+      "objects": 8,
+      "triangles": 728,
+      "costume": "creature"
+    },
+    "weapon_lmg": {
+      "rig": "humanoid",
+      "objects": 9,
+      "triangles": 836,
+      "costume": "creature"
+    },
+    "weapon_energy": {
+      "rig": "humanoid",
+      "objects": 13,
+      "triangles": 1268,
+      "costume": "creature"
+    }
+  }
+}

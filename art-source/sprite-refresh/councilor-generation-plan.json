@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "release": "0.15.0",
+  "generator": "Built-in ChatGPT Images",
+  "jobs": [
+    {
+      "id": "councilor_combat",
+      "kind": "noncombat",
+      "columns": 6,
+      "rows": 3,
+      "characters": [
+        {
+          "id": "councilor_combat",
+          "target": "councilor",
+          "sourceRow": 0
+        }
+      ],
+      "clipNames": [
+        "light1",
+        "block",
+        "hit"
+      ],
+      "prompt": "Create an ORIGINAL transparent RGBA game SPRITE ANIMATION ATLAS matching the elderly councilor in the supplied reference: gray shoulder-length hair and short gray beard, parchment cream robe, tan mantle/cape, simple leather belt and boots, dignified older face. Same detailed painted retro dark-fantasy style, anatomical proportions and fixed elevated front-three-quarter LEFT view. EXACTLY SIX columns and THREE equal rows,18 complete full-body figures, consistent scale/baseline, ample transparent margins, no text, labels, grid, ground or scenery. This is his brief scripted sword intervention: he holds a plain medieval short sword instead of his walking staff. Row1 SIX distinct coherent sword-strike frames: anticipatory weight shift and sword raised, windup, forward step, decisive diagonal slash, follow-through, recovery. Row2 SIX distinct guard/parry frames: neutral ready, sword rises to intercept, firm braced block, recoil, lowering, ready. Row3 SIX distinct hit-reaction frames: neutral, startled impact to shoulder, recoil step, bent torso, recover, neutral. Entire SAME elderly councilor and robe in every cell; don't turn him into a warrior in armor. No gore, no effects, no other character. TRUE TRANSPARENT BACKGROUND."
+    }
+  ]
+}

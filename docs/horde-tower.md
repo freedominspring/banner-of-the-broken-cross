@@ -1,0 +1,65 @@
+# Horde: the nine-storey Library (updated v0.12.3)
+
+## Implemented scope and route
+
+Horde uses its own tower simulation. Campaign’s authored cells, visions, hero switching and rewards do not instantiate it. Practice keeps the original arena. This release adds eight playable library storeys, with twelve rooms per floor (108 total), including two newly purchased annexes per floor. The horizontal room plan is deliberately consistent across storeys; names, illumination, material treatments, elevated architecture, opponents, treasure and contracts distinguish them.
+
+The threshold is floor 0. Four stairs upward lead through Witness Galleries, Astral Catalogue, Glass Choirs and Crown Observatory; four downward lead through Forgotten Foundations, Root Archive, Drowned Reliquaries and Unwritten Deep. Upper and lower stairs are marked at (8,-22) and (-8,-22) in the arrival wing. The near stair of each newly visited floor returns toward floor 0. Floor cells are separate collision/navigation worlds, connected by a controllable staircase cell with 56 visible steps and 12 metres of rise/drop. Returning restores that floor’s door and barricade state, claimed caches, runes, contracts and ground pickups. Health, ammunition, inventory, lamps and combat equipment never reset from travel.
+
+Stair gates are purchased once per run, not per visit. Clear rounds 1/3/6/10 and pay 1,250/2,500/4,500/7,000 Valor to reach vertical distances 1/2/3/4. Returning toward a previously unlocked floor costs nothing. Stairs only operate between waves after every enemy is defeated, with no active scripted library defense or weapon-delivery/tempering channel. In human co-op both players must gather within five metres of player one, standing, and both must reach the far landing. Walk backward to cancel; the bought gate remains unlocked. The wave countdown freezes while climbing. This cannot delete living enemies or serve as an escape from a losing fight.
+
+## Double-edged danger and economy
+
+| Distance from floor 0 | Danger | Both outgoing/incoming damage | Reward multiplier |
+| --- | --- | --- | --- |
+| 0 | Sheltered | 1.00 | 1.00 |
+| 1 | Exposed | 1.50 | 1.50 |
+| 2 | Danger | 2.25 | 2.10 |
+| 3 | Severe danger | 3.25 | 2.90 |
+| 4 | Extreme danger | 4.50 | 4.00 |
+
+Only the absolute vertical floor number selects this table. Moving horizontally, opening a wing or approaching an enemy does not change it. This is shorter time-to-kill in both directions, not an enemy-health inflation ladder. Melee, guns, spells, player-caused burning and offensive hazards use the outgoing multiplier; enemy melee, projectiles, hostile hazards and damage to human/AI companions use the incoming multiplier. Existing parry, dodge, block, armor, gear and difficulty rules remain. Enemy health still follows the existing round curve. Floor traits are separately disclosed and never add hidden damage multipliers. The original forgiving first wave remains intact.
+
+Horde Valor gains increase by 35% before the vertical multiplier; Relic Tide adds another 20%. Enemy Silver drops increase by 50% before the vertical multiplier, remain random and strictly positive, and are credited to the actual earning character/P2 profile through the existing callback. Tower adds 8 XP per kill and 100 × round XP per wave, both scaled by vertical reward. First floor discovery adds 180 XP and 200 base Valor once. XP joins the normal end-of-match reward calculation, existing companion/omen multipliers and shared Campaign/Horde hero Mastery; it is not double-banked as immediate XP. Enemy Silver remains saved immediately, not added again on banking. P2 keeps the existing separate-profile shared-run reward treatment, with half the tower bonus XP. AI companions retain the standard companion Mastery share.
+
+Run Valor buys doors, weapon services and stairs; character Silver trades at the library quartermaster; profile Gold remains the existing account currency, converted 1:1 from character Silver. No save-key/schema migration. The Pack remains unlimited. Opening Inventory equips treasure immediately; selling still requires a vendor, and campaign-essential item warnings remain.
+
+## Replayable rooms, treasure and opponents
+
+Treasure and runes awaken only after clearing a wave on that particular floor. This prevents creating a new run, claiming an immediate free cache and repeatedly quitting to farm permanent gear/XP. Interacting with a dormant cache or rune explains this requirement locally. These are optional rewards, never mission objectives or gates to the next round.
+
+Each floor adds a Sealed Witness Vault/Ossuary at [-66,-12]–[-52,16], linked to Theological Stacks by a 1,400-Valor gate, and Far Astral/Submerged Engine Gallery at [52,22]–[68,58], linked to Banquet Hall by a 1,800-Valor gate. Annex prices rise 10% per vertical distance. Both have dedicated spawn breaches, shelf architecture and lights. The original ten wings, weapon racks, lamps, catalogue, traps, fonts, water, barricades and extraction remain available. The original floor-0 Catalogue Slip puzzle remains; higher floors sell their Font door without consuming this one-shot puzzle item. Original library secrets and Aseel’s set piece remain on floor 0, rather than being duplicated upstairs.
+
+Four caches per floor are placed in the arrival wing, Extinct Kingdoms, Banquet Hall and new Far Gallery, with seeded small position variations that preserve clear approach paths. Each yields permanent Uncommon-or-better gear, 100 base XP and 150 base Valor. Three witness runes in Theological, Paper-Bird and Central Reading rooms each pay 75 base XP and 80 base Valor. Reading all three opens the new sealed vault reward: guaranteed Rare-or-better gear, 400 base XP and 500 base Valor. All claims are once per floor per run; returning never refreshes them. Ordinary enemies now have a 7% base permanent-gear drop chance, +1 percentage point per vertical distance, with Treasure Tide adding 5 points. Existing elite/boss and five-wave chests remain.
+
+Two seeded contracts per floor are drawn without replacement from kills, melee kills, magic kills and barricade repairs. Goals are 18+3d kills, 9+2d melee/magic kills or five repairs. Completion yields Uncommon-or-better gear, 220+40d base XP and 300 base Valor, once per contract. A new set is offered at each three-wave milestone, not on stair re-entry. Only actions performed on the active floor progress its contracts. Re-entering does not alter same-cycle progress, claims or traits. Seeded traits: Relic Tide (+20% Valor); Restless Host (+12% enemy movement); Brittle Host (-20% ordinary enemy health, +12% movement); Treasure Tide (+5 points ordinary gear chance). Boss HP totals stay coherent.
+
+Higher/lower storeys add six named variants using complete existing archetype animation sets, not placeholder sprites: Astral Bow-Warden, Glass-Chain Cantor, High Gallery Lancer, Deep-Archive Hound, Ossuary Reaper and Drowned Ember-Seer. Variants preserve their archetype attacks and AI, with floor palettes and mixed faction rosters. Their chance increases with depth/height. Boss and hound special-round structure remains intact.
+
+## Guidance, pacing and advancement
+
+The HUD always shows a nine-tick danger scale, floor name, exact double-edged damage, reward multiplier, optional contracts, rune/cache progress and accumulated bonus XP. Stair purchase prompts disclose destination danger before accepting payment. The map shows all floors, their milestones/prices and visited/unlocked state, without offering a teleport. Ordinary door, stair, rune, cache and quartermaster symbols appear on the collision-accurate map. Campaign alone uses mission objective cards, gold routes, floating arrows and target glows; Horde has no pinned objectives or mandatory exploration route.
+
+Round one starts automatically after six seconds, using the original shared simulation timing. Each cleared round starts a 22-second countdown and the next round begins automatically wherever the player is on the floor, regardless of unfinished contracts, unopened doors or unclaimed treasure. The wave bell has been removed. Pause → Skip round countdown is only an optional fast-forward, not a start requirement. The HUD always displays the automatic countdown, even with beginner reminders hidden. Map and menus pause play. Physical stair travel freezes the remaining countdown; arrival or cancellation resumes that same remaining time, with no reset/extra grace period. No match summary appears between waves. The informational field guide still explains doors, stairs, double-edged combat, rewards, XP banking, Mastery/Rank caps, currencies and tempering.
+
+Inventory → Training now displays current/next XP, Mastery cap, Warden Rank, Marks and unspent attribute points, with exact attribute effects. Inventory → Skills exposes the same existing hero tree and rank/prerequisite checks as the Archive, spending the same Marks; purchases refresh live loadout bonuses. Profile-wide Wardens’ Arts remain in the Archive. The quartermaster at (10,-8) sells/buys through the shared inventory/purse system between waves, and cannot be traded with remotely or during combat.
+
+## Verification and release
+
+### v0.12.3 automatic rounds and mode isolation
+
+Automated regressions verify the unmodified six-second opening, four successive automatic advances on each of nine floors, no bell anywhere, optional reward tasks never gating a round, and countdown preservation/resumption after stair completion or cancellation. Objective tests verify that Horde/practice return no guidance even during library secrets, extraction and set pieces, that reused navigators clear Campaign routes, and that a stale Campaign guide cannot draw a Horde objective HUD. Browser smoke waits for round one and round two without start inputs or timer shortcuts before touring the stairs, map, training, treasure and end-of-match banking. Co-op checks reject Horde objective views after every join. Campaign walkthrough remains required to verify its objective/navigation system is intact.
+
+Verification: 488 automated tests passed (13 pre-existing optional skips), 55/55 menu/controller checks, 45 co-op checks across zero/one/two AI setups and twelve join/disconnect cycles, 50 isolated installer checks, the seven-cell Campaign walkthrough, and the rendered Horde automatic-round/stairs/map/training/treasure/banking smoke. Software-GL tests use a lower render resolution and generous wall-clock timeouts without shortening either countdown.
+
+### v0.11.1 split-screen correction
+
+Player 2 replaces the first AI companion rather than adding a party member. If both AI slots are legitimately occupied, the second AI remains untouched. With no AI, P2 occupies the first companion slot. A disconnect returns that same body to AI control in Horde; reconnecting always replaces that reserved slot, never a different AI or an extra body. Slot ordering stays stable for enemy targeting and Duo Strikes. The selected P2 profile/hero still determines character level and receives P2 rewards.
+
+Taking over preserves position, health percentage, downed/bleed-out state and ability cooldowns, preventing reconnect heals/revives. Cancelling character selection does not alter the party; unplugging during selection cancels and resumes play. Campaign still starts without AI and removes P2 on disconnect. `node scripts/coop-smoke.mjs <url>` tests the actual Xbox A/B profile/character menus with zero, one and two AI companions, cancelled/disconnected selection and four join/disconnect cycles per party. Unit regressions additionally cover twenty cycles, party actor counts, slot ordering, stale-entity removal and health/downed-state preservation.
+
+Automated tower tests cover all nine cells and objective routes; independent doors; both stair directions and cancellations; every storey/return path; exact symmetric multipliers for melee/gun/magic/other and co-op hits; gates, milestones, costs and gathering; once-only rune/cache/vault rewards; deterministic/reseeded contracts; shared XP/save round-trip; and unchanged Campaign/practice defaults. Browser smoke walks the rendered staircase using real E/W inputs, checks world/camera transitions and floor overview, opens training/skills and verifies real end-of-match banking. General menu/controller and Campaign regression suites remain required.
+
+Ship v0.11.0 with an annotated local Git tag, matching browser and desktop outputs, a combined installer offering either/both versions, detected-install patches and compact hash-deduplicated release backup.
+
+Verification results: 327 passing automated tests (324 normal + three 12-minute headless hero playtests), 13 pre-existing optional skips; 55/55 menu/controller browser checks; seven-cell Campaign walkthrough with co-op, inventory and doorway checks; rendered Horde staircase/field-guide/map/training/skills/banking smoke. The software-rendered browser requires waiting for simulation confirmations rather than timing a hold by wall-clock milliseconds.

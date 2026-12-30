@@ -1,0 +1,12 @@
+{
+  "schema": "christian-heavy-human-review-v1",
+  "release": "0.26.0",
+  "approvedBy": "MAIN",
+  "sourceReview": "MAIN viewed the pre-repair native pose, the AI edit, the packed after contact sheet and all 24 final production-WebGL heavy tiles. The S windup now has exactly two cream-sleeved arms with overhead clasped hands and no third chest arm. Identity, planted feet and remaining poses are retained. This visual review is independent of automated pixel uniqueness.",
+  "equipmentReview": "MAIN viewed windup, contact and recovery in all eight camera-relative directions with the actual independent flaming-sword layer. The primary hilt follows the reviewed overhead palm in the corrected pose. A genuinely occluded rear contact/recovery palm remains null; no fake substitute sword or body is introduced. The widened diagnostic camera contains complete bodies and blades in all 24 tiles, with zero framebuffer edge contacts.",
+  "sourceReceipt": "art-source/book-cover-sprites/generated-files.json#selectedHeavyRepair",
+  "nativeReviewScript": "scripts/review-christian-heavy.mjs",
+  "scopedGpuReport": "screenshots/directional-review/live-fit/christian-heavy-report.json",
+  "separateAllRosterGpuReport": "screenshots/directional-review/live-fit/strict-gpu-report.json",
+  "scope": "One corrected body pose and its two palm anchors/mask. The other 95 combat cells, all other identities and the archived 3D library are unchanged. No Android runtime approval is implied."
+}

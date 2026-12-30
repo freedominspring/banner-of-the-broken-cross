@@ -1,0 +1,855 @@
+{
+  "format": 1,
+  "generator": "Blender 4.5 LTS / grounded retro cast, CC0 anatomical base, original tailored designs",
+  "characters": {
+    "christian": {
+      "mesh": "christian.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "flame",
+      "vertices": 72384
+    },
+    "wayward": {
+      "mesh": "wayward.b3d",
+      "clips": "humanoid-rapier",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "rapier",
+      "vertices": 80418
+    },
+    "bard": {
+      "mesh": "bard.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "sword",
+      "vertices": 85224
+    },
+    "aseel": {
+      "mesh": "aseel.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.156,
+      "rig": "humanoid",
+      "weapon": "short",
+      "vertices": 79536
+    },
+    "kayfa": {
+      "mesh": "kayfa.b3d",
+      "clips": "humanoid-staff",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "staff",
+      "vertices": 76032
+    },
+    "stone": {
+      "mesh": "stone.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.134,
+      "rig": "humanoid",
+      "weapon": "sword",
+      "vertices": 78174
+    },
+    "amara": {
+      "mesh": "amara.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 75672
+    },
+    "walter": {
+      "mesh": "walter.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "short",
+      "vertices": 75312
+    },
+    "edmund": {
+      "mesh": "edmund.b3d",
+      "clips": "humanoid-maul",
+      "height": 2.31,
+      "rig": "humanoid",
+      "weapon": "maul",
+      "vertices": 79728
+    },
+    "natalie": {
+      "mesh": "natalie.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "short",
+      "vertices": 77688
+    },
+    "thomas": {
+      "mesh": "thomas.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.156,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "king_charles": {
+      "mesh": "king_charles.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 81786
+    },
+    "egyptian_queen": {
+      "mesh": "egyptian_queen.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.112,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 75768
+    },
+    "arabian_king": {
+      "mesh": "arabian_king.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 83880
+    },
+    "english_lord": {
+      "mesh": "english_lord.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "councilor": {
+      "mesh": "councilor.b3d",
+      "clips": "humanoid-staff",
+      "height": 2.156,
+      "rig": "humanoid",
+      "weapon": "staff",
+      "vertices": 74130
+    },
+    "tomas": {
+      "mesh": "tomas.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.288,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70464
+    },
+    "dominion_guard": {
+      "mesh": "dominion_guard.b3d",
+      "clips": "humanoid-spear",
+      "height": 2.332,
+      "rig": "humanoid",
+      "weapon": "spear",
+      "vertices": 79734
+    },
+    "magisterium_priest": {
+      "mesh": "magisterium_priest.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 72978
+    },
+    "basement_machinist": {
+      "mesh": "basement_machinist.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70290
+    },
+    "basement_elder": {
+      "mesh": "basement_elder.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.112,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 73188
+    },
+    "basement_youth": {
+      "mesh": "basement_youth.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 1.98,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70578
+    },
+    "basement_friend": {
+      "mesh": "basement_friend.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.156,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70290
+    },
+    "teacher": {
+      "mesh": "teacher.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.266,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 82284
+    },
+    "disciple_peter": {
+      "mesh": "disciple_peter.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 79506
+    },
+    "disciple_john": {
+      "mesh": "disciple_john.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.112,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "disciple_andrew": {
+      "mesh": "disciple_andrew.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.222,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 79626
+    },
+    "disciple_james": {
+      "mesh": "disciple_james.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "disciple_philip": {
+      "mesh": "disciple_philip.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.156,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "disciple_matthew": {
+      "mesh": "disciple_matthew.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "disciple_thomas": {
+      "mesh": "disciple_thomas.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.178,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "disciple_mary": {
+      "mesh": "disciple_mary.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.112,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 73560
+    },
+    "dream_crowd_1": {
+      "mesh": "dream_crowd_1.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.068,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "dream_crowd_2": {
+      "mesh": "dream_crowd_2.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "dream_crowd_3": {
+      "mesh": "dream_crowd_3.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.112,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "dream_crowd_4": {
+      "mesh": "dream_crowd_4.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "dream_crowd_5": {
+      "mesh": "dream_crowd_5.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "tavern_drunk": {
+      "mesh": "tavern_drunk.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "tavern_watchman": {
+      "mesh": "tavern_watchman.b3d",
+      "clips": "humanoid-spear",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "spear",
+      "vertices": 75870
+    },
+    "tavern_seamstress": {
+      "mesh": "tavern_seamstress.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 72792
+    },
+    "merchant": {
+      "mesh": "merchant.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "lothen": {
+      "mesh": "lothen.b3d",
+      "clips": "instrument-default",
+      "height": 0.45,
+      "rig": "instrument",
+      "weapon": "none",
+      "vertices": 12036
+    },
+    "orc_grunt": {
+      "mesh": "orc_grunt.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.31,
+      "rig": "humanoid",
+      "weapon": "sword",
+      "vertices": 77850
+    },
+    "orc_spearman": {
+      "mesh": "orc_spearman.b3d",
+      "clips": "humanoid-spear",
+      "height": 2.31,
+      "rig": "humanoid",
+      "weapon": "spear",
+      "vertices": 76950
+    },
+    "orc_shieldbearer": {
+      "mesh": "orc_shieldbearer.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.464,
+      "rig": "humanoid",
+      "weapon": "shield",
+      "vertices": 80442
+    },
+    "orc_archer": {
+      "mesh": "orc_archer.b3d",
+      "clips": "humanoid-bow",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "bow",
+      "vertices": 77664
+    },
+    "cultist_invoker": {
+      "mesh": "cultist_invoker.b3d",
+      "clips": "humanoid-staff",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "staff",
+      "vertices": 74070
+    },
+    "masked_servant": {
+      "mesh": "masked_servant.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.31,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 80958
+    },
+    "gray_hound": {
+      "mesh": "gray_hound.b3d",
+      "clips": "hound-default",
+      "height": 1.4,
+      "rig": "hound",
+      "weapon": "none",
+      "vertices": 20940
+    },
+    "borrowed_courier": {
+      "mesh": "borrowed_courier.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "oil",
+      "vertices": 72438
+    },
+    "hooded_servant": {
+      "mesh": "hooded_servant.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "sword",
+      "vertices": 73350
+    },
+    "hook_blade": {
+      "mesh": "hook_blade.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.53,
+      "rig": "humanoid",
+      "weapon": "hook",
+      "vertices": 73518
+    },
+    "shadow_binder": {
+      "mesh": "shadow_binder.b3d",
+      "clips": "humanoid-staff",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "chain",
+      "vertices": 74646
+    },
+    "bead_thrower": {
+      "mesh": "bead_thrower.b3d",
+      "clips": "humanoid-staff",
+      "height": 2.156,
+      "rig": "humanoid",
+      "weapon": "beads",
+      "vertices": 74646
+    },
+    "masked_eight": {
+      "mesh": "masked_eight.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 80958
+    },
+    "orc_brute": {
+      "mesh": "orc_brute.b3d",
+      "clips": "humanoid-maul",
+      "height": 2.9,
+      "rig": "humanoid",
+      "weapon": "maul",
+      "vertices": 77814
+    },
+    "masked_eight_hare": {
+      "mesh": "masked_eight_hare.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 80958
+    },
+    "masked_eight_bull": {
+      "mesh": "masked_eight_bull.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 81318
+    },
+    "masked_eight_owl": {
+      "mesh": "masked_eight_owl.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 80838
+    },
+    "masked_eight_wolf": {
+      "mesh": "masked_eight_wolf.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 80958
+    },
+    "masked_eight_ram": {
+      "mesh": "masked_eight_ram.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 81462
+    },
+    "masked_eight_serpent": {
+      "mesh": "masked_eight_serpent.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 80694
+    },
+    "masked_eight_raven": {
+      "mesh": "masked_eight_raven.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 80838
+    },
+    "masked_eight_boar": {
+      "mesh": "masked_eight_boar.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.4,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 81222
+    },
+    "leviathan": {
+      "mesh": "leviathan.b3d",
+      "clips": "serpent-default",
+      "height": 1,
+      "rig": "serpent",
+      "weapon": "none",
+      "vertices": 33744
+    },
+    "salome": {
+      "mesh": "salome.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 72792
+    },
+    "nicanor": {
+      "mesh": "nicanor.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 79542
+    },
+    "copyist": {
+      "mesh": "copyist.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.156,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 80262
+    },
+    "ash_witch": {
+      "mesh": "ash_witch.b3d",
+      "clips": "humanoid-staff",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "staff",
+      "vertices": 77256
+    },
+    "thorn_bound": {
+      "mesh": "thorn_bound.b3d",
+      "clips": "hound-default",
+      "height": 1.5,
+      "rig": "hound",
+      "weapon": "none",
+      "vertices": 21696
+    },
+    "crowned_child": {
+      "mesh": "crowned_child.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 1.43,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 73962
+    },
+    "sparrow": {
+      "mesh": "sparrow.b3d",
+      "clips": "bird-default",
+      "height": 0.3,
+      "rig": "bird",
+      "weapon": "none",
+      "vertices": 7272
+    },
+    "modern_parent": {
+      "mesh": "modern_parent.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71616
+    },
+    "modern_child": {
+      "mesh": "modern_child.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 1.43,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70578
+    },
+    "modern_shopper": {
+      "mesh": "modern_shopper.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70290
+    },
+    "modern_driver": {
+      "mesh": "modern_driver.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70290
+    },
+    "cafe_server": {
+      "mesh": "cafe_server.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.156,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70326
+    },
+    "cafe_barista": {
+      "mesh": "cafe_barista.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 70326
+    },
+    "roofer": {
+      "mesh": "roofer.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.288,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "baker": {
+      "mesh": "baker.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71502
+    },
+    "onion_seller": {
+      "mesh": "onion_seller.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 72792
+    },
+    "medieval_child": {
+      "mesh": "medieval_child.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 1.43,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71754
+    },
+    "medieval_mother": {
+      "mesh": "medieval_mother.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.09,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 72792
+    },
+    "widow": {
+      "mesh": "widow.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.112,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 73956
+    },
+    "refugee_worker": {
+      "mesh": "refugee_worker.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.288,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "refugee_vendor": {
+      "mesh": "refugee_vendor.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.2,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "gate_soldier": {
+      "mesh": "gate_soldier.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "sword",
+      "vertices": 76770
+    },
+    "gate_medic": {
+      "mesh": "gate_medic.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.112,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 71466
+    },
+    "injured_scout": {
+      "mesh": "injured_scout.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.244,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 75654
+    },
+    "mourner": {
+      "mesh": "mourner.b3d",
+      "clips": "humanoid-unarmed",
+      "height": 2.112,
+      "rig": "humanoid",
+      "weapon": "none",
+      "vertices": 73560
+    }
+  },
+  "attachments": {
+    "weapon_short": {
+      "mesh": "weapon_short.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "short",
+      "vertices": 1116
+    },
+    "weapon_sword": {
+      "mesh": "weapon_sword.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "sword",
+      "vertices": 1116
+    },
+    "weapon_maul": {
+      "mesh": "weapon_maul.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "maul",
+      "vertices": 1080
+    },
+    "weapon_staff": {
+      "mesh": "weapon_staff.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "staff",
+      "vertices": 1836
+    },
+    "weapon_spear": {
+      "mesh": "weapon_spear.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "spear",
+      "vertices": 216
+    },
+    "weapon_bow": {
+      "mesh": "weapon_bow.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "bow",
+      "vertices": 930
+    },
+    "weapon_knives": {
+      "mesh": "weapon_knives.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "knives",
+      "vertices": 1440
+    },
+    "weapon_oil": {
+      "mesh": "weapon_oil.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "oil",
+      "vertices": 972
+    },
+    "weapon_pistol": {
+      "mesh": "weapon_pistol.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "pistol",
+      "vertices": 1212
+    },
+    "weapon_smg": {
+      "mesh": "weapon_smg.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "smg",
+      "vertices": 2184
+    },
+    "weapon_rifle": {
+      "mesh": "weapon_rifle.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "rifle",
+      "vertices": 2184
+    },
+    "weapon_shotgun": {
+      "mesh": "weapon_shotgun.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "shotgun",
+      "vertices": 2184
+    },
+    "weapon_lmg": {
+      "mesh": "weapon_lmg.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "lmg",
+      "vertices": 2508
+    },
+    "weapon_energy": {
+      "mesh": "weapon_energy.b3d",
+      "clips": "humanoid-sword",
+      "height": 2.055,
+      "rig": "humanoid",
+      "weapon": "energy",
+      "vertices": 3804
+    }
+  },
+  "clips": {
+    "humanoid-sword": "clips-humanoid-sword.json",
+    "humanoid-rapier": "clips-humanoid-rapier.json",
+    "humanoid-staff": "clips-humanoid-staff.json",
+    "humanoid-maul": "clips-humanoid-maul.json",
+    "humanoid-unarmed": "clips-humanoid-unarmed.json",
+    "humanoid-spear": "clips-humanoid-spear.json",
+    "instrument-default": "clips-instrument-default.json",
+    "humanoid-bow": "clips-humanoid-bow.json",
+    "hound-default": "clips-hound-default.json",
+    "serpent-default": "clips-serpent-default.json",
+    "bird-default": "clips-bird-default.json"
+  },
+  "texture": "character-materials.png",
+  "artRevision": "grounded-retro-1"
+}

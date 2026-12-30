@@ -1,0 +1,989 @@
+{
+  "schema": "modular-weapon-packing-v1",
+  "version": 1,
+  "id": "signature_walter_weapon",
+  "character": "walter",
+  "style": "short",
+  "kind": "weapon",
+  "image": "modular-weapons/signature_walter_weapon.png",
+  "sha256": "4e4177ea8e1cdc6cd9c822cb601902f1aeb874e8ad75f32f53834f80ad736e6c",
+  "source": "assets/models/walter.b3d",
+  "sourceSha256": "309d4d5ee1ea94b804aba5254072a2e70fe3ef4e5678c35c647ec33dffe3c7ed",
+  "sourceAction": "idle",
+  "sourceFrame": 0,
+  "width": 60,
+  "height": 480,
+  "frameWidth": 60,
+  "frameHeight": 60,
+  "frames": 1,
+  "rows": 8,
+  "directions": 8,
+  "directionOrder": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+  ],
+  "mirror": false,
+  "fullFrame": false,
+  "worldWidth": 0.84375,
+  "worldHeight": 0.84375,
+  "primaryGripBone": "weapon",
+  "gripVerified": true,
+  "rigidSingleGrip": true,
+  "runtimeReady": true,
+  "views": [
+    {
+      "direction": "S",
+      "row": 0,
+      "frame": 0,
+      "sourceFrame": 0,
+      "sourceRect": [
+        173,
+        159,
+        27,
+        56
+      ],
+      "sourceInkBounds": [
+        173,
+        159,
+        200,
+        215
+      ],
+      "sourceCropBounds": [
+        173,
+        159,
+        200,
+        215
+      ],
+      "rect": [
+        0,
+        0,
+        60,
+        60
+      ],
+      "packedInkRect": [
+        2,
+        2,
+        27,
+        56
+      ],
+      "inkPixels": 437,
+      "opaqueCoverage": 0.004432228487971115,
+      "pixelSha256": "2d0b93f30a0a1a0bf47d67a562de657c08bb967eafdf8949e535413d734b5344",
+      "yawRadians": 0,
+      "gripSourcePx": [
+        192.2641328439405,
+        169.1591967404655
+      ],
+      "gripBone": "weapon",
+      "gripMethod": "archived animated weapon bone origin; recorded camera/model scale",
+      "projectedGeometryBounds": [
+        173.46406925470555,
+        159.38397381375813,
+        200.21031553424245,
+        214.8538786933311
+      ],
+      "projectedRasterBounds": [
+        173,
+        159,
+        200,
+        215
+      ],
+      "axisPx": [
+        -25.405493355417377,
+        61.74955263189736
+      ],
+      "axisLengthPx": 66.77159832497361,
+      "axisUnit": [
+        -0.38048352881670244,
+        0.9247876968792295
+      ],
+      "baseAngleRadians": 1.9611154209274482,
+      "neutralAxisRest": [
+        0,
+        1,
+        0
+      ],
+      "projectionBasisPx": {
+        "x": [
+          75.32856550193623,
+          17.288158087335404
+        ],
+        "y": [
+          -25.405493355417377,
+          61.74955263189736
+        ],
+        "z": [
+          5.6311578842132235,
+          47.32531512488106
+        ]
+      },
+      "secondaryAnchors": [],
+      "gripPx": [
+        21.2641328439405,
+        12.15919674046549
+      ],
+      "pivot": [
+        0.354402214065675,
+        0.20265327900775815
+      ]
+    },
+    {
+      "direction": "SW",
+      "row": 1,
+      "frame": 0,
+      "sourceFrame": 0,
+      "sourceRect": [
+        120,
+        482,
+        55,
+        43
+      ],
+      "sourceInkBounds": [
+        120,
+        168,
+        175,
+        211
+      ],
+      "sourceCropBounds": [
+        120,
+        168,
+        175,
+        211
+      ],
+      "rect": [
+        0,
+        60,
+        60,
+        60
+      ],
+      "packedInkRect": [
+        2,
+        62,
+        55,
+        43
+      ],
+      "inkPixels": 354,
+      "opaqueCoverage": 0.003590409347235182,
+      "pixelSha256": "f443ab620d669208eeedb0e675b583950e0b5341e6b5289af5a666594da20ffa",
+      "yawRadians": -0.7853981633974483,
+      "gripSourcePx": [
+        165.49688134392113,
+        175.80020295181865
+      ],
+      "gripBone": "weapon",
+      "gripMethod": "archived animated weapon bone origin; recorded camera/model scale",
+      "projectedGeometryBounds": [
+        119.18142273931363,
+        167.52552267089902,
+        175.38030593010652,
+        211.613198397685
+      ],
+      "projectedRasterBounds": [
+        120,
+        168,
+        175,
+        211
+      ],
+      "axisPx": [
+        -62.588446394891875,
+        48.39592360716452
+      ],
+      "axisLengthPx": 79.11686952803908,
+      "axisUnit": [
+        -0.7910885095461276,
+        0.6117017002298476
+      ],
+      "baseAngleRadians": 2.483382759975821,
+      "neutralAxisRest": [
+        0,
+        1,
+        0
+      ],
+      "projectionBasisPx": {
+        "x": [
+          35.99020163281753,
+          34.18147404696475
+        ],
+        "y": [
+          -62.588446394891875,
+          48.39592360716452
+        ],
+        "z": [
+          33.74819387307144,
+          53.301377436216285
+        ]
+      },
+      "secondaryAnchors": [],
+      "gripPx": [
+        47.49688134392113,
+        9.800202951818648
+      ],
+      "pivot": [
+        0.7916146890653522,
+        0.16333671586364412
+      ]
+    },
+    {
+      "direction": "W",
+      "row": 2,
+      "frame": 0,
+      "sourceFrame": 0,
+      "sourceRect": [
+        88,
+        796,
+        56,
+        27
+      ],
+      "sourceInkBounds": [
+        88,
+        168,
+        144,
+        195
+      ],
+      "sourceCropBounds": [
+        88,
+        168,
+        144,
+        195
+      ],
+      "rect": [
+        0,
+        120,
+        60,
+        60
+      ],
+      "packedInkRect": [
+        2,
+        122,
+        56,
+        27
+      ],
+      "inkPixels": 222,
+      "opaqueCoverage": 0.00225161264148647,
+      "pixelSha256": "6b3a852610ce5f15d3355395b39db928a566830d278ab64f73c4a0df44b498a8",
+      "yawRadians": -1.5707963267948966,
+      "gripSourcePx": [
+        133.7522722745024,
+        173.5616705026806
+      ],
+      "gripBone": "weapon",
+      "gripMethod": "archived animated weapon bone origin; recorded camera/model scale",
+      "projectedGeometryBounds": [
+        87.05238460955152,
+        167.5295714702269,
+        143.71288653767138,
+        195.25900766060894
+      ],
+      "projectedRasterBounds": [
+        88,
+        168,
+        144,
+        195
+      ],
+      "axisPx": [
+        -63.107938476019015,
+        29.320714106518835
+      ],
+      "axisLengthPx": 69.58675286582363,
+      "axisUnit": [
+        -0.9068958656211911,
+        0.42135482543717334
+      ],
+      "baseAngleRadians": 2.7066539359517723,
+      "neutralAxisRest": [
+        0,
+        1,
+        0
+      ],
+      "projectionBasisPx": {
+        "x": [
+          -24.430733037348347,
+          35.9356961630163
+        ],
+        "y": [
+          -63.107938476019015,
+          29.320714106518835
+        ],
+        "z": [
+          42.09599672466044,
+          64.81120577517726
+        ]
+      },
+      "secondaryAnchors": [],
+      "gripPx": [
+        47.75227227450239,
+        7.561670502680613
+      ],
+      "pivot": [
+        0.7958712045750398,
+        0.12602784171134354
+      ]
+    },
+    {
+      "direction": "NW",
+      "row": 3,
+      "frame": 0,
+      "sourceFrame": 0,
+      "sourceRect": [
+        97,
+        1101,
+        26,
+        16
+      ],
+      "sourceInkBounds": [
+        97,
+        159,
+        123,
+        175
+      ],
+      "sourceCropBounds": [
+        97,
+        159,
+        123,
+        175
+      ],
+      "rect": [
+        0,
+        180,
+        60,
+        60
+      ],
+      "packedInkRect": [
+        2,
+        182,
+        26,
+        16
+      ],
+      "inkPixels": 124,
+      "opaqueCoverage": 0.0012576575114609113,
+      "pixelSha256": "4e9693a1bed38a9bdbd71747297b443a2e6db643284e2b22d45e789246e932ca",
+      "yawRadians": -2.356194490192345,
+      "gripSourcePx": [
+        115.62586758934125,
+        163.75490040347816
+      ],
+      "gripBone": "weapon",
+      "gripMethod": "archived animated weapon bone origin; recorded camera/model scale",
+      "projectedGeometryBounds": [
+        95.89771325774439,
+        159.2910654864262,
+        123.09025651268895,
+        175.37136866441475
+      ],
+      "projectedRasterBounds": [
+        97,
+        159,
+        123,
+        175
+      ],
+      "axisPx": [
+        -26.659653982019094,
+        15.697923134972712
+      ],
+      "axisLengthPx": 30.93803389345383,
+      "axisUnit": [
+        -0.861711318625842,
+        0.5073988602195639
+      ],
+      "baseAngleRadians": 2.6094291297923298,
+      "neutralAxisRest": [
+        0,
+        1,
+        0
+      ],
+      "projectionBasisPx": {
+        "x": [
+          -70.5404748163938,
+          21.523223125097502
+        ],
+        "y": [
+          -26.659653982019094,
+          15.697923134972712
+        ],
+        "z": [
+          25.784534209565322,
+          75.11249904817294
+        ]
+      },
+      "secondaryAnchors": [],
+      "gripPx": [
+        20.625867589341254,
+        6.75490040347816
+      ],
+      "pivot": [
+        0.34376445982235426,
+        0.11258167339130268
+      ]
+    },
+    {
+      "direction": "N",
+      "row": 4,
+      "frame": 0,
+      "sourceFrame": 0,
+      "sourceRect": [
+        114,
+        1404,
+        27,
+        16
+      ],
+      "sourceInkBounds": [
+        114,
+        148,
+        141,
+        164
+      ],
+      "sourceCropBounds": [
+        114,
+        148,
+        141,
+        164
+      ],
+      "rect": [
+        0,
+        240,
+        60,
+        60
+      ],
+      "packedInkRect": [
+        2,
+        242,
+        27,
+        16
+      ],
+      "inkPixels": 161,
+      "opaqueCoverage": 0.0016329262850419896,
+      "pixelSha256": "f1418cf01c77dcac8c15941a0cdb0d698964f39d92606f13407ba89c1bc9750e",
+      "yawRadians": -3.141592653589793,
+      "gripSourcePx": [
+        121.7358671560595,
+        152.12456611112012
+      ],
+      "gripBone": "weapon",
+      "gripMethod": "archived animated weapon bone origin; recorded camera/model scale",
+      "projectedGeometryBounds": [
+        113.78968446575753,
+        147.61332242208147,
+        140.53593074529445,
+        163.6001903479986
+      ],
+      "projectedRasterBounds": [
+        114,
+        148,
+        141,
+        164
+      ],
+      "axisPx": [
+        25.40549335541735,
+        15.507595808763426
+      ],
+      "axisLengthPx": 29.764485891749114,
+      "axisUnit": [
+        0.8535505517486495,
+        0.5210100340776328
+      ],
+      "baseAngleRadians": 0.5480338563777438,
+      "neutralAxisRest": [
+        0,
+        1,
+        0
+      ],
+      "projectionBasisPx": {
+        "x": [
+          -75.32856550193623,
+          -0.6133124653727577
+        ],
+        "y": [
+          25.40549335541735,
+          15.507595808763426
+        ],
+        "z": [
+          -5.631157884213252,
+          78.17089984808106
+        ]
+      },
+      "secondaryAnchors": [],
+      "gripPx": [
+        9.735867156059498,
+        6.124566111120117
+      ],
+      "pivot": [
+        0.16226445260099165,
+        0.10207610185200196
+      ]
+    },
+    {
+      "direction": "NE",
+      "row": 5,
+      "frame": 0,
+      "sourceFrame": 0,
+      "sourceRect": [
+        139,
+        1710,
+        54,
+        26
+      ],
+      "sourceInkBounds": [
+        139,
+        140,
+        193,
+        166
+      ],
+      "sourceCropBounds": [
+        139,
+        140,
+        193,
+        166
+      ],
+      "rect": [
+        0,
+        300,
+        60,
+        60
+      ],
+      "packedInkRect": [
+        2,
+        302,
+        54,
+        26
+      ],
+      "inkPixels": 198,
+      "opaqueCoverage": 0.0020081950586230677,
+      "pixelSha256": "bbf8607e43cfbf5ef2458897be00e8db68be535cbf95653234315f302e2bd123",
+      "yawRadians": -3.9269908169872414,
+      "gripSourcePx": [
+        148.50311865607887,
+        145.48355989976696
+      ],
+      "gripBone": "weapon",
+      "gripMethod": "archived animated weapon bone origin; recorded camera/model scale",
+      "projectedGeometryBounds": [
+        138.61969406989346,
+        139.5884776839032,
+        194.8185772606864,
+        166.84087064364468
+      ],
+      "projectedRasterBounds": [
+        139,
+        140,
+        193,
+        166
+      ],
+      "axisPx": [
+        62.58844639489189,
+        28.861224833496266
+      ],
+      "axisLengthPx": 68.92230350921156,
+      "axisUnit": [
+        0.9081014883161422,
+        0.4187501485587887
+      ],
+      "baseAngleRadians": 0.4320685480648798,
+      "neutralAxisRest": [
+        0,
+        1,
+        0
+      ],
+      "projectionBasisPx": {
+        "x": [
+          -35.990201632817545,
+          -17.506628425002106
+        ],
+        "y": [
+          62.58844639489189,
+          28.861224833496266
+        ],
+        "z": [
+          -33.74819387307143,
+          72.19483753674584
+        ]
+      },
+      "secondaryAnchors": [],
+      "gripPx": [
+        11.503118656078868,
+        7.483559899766959
+      ],
+      "pivot": [
+        0.19171864426798113,
+        0.12472599832944932
+      ]
+    },
+    {
+      "direction": "E",
+      "row": 6,
+      "frame": 0,
+      "sourceFrame": 0,
+      "sourceRect": [
+        170,
+        2024,
+        55,
+        42
+      ],
+      "sourceInkBounds": [
+        170,
+        140,
+        225,
+        182
+      ],
+      "sourceCropBounds": [
+        170,
+        140,
+        225,
+        182
+      ],
+      "rect": [
+        0,
+        360,
+        60,
+        60
+      ],
+      "packedInkRect": [
+        2,
+        362,
+        55,
+        42
+      ],
+      "inkPixels": 252,
+      "opaqueCoverage": 0.0025558846200657227,
+      "pixelSha256": "885a2d46dac3f6787166bb3eec88a0a955b4064d4c193ee8973904f4b9ceb92f",
+      "yawRadians": -4.71238898038469,
+      "gripSourcePx": [
+        180.2477277254976,
+        147.722092348905
+      ],
+      "gripBone": "weapon",
+      "gripMethod": "archived animated weapon bone origin; recorded camera/model scale",
+      "projectedGeometryBounds": [
+        170.28711346232862,
+        139.54440975174003,
+        226.94761539044848,
+        183.19506138072074
+      ],
+      "projectedRasterBounds": [
+        170,
+        140,
+        225,
+        182
+      ],
+      "axisPx": [
+        63.10793847601903,
+        47.93643433414201
+      ],
+      "axisLengthPx": 79.24969170517014,
+      "axisUnit": [
+        0.7963177788854661,
+        0.6048784960890227
+      ],
+      "baseAngleRadians": 0.6496132763901484,
+      "neutralAxisRest": [
+        0,
+        1,
+        0
+      ],
+      "projectionBasisPx": {
+        "x": [
+          24.43073303734832,
+          -19.260850541053628
+        ],
+        "y": [
+          63.10793847601903,
+          47.93643433414201
+        ],
+        "z": [
+          -42.09599672466044,
+          60.685009197784865
+        ]
+      },
+      "secondaryAnchors": [],
+      "gripPx": [
+        12.247727725497612,
+        9.722092348904994
+      ],
+      "pivot": [
+        0.20412879542496018,
+        0.1620348724817499
+      ]
+    },
+    {
+      "direction": "SE",
+      "row": 7,
+      "frame": 0,
+      "sourceFrame": 0,
+      "sourceRect": [
+        191,
+        2346,
+        27,
+        54
+      ],
+      "sourceInkBounds": [
+        191,
+        148,
+        218,
+        202
+      ],
+      "sourceCropBounds": [
+        191,
+        148,
+        218,
+        202
+      ],
+      "rect": [
+        0,
+        420,
+        60,
+        60
+      ],
+      "packedInkRect": [
+        2,
+        422,
+        27,
+        54
+      ],
+      "inkPixels": 397,
+      "opaqueCoverage": 0.004026532516532111,
+      "pixelSha256": "3763ff780a75b2cdc18f0bf91fbf9de04c9411703d81f9bc2539088e7eb4110b",
+      "yawRadians": -5.497787143782138,
+      "gripSourcePx": [
+        198.37413241065875,
+        157.52886244810745
+      ],
+      "gripBone": "weapon",
+      "gripMethod": "archived animated weapon bone origin; recorded camera/model scale",
+      "projectedGeometryBounds": [
+        190.90974348731103,
+        147.77372156551124,
+        218.10228674225561,
+        203.08270037691491
+      ],
+      "projectedRasterBounds": [
+        191,
+        148,
+        218,
+        202
+      ],
+      "axisPx": [
+        26.65965398201911,
+        61.5592253056881
+      ],
+      "axisLengthPx": 67.08409178544089,
+      "axisUnit": [
+        0.3974064979114019,
+        0.917642673058416
+      ],
+      "baseAngleRadians": 1.1621074820510449,
+      "neutralAxisRest": [
+        0,
+        1,
+        0
+      ],
+      "projectionBasisPx": {
+        "x": [
+          70.54047481639381,
+          -4.848377503134856
+        ],
+        "y": [
+          26.65965398201911,
+          61.5592253056881
+        ],
+        "z": [
+          -25.78453420956535,
+          50.38371592478916
+        ]
+      },
+      "secondaryAnchors": [],
+      "gripPx": [
+        9.374132410658746,
+        11.528862448107446
+      ],
+      "pivot": [
+        0.15623554017764577,
+        0.19214770746845744
+      ]
+    }
+  ],
+  "sourceSkinJoints": [
+    {
+      "bone": "weapon",
+      "weightedVertices": 1116
+    }
+  ],
+  "requiredAnchors": [
+    "weapon"
+  ],
+  "requiredBodySlot": "weapon",
+  "projection": {
+    "cameraEye": [
+      0,
+      4.4,
+      8
+    ],
+    "cameraCenter": [
+      0,
+      1.25,
+      0
+    ],
+    "worldHeight": 4.415625,
+    "tile": 314,
+    "referenceActorHeight": 2.2,
+    "naturalHumanoidHeight": 1.963,
+    "modelScale": 1.1207335710646968,
+    "sourceGroundPivot": [
+      0.5,
+      0.8230793476104736
+    ],
+    "worldUnitsPerPixel": 0.0140625,
+    "subpixelGridPx": 0.0625,
+    "library": "humanoid-sword",
+    "action": "idle",
+    "sourceFrame": 0,
+    "samplePhase": 0,
+    "note": "Independent Node and project-renderer animated bone/axis projections agree within .001px. Only filtered equipment triangles were sent to the renderer."
+  },
+  "coordinates": {
+    "origin": "top-left pixel corners",
+    "angleUnit": "radians",
+    "clockwisePositive": true,
+    "mapping": "handPx + scale * R(targetAngle - baseAngleRadians) * (srcPx - gripPx)",
+    "pivotSpace": "normalized within individual direction frame, not whole atlas"
+  },
+  "provenance": {
+    "method": "User-authorized OFFLINE WEAPON-ONLY render of unchanged retained geometry/materials/UVs; not AI; not a character-body bake.",
+    "archive": "art/characters/model-archive.json",
+    "mesh": "assets/models/walter.b3d",
+    "meshSha256": "309d4d5ee1ea94b804aba5254072a2e70fe3ef4e5678c35c647ec33dffe3c7ed",
+    "clipSource": "assets/models/clips-humanoid-sword.json",
+    "clipSha256": "0ba4dd44341fd3d4a3483cf8da9109a2b4b7091f1eca0afb7af762e1bc326caa",
+    "texture": "assets/models/character-materials.png",
+    "textureSha256": "4739f7b2a6947eda08e2dfaeb7c7bab64029938f61a97a9398244356266b1fa4",
+    "selection": {
+      "equipmentTag": 64,
+      "joint": "weapon",
+      "rigidWeight": 255,
+      "triangles": 372,
+      "sourceTriangles": 25104,
+      "triangleRanges": [
+        [
+          16408,
+          16660
+        ],
+        [
+          17372,
+          17384
+        ],
+        [
+          17644,
+          17752
+        ]
+      ],
+      "vertexPayloadSha256": "6ae9f4a3f2c1d99472b6062be92f93b375dd599866e9d14ce39a29d196fae5f1",
+      "bodyTrianglesRendered": 0
+    },
+    "renderer": {
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "subpixelBits": 4,
+      "tile": 314,
+      "worldHeight": 4.415625,
+      "filteredMeshCount": 51
+    },
+    "rawRenderSha256": "b6b015b868c8c633e33c36d71c9a633a8e5358ac35712a5f398e34b7dc241efb",
+    "limitations": "Same-identity AI-body anchors, hand occlusion and visibility remain the main pipeline responsibility. Secondary parts require an independently authored offhand anchor."
+  },
+  "manifest": {
+    "frameWidth": 60,
+    "frameHeight": 60,
+    "worldWidth": 0.84375,
+    "worldHeight": 0.84375,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "directionOrder": [
+      "S",
+      "SW",
+      "W",
+      "NW",
+      "N",
+      "NE",
+      "E",
+      "SE"
+    ],
+    "mirror": false,
+    "fullFrame": false,
+    "jointLayer": true,
+    "attachmentFamily": "short",
+    "animations": {
+      "idle": {
+        "image": "modular-weapons/signature_walter_weapon.png",
+        "frames": 1,
+        "fps": 1,
+        "loop": true,
+        "directions": 8,
+        "frameWidth": 60,
+        "frameHeight": 60,
+        "grips": [
+          [
+            {
+              "x": 0.354402214065675,
+              "y": 0.20265327900775815,
+              "rotation": 1.9611154209274482
+            }
+          ],
+          [
+            {
+              "x": 0.7916146890653522,
+              "y": 0.16333671586364412,
+              "rotation": 2.483382759975821
+            }
+          ],
+          [
+            {
+              "x": 0.7958712045750398,
+              "y": 0.12602784171134354,
+              "rotation": 2.7066539359517723
+            }
+          ],
+          [
+            {
+              "x": 0.34376445982235426,
+              "y": 0.11258167339130268,
+              "rotation": 2.6094291297923298
+            }
+          ],
+          [
+            {
+              "x": 0.16226445260099165,
+              "y": 0.10207610185200196,
+              "rotation": 0.5480338563777438
+            }
+          ],
+          [
+            {
+              "x": 0.19171864426798113,
+              "y": 0.12472599832944932,
+              "rotation": 0.4320685480648798
+            }
+          ],
+          [
+            {
+              "x": 0.20412879542496018,
+              "y": 0.1620348724817499,
+              "rotation": 0.6496132763901484
+            }
+          ],
+          [
+            {
+              "x": 0.15623554017764577,
+              "y": 0.19214770746845744,
+              "rotation": 1.1621074820510449
+            }
+          ]
+        ]
+      }
+    }
+  }
+}

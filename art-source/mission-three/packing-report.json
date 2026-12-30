@@ -1,0 +1,657 @@
+{
+  "schema": "mission-three-soul-packing-v1",
+  "identity": "shipwrecked_soul",
+  "directions": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+  ],
+  "scale": 0.5482233502538071,
+  "baseline": 118,
+  "cleanup": "Alpha < 12 discarded; premultiplied bilinear downsampling. One shared scale for all figures; belt-root and foot registration only. Garment masks exclude hood/face/beard/hands/boots.",
+  "images": [
+    {
+      "id": "shipwrecked_soul_idle",
+      "character": "shipwrecked_soul",
+      "kind": "locomotion",
+      "image": "directional/shipwrecked_soul_idle.png",
+      "sha256": "653897d51b58776dfe2c254855cd975dcb1ba5e5a46f272c557d718f696d7b55",
+      "source": "art-source/mission-three/idle-source.png",
+      "sourceSha256": "85fd7c4fdc44b09ae227db4a03bc17113e33f3e14d7b042b05a83a742b9907d5",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "pivot": [
+        0.5,
+        0.921875
+      ],
+      "layout": {
+        "clips": [
+          {
+            "name": "idle",
+            "frames": 2,
+            "startColumn": 0
+          }
+        ]
+      },
+      "crops": [
+        [
+          {
+            "l": 329,
+            "r": 410,
+            "t": 4,
+            "b": 189,
+            "label": 1,
+            "root": 370
+          },
+          {
+            "l": 610,
+            "r": 691,
+            "t": 4,
+            "b": 189,
+            "label": 2,
+            "root": 651
+          }
+        ],
+        [
+          {
+            "l": 333,
+            "r": 407,
+            "t": 195,
+            "b": 383,
+            "label": 3,
+            "root": 370
+          },
+          {
+            "l": 616,
+            "r": 692,
+            "t": 195,
+            "b": 383,
+            "label": 4,
+            "root": 655
+          }
+        ],
+        [
+          {
+            "l": 341,
+            "r": 399,
+            "t": 387,
+            "b": 572,
+            "label": 5,
+            "root": 368
+          },
+          {
+            "l": 624,
+            "r": 682,
+            "t": 387,
+            "b": 572,
+            "label": 6,
+            "root": 651
+          }
+        ],
+        [
+          {
+            "l": 329,
+            "r": 409,
+            "t": 576,
+            "b": 763,
+            "label": 7,
+            "root": 369
+          },
+          {
+            "l": 611,
+            "r": 691,
+            "t": 576,
+            "b": 763,
+            "label": 8,
+            "root": 652
+          }
+        ],
+        [
+          {
+            "l": 327,
+            "r": 411,
+            "t": 768,
+            "b": 955,
+            "label": 9,
+            "root": 369
+          },
+          {
+            "l": 609,
+            "r": 693,
+            "t": 768,
+            "b": 956,
+            "label": 10,
+            "root": 651
+          }
+        ],
+        [
+          {
+            "l": 333,
+            "r": 400,
+            "t": 961,
+            "b": 1149,
+            "label": 11,
+            "root": 369
+          },
+          {
+            "l": 616,
+            "r": 683,
+            "t": 962,
+            "b": 1149,
+            "label": 12,
+            "root": 652
+          }
+        ],
+        [
+          {
+            "l": 338,
+            "r": 395,
+            "t": 1154,
+            "b": 1339,
+            "label": 13,
+            "root": 370
+          },
+          {
+            "l": 621,
+            "r": 678,
+            "t": 1154,
+            "b": 1339,
+            "label": 14,
+            "root": 652
+          }
+        ],
+        [
+          {
+            "l": 330,
+            "r": 408,
+            "t": 1344,
+            "b": 1530,
+            "label": 15,
+            "root": 370
+          },
+          {
+            "l": 613,
+            "r": 690,
+            "t": 1344,
+            "b": 1530,
+            "label": 16,
+            "root": 652
+          }
+        ]
+      ]
+    },
+    {
+      "id": "shipwrecked_soul_run",
+      "character": "shipwrecked_soul",
+      "kind": "locomotion",
+      "image": "directional/shipwrecked_soul_run.png",
+      "sha256": "cd4d398425f4fb2cc40b7e0fdeb74af44fcfe2987860a2d6a151896744306bee",
+      "source": "art-source/mission-three/run-source.png",
+      "sourceSha256": "280bceb3c7ad89738efcbd365898167317dd4cf368e381bccd70c9ec58138f3c",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "pivot": [
+        0.5,
+        0.921875
+      ],
+      "layout": {
+        "clips": [
+          {
+            "name": "run",
+            "frames": 4,
+            "startColumn": 0
+          }
+        ]
+      },
+      "crops": [
+        [
+          {
+            "l": 184,
+            "r": 274,
+            "t": 2,
+            "b": 188,
+            "label": 1,
+            "root": 230
+          },
+          {
+            "l": 385,
+            "r": 473,
+            "t": 3,
+            "b": 187,
+            "label": 3,
+            "root": 428
+          },
+          {
+            "l": 578,
+            "r": 670,
+            "t": 3,
+            "b": 188,
+            "label": 4,
+            "root": 626
+          },
+          {
+            "l": 777,
+            "r": 867,
+            "t": 2,
+            "b": 187,
+            "label": 2,
+            "root": 820
+          }
+        ],
+        [
+          {
+            "l": 180,
+            "r": 276,
+            "t": 190,
+            "b": 378,
+            "label": 5,
+            "root": 227
+          },
+          {
+            "l": 378,
+            "r": 475,
+            "t": 190,
+            "b": 378,
+            "label": 6,
+            "root": 423
+          },
+          {
+            "l": 576,
+            "r": 674,
+            "t": 190,
+            "b": 378,
+            "label": 7,
+            "root": 624
+          },
+          {
+            "l": 780,
+            "r": 873,
+            "t": 191,
+            "b": 377,
+            "label": 8,
+            "root": 823
+          }
+        ],
+        [
+          {
+            "l": 171,
+            "r": 282,
+            "t": 382,
+            "b": 569,
+            "label": 9,
+            "root": 227
+          },
+          {
+            "l": 378,
+            "r": 483,
+            "t": 382,
+            "b": 570,
+            "label": 10,
+            "root": 430
+          },
+          {
+            "l": 571,
+            "r": 685,
+            "t": 382,
+            "b": 569,
+            "label": 11,
+            "root": 630
+          },
+          {
+            "l": 775,
+            "r": 890,
+            "t": 382,
+            "b": 569,
+            "label": 12,
+            "root": 834
+          }
+        ],
+        [
+          {
+            "l": 176,
+            "r": 277,
+            "t": 573,
+            "b": 768,
+            "label": 13,
+            "root": 229
+          },
+          {
+            "l": 374,
+            "r": 476,
+            "t": 574,
+            "b": 768,
+            "label": 14,
+            "root": 427
+          },
+          {
+            "l": 578,
+            "r": 675,
+            "t": 574,
+            "b": 767,
+            "label": 15,
+            "root": 627
+          },
+          {
+            "l": 776,
+            "r": 876,
+            "t": 574,
+            "b": 767,
+            "label": 16,
+            "root": 827
+          }
+        ],
+        [
+          {
+            "l": 182,
+            "r": 277,
+            "t": 771,
+            "b": 966,
+            "label": 17,
+            "root": 229
+          },
+          {
+            "l": 383,
+            "r": 477,
+            "t": 771,
+            "b": 967,
+            "label": 18,
+            "root": 429
+          },
+          {
+            "l": 576,
+            "r": 673,
+            "t": 771,
+            "b": 967,
+            "label": 19,
+            "root": 625
+          },
+          {
+            "l": 777,
+            "r": 873,
+            "t": 771,
+            "b": 966,
+            "label": 20,
+            "root": 824
+          }
+        ],
+        [
+          {
+            "l": 178,
+            "r": 277,
+            "t": 969,
+            "b": 1159,
+            "label": 21,
+            "root": 227
+          },
+          {
+            "l": 377,
+            "r": 475,
+            "t": 969,
+            "b": 1159,
+            "label": 22,
+            "root": 426
+          },
+          {
+            "l": 573,
+            "r": 670,
+            "t": 970,
+            "b": 1159,
+            "label": 23,
+            "root": 622
+          },
+          {
+            "l": 768,
+            "r": 871,
+            "t": 970,
+            "b": 1157,
+            "label": 24,
+            "root": 821
+          }
+        ],
+        [
+          {
+            "l": 174,
+            "r": 280,
+            "t": 1158,
+            "b": 1342,
+            "label": 25,
+            "root": 225
+          },
+          {
+            "l": 373,
+            "r": 476,
+            "t": 1159,
+            "b": 1343,
+            "label": 27,
+            "root": 423
+          },
+          {
+            "l": 565,
+            "r": 674,
+            "t": 1158,
+            "b": 1340,
+            "label": 26,
+            "root": 621
+          },
+          {
+            "l": 768,
+            "r": 874,
+            "t": 1159,
+            "b": 1342,
+            "label": 28,
+            "root": 817
+          }
+        ],
+        [
+          {
+            "l": 175,
+            "r": 274,
+            "t": 1343,
+            "b": 1529,
+            "label": 29,
+            "root": 222
+          },
+          {
+            "l": 376,
+            "r": 474,
+            "t": 1343,
+            "b": 1529,
+            "label": 30,
+            "root": 422
+          },
+          {
+            "l": 577,
+            "r": 676,
+            "t": 1343,
+            "b": 1529,
+            "label": 31,
+            "root": 624
+          },
+          {
+            "l": 777,
+            "r": 877,
+            "t": 1343,
+            "b": 1529,
+            "label": 32,
+            "root": 823
+          }
+        ]
+      ]
+    },
+    {
+      "id": "shipwrecked_soul_talk",
+      "character": "shipwrecked_soul",
+      "kind": "locomotion",
+      "image": "directional/shipwrecked_soul_talk.png",
+      "sha256": "834a13216a42ec4fe893d4dd3cc1c37717f2ddf613656822ff9e1c6fb5956d7d",
+      "source": "art-source/mission-three/talk-source.png",
+      "sourceSha256": "73b19d182d9114f82ceef4762b538c1a9aaf67de65fd6611b7fad2c9c8f45edc",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "pivot": [
+        0.5,
+        0.921875
+      ],
+      "layout": {
+        "clips": [
+          {
+            "name": "talk",
+            "frames": 2,
+            "startColumn": 0
+          }
+        ]
+      },
+      "crops": [
+        [
+          {
+            "l": 342,
+            "r": 429,
+            "t": 5,
+            "b": 190,
+            "label": 1,
+            "root": 393
+          },
+          {
+            "l": 598,
+            "r": 702,
+            "t": 6,
+            "b": 190,
+            "label": 2,
+            "root": 652
+          }
+        ],
+        [
+          {
+            "l": 328,
+            "r": 429,
+            "t": 195,
+            "b": 383,
+            "label": 3,
+            "root": 396
+          },
+          {
+            "l": 592,
+            "r": 696,
+            "t": 195,
+            "b": 383,
+            "label": 4,
+            "root": 651
+          }
+        ],
+        [
+          {
+            "l": 331,
+            "r": 421,
+            "t": 385,
+            "b": 575,
+            "label": 5,
+            "root": 389
+          },
+          {
+            "l": 605,
+            "r": 690,
+            "t": 385,
+            "b": 576,
+            "label": 6,
+            "root": 648
+          }
+        ],
+        [
+          {
+            "l": 345,
+            "r": 446,
+            "t": 579,
+            "b": 765,
+            "label": 7,
+            "root": 379
+          },
+          {
+            "l": 597,
+            "r": 716,
+            "t": 580,
+            "b": 765,
+            "label": 8,
+            "root": 652
+          }
+        ],
+        [
+          {
+            "l": 342,
+            "r": 453,
+            "t": 768,
+            "b": 956,
+            "label": 9,
+            "root": 377
+          },
+          {
+            "l": 591,
+            "r": 719,
+            "t": 768,
+            "b": 957,
+            "label": 10,
+            "root": 649
+          }
+        ],
+        [
+          {
+            "l": 349,
+            "r": 449,
+            "t": 961,
+            "b": 1149,
+            "label": 11,
+            "root": 385
+          },
+          {
+            "l": 610,
+            "r": 711,
+            "t": 961,
+            "b": 1149,
+            "label": 12,
+            "root": 650
+          }
+        ],
+        [
+          {
+            "l": 354,
+            "r": 443,
+            "t": 1153,
+            "b": 1339,
+            "label": 13,
+            "root": 388
+          },
+          {
+            "l": 614,
+            "r": 707,
+            "t": 1153,
+            "b": 1339,
+            "label": 14,
+            "root": 649
+          }
+        ],
+        [
+          {
+            "l": 348,
+            "r": 428,
+            "t": 1343,
+            "b": 1530,
+            "label": 15,
+            "root": 395
+          },
+          {
+            "l": 611,
+            "r": 714,
+            "t": 1343,
+            "b": 1530,
+            "label": 16,
+            "root": 654
+          }
+        ]
+      ]
+    }
+  ]
+}

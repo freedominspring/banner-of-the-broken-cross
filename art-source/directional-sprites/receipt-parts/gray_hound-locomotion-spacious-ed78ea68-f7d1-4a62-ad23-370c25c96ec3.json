@@ -1,0 +1,43 @@
+{
+  "job": {
+    "id": "gray_hound-locomotion",
+    "character": "gray_hound",
+    "kind": "locomotion",
+    "columns": 6,
+    "rows": 8,
+    "reference": "art-source/directional-sprites/references/gray_hound.png",
+    "originalReference": "assets/sprites/refresh/gray_hound.png",
+    "referenceRect": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "description": "The exact original gray hound character in the reference.",
+    "rig": "hound",
+    "actorHeight": 1.4,
+    "clips": [
+      {
+        "name": "idle",
+        "startColumn": 0,
+        "frames": 2,
+        "loop": true
+      },
+      {
+        "name": "run",
+        "startColumn": 2,
+        "frames": 4,
+        "loop": true
+      }
+    ],
+    "prompt": "Use case: identity-preserve. Production retro fantasy game SPRITE animation atlas of the EXACT gray hound in the reference. Same lean grey wolfhound, fur pattern, amber eyes, leather collar, natural adult canine anatomy. Brand-new painted art, polished hand-painted early-2000s fantasy console style. EXACTLY SIX columns and EIGHT rows,48 complete separated whole-body canines. Wide landscape sheet. TRUE TRANSPARENT RGBA, no scene, floor, text, grids, shadows, frames, or other dogs. MASSIVE transparent horizontal gutters especially in profile rows: no two tails/noses touch and no clipping. Same body scale in ALL48 cells, allfourpawsandentiretailineverycell. Fixed moderately elevated gameplay camera. Rows1 FRONT dog facingviewer/S;2 FRONTLEFT/SW;3 pureLEFTSIDE/W nosetowardLEFT;4 BACKLEFT/NW showingbackrumpnotface;5 fullBACK/N;6 BACKRIGHT/NE showingbackrumpandrightside;7 pureRIGHTSIDE/E nosepointsRIGHT;8 FRONTRIGHT/SE. All eight genuinely different directions authored, no mirrored duplicates. EveryrowhasEXACTLY6dogs. WithinEVERYrow cols1-2 two relaxed IDLEbreathingposes, cols3-6 FOURdifferentconsecutive naturalquadrupedTROTposes alternating diagonal pawcontacts and passingsteps, elbows/hocks bent correctly, grounded feet, subtlehead/tailmovement. Col3firstdiagonalcontact,col5oppositecontact. No humanhands, no swords, no varyingbodyorcostume, no missingrow. Horizontal canine body fits completely within each generous cell without shrinking side-view dogs compared to front-view dogs."
+  },
+  "receipt": {
+    "id": "gray_hound-locomotion",
+    "source": "generated-images/exec-ed78ea68-f7d1-4a62-ad23-370c25c96ec3.png",
+    "asset": "art-source/directional-sprites/generated/gray_hound-locomotion-spacious-ed78ea68-f7d1-4a62-ad23-370c25c96ec3.png",
+    "selected": false,
+    "reviewStatus": "pending",
+    "prompt": "Use case: identity-preserve. Production retro fantasy game SPRITE animation atlas of the EXACT gray hound in the reference. Same lean grey wolfhound, fur pattern, amber eyes, leather collar, natural adult canine anatomy. Brand-new painted art, polished hand-painted early-2000s fantasy console style. EXACTLY SIX columns and EIGHT rows,48 complete separated whole-body canines. Wide landscape sheet. TRUE TRANSPARENT RGBA, no scene, floor, text, grids, shadows, frames, or other dogs. MASSIVE transparent horizontal gutters especially in profile rows: no two tails/noses touch and no clipping. Same body scale in ALL48 cells, allfourpawsandentiretailineverycell. Fixed moderately elevated gameplay camera. Rows1 FRONT dog facingviewer/S;2 FRONTLEFT/SW;3 pureLEFTSIDE/W nosetowardLEFT;4 BACKLEFT/NW showingbackrumpnotface;5 fullBACK/N;6 BACKRIGHT/NE showingbackrumpandrightside;7 pureRIGHTSIDE/E nosepointsRIGHT;8 FRONTRIGHT/SE. All eight genuinely different directions authored, no mirrored duplicates. EveryrowhasEXACTLY6dogs. WithinEVERYrow cols1-2 two relaxed IDLEbreathingposes, cols3-6 FOURdifferentconsecutive naturalquadrupedTROTposes alternating diagonal pawcontacts and passingsteps, elbows/hocks bent correctly, grounded feet, subtlehead/tailmovement. Col3firstdiagonalcontact,col5oppositecontact. No humanhands, no swords, no varyingbodyorcostume, no missingrow. Horizontal canine body fits completely within each generous cell without shrinking side-view dogs compared to front-view dogs."
+  }
+}

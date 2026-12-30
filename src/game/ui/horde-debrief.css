@@ -1,0 +1,61 @@
+.horde-debrief {
+  margin: .6rem 0 1rem;
+  padding: clamp(.7rem, 2vw, 1.1rem);
+  border: 1px solid #7c5528a6;
+  background: #f4ddae89;
+  color: #2b1a10;
+  font-family: Georgia, serif;
+  line-height: 1.25;
+}
+.horde-debrief__header, .horde-debrief__summary {
+  display: flex;
+  align-items: baseline;
+  gap: .55rem 1.2rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.horde-debrief h3, .horde-debrief h4 { margin: 0; color: #5a240e; }
+.horde-debrief h3 { font-size: clamp(1.2rem, 3vw, 1.65rem); }
+.horde-debrief h4 { margin-top: 1.1rem; border-top: 1px solid #7c552856; padding-top: .55rem; }
+.horde-debrief__skip {
+  padding: .3rem .55rem;
+  border: 1px solid #8a633c;
+  background: #f4e4c1;
+  color: #4b2713;
+  font: inherit;
+  cursor: pointer;
+}
+.horde-debrief__summary { justify-content: flex-start; margin: .55rem 0 .65rem; }
+.horde-debrief__summary > div { display: flex; align-items: baseline; gap: .45rem; }
+.horde-debrief__caption { color: #624324; font-size: .92em; }
+.horde-debrief__total, .horde-debrief__amount { font-variant-numeric: tabular-nums; }
+.horde-debrief__total { color: #762e13; font-size: clamp(1.5rem, 4vw, 2.25rem); font-weight: 700; }
+.horde-debrief__amount { color: #764016; white-space: nowrap; font-weight: 700; }
+.horde-debrief__amount[data-counted="true"] { color: #3e4820; }
+@media (prefers-reduced-motion: no-preference) {
+  .horde-debrief[aria-busy="true"] [data-counted="true"] {
+    display: inline-block;
+    animation: horde-tally-credit .22s ease-out;
+  }
+}
+@keyframes horde-tally-credit {
+  0% { transform: translateY(0); }
+  44% { transform: translateY(-.13em); }
+  100% { transform: translateY(0); }
+}
+.horde-debrief__roster { width: 100%; border-collapse: collapse; table-layout: auto; }
+.horde-debrief__roster :is(th,td) { padding: .29rem .38rem; border-top: 1px solid #8e63383a; text-align: right; }
+.horde-debrief__roster th:first-child { text-align: left; }
+.horde-debrief__roster thead th { color: #634424; font-size: .86em; }
+.horde-debrief :is(ol,ul) { list-style: none; padding: 0; margin: .3rem 0; }
+.horde-debrief__waves > li, .horde-debrief__banked { padding: .4rem .1rem; border-bottom: 1px solid #8e63383a; }
+.horde-debrief__earnings, .horde-debrief__weapons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .28rem .8rem;
+}
+.horde-debrief__earnings > li { display: inline-flex; gap: .35rem; align-items: baseline; }
+.horde-debrief__weapons > li { padding: .2rem .45rem; background: #55351217; border: 1px solid #8e63383a; }
+.horde-debrief__empty { margin: .3rem 0; color: #624324; font-style: italic; }
+.horde-debrief__banked .horde-debrief__caption { display: block; margin-top: .4rem; }
+.horde-debrief__status { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }

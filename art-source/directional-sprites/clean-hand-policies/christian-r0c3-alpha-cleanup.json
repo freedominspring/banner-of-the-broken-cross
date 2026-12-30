@@ -1,0 +1,279 @@
+{
+  "schema": "finite-reviewed-alpha-cleanup-v1",
+  "approved": true,
+  "review": "Main explicitly authorized ONLY these 23 alpha deletions on 2026-10-09 after viewing native pixel grid and exact mask. Preserve x449+ hair join, every hand/face pixel and ALL RGB. No generic baton cleanup.",
+  "bodyImage": "art-source/directional-sprites/hand-repaired/christian-clean-hands-v0170.png",
+  "parentImage": "art-source/directional-sprites/hand-repaired/christian-before-r0c3-alpha-50d8a42aecd3.png",
+  "parentHash": "50d8a42aecd3d58efbea5693ff1281bf17045c66efee4c248f647cd2e3ea4d65",
+  "actualbodyHash": "fba4c92072f548095666d2df6b268d1a4a10be6212b971c26868c5bd18409979",
+  "originalMarkerSource": "art-source/directional-sprites/generated/christian-modular-body-679a7dda-f104-48b3-8fc2-04b41dd162b9.png",
+  "originalMarkerSourceHash": "a2cda0788e47369ccf487b503cc370f6e4e17d7a99161c053ea289071541db53",
+  "previousAIParentImage": "art-source/directional-sprites/hand-repaired/christian-immediate-opaque-parent.png",
+  "previousAIParentHash": "ad9e54ba68a3a6efe2b05619eb928c4249c7f49e7435e5b6994d114ec11c1d92",
+  "nativeMask": "art-source/directional-sprites/clean-hand-policies/christian-r0c3-alpha-mask.png",
+  "nativeMaskHash": "dba4eb28dabff7400a6b9f5eed7d3a41a1219b287ce6e86e79b673a81599c72b",
+  "width": 1536,
+  "height": 1024,
+  "row": 0,
+  "column": 3,
+  "coordinateSpace": "Original unpadded source pixels",
+  "pixelCount": 23,
+  "spans": [
+    [
+      25,
+      441,
+      443
+    ],
+    [
+      26,
+      441,
+      448
+    ],
+    [
+      27,
+      441,
+      448
+    ],
+    [
+      28,
+      444,
+      447
+    ]
+  ],
+  "pixels": [
+    {
+      "x": 441,
+      "y": 25,
+      "rgba": [
+        109,
+        67,
+        40,
+        16
+      ]
+    },
+    {
+      "x": 442,
+      "y": 25,
+      "rgba": [
+        113,
+        68,
+        41,
+        24
+      ]
+    },
+    {
+      "x": 443,
+      "y": 25,
+      "rgba": [
+        112,
+        66,
+        38,
+        12
+      ]
+    },
+    {
+      "x": 441,
+      "y": 26,
+      "rgba": [
+        90,
+        52,
+        30,
+        85
+      ]
+    },
+    {
+      "x": 442,
+      "y": 26,
+      "rgba": [
+        70,
+        35,
+        15,
+        174
+      ]
+    },
+    {
+      "x": 443,
+      "y": 26,
+      "rgba": [
+        69,
+        33,
+        13,
+        163
+      ]
+    },
+    {
+      "x": 444,
+      "y": 26,
+      "rgba": [
+        77,
+        40,
+        18,
+        140
+      ]
+    },
+    {
+      "x": 445,
+      "y": 26,
+      "rgba": [
+        86,
+        46,
+        21,
+        114
+      ]
+    },
+    {
+      "x": 446,
+      "y": 26,
+      "rgba": [
+        94,
+        54,
+        25,
+        89
+      ]
+    },
+    {
+      "x": 447,
+      "y": 26,
+      "rgba": [
+        100,
+        57,
+        29,
+        74
+      ]
+    },
+    {
+      "x": 448,
+      "y": 26,
+      "rgba": [
+        105,
+        61,
+        33,
+        55
+      ]
+    },
+    {
+      "x": 441,
+      "y": 27,
+      "rgba": [
+        94,
+        55,
+        33,
+        21
+      ]
+    },
+    {
+      "x": 442,
+      "y": 27,
+      "rgba": [
+        78,
+        42,
+        22,
+        72
+      ]
+    },
+    {
+      "x": 443,
+      "y": 27,
+      "rgba": [
+        69,
+        35,
+        17,
+        118
+      ]
+    },
+    {
+      "x": 444,
+      "y": 27,
+      "rgba": [
+        67,
+        33,
+        14,
+        158
+      ]
+    },
+    {
+      "x": 445,
+      "y": 27,
+      "rgba": [
+        65,
+        31,
+        10,
+        185
+      ]
+    },
+    {
+      "x": 446,
+      "y": 27,
+      "rgba": [
+        69,
+        36,
+        13,
+        195
+      ]
+    },
+    {
+      "x": 447,
+      "y": 27,
+      "rgba": [
+        74,
+        38,
+        15,
+        201
+      ]
+    },
+    {
+      "x": 448,
+      "y": 27,
+      "rgba": [
+        86,
+        46,
+        20,
+        195
+      ]
+    },
+    {
+      "x": 444,
+      "y": 28,
+      "rgba": [
+        102,
+        62,
+        37,
+        18
+      ]
+    },
+    {
+      "x": 445,
+      "y": 28,
+      "rgba": [
+        98,
+        58,
+        33,
+        51
+      ]
+    },
+    {
+      "x": 446,
+      "y": 28,
+      "rgba": [
+        95,
+        57,
+        31,
+        79
+      ]
+    },
+    {
+      "x": 447,
+      "y": 28,
+      "rgba": [
+        88,
+        50,
+        25,
+        117
+      ]
+    }
+  ],
+  "operation": "Set only the alpha byte of these exact 23 pixels to zero; all other RGBA unchanged.",
+  "geometryHash": "78eece01c95c2d5eaf817a6ba135bd03fd3e7fdcb3f2978cd0620c889561f82f",
+  "padding": 0
+}
+

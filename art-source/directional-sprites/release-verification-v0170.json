@@ -1,0 +1,95 @@
+{
+  "schema": "directional-release-verification-v1",
+  "version": "0.17.0",
+  "reviewedAt": "2026-10-09",
+  "reviewer": "MAIN",
+  "manifestSha256": "4d0d86d882dd4ac393d4c3e6e67cd9d6c1e0ef8dda6411dff61ea53a7f35dbd0",
+  "assetFingerprint": "471704bd7e0a41ebdf88aeea2d6ee4bd8536d73fdfa2ba459c0984e84b49b248",
+  "runtimeIntegration": {
+    "newPaintedAtlases": 126,
+    "newPaintedIdentities": 89,
+    "speciesAppropriateModularIdentities": 90,
+    "temporaryLegacyArtworkException": "orc_grunt",
+    "reviewedMarkerFreeHumanoidSources": 32,
+    "reviewedSourceCombatCells": 3072,
+    "independentWeaponAssets": 63,
+    "independentAccessoryAssets": 8,
+    "fullFrameEquipmentReplacements": 0
+  },
+  "sourceReceipts": [
+    { "path": "clean-hand-artwork.json", "sha256": "e3bb046bb006c908f558a0daf399e0b4607c4c60df0a3163850345fb5a6b07c7", "note": "Immutable generation-time prompt/parent provenance; historical runtimeIntegrated flags are not overwritten." },
+    { "path": "hero-clean-body-integration.json", "sha256": "057705415b86dc70925c0ded898a094f5bf24d778ab5ccaae1be44070b1422fb" },
+    { "path": "npc-clean-body-integration.json", "sha256": "37e6bbe7d75746c4b9ba11d79cbe80a2404d24f2a074776f7b46eeee6b32c969" },
+    { "path": "clean-body-layout-review.json", "sha256": "9e8b6a9d2d76add8620cdfb8c6eb6f694d5f4e83222346d2df5356c4cb2b7c4f", "note": "Six lossless masked integer translations, including identical translations for primary and independently authored secondary palms; no redraw, scaling or mirroring." },
+    { "path": "bull-clean-body-ground-review.json", "sha256": "f7379d16a68cd2fb21782df350158129609bb5ba3d6edac29f17e907633c099b", "note": "One standing-ground reference per direction shared by every pose." },
+    { "path": "clean-body-policies/npc/shadow_binder.json", "sha256": "aa2399d70fe1599c208e0e60eef06cb25e3b56130edc83389c1472e58550ff6d", "note": "Hash-bound once-only two-pixel transparent outer margin; all source RGBA pixels preserved." },
+    { "path": "clean-hand-policies/christian-r0c3-alpha-cleanup.json", "note": "Finite 23-pixel detached-artifact alpha-only cleanup; source RGB and all other RGBA unchanged." }
+  ],
+  "mechanicalVerification": {
+    "strictCPU": {
+      "command": "SPRITE_REQUIRE_EIGHT_WAY=1 SPRITE_REQUIRE_MODULAR=1 SPRITE_REQUIRE_BODY_PIXELS=1 npm test -- --maxWorkers=1 --reporter=json --outputFile=screenshots/directional-review/final-cpu-report.json",
+      "passed": 1272,
+      "failed": 0,
+      "intentionalBaselineSkips": 13,
+      "total": 1285
+    },
+    "productionBuild": "TypeScript and Vite passed on the frozen runtime",
+    "gameplayRegressions": {
+      "receipt": "screenshots/directional-review/live-fit/frozen-471704bd7e0a41eb/final-regressions-report.json",
+      "campaignExitCode": 0,
+      "campaign": "Seven independent cells; exact custom roster; inventory, shop, exchange, essential-item warning, controller, Lothen followers, choices, co-op and objective checks passed.",
+      "hordeExitCode": 0,
+      "hordeChecksPassed": 23,
+      "horde": "Automatic rounds, no Campaign gating, physical ascending/descending stairs, countdown preservation, floor danger, training, inventory and persistent match rewards passed.",
+      "frozenImageAndMaskHashesUnchanged": 415
+    },
+    "actualDirectionalPack": "126 approved atlases passed the real packer and all pixel/gutter/physical-size guards",
+    "strictGPU": {
+      "reportDirectory": "screenshots/directional-review/live-fit/frozen-471704bd7e0a41eb",
+      "mechanicalPass": true,
+      "roster": 90,
+      "movementWallCoopPauseChecks": "passed",
+      "equipmentSubmissions": 3360,
+      "combatActors": 32,
+      "combatActions": ["light1", "heavy", "ranged", "block", "hit", "death"],
+      "views": 8,
+      "cameraHeadings": 2,
+      "combatSubmissions": 6144,
+      "maximumJointError": 2.383509523085081e-7,
+      "assetFailures": 0,
+      "archivedCharacterMeshRequests": 0,
+      "note": "The initial harness compared an omitted default body rotation with undefined. The corrected harness checks all 20 uploaded fields, including finite required/joint arguments, and preserves the failed attempt separately. No game/runtime change was needed. Two favicon 404s are not sprite failures."
+    }
+  },
+  "mainLiveFitReview": {
+    "approved": true,
+    "method": "Main personally inspected actual production WebGL framebuffer galleries, separately from source approval and mechanical assertions.",
+    "sheets": [
+      "hero-christian-cycle-01", "hero-wayward-cycle-01", "hero-natalie-cycle-01", "hero-edmund-cycle-01", "hero-kayfa-cycle-01",
+      "hero-bard-cycle-01", "hero-aseel-cycle-01", "hero-stone-cycle-01", "hero-amara-cycle-01", "hero-walter-cycle-01",
+      "npc-combat-cycle-001", "npc-combat-cycle-002", "npc-combat-cycle-003", "npc-combat-cycle-004", "npc-combat-cycle-005",
+      "npc-combat-cycle-006", "npc-combat-cycle-007", "npc-combat-cycle-008", "npc-combat-cycle-009", "npc-combat-cycle-010", "npc-combat-cycle-011",
+      "npc-councilor-nine-categories", "npc-copyist-nine-categories", "creatures-species-slots"
+    ],
+    "findings": [
+      "Canonical identity, costume and semantic facing stay coherent across the eight views.",
+      "Held equipment follows the actual painted palm; independently authored offhands are used only where present.",
+      "Explicitly occluded palms do not attach equipment to the other empty hand.",
+      "No registration-marker residue, duplicated default weapons, opaque matte, missing body or nonfinite layer was found in these galleries.",
+      "Fixed roots, transparent margins and lossless layout repairs remain visually natural.",
+      "Species core accents are permitted; generic creature neck slots remain unavailable."
+    ],
+    "diagnostics": {
+      "intentionallyUnavailableCategoryViews": 56,
+      "unavailabilityReason": "No invented face-safe head prop, paired limb tracks, or un-authored Copyist heavy attack. Item statistics remain intact.",
+      "framebufferEdgeContacts": 343,
+      "edgeContactReview": "Diagnostic tile-boundary contact includes weapon reach and is not an asset-crop failure. Reviewed galleries show the expected poses and layer connections."
+    }
+  },
+  "scopeLimits": [
+    "Clothing supports protected colour variants and limited accessory accents, not arbitrary replacement outfits or an infinite wardrobe.",
+    "Paired boots/bracers and unsafe head attachments remain hidden until independently authored tracks/assets exist.",
+    "Orc Grunt retains all existing artwork temporarily by explicit user choice.",
+    "No save schema, economy, character statistics, progression, campaign scripting or gameplay balance changes."
+  ]
+}

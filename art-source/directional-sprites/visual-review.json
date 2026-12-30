@@ -1,0 +1,782 @@
+{
+  "schema": "directional-art-human-review-v1",
+  "reviewedAt": "2026-10-09",
+  "reviewer": "main",
+  "evidence": [
+    "screenshots/directional-review/all-eight-view-001.png through all-eight-view-030.png",
+    "screenshots/directional-review/modular-grips/identities-01.png through identities-08.png",
+    "screenshots/directional-review/modular-grips/missing-01.png through missing-05.png",
+    "screenshots/directional-review/edge-contacts/christian-locomotion/contact-sheet.png",
+    "screenshots/directional-review/source-edges/",
+    "Original spacious Sparrow/Grayhound and all five natural creature combat sources; five actual replacement direction strips",
+    "screenshots/directional-review/clean-body-grips/ and npc-clean-body-proposals/: all32 humanoids, ALL96 combat poses each",
+    "art-source/directional-sprites/clean-hand-artwork.json and approved clean-body-policies/; Christian23-pixel alpha-only mask receipt"
+  ],
+  "geometry": "Source rectangles/lossless scale-1 regrids and whole-source physical calibration, never mirrored/repeated views or per-pose anatomical resizing.",
+  "exception": [
+    {
+      "character": "orc_grunt",
+      "date": "2026-10-08",
+      "scope": "Retain all currently shipped sprite artwork temporarily; add modular accessories and attachment metadata. No new body bake.",
+      "reason": "User explicitly selected Keep its current sprites temporarily after two image-service output rejections."
+    }
+  ],
+  "selected": [
+    {
+      "id": "wayward-locomotion",
+      "character": "wayward",
+      "asset": "art-source/directional-sprites/cleaned/wayward-locomotion-initial.png",
+      "sha256": "9cdbeb91886ac02f16eba4c3577390b1367c91503702f4833e87253f5f65edd8"
+    },
+    {
+      "id": "natalie-locomotion",
+      "character": "natalie",
+      "asset": "art-source/directional-sprites/cleaned/natalie-locomotion-initial.png",
+      "sha256": "00687053e0fb7a2559f7a4c02b001e7066b4f628143c4e4fb634d242b03e1c37"
+    },
+    {
+      "id": "christian-locomotion",
+      "character": "christian",
+      "asset": "art-source/directional-sprites/regridded/christian-locomotion.png",
+      "sha256": "50ea3a9c9218af644ecb7adcaf2807f1167bd856b41ff40157939c0dffd49a99"
+    },
+    {
+      "id": "edmund-locomotion",
+      "character": "edmund",
+      "asset": "art-source/directional-sprites/cleaned/edmund-locomotion-guide.png",
+      "sha256": "7a1ddc50c914e42a94c37999cbd0ff5ba49f8d139b839605836fdc1379541553"
+    },
+    {
+      "id": "bard-locomotion",
+      "character": "bard",
+      "asset": "art-source/directional-sprites/cleaned/bard-locomotion-guide.png",
+      "sha256": "8958856df628cfdcf855d1cf6963827b5e02f102101669e79e634706ec466b9d"
+    },
+    {
+      "id": "thomas-locomotion",
+      "character": "thomas",
+      "asset": "art-source/directional-sprites/cleaned/thomas-locomotion-guide.png",
+      "sha256": "a23569ed15c6e7364eab942a52943b7d582cfbee476fd7bca56071c54e47b8ab"
+    },
+    {
+      "id": "arabian_king-locomotion",
+      "character": "arabian_king",
+      "asset": "art-source/directional-sprites/cleaned/arabian_king-locomotion-a56a92f1-bacf-4c68-ae05-136ac52ba40a.png",
+      "sha256": "d05a8127f747f3577cb97b13e26149a4d3c49662995c0315c1f0a00903f1dfc6"
+    },
+    {
+      "id": "egyptian_queen-locomotion",
+      "character": "egyptian_queen",
+      "asset": "art-source/directional-sprites/cleaned/egyptian_queen-locomotion-5f6afa5d-e98c-4688-be88-33fed16ab9f4.png",
+      "sha256": "0d868a617c0f34456e2518d2c6b8005bb3e922e0317cdddf8871e0a6cffa39eb"
+    },
+    {
+      "id": "english_lord-locomotion",
+      "character": "english_lord",
+      "asset": "art-source/directional-sprites/cleaned/english_lord-locomotion-ebf22b64-6e17-41aa-847e-299f8abe2f76.png",
+      "sha256": "6611641a5cde431c1f7e0822985f9882a40e0763dc3e45ea66fc59ccc2eb4f0f"
+    },
+    {
+      "id": "king_charles-locomotion",
+      "character": "king_charles",
+      "asset": "art-source/directional-sprites/cleaned/king_charles-locomotion-1281901f-f92a-4b09-9ba3-34ed1dc79363.png",
+      "sha256": "c3f7dea893f30b68d970ee68305abcd893ad8d9409267b6825acf50ff0f5be14"
+    },
+    {
+      "id": "dominion_guard-locomotion",
+      "character": "dominion_guard",
+      "asset": "art-source/directional-sprites/cleaned/dominion_guard-locomotion-c36ae791-888f-4cf8-b640-410ed203432f.png",
+      "sha256": "1c09d4fdbad5aa86e0411dba55aa358249a2be6aca75a76168e8efe25583fc9c"
+    },
+    {
+      "id": "tavern_drunk-locomotion",
+      "character": "tavern_drunk",
+      "asset": "art-source/directional-sprites/cleaned/tavern_drunk-locomotion-4baf115d-1a29-4599-97cd-9dcb601bc0ca.png",
+      "sha256": "feae38cf711ee59d8c37c8e397c46de93f229154e61cb10e098ef2936d0b93ca"
+    },
+    {
+      "id": "basement_elder-locomotion",
+      "character": "basement_elder",
+      "asset": "art-source/directional-sprites/cleaned/basement_elder-locomotion-299b97e7-bec5-494d-b6a1-00243f734338.png",
+      "sha256": "ae9353e6a79769e1e83b1f6d45719a1f6e7297765902ae9e0c08991e6365727f"
+    },
+    {
+      "id": "basement_machinist-locomotion",
+      "character": "basement_machinist",
+      "asset": "art-source/directional-sprites/cleaned/basement_machinist-locomotion-2d649ad3-cb9c-4018-86a2-8e219116fe92.png",
+      "sha256": "7caf0e263727cd41663ce2d1c7eacc795be1cdae163354d3b8ae7e6c81e039de"
+    },
+    {
+      "id": "basement_youth-locomotion",
+      "character": "basement_youth",
+      "asset": "art-source/directional-sprites/cleaned/basement_youth-locomotion-24d59434-cc0f-4999-b361-c5161bbcc2e6.png",
+      "sha256": "488e0c9074d617489c4f9c6db25fd22757611b88f6657fc92f9b263dc2449504"
+    },
+    {
+      "id": "copyist-locomotion",
+      "character": "copyist",
+      "asset": "art-source/directional-sprites/cleaned/copyist-locomotion-91201e38-23a3-44bc-90f9-84df60656ea7.png",
+      "sha256": "70c64b30649bf3869a1d572f66038bf46eb8e2b7e8ad77ed7ec05634e10a0974"
+    },
+    {
+      "id": "councilor-locomotion",
+      "character": "councilor",
+      "asset": "art-source/directional-sprites/cleaned/councilor-locomotion-0a383f38-ba47-4408-92df-cb97553b115f.png",
+      "sha256": "a5ea6d3b77f5421bd365609f1eedad976ab96328551feb32c1483db8e2fdb958"
+    },
+    {
+      "id": "disciple_andrew-locomotion",
+      "character": "disciple_andrew",
+      "asset": "art-source/directional-sprites/cleaned/disciple_andrew-locomotion-d3938096-462c-45c8-9420-df2b41006036.png",
+      "sha256": "72d6f1af5446084640c4233c2a489daeb39a26fc89c24080e474ef7d802c6a14"
+    },
+    {
+      "id": "disciple_james-locomotion",
+      "character": "disciple_james",
+      "asset": "art-source/directional-sprites/cleaned/disciple_james-locomotion-893dd197-e08b-459d-8da5-08d1788a361d.png",
+      "sha256": "d3839379dcd335510a0faf34f2689b5b1b44aae72c0c60e65f79c20c122d097a"
+    },
+    {
+      "id": "disciple_john-locomotion",
+      "character": "disciple_john",
+      "asset": "art-source/directional-sprites/cleaned/disciple_john-locomotion-c20709a3-0ae2-454f-ac61-b0d9eb2386fa.png",
+      "sha256": "0c10a1fcf0820c36eb9b2d05854f47f471901d7275d6de34f8281adf1a7a2ab6"
+    },
+    {
+      "id": "disciple_mary-locomotion",
+      "character": "disciple_mary",
+      "asset": "art-source/directional-sprites/cleaned/disciple_mary-locomotion-679729bb-d319-4d01-b1d9-85077cf3c0e1.png",
+      "sha256": "e214f93b697edd6134ef64a7703a125ef0e351e50a0bf05de2d7342b46cde7ee"
+    },
+    {
+      "id": "disciple_matthew-locomotion",
+      "character": "disciple_matthew",
+      "asset": "art-source/directional-sprites/cleaned/disciple_matthew-locomotion-5878d084-b7b7-4b16-8aca-012913ba0e65.png",
+      "sha256": "8b94d9f2cc7d0ebd27ab3abd67353bdd61d2d2257d8f3fd9204541e966187805"
+    },
+    {
+      "id": "disciple_peter-locomotion",
+      "character": "disciple_peter",
+      "asset": "art-source/directional-sprites/cleaned/disciple_peter-locomotion-564cd532-880d-4295-80d7-5762734e4967.png",
+      "sha256": "5a59c9ca32678d312154c7b15da46efbd1757a92cb42fc7c64a0397086542d7d"
+    },
+    {
+      "id": "disciple_philip-locomotion",
+      "character": "disciple_philip",
+      "asset": "art-source/directional-sprites/cleaned/disciple_philip-locomotion-8da853ab-425b-4821-a751-cf9bc1b19353.png",
+      "sha256": "768fda84f271687bf11da998e20981d82ffd843768106f7712ca0d4ec739f5be"
+    },
+    {
+      "id": "disciple_thomas-locomotion",
+      "character": "disciple_thomas",
+      "asset": "art-source/directional-sprites/cleaned/disciple_thomas-locomotion-fcbfe163-86ea-4b13-bb23-f0c6f491a7e4.png",
+      "sha256": "25f74c9507e215a0c92da4acc767aea706a6454960088aaa1640a86569f77af1"
+    },
+    {
+      "id": "dream_crowd_1-locomotion",
+      "character": "dream_crowd_1",
+      "asset": "art-source/directional-sprites/cleaned/dream_crowd_1-locomotion-29e78a6d-c80a-4709-bc5f-acf41958589e.png",
+      "sha256": "e7fa4f66579522df12fcaca4b3caf51677b1a0770e372d77c24114dcb568ea86"
+    },
+    {
+      "id": "dream_crowd_2-locomotion",
+      "character": "dream_crowd_2",
+      "asset": "art-source/directional-sprites/cleaned/dream_crowd_2-locomotion-da764a82-0348-4675-90cf-c5649f8fe1c9.png",
+      "sha256": "4445826c48408929670f7ce28e0eb890783d3ed4603945f5c031944b182e6721"
+    },
+    {
+      "id": "dream_crowd_3-locomotion",
+      "character": "dream_crowd_3",
+      "asset": "art-source/directional-sprites/cleaned/dream_crowd_3-locomotion-e6d776bc-eedf-4ce7-a86b-04ed2ef74148.png",
+      "sha256": "c3469e4b02d95d30a56be859ab631b35b6c38dcb0c760848c33f596b6359d792"
+    },
+    {
+      "id": "dream_crowd_4-locomotion",
+      "character": "dream_crowd_4",
+      "asset": "art-source/directional-sprites/cleaned/dream_crowd_4-locomotion-8f178690-92a1-46cb-a576-ab5e05e8de44.png",
+      "sha256": "aa00a0ccbfdbec76d099673199ec4f5647faa93a2f6d7ca0a9cb8a4c2cd6353a"
+    },
+    {
+      "id": "dream_crowd_5-locomotion",
+      "character": "dream_crowd_5",
+      "asset": "art-source/directional-sprites/cleaned/dream_crowd_5-locomotion-5bcc1346-b72e-461e-a58e-9ccfaf215a1e.png",
+      "sha256": "fa667fc3a26a3be8a55e9801c81cc5cf18d333de1c25ab044bb4d109cd67d93f"
+    },
+    {
+      "id": "magisterium_priest-locomotion",
+      "character": "magisterium_priest",
+      "asset": "art-source/directional-sprites/cleaned/magisterium_priest-locomotion-f0af323a-4424-4917-8f4f-6bdc012c8c6f.png",
+      "sha256": "469891dfde199fb04becdf833aaa6bdf1c8cabcf12e43b4f184db91f23b53a42"
+    },
+    {
+      "id": "merchant-locomotion",
+      "character": "merchant",
+      "asset": "art-source/directional-sprites/cleaned/merchant-locomotion-c3ac9c94-d0ba-4e01-98e4-a12c596a7360.png",
+      "sha256": "10b2a98006e3e6f8245961ece582cd1a98b96d646624310ae15976606599127b"
+    },
+    {
+      "id": "modern_child-locomotion",
+      "character": "modern_child",
+      "asset": "art-source/directional-sprites/cleaned/modern_child-locomotion-4523b780-e3ce-48f1-942b-5d6b2fa6443c.png",
+      "sha256": "2989b3c622a7df1fe56c54d51ee65f7b586054e59073d65a5c3d77e53721d027"
+    },
+    {
+      "id": "modern_parent-locomotion",
+      "character": "modern_parent",
+      "asset": "art-source/directional-sprites/cleaned/modern_parent-locomotion-47764b2f-a7af-4e83-9b29-48c6451194af.png",
+      "sha256": "f76a5f3ddfe8bae236b5d9053069b307440fb587b5769e59ba0cf1981ceb747b"
+    },
+    {
+      "id": "nicanor-locomotion",
+      "character": "nicanor",
+      "asset": "art-source/directional-sprites/cleaned/nicanor-locomotion-3b7d047c-4d52-42bf-89fa-c18b432a7369.png",
+      "sha256": "4989084f3754d14d176c995f41a773a44e01953236e3e15f149f51868664feb7"
+    },
+    {
+      "id": "salome-locomotion",
+      "character": "salome",
+      "asset": "art-source/directional-sprites/cleaned/salome-locomotion-9fc2c493-c811-40ef-bcb2-899fd1b11fbc.png",
+      "sha256": "c99436539b42c6b8e35a4149f4e469833c432e5510894854b82b6467f39f3cbc"
+    },
+    {
+      "id": "teacher-locomotion",
+      "character": "teacher",
+      "asset": "art-source/directional-sprites/cleaned/teacher-locomotion-e12dbf31-c066-4b71-b5bf-50fe823dd18d.png",
+      "sha256": "f9f4fd357b5feb8b5f5c74e92580fcec12f62907748c7408183541fc43809bd2"
+    },
+    {
+      "id": "tomas-locomotion",
+      "character": "tomas",
+      "asset": "art-source/directional-sprites/cleaned/tomas-locomotion-871c80b2-e7e3-46f3-876a-414750221dde.png",
+      "sha256": "0aa2d3ef6fa4f11693e6461cae80c2e1dfdc4fddd570e332d0f63109de0028ce"
+    },
+    {
+      "id": "baker-locomotion",
+      "character": "baker",
+      "asset": "art-source/directional-sprites/cleaned/baker-locomotion-f5932e7e-5b6d-4899-a43d-ccffb71a4e79.png",
+      "sha256": "1e782ef438cb8c215786300737a0d9a8dca9c5bbdb2c55f78e2c7a098b606ee4"
+    },
+    {
+      "id": "basement_friend-locomotion",
+      "character": "basement_friend",
+      "asset": "art-source/directional-sprites/cleaned/basement_friend-locomotion-17630e4b-bfcf-4631-9f78-a23549f69331.png",
+      "sha256": "ba878fe9634d14892052f7be714601d7dba786987e8f48a0be1cd6a2b1c0b24d"
+    },
+    {
+      "id": "cafe_barista-locomotion",
+      "character": "cafe_barista",
+      "asset": "art-source/directional-sprites/cleaned/cafe_barista-locomotion-38d7f73f-7040-41f9-997e-049d7d412c2e.png",
+      "sha256": "2b3abee713e491da66025da7ad3c76bed07b806022d980edd19098d8f7820c69"
+    },
+    {
+      "id": "cafe_server-locomotion",
+      "character": "cafe_server",
+      "asset": "art-source/directional-sprites/cleaned/cafe_server-locomotion-68fb6ec5-7963-4494-8786-991cda488355.png",
+      "sha256": "4ce2f4999ee0fc4f2945335163ec42ebe730eca488387330b0bb1c2749e2d6aa"
+    },
+    {
+      "id": "crowned_child-locomotion",
+      "character": "crowned_child",
+      "asset": "art-source/directional-sprites/cleaned/crowned_child-locomotion-a30d44ea-f66f-4c71-97e2-437a562a498f.png",
+      "sha256": "cd4ebd31157901f82ea0e90125a14bde80390dac4c9163efce48c9e1f208b635"
+    },
+    {
+      "id": "gate_medic-locomotion",
+      "character": "gate_medic",
+      "asset": "art-source/directional-sprites/cleaned/gate_medic-locomotion-8524832a-80c7-4331-b15b-357fda9e0e40.png",
+      "sha256": "3eeae17d17afb95ad0fb72664a4401c092f0e6cfa22e487442e7a9065058a1f4"
+    },
+    {
+      "id": "gate_soldier-locomotion",
+      "character": "gate_soldier",
+      "asset": "art-source/directional-sprites/cleaned/gate_soldier-locomotion-afba4f2e-c4ca-4b2e-92a9-204fe7dc4037.png",
+      "sha256": "eb2a860e407b497b5f08bfb668dc2ab0aa3e9d1e19ad6eaec507da0ade3f02cf"
+    },
+    {
+      "id": "injured_scout-locomotion",
+      "character": "injured_scout",
+      "asset": "art-source/directional-sprites/cleaned/injured_scout-locomotion-0004ad41-cb73-4395-993a-e427e67a70b0.png",
+      "sha256": "6e78b66eed86888e7929ce9937d5b46305998f828483785e049179cb32a6457d"
+    },
+    {
+      "id": "medieval_child-locomotion",
+      "character": "medieval_child",
+      "asset": "art-source/directional-sprites/cleaned/medieval_child-locomotion-f9c32748-4400-4027-9a79-7ac36157234d.png",
+      "sha256": "4a94c4eb62e384c63dec40d4ab8382b29c66bfb330c3410c7f38af49aa62209b"
+    },
+    {
+      "id": "medieval_mother-locomotion",
+      "character": "medieval_mother",
+      "asset": "art-source/directional-sprites/cleaned/medieval_mother-locomotion-f48626c6-a7ca-41f9-94fd-0cfad66d7d86.png",
+      "sha256": "685f80152ce7f82c520612474758f93962401a0938b6318d65be5b87e4ca7af7"
+    },
+    {
+      "id": "modern_driver-locomotion",
+      "character": "modern_driver",
+      "asset": "art-source/directional-sprites/cleaned/modern_driver-locomotion-0cba1c2d-c365-46da-9822-bf796abff1bd.png",
+      "sha256": "5da025ea311cea3dc9713033e39ef99f4efa8d921a26a022dc0d7716bce85895"
+    },
+    {
+      "id": "modern_shopper-locomotion",
+      "character": "modern_shopper",
+      "asset": "art-source/directional-sprites/cleaned/modern_shopper-locomotion-fb84db53-f136-47f5-af9e-aabbdb91d5d5.png",
+      "sha256": "d0915838e904e92fd0d019d6edd964ce9f90432b3abd5b4d5bf84cf63791df6e"
+    },
+    {
+      "id": "mourner-locomotion",
+      "character": "mourner",
+      "asset": "art-source/directional-sprites/cleaned/mourner-locomotion-fb912474-5859-418e-8849-b175079b524c.png",
+      "sha256": "89c6fbe3830af8e2a4df296c7f63ba99f9292e19c69af810f89fdb72dfc379f0"
+    },
+    {
+      "id": "onion_seller-locomotion",
+      "character": "onion_seller",
+      "asset": "art-source/directional-sprites/cleaned/onion_seller-locomotion-1cb1e7de-6fda-434a-b013-48fa8940aaa8.png",
+      "sha256": "973f5513163499108dfe2e8c2f43487a968e6bfed52fc54cce285be2e4ce98b0"
+    },
+    {
+      "id": "orc_shieldbearer-locomotion",
+      "character": "orc_shieldbearer",
+      "asset": "art-source/directional-sprites/cleaned/orc_shieldbearer-locomotion-c4038717-3a69-4bac-a094-13b5b20d8dc0.png",
+      "sha256": "c3d638be5ee71593fb46a8f62ddcf70d6250b8da503bcfaf4e8f926986a28e53"
+    },
+    {
+      "id": "orc_spearman-locomotion",
+      "character": "orc_spearman",
+      "asset": "art-source/directional-sprites/cleaned/orc_spearman-locomotion-392067b6-ad81-4036-8e4b-6b63fd03472c.png",
+      "sha256": "0a97a6dbd7ceb83dc9e26338b91666be826e507502bc9dd2fb02af066ff7e5aa"
+    },
+    {
+      "id": "refugee_vendor-locomotion",
+      "character": "refugee_vendor",
+      "asset": "art-source/directional-sprites/cleaned/refugee_vendor-locomotion-10065675-25bd-4793-b568-b3a92fafbfa3.png",
+      "sha256": "89b69062b351efaa11035dd44b03c3b04b0e698bb374b895b9541a3211eccbc0"
+    },
+    {
+      "id": "refugee_worker-locomotion",
+      "character": "refugee_worker",
+      "asset": "art-source/directional-sprites/cleaned/refugee_worker-locomotion-624e35c9-f7f5-454d-8661-91df9433dd0e.png",
+      "sha256": "ffe6466196c0c0d84bab4e1046e06b806e82cd99f19818de8c8019a6afb13f8d"
+    },
+    {
+      "id": "roofer-locomotion",
+      "character": "roofer",
+      "asset": "art-source/directional-sprites/cleaned/roofer-locomotion-f0b70b40-1e20-4214-a6fa-b886f1defef9.png",
+      "sha256": "1e9a0e2f436a9e382283ecd953df5f8d70c621c6b7a318f85477c0145c5daff3"
+    },
+    {
+      "id": "widow-locomotion",
+      "character": "widow",
+      "asset": "art-source/directional-sprites/cleaned/widow-locomotion-d987de8b-ff8f-4464-a845-0572aee62f4d.png",
+      "sha256": "95c950485174b88647d607076ccd7983137af15fde8cdf970520578416641718"
+    },
+    {
+      "id": "orc_archer-locomotion",
+      "character": "orc_archer",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-f2dbc63c-e8b8-4f45-8995-608fe7c109c0.png",
+      "sha256": "f36bf6756e2f09cc48faa1d6dfca109092b641235d09b57ad0ef86d630c7547e"
+    },
+    {
+      "id": "masked_eight_hare-locomotion",
+      "character": "masked_eight_hare",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-a0aeda29-4f5b-45fa-9fa0-93a48d1846a5.png",
+      "sha256": "187fb9ff7f47de2166d191427390b604b19ba40048494916860bc85af8bfcba9"
+    },
+    {
+      "id": "orc_brute-locomotion",
+      "character": "orc_brute",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-7b1c7c8e-05d5-4ebb-bb31-ec5b40a5d972.png",
+      "sha256": "af452d82b85eda1fdd9d64f3c999cd133cb95e5b858f03f79140436f59f77b29"
+    },
+    {
+      "id": "hooded_servant-locomotion",
+      "character": "hooded_servant",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-6ed47ed0-86be-4750-81d1-5bbcab0c7fbb.png",
+      "sha256": "0ac0165df98191dbc3ccbcfc926bf6c0b5e1bb52851f14ef3d82e3aee5b7d579"
+    },
+    {
+      "id": "masked_eight-locomotion",
+      "character": "masked_eight",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-a047c8d2-1fdd-4ba7-9a14-620008677bee.png",
+      "sha256": "afbe8486ca35d20b0d6fb439139d7f1af35feab0f389b1359a94237df01c15a9"
+    },
+    {
+      "id": "hook_blade-locomotion",
+      "character": "hook_blade",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-e5f194d1-7ac7-49c5-9600-ab8b4bfe935f.png",
+      "sha256": "dcf38b60bfb6ea6f7beff7f8c627ee91b65d1f011d1c2e3c9be25130dfaadde3"
+    },
+    {
+      "id": "kayfa-locomotion",
+      "character": "kayfa",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-b345c678-adbf-46c7-9850-51e7ea64cc0c.png",
+      "sha256": "f09eaafbcbbecebb4729b0c515187261c7e7b1db0acfb6e91c168e4cd7894474"
+    },
+    {
+      "id": "shadow_binder-locomotion",
+      "character": "shadow_binder",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-7d55fdb5-054d-4c3d-b030-2bdab53f52bc.png",
+      "sha256": "ce1c3a5d06505cd6004e5c5958961afd9b166b871ab5e071d4649775f32660e4"
+    },
+    {
+      "id": "stone-locomotion",
+      "character": "stone",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-097b8ea2-9780-4785-a763-5a3361aca0de.png",
+      "sha256": "35033e453cd67773d04187f34a6cb7ad9968a248d473cecf5c338727714837d6"
+    },
+    {
+      "id": "aseel-locomotion",
+      "character": "aseel",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-6e307142-cf54-4f08-af2f-d5d7d000e517.png",
+      "sha256": "0267be901f64c411c418a919aee03c50bc685f7f200d5501635ab22ecdfd2f38"
+    },
+    {
+      "id": "bead_thrower-locomotion",
+      "character": "bead_thrower",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-68a33014-5639-4b25-924c-fc4814832326.png",
+      "sha256": "234b466def8717a3d9bcc63f9288ce75a3aa9452d42881cbe47c57d017a7dda1"
+    },
+    {
+      "id": "tavern_seamstress-locomotion",
+      "character": "tavern_seamstress",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-e96b4db2-c4bf-4597-b4a2-387296a33559.png",
+      "sha256": "a261320d18ddee9b8587fff1fadd8741513d2d6154a8c6558c455cfddcc860c4"
+    },
+    {
+      "id": "amara-locomotion",
+      "character": "amara",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-c4d0614a-1e57-4a86-b017-97a0b19184de.png",
+      "sha256": "59508da38e508625fb6e29032dea928e059c4f5c3473fd8708dae5999724ddab"
+    },
+    {
+      "id": "walter-locomotion",
+      "character": "walter",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-3761f859-01be-4c5d-8ed6-97226b4829a8.png",
+      "sha256": "949ab52f01cbb30884b3d926093b24cf53c5469cb1b893b9d12cb243e18349f4"
+    },
+    {
+      "id": "tavern_watchman-locomotion",
+      "character": "tavern_watchman",
+      "asset": "art-source/directional-sprites/cleaned/recovered-exec-556f741e-93c5-48ff-9476-7521773b1498.png",
+      "sha256": "44794e9fb8541566132e69b67eba71cfe56ded3946974f4f7be73e35f04d8c1a"
+    },
+    {
+      "id": "ash_witch-locomotion",
+      "character": "ash_witch",
+      "asset": "art-source/directional-sprites/cleaned/ash_witch-locomotion-3306b5a8-3a39-47c4-91ce-7d184bb816ef.png",
+      "sha256": "c385819020f1cb890af118965218f8aee9747b29e6b50770c2912eac92f645d4"
+    },
+    {
+      "id": "borrowed_courier-locomotion",
+      "character": "borrowed_courier",
+      "asset": "art-source/directional-sprites/cleaned/borrowed_courier-locomotion-17b5adb5-39dc-4363-bb32-3a92b773a812.png",
+      "sha256": "034538ea1825d670e0af00b9b5312e45665c80f4ddb51d231b85dac839325f9c"
+    },
+    {
+      "id": "cultist_invoker-locomotion",
+      "character": "cultist_invoker",
+      "asset": "art-source/directional-sprites/cleaned/cultist_invoker-locomotion-f49fa480-cb95-4df3-b125-7aa9a761e80e.png",
+      "sha256": "ec471d42a096dd00be806792c95bd0723ea4420496d3736ae465e350a6ce1b48"
+    },
+    {
+      "id": "masked_eight_bull-locomotion",
+      "character": "masked_eight_bull",
+      "asset": "art-source/directional-sprites/cleaned/masked_eight_bull-locomotion-90ea138e-1894-47cb-8d00-3b7d026e8da0.png",
+      "sha256": "2bd44335acbf508bef5285fea0247b14e56b73004fe23d1be34a534f18518173"
+    },
+    {
+      "id": "masked_eight_owl-locomotion",
+      "character": "masked_eight_owl",
+      "asset": "art-source/directional-sprites/cleaned/masked_eight_owl-locomotion-99a3219b-8bec-4000-836e-1e650d2d6b01.png",
+      "sha256": "2553f9a6f87cfdb5e4d5817df9f6e4d933c9da8ad21821f5737073b73c8f232f"
+    },
+    {
+      "id": "masked_eight_ram-locomotion",
+      "character": "masked_eight_ram",
+      "asset": "art-source/directional-sprites/cleaned/masked_eight_ram-locomotion-9f67373b-d078-4e3c-8a84-92f1d5ae5ffe.png",
+      "sha256": "061d0125295c2d8f6f0fcf970f2b789b563ae6aaa0e0861a9edd98bdf95c4c29"
+    },
+    {
+      "id": "masked_eight_raven-locomotion",
+      "character": "masked_eight_raven",
+      "asset": "art-source/directional-sprites/cleaned/masked_eight_raven-locomotion-38b1c599-14cd-4081-ba8e-c548ad15d14b.png",
+      "sha256": "b1b94668160d9fbe36f1f00d3d0f6067251a88f4a340aa83ec67c7b6a1595943"
+    },
+    {
+      "id": "masked_eight_wolf-locomotion",
+      "character": "masked_eight_wolf",
+      "asset": "art-source/directional-sprites/cleaned/masked_eight_wolf-locomotion-27f947d4-c8bf-43e7-9ba6-db838228d8c1.png",
+      "sha256": "888338c556f1bc616f04518dec53a38fc7cc29bf5343a83f719af03eaacddb55"
+    },
+    {
+      "id": "masked_servant-locomotion",
+      "character": "masked_servant",
+      "asset": "art-source/directional-sprites/cleaned/masked_servant-locomotion-47b07b3d-3936-4954-bbec-514b0060e160.png",
+      "sha256": "db72b70464511750bfa7044ffdaeec3d9607143f470cad4e8cb5da3a6d77bfc7"
+    },
+    {
+      "id": "masked_eight_boar-locomotion",
+      "character": "masked_eight_boar",
+      "asset": "art-source/directional-sprites/cleaned/masked_eight_boar-locomotion-92234be0-5ade-498a-9209-6a40b5752fb4.png",
+      "sha256": "5cede0f8dfa12c99df9be2282e15836340a975ec61a12d2235e4142c5d2e9892"
+    },
+    {
+      "id": "masked_eight_serpent-locomotion",
+      "character": "masked_eight_serpent",
+      "asset": "art-source/directional-sprites/cleaned/masked_eight_serpent-locomotion-8b56ad90-165c-4d32-bbf7-7b8a1f6001bb.png",
+      "sha256": "326a0e81b9815984c31f0926bd26be65181fbad0972f8dccb7d12fa2272c7065"
+    },
+    {
+      "id": "thorn_bound-locomotion",
+      "character": "thorn_bound",
+      "asset": "art-source/directional-sprites/cleaned/thorn_bound-locomotion-9442ee92-3cbe-45cc-97e0-647aa1a4708e.png",
+      "sha256": "41855f311d9aedf0fd9b1dd0c158ebfe39b92ec92c9fe2244b3ff52957a75a25"
+    },
+    {
+      "id": "leviathan-locomotion",
+      "character": "leviathan",
+      "asset": "art-source/directional-sprites/cleaned/leviathan-locomotion-26e733c6-ae4a-4915-9542-9548621ae92e.png",
+      "sha256": "09acc4435ebdb26d7ddc3008617703830fe480e51f92bad8e1d2213ac1c877ad"
+    },
+    {
+      "id": "lothen-locomotion",
+      "character": "lothen",
+      "asset": "art-source/directional-sprites/cleaned/lothen-locomotion-a64983a4-f151-4336-87f0-c58fe142c511.png",
+      "sha256": "68f0e0afebe61c39e495cad7c49786d1213b4171d17c65a2e0bd5b742bdfd3ee"
+    },
+    {
+      "id": "amara-combat",
+      "character": "amara",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/amara-clean-body-9a3e720e72bb.png",
+      "sha256": "9a3e720e72bba7f2209d4a09af581b6712f1dbf5f88f6172db2ec7c2fde7db74"
+    },
+    {
+      "id": "aseel-combat",
+      "character": "aseel",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/aseel-clean-body-9a7b6559a614.png",
+      "sha256": "9a7b6559a6140805829026cb1954325e7966d190b795e4b2079c7fe7264d00e2"
+    },
+    {
+      "id": "ash_witch-combat",
+      "character": "ash_witch",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/ash_witch-clean-body-31be0ee622c9.png",
+      "sha256": "31be0ee622c90fcc31d363bd0a987df6912785e5b9f5abb85ec1a10fd7161f26"
+    },
+    {
+      "id": "bard-combat",
+      "character": "bard",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/bard-clean-body-3decada0e587.png",
+      "sha256": "3decada0e587910ecd991f7663f75b6e464d8660d992e4b70c34ffe0b730d32f"
+    },
+    {
+      "id": "bead_thrower-combat",
+      "character": "bead_thrower",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/bead_thrower-clean-body-a2d74cf6a170.png",
+      "sha256": "a2d74cf6a1707fb3f29df2603a9b9af7a611083b647dab5ac15a29fcba39f0aa"
+    },
+    {
+      "id": "borrowed_courier-combat",
+      "character": "borrowed_courier",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/borrowed_courier-clean-body-1370cf6a29ca.png",
+      "sha256": "1370cf6a29ca4c3d8270e0efee0c2a244333add7c60b440587acf22739c437b6"
+    },
+    {
+      "id": "councilor-combat",
+      "character": "councilor",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/councilor-clean-body-f6a4f688a104.png",
+      "sha256": "f6a4f688a104dd31255ac182dcf000d38db73dcea8c91679b3405fa0feaa53a3"
+    },
+    {
+      "id": "cultist_invoker-combat",
+      "character": "cultist_invoker",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/cultist_invoker-clean-body-e5ca922f1f7e.png",
+      "sha256": "e5ca922f1f7ef822a3a38a8585d92544a8c78f02e088bc3ef752afd3ded141a5"
+    },
+    {
+      "id": "edmund-combat",
+      "character": "edmund",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/edmund-clean-body-7b046c97e195.png",
+      "sha256": "7b046c97e1956bbe110902abb22a529c312b3475dc499eb638d36b54c3c9254b"
+    },
+    {
+      "id": "gray_hound-locomotion",
+      "character": "gray_hound",
+      "asset": "art-source/directional-sprites/regridded/gray_hound-locomotion.png",
+      "sha256": "a3c298e99f5867e3a2cb3bd95645a3e7506dd4ae3f6612351f24740a48355eeb"
+    },
+    {
+      "id": "hooded_servant-combat",
+      "character": "hooded_servant",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/hooded_servant-clean-body-1a5e4f5f73be.png",
+      "sha256": "996ac0abf57bf0e9820c4d40a964c47f55afead01403a10c1169bdaf32f09b05"
+    },
+    {
+      "id": "hook_blade-combat",
+      "character": "hook_blade",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/hook_blade-clean-body-aed6bcb89f34.png",
+      "sha256": "aed6bcb89f341dc42002a98a46d82480e89564f8f9a237902437de1e6673c75b"
+    },
+    {
+      "id": "kayfa-combat",
+      "character": "kayfa",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/kayfa-clean-body-4bb21c5b299f.png",
+      "sha256": "4bb21c5b299f88911ac08894d78a6d2a664d987ab5fac59227bbc1de64a285e2"
+    },
+    {
+      "id": "masked_eight-combat",
+      "character": "masked_eight",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight-clean-body-5d633e433936.png",
+      "sha256": "5d633e433936ef18869e982982b5e821372be35450e47df741775a3001a50dbb"
+    },
+    {
+      "id": "masked_eight_boar-combat",
+      "character": "masked_eight_boar",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_boar-clean-body-a6f7145ad0b8.png",
+      "sha256": "a6f7145ad0b871410c7a32cd3e9126a4cb2e1ad00f87cda4611e44bccb766e6d"
+    },
+    {
+      "id": "masked_eight_bull-combat",
+      "character": "masked_eight_bull",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_bull-clean-body-5f6fd077f0ce.png",
+      "sha256": "5f6fd077f0cef8e48eedfcda719c7664a6ad4ed485064ec43d6499258e5a41ef"
+    },
+    {
+      "id": "masked_eight_hare-combat",
+      "character": "masked_eight_hare",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_hare-clean-body-a0ce00dff2f9.png",
+      "sha256": "a0ce00dff2f9c7a8e08385a3093bb99ac2e360fb9a5f1869bd08a7f97cd53b80"
+    },
+    {
+      "id": "masked_eight_owl-combat",
+      "character": "masked_eight_owl",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_owl-clean-body-c4c7e3a20c62.png",
+      "sha256": "4ce2aa68cb5a04b185bb3d805bbe1949028991bf2ff21582bcb74b333a776cff"
+    },
+    {
+      "id": "masked_eight_ram-combat",
+      "character": "masked_eight_ram",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_ram-clean-body-90fde61e0a7e.png",
+      "sha256": "90fde61e0a7e3617a6114e99b2e4b670aa84354aceec3a38c5949ccb0fa69021"
+    },
+    {
+      "id": "masked_eight_raven-combat",
+      "character": "masked_eight_raven",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_raven-clean-body-f39951ab9fd3.png",
+      "sha256": "f39951ab9fd3e790cbfc526e5dd3df6466ef018e77ede627adc1bee8e9b32e13"
+    },
+    {
+      "id": "masked_eight_serpent-combat",
+      "character": "masked_eight_serpent",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_serpent-clean-body-0602835b54be.png",
+      "sha256": "0602835b54be5f67207a9cb0d4738830bedf79efdb35d89b99476cc0952632b9"
+    },
+    {
+      "id": "masked_eight_wolf-combat",
+      "character": "masked_eight_wolf",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_eight_wolf-clean-body-2c7b12d55940.png",
+      "sha256": "2c7b12d559404e3b08072f274250f9d567e777bca536180fd058a09d24b91d47"
+    },
+    {
+      "id": "masked_servant-combat",
+      "character": "masked_servant",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/masked_servant-clean-body-142c923b0381.png",
+      "sha256": "142c923b0381ce4ffffa5165296a9fcb7871ea47a9ee4bf979fc77f7c5562914"
+    },
+    {
+      "id": "natalie-combat",
+      "character": "natalie",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/natalie-clean-body-a53f750c9196.png",
+      "sha256": "a53f750c91966871948141f846b943ed5ba0a0d537ad2cfc1d3b67242fbf9921"
+    },
+    {
+      "id": "orc_archer-combat",
+      "character": "orc_archer",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_archer-clean-body-15eed43ffa0f.png",
+      "sha256": "15eed43ffa0f70f954b6408f9ca5fa5beacb0b1bc3b32a92ef8dfad1a52b43e3"
+    },
+    {
+      "id": "orc_brute-combat",
+      "character": "orc_brute",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_brute-clean-body-ebfb56bfecb5.png",
+      "sha256": "ebfb56bfecb55fe8af6a821da381ddce16ed35be7c04e96185c9c7f8d3a0e4ad"
+    },
+    {
+      "id": "orc_shieldbearer-combat",
+      "character": "orc_shieldbearer",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_shieldbearer-clean-body-457d341599e2.png",
+      "sha256": "457d341599e288044320e746e3f473a281ec8eb9fbddc71e196451c09e8a7a77"
+    },
+    {
+      "id": "orc_spearman-combat",
+      "character": "orc_spearman",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/orc_spearman-clean-body-c61e26f6eca8.png",
+      "sha256": "c61e26f6eca82667cd5ac643ea09fd4c64cba503eeb6ea1c8c661d6e44899b81"
+    },
+    {
+      "id": "shadow_binder-combat",
+      "character": "shadow_binder",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/shadow_binder-clean-body-b6c67594cac1.png",
+      "sha256": "564550e8943cd280b1da0897fba487a2eae41d6f8e210bc0d3d9a87cc8afe473"
+    },
+    {
+      "id": "stone-combat",
+      "character": "stone",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/stone-clean-body-9650d08f24a1.png",
+      "sha256": "9650d08f24a1b3f9096d225bcf0f1acf0ecf8573af00f27b1f2908d421573ab1"
+    },
+    {
+      "id": "walter-combat",
+      "character": "walter",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/walter-clean-body-133ff2649516.png",
+      "sha256": "133ff264951608f03610fc5b1753b1940f88c7f355af85c36cf5e50ba41f42f0"
+    },
+    {
+      "id": "wayward-combat",
+      "character": "wayward",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/wayward-clean-body-dfb501bc9ccb.png",
+      "sha256": "dfb501bc9ccbe8600476f1e0bd734e53acae13ab4495802edfad4507b496ecd0"
+    },
+    {
+      "id": "gray_hound-combat",
+      "character": "gray_hound",
+      "asset": "art-source/directional-sprites/cleaned/gray_hound-natural-combat-5326e205-6895-4221-b48f-a7a5e7df7a31.png",
+      "sha256": "0faf73afb87e16551d4891c506cadeca41f1e1461d3ac32fa4d8aac8e559e1e8"
+    },
+    {
+      "id": "leviathan-combat",
+      "character": "leviathan",
+      "asset": "art-source/directional-sprites/cleaned/leviathan-natural-combat-d7072be3-fd44-4c3d-aa17-db42444d27a1.png",
+      "sha256": "6c7da050408772b68139577a3be33edf1c24ffaac04bc7940985b86daee00d68"
+    },
+    {
+      "id": "lothen-combat",
+      "character": "lothen",
+      "asset": "art-source/directional-sprites/cleaned/lothen-natural-combat-80230abe-506d-425d-b3f2-1d1811c6cbf0.png",
+      "sha256": "1a6b2bac0469f506b1fc6c32506b3b26709c29df4418235525e8b5887f55c367"
+    },
+    {
+      "id": "sparrow-locomotion",
+      "character": "sparrow",
+      "asset": "art-source/directional-sprites/generated/sparrow-locomotion-spacious-1e3964e5-c186-4c47-b69e-9a32d0b7dc8c.png",
+      "sha256": "eac12e0c4af8b767bf46339abfea303f4971a8d55c9a509587648e3ce158e729"
+    },
+    {
+      "id": "sparrow-combat",
+      "character": "sparrow",
+      "asset": "art-source/directional-sprites/cleaned/sparrow-natural-combat-e3e738ef-1457-4576-bb60-d1b048ceb6d2.png",
+      "sha256": "7c0d206e0b3deb656c894fb7e82582e8c5ffbb3fd4fa17a1665aeaf947b3b11b"
+    },
+    {
+      "id": "thorn_bound-combat",
+      "character": "thorn_bound",
+      "asset": "art-source/directional-sprites/regridded/thorn_bound-combat.png",
+      "sha256": "3f0b303ed8c4c7caf564b2ce4e8498317980554ff696a2d9cb1de1397573af06"
+    },
+    {
+      "id": "christian-combat",
+      "character": "christian",
+      "asset": "art-source/directional-sprites/modular-bodies/reviewed-clean/christian-clean-body-fba4c92072f5.png",
+      "sha256": "fba4c92072f548095666d2df6b268d1a4a10be6212b971c26868c5bd18409979"
+    }
+  ]
+}

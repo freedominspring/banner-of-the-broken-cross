@@ -1,0 +1,3485 @@
+{
+  "version": 1,
+  "source": "art-source/directional-sprites/generated/shadow_binder-modular-body-e7d41cfa-16a6-4e3f-9fca-cf2220f89339.png",
+  "sourceSha256": "a47c46be0f995e1740034eb34f475e9cc4005e387d8199ab5c4d7794d4ed36b4",
+  "asset": "art-source/directional-sprites/modular-bodies/shadow_binder-modular-body-e7d41cfa-16a6-4e3f-9fca-cf2220f89339.png",
+  "sha256": "44813929442ba8e227ef0d280d992c93c6b92824d4a66390f419167b643e1aad",
+  "layout": "screenshots/directional-review/source-layouts/shadow_binder-combat.json",
+  "overrides": "art-source/directional-sprites/shadow_binder-grip-overrides.json",
+  "review": "Main personally inspected all five native source-pixel missing-grip galleries on 2026-10-09. Visible palms and the actual direction batons were registered in their own source pixels; rear held hands completely hidden by torsos/capes are explicitly occluded rather than replaced by the visible empty hand. No body drawing, pose synthesis, mirroring or rescaling.",
+  "method": "Authored cyan grip dot and magenta direction baton; whole-raster alpha-only removal of original STRICT bright cores and hue-constrained shaded fringe within 3 Euclidean source pixels of those original cores, independent of body/packing crops. Missing markers fail the registration gate unless the actual source hand is registered by human review; no synthesized poses/hand positions.",
+  "width": 1536,
+  "height": 1024,
+  "columns": 12,
+  "rows": 8,
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "valid": true,
+      "grip": [
+        36.3463687150838,
+        61.33407821229049
+      ],
+      "rotation": 2.6843023610548102,
+      "gripCandidates": [
+        {
+          "grip": [
+            36.3463687150838,
+            61.33407821229049
+          ],
+          "rotation": 2.6843023610548102,
+          "distance": 4.654698315704728,
+          "weight": 14.039215686274511,
+          "batonWeight": 6.078431372549019
+        }
+      ],
+      "cyanPixels": 15,
+      "magentaPixels": 11,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        0,
+        0,
+        124,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "valid": true,
+      "grip": [
+        165.71133611276557,
+        64.26067103434583
+      ],
+      "rotation": 2.1851055406675717,
+      "gripCandidates": [
+        {
+          "grip": [
+            165.71133611276557,
+            64.26067103434583
+          ],
+          "rotation": 2.1851055406675717,
+          "distance": 4.618866162790058,
+          "weight": 19.75294117647059,
+          "batonWeight": 11.878431372549016
+        },
+        {
+          "grip": [
+            197.4695458279545,
+            63.61577279662012
+          ],
+          "rotation": 2.9310745202499744,
+          "distance": 34.74724503836688,
+          "weight": 33.415686274509795,
+          "batonWeight": 11.878431372549016
+        }
+      ],
+      "cyanPixels": 55,
+      "magentaPixels": 16,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        124,
+        0,
+        126,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "valid": true,
+      "grip": [
+        294.64877745544965,
+        63.794239535847474
+      ],
+      "rotation": 2.0386553556987668,
+      "gripCandidates": [
+        {
+          "grip": [
+            294.64877745544965,
+            63.794239535847474
+          ],
+          "rotation": 2.0386553556987668,
+          "distance": 4.517398386176216,
+          "weight": 18.92549019607843,
+          "batonWeight": 5.074509803921568
+        },
+        {
+          "grip": [
+            328.74875373878365,
+            67.74975074775674
+          ],
+          "rotation": 3.069803404489364,
+          "distance": 35.74962962835344,
+          "weight": 3.933333333333333,
+          "batonWeight": 5.074509803921568
+        }
+      ],
+      "cyanPixels": 24,
+      "magentaPixels": 7,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        250,
+        0,
+        130,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "valid": true,
+      "grip": [
+        464.96677327647467,
+        31.489872068230287
+      ],
+      "rotation": -2.4948174894999466,
+      "gripCandidates": [
+        {
+          "grip": [
+            464.96677327647467,
+            31.489872068230287
+          ],
+          "rotation": -2.4948174894999466,
+          "distance": 4.237335130320279,
+          "weight": 22.07058823529412,
+          "batonWeight": 6.101960784313725
+        },
+        {
+          "grip": [
+            422.8338048090523,
+            65.63826025459689
+          ],
+          "rotation": -0.7926174278337423,
+          "distance": 52.188966069996034,
+          "weight": 11.090196078431374,
+          "batonWeight": 6.101960784313725
+        }
+      ],
+      "cyanPixels": 36,
+      "magentaPixels": 36,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        380,
+        0,
+        130,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "valid": true,
+      "grip": [
+        548.9101858224362,
+        57.44373709566413
+      ],
+      "rotation": -2.8915172547608194,
+      "gripCandidates": [
+        {
+          "grip": [
+            548.9101858224362,
+            57.44373709566413
+          ],
+          "rotation": -2.8915172547608194,
+          "distance": 4.168204645573202,
+          "weight": 22.7921568627451,
+          "batonWeight": 24.9686274509804
+        },
+        {
+          "grip": [
+            582.8573853989813,
+            70.28579513299377
+          ],
+          "rotation": -2.8071348679083994,
+          "distance": 40.46313843276207,
+          "weight": 6.929411764705883,
+          "batonWeight": 24.9686274509804
+        }
+      ],
+      "cyanPixels": 31,
+      "magentaPixels": 29,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        510,
+        0,
+        124,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "valid": true,
+      "grip": [
+        676.9961901306241,
+        65.16509433962263
+      ],
+      "rotation": 2.344571482373837,
+      "gripCandidates": [
+        {
+          "grip": [
+            676.9961901306241,
+            65.16509433962263
+          ],
+          "rotation": 2.344571482373837,
+          "distance": 4.866585735692283,
+          "weight": 21.615686274509805,
+          "batonWeight": 12.776470588235297
+        },
+        {
+          "grip": [
+            715.0000000000001,
+            65.80015860428233
+          ],
+          "rotation": 3.0187536973597493,
+          "distance": 41.124676107633455,
+          "weight": 9.890196078431373,
+          "batonWeight": 12.776470588235297
+        }
+      ],
+      "cyanPixels": 33,
+      "magentaPixels": 17,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        634,
+        0,
+        135,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "valid": true,
+      "grip": [
+        823.4297520661158,
+        54.35822171558849
+      ],
+      "rotation": -0.9293374803430159,
+      "gripCandidates": [
+        {
+          "grip": [
+            823.4297520661158,
+            54.35822171558849
+          ],
+          "rotation": -0.9293374803430159,
+          "distance": 3.488177762315007,
+          "weight": 13.76078431372549,
+          "batonWeight": 20.517647058823528
+        }
+      ],
+      "cyanPixels": 14,
+      "magentaPixels": 21,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        769,
+        0,
+        130,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "valid": true,
+      "grip": [
+        953.4114888628369,
+        57.882063305978896
+      ],
+      "rotation": -0.7611923833389306,
+      "gripCandidates": [
+        {
+          "grip": [
+            953.4114888628369,
+            57.882063305978896
+          ],
+          "rotation": -0.7611923833389306,
+          "distance": 3.2003987556130555,
+          "weight": 16.725490196078432,
+          "batonWeight": 22.68235294117647
+        }
+      ],
+      "cyanPixels": 17,
+      "magentaPixels": 23,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        899,
+        0,
+        125,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "valid": true,
+      "grip": [
+        1070.3350872334534,
+        60.7333148712268
+      ],
+      "rotation": -2.2822622296172885,
+      "gripCandidates": [
+        {
+          "grip": [
+            1070.3350872334534,
+            60.7333148712268
+          ],
+          "rotation": -2.2822622296172885,
+          "distance": 4.312054851229645,
+          "weight": 14.160784313725491,
+          "batonWeight": 5.137254901960784
+        }
+      ],
+      "cyanPixels": 15,
+      "magentaPixels": 9,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1024,
+        0,
+        123,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "valid": true,
+      "grip": [
+        1240.0109415490926,
+        76.89346386409443
+      ],
+      "rotation": 1.2239437843279513,
+      "gripCandidates": [
+        {
+          "grip": [
+            1240.0109415490926,
+            76.89346386409443
+          ],
+          "rotation": 1.2239437843279513,
+          "distance": 4.223964447626129,
+          "weight": 27.239215686274513,
+          "batonWeight": 24.42352941176472
+        },
+        {
+          "grip": [
+            1189.6696955929124,
+            75.88732394366197
+          ],
+          "rotation": 0.22594893371642952,
+          "distance": 51.5842961276136,
+          "weight": 8.631372549019607,
+          "batonWeight": 24.42352941176472
+        }
+      ],
+      "cyanPixels": 37,
+      "magentaPixels": 31,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1147,
+        0,
+        121,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 10,
+      "valid": true,
+      "grip": [
+        1306.7065934065936,
+        116.56634615384617
+      ],
+      "rotation": 1.5532548706609461,
+      "gripCandidates": [
+        {
+          "grip": [
+            1306.7065934065936,
+            116.56634615384617
+          ],
+          "rotation": 1.5532548706609461,
+          "distance": 3.4461668799205523,
+          "weight": 28.54901960784314,
+          "batonWeight": 19.57254901960785
+        },
+        {
+          "grip": [
+            1346.551015196016,
+            73.98786872685481
+          ],
+          "rotation": 0.21060395908057858,
+          "distance": 4.56266101087512,
+          "weight": 30.709803921568632,
+          "batonWeight": 24.62745098039217
+        }
+      ],
+      "cyanPixels": 63,
+      "magentaPixels": 55,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1268,
+        0,
+        126,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 0,
+      "column": 11,
+      "valid": true,
+      "grip": [
+        1460.1562600579334,
+        132.0719343418088
+      ],
+      "rotation": 0.2604710225816111,
+      "gripCandidates": [
+        {
+          "grip": [
+            1460.1562600579334,
+            132.0719343418088
+          ],
+          "rotation": 0.2604710225816111,
+          "distance": 4.931847776674073,
+          "weight": 24.368627450980394,
+          "batonWeight": 25.905882352941184
+        },
+        {
+          "grip": [
+            1471.848259979529,
+            96.70087001023542
+          ],
+          "rotation": 1.5616100002677842,
+          "distance": 36.62147543235976,
+          "weight": 15.325490196078432,
+          "batonWeight": 25.905882352941184
+        }
+      ],
+      "cyanPixels": 43,
+      "magentaPixels": 30,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1394,
+        0,
+        142,
+        144
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "valid": true,
+      "grip": [
+        38.44214876033058,
+        184.9600550964187
+      ],
+      "rotation": -3.0254612174590925,
+      "gripCandidates": [
+        {
+          "grip": [
+            38.44214876033058,
+            184.9600550964187
+          ],
+          "rotation": -3.0254612174590925,
+          "distance": 3.573526812045053,
+          "weight": 17.08235294117647,
+          "batonWeight": 24.819607843137266
+        },
+        {
+          "grip": [
+            75.43162146566648,
+            192.71379111367574
+          ],
+          "rotation": -2.956917901262776,
+          "distance": 41.35995853377656,
+          "weight": 6.796078431372549,
+          "batonWeight": 24.819607843137266
+        }
+      ],
+      "cyanPixels": 25,
+      "magentaPixels": 31,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        0,
+        144,
+        120,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "valid": true,
+      "grip": [
+        163.6823855755894,
+        188.63045153336418
+      ],
+      "rotation": 2.605969139587144,
+      "gripCandidates": [
+        {
+          "grip": [
+            163.6823855755894,
+            188.63045153336418
+          ],
+          "rotation": 2.605969139587144,
+          "distance": 4.378895233166123,
+          "weight": 25.447058823529414,
+          "batonWeight": 22.466666666666676
+        }
+      ],
+      "cyanPixels": 27,
+      "magentaPixels": 31,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        120,
+        144,
+        129,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "valid": true,
+      "grip": [
+        307.0031181789835,
+        192.30371063299035
+      ],
+      "rotation": 2.4099777832335336,
+      "gripCandidates": [
+        {
+          "grip": [
+            307.0031181789835,
+            192.30371063299035
+          ],
+          "rotation": 2.4099777832335336,
+          "distance": 4.0359255626919905,
+          "weight": 12.576470588235294,
+          "batonWeight": 0.8862745098039215
+        },
+        {
+          "grip": [
+            293.96159342622366,
+            184.78117184708822
+          ],
+          "rotation": -2.8878670628111998,
+          "distance": 4.037877156301528,
+          "weight": 21.95294117647059,
+          "batonWeight": 27.21960784313726
+        }
+      ],
+      "cyanPixels": 36,
+      "magentaPixels": 34,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        249,
+        144,
+        130,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "valid": true,
+      "grip": [
+        461.12745591939535,
+        162.89949622166242
+      ],
+      "rotation": -0.8664804042465515,
+      "gripCandidates": [
+        {
+          "grip": [
+            461.12745591939535,
+            162.89949622166242
+          ],
+          "rotation": -0.8664804042465515,
+          "distance": 4.325793813459791,
+          "weight": 15.568627450980395,
+          "batonWeight": 9.945098039215688
+        }
+      ],
+      "cyanPixels": 17,
+      "magentaPixels": 33,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        379,
+        144,
+        130,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "valid": true,
+      "grip": [
+        551.4474629546476,
+        185.77436012572974
+      ],
+      "rotation": -2.527358361944339,
+      "gripCandidates": [
+        {
+          "grip": [
+            551.4474629546476,
+            185.77436012572974
+          ],
+          "rotation": -2.527358361944339,
+          "distance": 3.6996147125898573,
+          "weight": 17.466666666666665,
+          "batonWeight": 22.203921568627454
+        },
+        {
+          "grip": [
+            564.1215048296898,
+            194.49822064056937
+          ],
+          "rotation": -2.534184636484523,
+          "distance": 18.99655195590893,
+          "weight": 7.7137254901960794,
+          "batonWeight": 22.203921568627454
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 28,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        509,
+        144,
+        126,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "valid": true,
+      "grip": [
+        677.8051295969601,
+        191.27059302483374
+      ],
+      "rotation": 2.115760866951373,
+      "gripCandidates": [
+        {
+          "grip": [
+            677.8051295969601,
+            191.27059302483374
+          ],
+          "rotation": 2.115760866951373,
+          "distance": 4.666607808907916,
+          "weight": 28.898039215686275,
+          "batonWeight": 25.9450980392157
+        }
+      ],
+      "cyanPixels": 30,
+      "magentaPixels": 32,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        635,
+        144,
+        125,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "valid": true,
+      "grip": [
+        803.265606040178,
+        183.9091276796548
+      ],
+      "rotation": 2.7218524736405465,
+      "gripCandidates": [
+        {
+          "grip": [
+            803.265606040178,
+            183.9091276796548
+          ],
+          "rotation": 2.7218524736405465,
+          "distance": 4.750488601185014,
+          "weight": 29.08627450980392,
+          "batonWeight": 18.611764705882354
+        },
+        {
+          "grip": [
+            838.1254320987657,
+            194.12543209876546
+          ],
+          "rotation": -3.025400099215907,
+          "distance": 39.96025630181536,
+          "weight": 7.9411764705882355,
+          "batonWeight": 18.611764705882354
+        }
+      ],
+      "cyanPixels": 38,
+      "magentaPixels": 25,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        760,
+        144,
+        124,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "valid": true,
+      "grip": [
+        927.9701543739277,
+        178.59828473413376
+      ],
+      "rotation": 2.960986115917991,
+      "gripCandidates": [
+        {
+          "grip": [
+            927.9701543739277,
+            178.59828473413376
+          ],
+          "rotation": 2.960986115917991,
+          "distance": 3.990426156145133,
+          "weight": 22.86274509803922,
+          "batonWeight": 13.623529411764705
+        },
+        {
+          "grip": [
+            967.5011857707509,
+            194.200395256917
+          ],
+          "rotation": -2.8712433244149524,
+          "distance": 46.08042078180153,
+          "weight": 9.92156862745098,
+          "batonWeight": 13.623529411764705
+        }
+      ],
+      "cyanPixels": 35,
+      "magentaPixels": 20,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        884,
+        144,
+        134,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "valid": true,
+      "grip": [
+        1061.0971143174254,
+        188.0976692563818
+      ],
+      "rotation": 2.6673334432874327,
+      "gripCandidates": [
+        {
+          "grip": [
+            1061.0971143174254,
+            188.0976692563818
+          ],
+          "rotation": 2.6673334432874327,
+          "distance": 4.517212413443395,
+          "weight": 21.2,
+          "batonWeight": 23.721568627450992
+        }
+      ],
+      "cyanPixels": 22,
+      "magentaPixels": 29,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1018,
+        144,
+        128,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "valid": true,
+      "grip": [
+        1188.2710382513662,
+        200.65932864949258
+      ],
+      "rotation": 1.9332916836715024,
+      "gripCandidates": [
+        {
+          "grip": [
+            1188.2710382513662,
+            200.65932864949258
+          ],
+          "rotation": 1.9332916836715024,
+          "distance": 3.5743003942781884,
+          "weight": 25.11764705882353,
+          "batonWeight": 24.529411764705895
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 29,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1146,
+        144,
+        123,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 10,
+      "valid": true,
+      "grip": [
+        1312.70712359194,
+        228.32365540218936
+      ],
+      "rotation": 1.4590457271187132,
+      "gripCandidates": [
+        {
+          "grip": [
+            1312.70712359194,
+            228.32365540218936
+          ],
+          "rotation": 1.4590457271187132,
+          "distance": 3.6879921627153185,
+          "weight": 24.717647058823534,
+          "batonWeight": 25.9529411764706
+        },
+        {
+          "grip": [
+            1345.099457762557,
+            200.05265410958904
+          ],
+          "rotation": 0.2439504132504398,
+          "distance": 4.013937466149095,
+          "weight": 27.482352941176472,
+          "batonWeight": 20.800000000000004
+        }
+      ],
+      "cyanPixels": 56,
+      "magentaPixels": 60,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1269,
+        144,
+        127,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 1,
+      "column": 11,
+      "valid": true,
+      "grip": [
+        1476.0674316252748,
+        223.88808550770193
+      ],
+      "rotation": 0.4158768961359044,
+      "gripCandidates": [
+        {
+          "grip": [
+            1476.0674316252748,
+            223.88808550770193
+          ],
+          "rotation": 0.4158768961359044,
+          "distance": 4.086740493360339,
+          "weight": 24.94901960784314,
+          "batonWeight": 23.94509803921569
+        },
+        {
+          "grip": [
+            1460.6727105505188,
+            253.85271317829458
+          ],
+          "rotation": 0.3182188445307909,
+          "distance": 4.47679584422278,
+          "weight": 29.847058823529412,
+          "batonWeight": 24.3529411764706
+        }
+      ],
+      "cyanPixels": 58,
+      "magentaPixels": 61,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1396,
+        144,
+        140,
+        126
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "valid": true,
+      "grip": [
+        49.38631889763779,
+        319.3587598425196
+      ],
+      "rotation": 2.643415308200191,
+      "gripCandidates": [
+        {
+          "grip": [
+            49.38631889763779,
+            319.3587598425196
+          ],
+          "rotation": 2.643415308200191,
+          "distance": 4.294566945104708,
+          "weight": 15.937254901960786,
+          "batonWeight": 28.717647058823545
+        }
+      ],
+      "cyanPixels": 17,
+      "magentaPixels": 37,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        0,
+        270,
+        120,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "valid": true,
+      "grip": [
+        168.04075815875728,
+        322.62177568761575
+      ],
+      "rotation": 2.920272803294712,
+      "gripCandidates": [
+        {
+          "grip": [
+            168.04075815875728,
+            322.62177568761575
+          ],
+          "rotation": 2.920272803294712,
+          "distance": 4.058420890942942,
+          "weight": 27.51764705882353,
+          "batonWeight": 24.662745098039224
+        },
+        {
+          "grip": [
+            186.20048019207684,
+            323.1996798719488
+          ],
+          "rotation": 3.0678429973936074,
+          "distance": 22.2013781736643,
+          "weight": 9.799999999999999,
+          "batonWeight": 24.662745098039224
+        }
+      ],
+      "cyanPixels": 39,
+      "magentaPixels": 32,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        120,
+        270,
+        133,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "valid": true,
+      "grip": [
+        300.1161084529505,
+        325.27655502392344
+      ],
+      "rotation": -2.5836666387339795,
+      "gripCandidates": [
+        {
+          "grip": [
+            300.1161084529505,
+            325.27655502392344
+          ],
+          "rotation": -2.5836666387339795,
+          "distance": 3.8591235620929223,
+          "weight": 24.58823529411765,
+          "batonWeight": 27.749019607843145
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 35,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        253,
+        270,
+        127,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "valid": true,
+      "grip": [
+        434.60021739130434,
+        316.82739130434794
+      ],
+      "rotation": -2.3947832988653333,
+      "gripCandidates": [
+        {
+          "grip": [
+            434.60021739130434,
+            316.82739130434794
+          ],
+          "rotation": -2.3947832988653333,
+          "distance": 3.8412591776582716,
+          "weight": 18.03921568627451,
+          "batonWeight": 22.996078431372556
+        }
+      ],
+      "cyanPixels": 19,
+      "magentaPixels": 29,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        380,
+        270,
+        124,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "valid": true,
+      "grip": [
+        549.1221707478489,
+        326.1772336201191
+      ],
+      "rotation": -2.7983890410376158,
+      "gripCandidates": [
+        {
+          "grip": [
+            549.1221707478489,
+            326.1772336201191
+          ],
+          "rotation": -2.7983890410376158,
+          "distance": 4.286976868465735,
+          "weight": 29.627450980392158,
+          "batonWeight": 24.941176470588246
+        }
+      ],
+      "cyanPixels": 31,
+      "magentaPixels": 31,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        504,
+        270,
+        128,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "valid": true,
+      "grip": [
+        680.1171198541699,
+        326.3208263709554
+      ],
+      "rotation": -2.708585103025469,
+      "gripCandidates": [
+        {
+          "grip": [
+            680.1171198541699,
+            326.3208263709554
+          ],
+          "rotation": -2.708585103025469,
+          "distance": 4.323801359430296,
+          "weight": 25.815686274509805,
+          "batonWeight": 25.078431372549026
+        }
+      ],
+      "cyanPixels": 27,
+      "magentaPixels": 29,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        632,
+        270,
+        129,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "valid": true,
+      "grip": [
+        817.6923515981732,
+        322.6033105022832
+      ],
+      "rotation": 2.8061123529292558,
+      "gripCandidates": [
+        {
+          "grip": [
+            817.6923515981732,
+            322.6033105022832
+          ],
+          "rotation": 2.8061123529292558,
+          "distance": 3.9476831024747594,
+          "weight": 20.611764705882354,
+          "batonWeight": 26.349019607843147
+        },
+        {
+          "grip": [
+            806.4371574716844,
+            304.7608695652174
+          ],
+          "rotation": -2.916533047227028,
+          "distance": 4.501920581684947,
+          "weight": 21.46666666666667,
+          "batonWeight": 24.549019607843146
+        }
+      ],
+      "cyanPixels": 45,
+      "magentaPixels": 62,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        761,
+        270,
+        126,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "valid": true,
+      "grip": [
+        945.6668390210274,
+        320.3681489141675
+      ],
+      "rotation": 2.9531570705098646,
+      "gripCandidates": [
+        {
+          "grip": [
+            945.6668390210274,
+            320.3681489141675
+          ],
+          "rotation": 2.9531570705098646,
+          "distance": 3.720879492915192,
+          "weight": 22.75294117647059,
+          "batonWeight": 19.713725490196072
+        },
+        {
+          "grip": [
+            935.7043856019859,
+            302.1899048407116
+          ],
+          "rotation": -2.6854943487972887,
+          "distance": 3.8908027729697916,
+          "weight": 18.95686274509804,
+          "batonWeight": 23.784313725490204
+        }
+      ],
+      "cyanPixels": 44,
+      "magentaPixels": 60,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        887,
+        270,
+        127,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "valid": true,
+      "grip": [
+        1065.1010526315786,
+        316.22468899521533
+      ],
+      "rotation": -2.582563711872119,
+      "gripCandidates": [
+        {
+          "grip": [
+            1065.1010526315786,
+            316.22468899521533
+          ],
+          "rotation": -2.582563711872119,
+          "distance": 4.6656054068480435,
+          "weight": 20.490196078431374,
+          "batonWeight": 18.411764705882355
+        }
+      ],
+      "cyanPixels": 22,
+      "magentaPixels": 24,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1014,
+        270,
+        131,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "valid": true,
+      "grip": [
+        1194.8791888640658,
+        327.6635160680529
+      ],
+      "rotation": 2.46881806841464,
+      "gripCandidates": [
+        {
+          "grip": [
+            1194.8791888640658,
+            327.6635160680529
+          ],
+          "rotation": 2.46881806841464,
+          "distance": 4.5284946071889,
+          "weight": 22.819607843137256,
+          "batonWeight": 25.670588235294133
+        }
+      ],
+      "cyanPixels": 24,
+      "magentaPixels": 33,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1145,
+        270,
+        130,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 10,
+      "valid": true,
+      "grip": [
+        1327.758254716981,
+        338.65060646900264
+      ],
+      "rotation": 2.2638882032877357,
+      "gripCandidates": [
+        {
+          "grip": [
+            1327.758254716981,
+            338.65060646900264
+          ],
+          "rotation": 2.2638882032877357,
+          "distance": 4.338940666710522,
+          "weight": 23.278431372549022,
+          "batonWeight": 29.835294117647074
+        },
+        {
+          "grip": [
+            1335.0000000000002,
+            345
+          ],
+          "rotation": 2.9241516214426237,
+          "distance": 10.198039027185793,
+          "weight": 0.9490196078431372,
+          "batonWeight": 29.835294117647074
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 36,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1275,
+        270,
+        128,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 2,
+      "column": 11,
+      "valid": true,
+      "grip": [
+        1453.589652448657,
+        371.05371248025284
+      ],
+      "rotation": 2.804703011713248,
+      "gripCandidates": [
+        {
+          "grip": [
+            1453.589652448657,
+            371.05371248025284
+          ],
+          "rotation": 2.804703011713248,
+          "distance": 4.985272781803125,
+          "weight": 29.788235294117648,
+          "batonWeight": 24.858823529411776
+        },
+        {
+          "grip": [
+            1459.207234726688,
+            379.80466237942125
+          ],
+          "rotation": -2.9151946065007834,
+          "distance": 12.267480216557,
+          "weight": 24.392156862745097,
+          "batonWeight": 24.858823529411776
+        }
+      ],
+      "cyanPixels": 56,
+      "magentaPixels": 31,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1403,
+        270,
+        133,
+        130
+      ],
+      "behind": false
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "valid": true,
+      "grip": [
+        39.040070921985816,
+        444.6920212765958
+      ],
+      "rotation": -2.466274240192861,
+      "gripCandidates": [
+        {
+          "grip": [
+            39.040070921985816,
+            444.6920212765958
+          ],
+          "rotation": -2.466274240192861,
+          "distance": 4.060666172483069,
+          "weight": 22.11764705882353,
+          "batonWeight": 19.945098039215686
+        }
+      ],
+      "cyanPixels": 23,
+      "magentaPixels": 25,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        0,
+        400,
+        126,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "valid": true,
+      "grip": [
+        216.71961904761906,
+        444.28704761904777
+      ],
+      "rotation": 1.1477297787840428,
+      "gripCandidates": [
+        {
+          "grip": [
+            216.71961904761906,
+            444.28704761904777
+          ],
+          "rotation": 1.1477297787840428,
+          "distance": 3.927517124907129,
+          "weight": 20.588235294117645,
+          "batonWeight": 20.486274509803927
+        }
+      ],
+      "cyanPixels": 21,
+      "magentaPixels": 25,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        126,
+        400,
+        131,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "valid": true,
+      "hidden": true,
+      "registration": "human-reviewed intentionally hidden equipment",
+      "sourceRect": [
+        257,
+        400,
+        124,
+        129
+      ]
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "valid": true,
+      "grip": [
+        423.4989408505784,
+        430.01499103796635
+      ],
+      "rotation": -1.0061677064849768,
+      "gripCandidates": [
+        {
+          "grip": [
+            423.4989408505784,
+            430.01499103796635
+          ],
+          "rotation": -1.0061677064849768,
+          "distance": 4.730269538182338,
+          "weight": 24.06666666666667,
+          "batonWeight": 15.082352941176472
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 23,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        381,
+        400,
+        127,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "valid": true,
+      "grip": [
+        600.719556490155,
+        444.2856050468363
+      ],
+      "rotation": 1.1141651441252205,
+      "gripCandidates": [
+        {
+          "grip": [
+            600.719556490155,
+            444.2856050468363
+          ],
+          "rotation": 1.1141651441252205,
+          "distance": 3.9289013031625335,
+          "weight": 20.513725490196077,
+          "batonWeight": 17.81960784313726
+        }
+      ],
+      "cyanPixels": 21,
+      "magentaPixels": 22,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        508,
+        400,
+        132,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "valid": true,
+      "hidden": true,
+      "registration": "human-reviewed intentionally hidden equipment",
+      "sourceRect": [
+        640,
+        400,
+        123,
+        129
+      ]
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "valid": true,
+      "grip": [
+        806.9249005568814,
+        443.9172633253779
+      ],
+      "rotation": 2.855353674118243,
+      "gripCandidates": [
+        {
+          "grip": [
+            806.9249005568814,
+            443.9172633253779
+          ],
+          "rotation": 2.855353674118243,
+          "distance": 4.071506243146363,
+          "weight": 24.647058823529413,
+          "batonWeight": 26.156862745098046
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 32,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        763,
+        400,
+        123,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "valid": true,
+      "grip": [
+        932.054453161052,
+        444.60129210890636
+      ],
+      "rotation": -2.642895435791992,
+      "gripCandidates": [
+        {
+          "grip": [
+            932.054453161052,
+            444.60129210890636
+          ],
+          "rotation": -2.642895435791992,
+          "distance": 4.01203249599493,
+          "weight": 16.99607843137255,
+          "batonWeight": 21.898039215686282
+        }
+      ],
+      "cyanPixels": 18,
+      "magentaPixels": 26,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        886,
+        400,
+        132,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "valid": true,
+      "grip": [
+        1062.0714877173614,
+        439.8630968810378
+      ],
+      "rotation": -1.5319749126605047,
+      "gripCandidates": [
+        {
+          "grip": [
+            1062.0714877173614,
+            439.8630968810378
+          ],
+          "rotation": -1.5319749126605047,
+          "distance": 2.8639892185449765,
+          "weight": 14.207843137254903,
+          "batonWeight": 22.737254901960792
+        }
+      ],
+      "cyanPixels": 15,
+      "magentaPixels": 29,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1018,
+        400,
+        123,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "valid": true,
+      "grip": [
+        1188.0106007067134,
+        459.4882214369847
+      ],
+      "rotation": 2.3331846709166086,
+      "gripCandidates": [
+        {
+          "grip": [
+            1188.0106007067134,
+            459.4882214369847
+          ],
+          "rotation": 2.3331846709166086,
+          "distance": 4.625614044742262,
+          "weight": 26.63529411764706,
+          "batonWeight": 29.611764705882365
+        }
+      ],
+      "cyanPixels": 28,
+      "magentaPixels": 37,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1141,
+        400,
+        138,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 10,
+      "valid": true,
+      "grip": [
+        1335.632471856667,
+        460.75344854923105
+      ],
+      "rotation": 2.767850740612102,
+      "gripCandidates": [
+        {
+          "grip": [
+            1335.632471856667,
+            460.75344854923105
+          ],
+          "rotation": 2.767850740612102,
+          "distance": 4.797258177566271,
+          "weight": 24.733333333333334,
+          "batonWeight": 24.59607843137256
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 31,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1279,
+        400,
+        127,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 3,
+      "column": 11,
+      "valid": true,
+      "grip": [
+        1470.728513152342,
+        470.12730341820236
+      ],
+      "rotation": 2.903831838821487,
+      "gripCandidates": [
+        {
+          "grip": [
+            1470.728513152342,
+            470.12730341820236
+          ],
+          "rotation": 2.903831838821487,
+          "distance": 3.8292831771845206,
+          "weight": 27.87843137254902,
+          "batonWeight": 25.482352941176483
+        }
+      ],
+      "cyanPixels": 29,
+      "magentaPixels": 33,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1406,
+        400,
+        130,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "valid": true,
+      "grip": [
+        34.86888111888111,
+        569.2103729603729
+      ],
+      "rotation": -1.573404923082606,
+      "gripCandidates": [
+        {
+          "grip": [
+            34.86888111888111,
+            569.2103729603729
+          ],
+          "rotation": -1.573404923082606,
+          "distance": 3.2130494402792973,
+          "weight": 13.458823529411765,
+          "batonWeight": 16.760784313725495
+        }
+      ],
+      "cyanPixels": 14,
+      "magentaPixels": 21,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        0,
+        529,
+        131,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "valid": true,
+      "grip": [
+        218.05890263582572,
+        581.6062399139323
+      ],
+      "rotation": 1.0624414638458775,
+      "gripCandidates": [
+        {
+          "grip": [
+            218.05890263582572,
+            581.6062399139323
+          ],
+          "rotation": 1.0624414638458775,
+          "distance": 3.909663220661148,
+          "weight": 14.580392156862745,
+          "batonWeight": 25.819607843137266
+        }
+      ],
+      "cyanPixels": 15,
+      "magentaPixels": 33,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        131,
+        529,
+        128,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "valid": true,
+      "grip": [
+        346.6068530207393,
+        582.344003606853
+      ],
+      "rotation": 1.1853232822884048,
+      "gripCandidates": [
+        {
+          "grip": [
+            346.6068530207393,
+            582.344003606853
+          ],
+          "rotation": 1.1853232822884048,
+          "distance": 3.6770741322423346,
+          "weight": 17.39607843137255,
+          "batonWeight": 24.42352941176471
+        }
+      ],
+      "cyanPixels": 18,
+      "magentaPixels": 29,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        259,
+        529,
+        125,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "valid": true,
+      "grip": [
+        423.6002237553608,
+        554.4586984896513
+      ],
+      "rotation": -0.9245477100487076,
+      "gripCandidates": [
+        {
+          "grip": [
+            423.6002237553608,
+            554.4586984896513
+          ],
+          "rotation": -0.9245477100487076,
+          "distance": 4.209693725991328,
+          "weight": 21.031372549019608,
+          "batonWeight": 20.494117647058832
+        }
+      ],
+      "cyanPixels": 22,
+      "magentaPixels": 26,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        384,
+        529,
+        130,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "valid": true,
+      "grip": [
+        603.130083925113,
+        582.7963202065849
+      ],
+      "rotation": 0.8864920099220699,
+      "gripCandidates": [
+        {
+          "grip": [
+            603.130083925113,
+            582.7963202065849
+          ],
+          "rotation": 0.8864920099220699,
+          "distance": 4.3011605986792345,
+          "weight": 24.298039215686273,
+          "batonWeight": 26.811764705882364
+        }
+      ],
+      "cyanPixels": 25,
+      "magentaPixels": 33,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        514,
+        529,
+        129,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "valid": true,
+      "grip": [
+        729.8827438879658,
+        582.2959886066935
+      ],
+      "rotation": 1.161330865798346,
+      "gripCandidates": [
+        {
+          "grip": [
+            729.8827438879658,
+            582.2959886066935
+          ],
+          "rotation": 1.161330865798346,
+          "distance": 2.9257373147651045,
+          "weight": 16.52156862745098,
+          "batonWeight": 25.305882352941186
+        }
+      ],
+      "cyanPixels": 17,
+      "magentaPixels": 31,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        643,
+        529,
+        127,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "valid": true,
+      "grip": [
+        852.4177021276597,
+        553.544
+      ],
+      "rotation": -1.9494328126128624,
+      "gripCandidates": [
+        {
+          "grip": [
+            852.4177021276597,
+            553.544
+          ],
+          "rotation": -1.9494328126128624,
+          "distance": 3.8170427457353346,
+          "weight": 23.03921568627451,
+          "batonWeight": 14.007843137254904
+        }
+      ],
+      "cyanPixels": 24,
+      "magentaPixels": 17,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        770,
+        529,
+        125,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "valid": true,
+      "grip": [
+        980.662932965707,
+        552.837842495261
+      ],
+      "rotation": -2.064972251079206,
+      "gripCandidates": [
+        {
+          "grip": [
+            980.662932965707,
+            552.837842495261
+          ],
+          "rotation": -2.064972251079206,
+          "distance": 3.2891786324771877,
+          "weight": 22.75686274509804,
+          "batonWeight": 21.450980392156865
+        }
+      ],
+      "cyanPixels": 24,
+      "magentaPixels": 27,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        895,
+        529,
+        128,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "valid": true,
+      "grip": [
+        1113.4673949579833,
+        578.1625210084034
+      ],
+      "rotation": 1.0944816525437744,
+      "gripCandidates": [
+        {
+          "grip": [
+            1113.4673949579833,
+            578.1625210084034
+          ],
+          "rotation": 1.0944816525437744,
+          "distance": 4.132205612715879,
+          "weight": 23.333333333333332,
+          "batonWeight": 22.082352941176477
+        }
+      ],
+      "cyanPixels": 24,
+      "magentaPixels": 27,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1023,
+        529,
+        129,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "valid": true,
+      "grip": [
+        1241.8119113172004,
+        588.3203883495146
+      ],
+      "rotation": 1.248118108806472,
+      "gripCandidates": [
+        {
+          "grip": [
+            1241.8119113172004,
+            588.3203883495146
+          ],
+          "rotation": 1.248118108806472,
+          "distance": 3.8666647923739794,
+          "weight": 27.062745098039215,
+          "batonWeight": 25.22352941176472
+        }
+      ],
+      "cyanPixels": 28,
+      "magentaPixels": 31,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1152,
+        529,
+        130,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 10,
+      "valid": true,
+      "grip": [
+        1340.7757760532145,
+        589.3486696230598
+      ],
+      "rotation": 2.911099493268795,
+      "gripCandidates": [
+        {
+          "grip": [
+            1340.7757760532145,
+            589.3486696230598
+          ],
+          "rotation": 2.911099493268795,
+          "distance": 4.121089275644668,
+          "weight": 28.298039215686277,
+          "batonWeight": 31.129411764705896
+        }
+      ],
+      "cyanPixels": 30,
+      "magentaPixels": 39,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1282,
+        529,
+        134,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 4,
+      "column": 11,
+      "valid": true,
+      "grip": [
+        1476.5779497709686,
+        602.5138208813775
+      ],
+      "rotation": -3.057795413799557,
+      "gripCandidates": [
+        {
+          "grip": [
+            1476.5779497709686,
+            602.5138208813775
+          ],
+          "rotation": -3.057795413799557,
+          "distance": 4.606694693991709,
+          "weight": 24.827450980392157,
+          "batonWeight": 21.7529411764706
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 27,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1416,
+        529,
+        120,
+        127
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "valid": true,
+      "grip": [
+        87.56272017154235,
+        705.5158523510491
+      ],
+      "rotation": 0.29759669689219737,
+      "gripCandidates": [
+        {
+          "grip": [
+            87.56272017154235,
+            705.5158523510491
+          ],
+          "rotation": 0.29759669689219737,
+          "distance": 3.744006792596426,
+          "weight": 25.603921568627452,
+          "batonWeight": 24.607843137254907
+        }
+      ],
+      "cyanPixels": 27,
+      "magentaPixels": 30,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        0,
+        656,
+        132,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "valid": true,
+      "grip": [
+        211.16924679964274,
+        707.3444477523072
+      ],
+      "rotation": 0.7216491209660686,
+      "gripCandidates": [
+        {
+          "grip": [
+            211.16924679964274,
+            707.3444477523072
+          ],
+          "rotation": 0.7216491209660686,
+          "distance": 4.623443080318437,
+          "weight": 26.34509803921569,
+          "batonWeight": 28.52549019607845
+        }
+      ],
+      "cyanPixels": 28,
+      "magentaPixels": 36,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        132,
+        656,
+        127,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "valid": true,
+      "grip": [
+        340.3876571105776,
+        708.275808501624
+      ],
+      "rotation": 0.795334755106021,
+      "gripCandidates": [
+        {
+          "grip": [
+            340.3876571105776,
+            708.275808501624
+          ],
+          "rotation": 0.795334755106021,
+          "distance": 4.5244049852532315,
+          "weight": 27.768627450980393,
+          "batonWeight": 23.643137254901973
+        }
+      ],
+      "cyanPixels": 29,
+      "magentaPixels": 32,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        259,
+        656,
+        125,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "valid": true,
+      "grip": [
+        425.84660068846813,
+        674.948364888124
+      ],
+      "rotation": -2.3179992191107477,
+      "gripCandidates": [
+        {
+          "grip": [
+            425.84660068846813,
+            674.948364888124
+          ],
+          "rotation": -2.3179992191107477,
+          "distance": 4.038108222359268,
+          "weight": 18.227450980392156,
+          "batonWeight": 13.737254901960785
+        },
+        {
+          "grip": [
+            473,
+            705.9946091644205
+          ],
+          "rotation": -2.40406308232751,
+          "distance": 52.341095952960934,
+          "weight": 2.9098039215686273,
+          "batonWeight": 15.909803921568631
+        },
+        {
+          "grip": [
+            472,
+            710
+          ],
+          "rotation": -2.339005250899476,
+          "distance": 54.67174773134658,
+          "weight": 0.9686274509803922,
+          "batonWeight": 15.909803921568631
+        }
+      ],
+      "cyanPixels": 23,
+      "magentaPixels": 41,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        384,
+        656,
+        129,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "valid": true,
+      "grip": [
+        597.1599947671377,
+        708.2575876504449
+      ],
+      "rotation": 0.6365639045562003,
+      "gripCandidates": [
+        {
+          "grip": [
+            597.1599947671377,
+            708.2575876504449
+          ],
+          "rotation": 0.6365639045562003,
+          "distance": 4.216828308609666,
+          "weight": 29.976470588235294,
+          "batonWeight": 30.22352941176472
+        }
+      ],
+      "cyanPixels": 31,
+      "magentaPixels": 37,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        513,
+        656,
+        131,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "valid": true,
+      "grip": [
+        726.9963269054177,
+        709.9963269054178
+      ],
+      "rotation": 0.6523851628818647,
+      "gripCandidates": [
+        {
+          "grip": [
+            726.9963269054177,
+            709.9963269054178
+          ],
+          "rotation": 0.6523851628818647,
+          "distance": 3.61064508489409,
+          "weight": 25.623529411764707,
+          "batonWeight": 29.407843137254915
+        }
+      ],
+      "cyanPixels": 27,
+      "magentaPixels": 36,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        644,
+        656,
+        131,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "valid": true,
+      "grip": [
+        859.6015550919781,
+        696.3497060496869
+      ],
+      "rotation": -0.7704841375457062,
+      "gripCandidates": [
+        {
+          "grip": [
+            859.6015550919781,
+            696.3497060496869
+          ],
+          "rotation": -0.7704841375457062,
+          "distance": 3.3576266166373547,
+          "weight": 20.67843137254902,
+          "batonWeight": 26.48627450980393
+        }
+      ],
+      "cyanPixels": 22,
+      "magentaPixels": 32,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        775,
+        656,
+        129,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "valid": true,
+      "grip": [
+        985.9234057712861,
+        686.2247951549697
+      ],
+      "rotation": -1.0949538972096662,
+      "gripCandidates": [
+        {
+          "grip": [
+            985.9234057712861,
+            686.2247951549697
+          ],
+          "rotation": -1.0949538972096662,
+          "distance": 3.8355635025695958,
+          "weight": 22.015686274509804,
+          "batonWeight": 23.69411764705883
+        }
+      ],
+      "cyanPixels": 23,
+      "magentaPixels": 29,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        904,
+        656,
+        124,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 8,
+      "valid": true,
+      "grip": [
+        1113.1884537598826,
+        699.6885456885456
+      ],
+      "rotation": -1.681691133983952,
+      "gripCandidates": [
+        {
+          "grip": [
+            1113.1884537598826,
+            699.6885456885456
+          ],
+          "rotation": -1.681691133983952,
+          "distance": 3.693356754512339,
+          "weight": 21.32941176470588,
+          "batonWeight": 18.741176470588236
+        }
+      ],
+      "cyanPixels": 22,
+      "magentaPixels": 24,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1028,
+        656,
+        128,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 9,
+      "valid": true,
+      "grip": [
+        1239.8686400218253,
+        718.0873005047058
+      ],
+      "rotation": 0.9232561360367229,
+      "gripCandidates": [
+        {
+          "grip": [
+            1239.8686400218253,
+            718.0873005047058
+          ],
+          "rotation": 0.9232561360367229,
+          "distance": 4.45554852931043,
+          "weight": 28.749019607843138,
+          "batonWeight": 28.674509803921577
+        }
+      ],
+      "cyanPixels": 30,
+      "magentaPixels": 35,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1156,
+        656,
+        127,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 10,
+      "valid": true,
+      "grip": [
+        1375.4888803680979,
+        758.6541411042945
+      ],
+      "rotation": 1.5262493497135379,
+      "gripCandidates": [
+        {
+          "grip": [
+            1375.4888803680979,
+            758.6541411042945
+          ],
+          "rotation": 1.5262493497135379,
+          "distance": 4.3732703501721,
+          "weight": 30.68235294117647,
+          "batonWeight": 30.54901960784315
+        },
+        {
+          "grip": [
+            1339.428206668669,
+            722.0701411835383
+          ],
+          "rotation": 2.7901967344930205,
+          "distance": 4.524781952646531,
+          "weight": 26.10980392156863,
+          "batonWeight": 24.905882352941184
+        }
+      ],
+      "cyanPixels": 60,
+      "magentaPixels": 68,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1283,
+        656,
+        126,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 5,
+      "column": 11,
+      "valid": true,
+      "grip": [
+        1473.4248408682877,
+        746.1512975354984
+      ],
+      "rotation": -2.325244970497007,
+      "gripCandidates": [
+        {
+          "grip": [
+            1473.4248408682877,
+            746.1512975354984
+          ],
+          "rotation": -2.325244970497007,
+          "distance": 3.976245640520288,
+          "weight": 24.027450980392157,
+          "batonWeight": 25.850980392156863
+        },
+        {
+          "grip": [
+            1484.2545686357842,
+            733.0677858053548
+          ],
+          "rotation": -2.286173454696813,
+          "distance": 4.650802198729539,
+          "weight": 18.454901960784316,
+          "batonWeight": 18.109803921568627
+        }
+      ],
+      "cyanPixels": 45,
+      "magentaPixels": 55,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1409,
+        656,
+        127,
+        129
+      ],
+      "behind": true
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "valid": true,
+      "grip": [
+        77.28046826863833,
+        833.9102895871845
+      ],
+      "rotation": 0.7864840395892713,
+      "gripCandidates": [
+        {
+          "grip": [
+            77.28046826863833,
+            833.9102895871845
+          ],
+          "rotation": 0.7864840395892713,
+          "distance": 4.835413812246786,
+          "weight": 31.823529411764707,
+          "batonWeight": 37.01960784313726
+        }
+      ],
+      "cyanPixels": 33,
+      "magentaPixels": 47,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        0,
+        785,
+        126,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "valid": true,
+      "grip": [
+        211.3093001409113,
+        831.8232738374825
+      ],
+      "rotation": 0.34683621172449103,
+      "gripCandidates": [
+        {
+          "grip": [
+            211.3093001409113,
+            831.8232738374825
+          ],
+          "rotation": 0.34683621172449103,
+          "distance": 4.83604690109681,
+          "weight": 33.396078431372544,
+          "batonWeight": 27.701960784313737
+        },
+        {
+          "grip": [
+            195.49999999999997,
+            837
+          ],
+          "rotation": -0.02853688535956008,
+          "distance": 20.718349355100692,
+          "weight": 1.9529411764705882,
+          "batonWeight": 27.701960784313737
+        }
+      ],
+      "cyanPixels": 37,
+      "magentaPixels": 35,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        126,
+        785,
+        131,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "valid": true,
+      "grip": [
+        337.56540634506723,
+        831.8810662030999
+      ],
+      "rotation": 0.3692017288892298,
+      "gripCandidates": [
+        {
+          "grip": [
+            337.56540634506723,
+            831.8810662030999
+          ],
+          "rotation": 0.3692017288892298,
+          "distance": 4.573579968275982,
+          "weight": 27.07058823529412,
+          "batonWeight": 30.5686274509804
+        },
+        {
+          "grip": [
+            326,
+            837
+          ],
+          "rotation": -0.025296265990438146,
+          "distance": 16.278820596099706,
+          "weight": 0.9686274509803922,
+          "batonWeight": 30.5686274509804
+        }
+      ],
+      "cyanPixels": 29,
+      "magentaPixels": 35,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        257,
+        785,
+        128,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "valid": true,
+      "grip": [
+        458.6114008271893,
+        834.1666966372952
+      ],
+      "rotation": 0.7598510846266463,
+      "gripCandidates": [
+        {
+          "grip": [
+            458.6114008271893,
+            834.1666966372952
+          ],
+          "rotation": 0.7598510846266463,
+          "distance": 4.417036596983048,
+          "weight": 21.807843137254903,
+          "batonWeight": 30.27450980392158
+        },
+        {
+          "grip": [
+            452,
+            844
+          ],
+          "rotation": -0.05290045420734937,
+          "distance": 11.661903789690601,
+          "weight": 0.9803921568627451,
+          "batonWeight": 30.27450980392158
+        }
+      ],
+      "cyanPixels": 24,
+      "magentaPixels": 37,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        385,
+        785,
+        124,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "valid": true,
+      "grip": [
+        596.9403627822,
+        831.1246248205662
+      ],
+      "rotation": 0.32944626508269426,
+      "gripCandidates": [
+        {
+          "grip": [
+            596.9403627822,
+            831.1246248205662
+          ],
+          "rotation": 0.32944626508269426,
+          "distance": 4.471877279597793,
+          "weight": 30.050980392156866,
+          "batonWeight": 29.866666666666678
+        }
+      ],
+      "cyanPixels": 32,
+      "magentaPixels": 36,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        509,
+        785,
+        134,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "valid": true,
+      "grip": [
+        719.7687162335992,
+        831.7155904296371
+      ],
+      "rotation": 0.5322894221979951,
+      "gripCandidates": [
+        {
+          "grip": [
+            719.7687162335992,
+            831.7155904296371
+          ],
+          "rotation": 0.5322894221979951,
+          "distance": 3.9572366449545013,
+          "weight": 30.486274509803923,
+          "batonWeight": 25.639215686274518
+        },
+        {
+          "grip": [
+            708.3324324324325,
+            837.6662162162163
+          ],
+          "rotation": 0.014457077508112572,
+          "distance": 15.11881872677908,
+          "weight": 2.9019607843137254,
+          "batonWeight": 25.639215686274518
+        }
+      ],
+      "cyanPixels": 35,
+      "magentaPixels": 33,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        643,
+        785,
+        129,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "valid": true,
+      "grip": [
+        862.0407355021215,
+        825.2666195190949
+      ],
+      "rotation": -0.3653850421202034,
+      "gripCandidates": [
+        {
+          "grip": [
+            862.0407355021215,
+            825.2666195190949
+          ],
+          "rotation": -0.3653850421202034,
+          "distance": 4.1569340108201525,
+          "weight": 27.725490196078432,
+          "batonWeight": 27.90980392156864
+        }
+      ],
+      "cyanPixels": 29,
+      "magentaPixels": 34,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        772,
+        785,
+        133,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "valid": true,
+      "grip": [
+        988.5044112457359,
+        820.0023526643926
+      ],
+      "rotation": -0.40988937877147014,
+      "gripCandidates": [
+        {
+          "grip": [
+            988.5044112457359,
+            820.0023526643926
+          ],
+          "rotation": -0.40988937877147014,
+          "distance": 4.921354939451697,
+          "weight": 33.33725490196078,
+          "batonWeight": 27.76470588235295
+        }
+      ],
+      "cyanPixels": 34,
+      "magentaPixels": 35,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        905,
+        785,
+        124,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 8,
+      "valid": true,
+      "grip": [
+        1113.1765494137353,
+        821.5422110552764
+      ],
+      "rotation": -0.8774944284273236,
+      "gripCandidates": [
+        {
+          "grip": [
+            1113.1765494137353,
+            821.5422110552764
+          ],
+          "rotation": -0.8774944284273236,
+          "distance": 3.983996887633272,
+          "weight": 23.411764705882355,
+          "batonWeight": 30.486274509803938
+        }
+      ],
+      "cyanPixels": 25,
+      "magentaPixels": 37,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1029,
+        785,
+        129,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 9,
+      "valid": true,
+      "grip": [
+        1226.9636683269853,
+        831.4246996777027
+      ],
+      "rotation": 0.6453489469469562,
+      "gripCandidates": [
+        {
+          "grip": [
+            1226.9636683269853,
+            831.4246996777027
+          ],
+          "rotation": 0.6453489469469562,
+          "distance": 4.787916574524486,
+          "weight": 26.768627450980393,
+          "batonWeight": 28.61176470588236
+        },
+        {
+          "grip": [
+            1220,
+            844
+          ],
+          "rotation": -0.30582851471829053,
+          "distance": 14.212670403551895,
+          "weight": 0.9686274509803922,
+          "batonWeight": 28.61176470588236
+        }
+      ],
+      "cyanPixels": 29,
+      "magentaPixels": 33,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1158,
+        785,
+        127,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 10,
+      "valid": true,
+      "grip": [
+        1351.2901747836415,
+        889.5857797386731
+      ],
+      "rotation": 0.3262305715834084,
+      "gripCandidates": [
+        {
+          "grip": [
+            1351.2901747836415,
+            889.5857797386731
+          ],
+          "rotation": 0.3262305715834084,
+          "distance": 3.7328784551365857,
+          "weight": 23.109803921568627,
+          "batonWeight": 24.133333333333344
+        },
+        {
+          "grip": [
+            1349.5,
+            883
+          ],
+          "rotation": 0.6708467429998818,
+          "distance": 8.902246907382429,
+          "weight": 1.9607843137254901,
+          "batonWeight": 24.133333333333344
+        }
+      ],
+      "cyanPixels": 26,
+      "magentaPixels": 30,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1285,
+        785,
+        115,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 6,
+      "column": 11,
+      "valid": true,
+      "grip": [
+        1472.1870697799973,
+        892.4386556890269
+      ],
+      "rotation": 0.3160414777019568,
+      "gripCandidates": [
+        {
+          "grip": [
+            1472.1870697799973,
+            892.4386556890269
+          ],
+          "rotation": 0.3160414777019568,
+          "distance": 5.059851120341753,
+          "weight": 29.054901960784314,
+          "batonWeight": 20.090196078431376
+        },
+        {
+          "grip": [
+            1469.996675531915,
+            885.1668882978723
+          ],
+          "rotation": 0.6472336522826447,
+          "distance": 11.272551439117247,
+          "weight": 5.898039215686275,
+          "batonWeight": 20.090196078431376
+        }
+      ],
+      "cyanPixels": 36,
+      "magentaPixels": 26,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1400,
+        785,
+        136,
+        123
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "valid": true,
+      "grip": [
+        92.10534846029175,
+        937.6333513416173
+      ],
+      "rotation": -0.6736133864434705,
+      "gripCandidates": [
+        {
+          "grip": [
+            92.10534846029175,
+            937.6333513416173
+          ],
+          "rotation": -0.6736133864434705,
+          "distance": 3.323679307860247,
+          "weight": 21.776470588235295,
+          "batonWeight": 29.28235294117648
+        },
+        {
+          "grip": [
+            52.11132409318786,
+            959.5517546446474
+          ],
+          "rotation": -0.20579602168526304,
+          "distance": 3.9276244087375782,
+          "weight": 26.59607843137255,
+          "batonWeight": 7.894117647058824
+        }
+      ],
+      "cyanPixels": 50,
+      "magentaPixels": 44,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        0,
+        908,
+        131,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "valid": true,
+      "grip": [
+        173.4546689303905,
+        960.3692699490663
+      ],
+      "rotation": 0.4472135287561013,
+      "gripCandidates": [
+        {
+          "grip": [
+            173.4546689303905,
+            960.3692699490663
+          ],
+          "rotation": 0.4472135287561013,
+          "distance": 3.9023906637030406,
+          "weight": 23.098039215686274,
+          "batonWeight": 17.662745098039217
+        }
+      ],
+      "cyanPixels": 24,
+      "magentaPixels": 19,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        131,
+        908,
+        122,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "valid": true,
+      "grip": [
+        305.51091924834935,
+        960.7464448958859
+      ],
+      "rotation": 0.8018624645057676,
+      "gripCandidates": [
+        {
+          "grip": [
+            305.51091924834935,
+            960.7464448958859
+          ],
+          "rotation": 0.8018624645057676,
+          "distance": 3.357682771721642,
+          "weight": 30.886274509803922,
+          "batonWeight": 2.8745098039215686
+        },
+        {
+          "grip": [
+            338.7917034421888,
+            961.3322153574577
+          ],
+          "rotation": 1.446428486757147,
+          "distance": 5.671610900814191,
+          "weight": 22.215686274509807,
+          "batonWeight": 6.411764705882354
+        }
+      ],
+      "cyanPixels": 56,
+      "magentaPixels": 17,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        253,
+        908,
+        131,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "valid": true,
+      "grip": [
+        472.18758374274216,
+        928.6593717433377
+      ],
+      "rotation": -0.7387888437805233,
+      "gripCandidates": [
+        {
+          "grip": [
+            472.18758374274216,
+            928.6593717433377
+          ],
+          "rotation": -0.7387888437805233,
+          "distance": 4.615266705189061,
+          "weight": 26.341176470588238,
+          "batonWeight": 31.674509803921584
+        },
+        {
+          "grip": [
+            435.334884751773,
+            958.9997783687943
+          ],
+          "rotation": -0.6994345949180315,
+          "distance": 52.242763104398115,
+          "weight": 17.69411764705882,
+          "batonWeight": 31.674509803921584
+        }
+      ],
+      "cyanPixels": 46,
+      "magentaPixels": 38,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        384,
+        908,
+        128,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "valid": true,
+      "grip": [
+        557.497459260557,
+        960.9742421587522
+      ],
+      "rotation": 0.37247191758039266,
+      "gripCandidates": [
+        {
+          "grip": [
+            557.497459260557,
+            960.9742421587522
+          ],
+          "rotation": 0.37247191758039266,
+          "distance": 3.6496535151078966,
+          "weight": 22.380392156862747,
+          "batonWeight": 14.266666666666667
+        },
+        {
+          "grip": [
+            600.9775280898876,
+            962.1467696629214
+          ],
+          "rotation": 1.4617216605208132,
+          "distance": 3.8532958642345045,
+          "weight": 5.584313725490196,
+          "batonWeight": 21.486274509803934
+        }
+      ],
+      "cyanPixels": 30,
+      "magentaPixels": 44,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        512,
+        908,
+        129,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "valid": true,
+      "grip": [
+        727.5874028856828,
+        957.5492508324086
+      ],
+      "rotation": 1.3623811315466323,
+      "gripCandidates": [
+        {
+          "grip": [
+            727.5874028856828,
+            957.5492508324086
+          ],
+          "rotation": 1.3623811315466323,
+          "distance": 3.475328214194427,
+          "weight": 28.266666666666666,
+          "batonWeight": 25.054901960784324
+        },
+        {
+          "grip": [
+            690.1417415072239,
+            962.8108160874658
+          ],
+          "rotation": 0.5015623507898994,
+          "distance": 3.6003010727473144,
+          "weight": 20.08627450980392,
+          "batonWeight": 9.694117647058823
+        }
+      ],
+      "cyanPixels": 50,
+      "magentaPixels": 39,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        641,
+        908,
+        132,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "valid": true,
+      "grip": [
+        835.9486669319537,
+        954.2502984480695
+      ],
+      "rotation": -0.7601280161110634,
+      "gripCandidates": [
+        {
+          "grip": [
+            835.9486669319537,
+            954.2502984480695
+          ],
+          "rotation": -0.7601280161110634,
+          "distance": 3.791368697124737,
+          "weight": 19.70980392156863,
+          "batonWeight": 19.52156862745098
+        },
+        {
+          "grip": [
+            860.6873499304942,
+            954.039555162391
+          ],
+          "rotation": 0.2521773984189712,
+          "distance": 4.418303397017717,
+          "weight": 31.031372549019608,
+          "batonWeight": 25.070588235294125
+        }
+      ],
+      "cyanPixels": 52,
+      "magentaPixels": 50,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        773,
+        908,
+        134,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "valid": true,
+      "grip": [
+        989.2598791259879,
+        953.7484890748489
+      ],
+      "rotation": 0.2786744896690968,
+      "gripCandidates": [
+        {
+          "grip": [
+            989.2598791259879,
+            953.7484890748489
+          ],
+          "rotation": 0.2786744896690968,
+          "distance": 3.748567979601163,
+          "weight": 25.305882352941175,
+          "batonWeight": 26.847058823529423
+        },
+        {
+          "grip": [
+            964.1558331568921,
+            951.8426847342793
+          ],
+          "rotation": -0.7926602077678079,
+          "distance": 4.021211450538116,
+          "weight": 18.52156862745098,
+          "batonWeight": 13.431372549019608
+        }
+      ],
+      "cyanPixels": 45,
+      "magentaPixels": 48,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        907,
+        908,
+        127,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 8,
+      "valid": true,
+      "grip": [
+        1115.0062136435747,
+        954.9977525118986
+      ],
+      "rotation": 0.23960864795227707,
+      "gripCandidates": [
+        {
+          "grip": [
+            1115.0062136435747,
+            954.9977525118986
+          ],
+          "rotation": 0.23960864795227707,
+          "distance": 3.993786988807935,
+          "weight": 29.662745098039217,
+          "batonWeight": 24.29803921568628
+        },
+        {
+          "grip": [
+            1092.8311557788945,
+            957.2482412060301
+          ],
+          "rotation": -0.6146668476056745,
+          "distance": 4.537911924022494,
+          "weight": 11.705882352941176,
+          "batonWeight": 7.113725490196079
+        }
+      ],
+      "cyanPixels": 43,
+      "magentaPixels": 41,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1034,
+        908,
+        126,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 9,
+      "valid": true,
+      "grip": [
+        1240.6122282608694,
+        964.4608695652173
+      ],
+      "rotation": 1.1942288838309,
+      "gripCandidates": [
+        {
+          "grip": [
+            1240.6122282608694,
+            964.4608695652173
+          ],
+          "rotation": 1.1942288838309,
+          "distance": 3.8014937372478537,
+          "weight": 14.431372549019608,
+          "batonWeight": 22.047058823529422
+        },
+        {
+          "grip": [
+            1201.1066638279754,
+            971.8398978071109
+          ],
+          "rotation": 1.8307934148811311,
+          "distance": 4.304782814896676,
+          "weight": 18.419607843137253,
+          "batonWeight": 0.8980392156862745
+        }
+      ],
+      "cyanPixels": 34,
+      "magentaPixels": 30,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1160,
+        908,
+        114,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 10,
+      "valid": true,
+      "grip": [
+        1313.7845271072417,
+        1006.3715868618914
+      ],
+      "rotation": 1.2765782390705434,
+      "gripCandidates": [
+        {
+          "grip": [
+            1313.7845271072417,
+            1006.3715868618914
+          ],
+          "rotation": 1.2765782390705434,
+          "distance": 4.633426026659974,
+          "weight": 19.819607843137256,
+          "batonWeight": 3.850980392156863
+        },
+        {
+          "grip": [
+            1351.9027300668956,
+            972.5514373531006
+          ],
+          "rotation": 0.5158687861710434,
+          "distance": 4.7731624674331075,
+          "weight": 21.690196078431374,
+          "batonWeight": 24.862745098039223
+        }
+      ],
+      "cyanPixels": 44,
+      "magentaPixels": 37,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1274,
+        908,
+        128,
+        116
+      ],
+      "behind": false
+    },
+    {
+      "row": 7,
+      "column": 11,
+      "valid": true,
+      "grip": [
+        1477.3589041095888,
+        1010.6568493150686
+      ],
+      "rotation": -0.0888769147339906,
+      "gripCandidates": [
+        {
+          "grip": [
+            1477.3589041095888,
+            1010.6568493150686
+          ],
+          "rotation": -0.0888769147339906,
+          "distance": 3.880931981573611,
+          "weight": 5.7254901960784315,
+          "batonWeight": 17.49803921568628
+        },
+        {
+          "grip": [
+            1475.5063559322032,
+            982.4936440677965
+          ],
+          "rotation": 1.1239339517640412,
+          "distance": 29.098606398848062,
+          "weight": 1.8509803921568628,
+          "batonWeight": 17.49803921568628
+        }
+      ],
+      "cyanPixels": 8,
+      "magentaPixels": 22,
+      "registration": "Nearest connected authored palm-dot/direction-baton pair; disconnected palms never averaged",
+      "sourceRect": [
+        1402,
+        908,
+        134,
+        116
+      ],
+      "behind": false
+    }
+  ],
+  "missing": [],
+  "removed": 12474,
+  "cleanup": {
+    "radius": 3,
+    "cyanCore": 2873,
+    "magentaCore": 3063,
+    "cyanFringe": 1421,
+    "magentaFringe": 5117,
+    "removed": 12474
+  },
+  "sourceToPackingOffset": [
+    0,
+    0
+  ]
+}

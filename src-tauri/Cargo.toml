@@ -1,0 +1,30 @@
+[package]
+name = "barbelo-horde"
+version = "0.33.13"
+description = "Banner of the Broken Cross desktop build (Tauri v2)"
+authors = ["Barbelo Horde contributors"]
+license = "MIT OR Apache-2.0"
+repository = ""
+edition = "2024"
+rust-version = "1.90"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "barbelo_horde_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7.1", features = [] }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.12.1", features = [] }
+tauri-plugin-log = "2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

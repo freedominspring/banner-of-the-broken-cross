@@ -1,0 +1,44 @@
+import type { Profile } from '../meta/save';
+import type { Item as Gear } from '../meta/loot';
+import { HEROES, type HeroId } from '../data/heroes';
+import { exchangeSilver, HORDE_SILVER_RESERVE, SILVER_PER_GOLD, surplusHordeSilver } from '../meta/character-inventory';
+import { characterSilver, type InventoryMode } from '../meta/mode-inventory';
+import type { Item } from './menu';
+
+export function itemOwner(item: Gear): string {
+  return item.owner ? `Owner: ${HEROES[item.owner]?.name ?? item.owner}` : 'Owner: Player Profile · shared';
+}
+
+/** One explanation in both modes and the Archive; these labels describe the
+ * existing economy, not a new inventory or save migration. */
+export function ownershipGuide(): Item[] {
+  return [
+    { kind: 'text', label: 'Player Profile · shared by your characters', body: 'Gold, shared gear, reserve belt supplies, Battle-Dust, Storm Glass, Saved Valor, Wardens’ Arts, character unlocks, appearances, campaign records and carry capacity upgrades belong to this profile. Profile Level / Warden Rank has its own XP. A different player profile has separate possessions.' },
+    { kind: 'text', label: 'Individual character · not shared', body: 'Character Level / Mastery XP, attributes, attribute points, Pilgrim Marks, skills, spells and combat moves apply in Campaign and Horde. Campaign gear and Silver stay in the story. Horde Silver and each character’s unlimited Archive bank are separate. Horde and Campaign each start with 1,000 gear slots, including equipped gear. Your Warden Rank and permanent Gold upgrades raise the limit for your profile. Every carried item returns to its owner’s bank on death, extraction or exit.' },
+    { kind: 'text', label: 'Current match · temporary', body: 'Run Valor pays for doors, weapons and upgrades during the match. The run purse expires when the match ends. Your current belt is separate from the profile’s reserve supplies.' },
+    { kind: 'text', label: 'Buying and selling · check the named currency', body: 'Campaign merchants use only campaign Silver. It cannot be exchanged for Gold or funded with Horde Silver or Gold. Horde Silver can be exchanged for profile Gold. Shared Archive vendors and auctions trade in profile Gold. The Horde quartermaster and weapon resupply accept the hero’s Horde Silver. Legacy shared gear exists once and gains a character owner when equipped or withdrawn. There is no transfer to a different player profile or Gold-to-Silver feature.' },
+  ];
+}
+
+/** Explicit source/destination, unchanged 1:1 exchange, and saved feedback.
+ * Keep the existing button labels and character-tab indices compatible. */
+export function silverExchange(p: Profile, save: () => void, redraw: () => void, sound: (id: string) => void, mode: InventoryMode = 'archive') {
+  let notice = '';
+  const convert = (hero: HeroId, amount: number) => {
+    const character = p.heroes[hero], beforeSilver = character.silver, beforeGold = p.silver;
+    if (!exchangeSilver(p, hero, amount, mode)) { notice = mode === 'campaign' ? 'Campaign Silver stays in this story and cannot be exchanged.' : 'Not enough Silver in the selected character’s purse. Nothing was transferred.'; sound('ui.error'); redraw(); return; }
+    const paid = beforeSilver - character.silver, received = p.silver - beforeGold;
+    try { save(); notice = `Saved: ${HEROES[hero].name} paid ${paid} Silver → this Player Profile received ${received} Gold. Remaining: ${character.silver} character Silver · ${p.silver} profile Gold.`; }
+    catch { character.silver = beforeSilver; p.silver = beforeGold; notice = 'Could not save the exchange. Both balances were restored; nothing was transferred. Please try again.'; sound('ui.error'); }
+    redraw();
+  };
+  return (hero: HeroId): Item[] => mode === 'campaign' ? [
+    { kind: 'text', label: `${HEROES[hero].name} · ${characterSilver(p, hero, 'campaign')} campaign Silver`, body: 'Spend campaign Silver at story merchants. Campaign Silver and gear stay in the story; Gold and Horde Silver cannot fund this purse.' },
+  ] : [
+    { kind: 'text', label: `FROM ${HEROES[hero].name} · ${p.heroes[hero].silver} Silver`, body: `TO this Player Profile · ${p.silver} Gold. Rate: ${SILVER_PER_GOLD} Silver = 1 Gold, with no fee. This is a one-way currency exchange, not an item transfer; you cannot convert Gold back to Silver. Keep Silver for character shops.` },
+    { kind: 'button', id: 'silver-exchange-10', label: `Convert 10 Silver into 10 Gold · ${HEROES[hero].name}`, hint: `Spend only ${HEROES[hero].name}’s Silver; credit this profile’s shared Gold. Saved immediately.`, disabled: p.heroes[hero].silver < 10, action: () => convert(hero, 10) },
+    { kind: 'button', id: 'silver-exchange-surplus', label: `Convert ${surplusHordeSilver(p, hero)} Silver to Gold · keep ${HORDE_SILVER_RESERVE} Silver`, detail: 'Keep a personal reserve for supplies and gear.', disabled: !surplusHordeSilver(p, hero), action: () => convert(hero, surplusHordeSilver(p, hero)) },
+    { kind: 'button', id: 'silver-exchange-all', label: `Convert all character Silver into Gold · ${HEROES[hero].name}`, hint: `Spend all ${HEROES[hero].name}’s Silver; credit this profile’s shared Gold. Saved immediately.`, disabled: p.heroes[hero].silver < SILVER_PER_GOLD, action: () => convert(hero, p.heroes[hero].silver) },
+    ...(notice ? [{ kind: 'text' as const, label: 'Exchange receipt', body: notice }] : []),
+  ];
+}

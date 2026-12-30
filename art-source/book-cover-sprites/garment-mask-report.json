@@ -1,0 +1,4176 @@
+{
+  "schema": "garment-mask-v1",
+  "method": "Conservative material-protected torso/trouser masks plus separate pose-aware roll regions; alpha from original packed body, no body pixels changed.",
+  "records": [
+    {
+      "id": "christian-locomotion",
+      "character": "christian",
+      "bodyImage": "directional/christian-locomotion.png",
+      "bodySha256": "15a923c89c73ff91e5fd90b11f1ad052ee0cc26885ddb919bfcd267be40ec37d",
+      "image": "garment-masks/christian-locomotion.png",
+      "sha256": "726de766752c617d6b2b5764792ed65cd8649289bd7cc47cba4aea4b800dd710",
+      "selectedPixels": 78602,
+      "protectedPixels": 142202,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "selectedPixels": 1078,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "selectedPixels": 1064,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "selectedPixels": 1125,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "selectedPixels": 1019,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "selectedPixels": 900,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "selectedPixels": 933,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "selectedPixels": 959,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "selectedPixels": 979,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "selectedPixels": 1039,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 9,
+          "selectedPixels": 1036,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "selectedPixels": 956,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "selectedPixels": 992,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "selectedPixels": 1036,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "selectedPixels": 1049,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "selectedPixels": 861,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "selectedPixels": 884,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "selectedPixels": 865,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "selectedPixels": 962,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 8,
+          "selectedPixels": 917,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 9,
+          "selectedPixels": 1016,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "selectedPixels": 746,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "selectedPixels": 772,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "selectedPixels": 959,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "selectedPixels": 876,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "selectedPixels": 904,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "selectedPixels": 793,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "selectedPixels": 886,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 7,
+          "selectedPixels": 891,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 8,
+          "selectedPixels": 720,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 9,
+          "selectedPixels": 762,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "selectedPixels": 1074,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "selectedPixels": 1070,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "selectedPixels": 1168,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "selectedPixels": 1161,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "selectedPixels": 1069,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "selectedPixels": 1047,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "selectedPixels": 1117,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "selectedPixels": 1109,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 8,
+          "selectedPixels": 1037,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "selectedPixels": 1071,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "selectedPixels": 1120,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "selectedPixels": 1078,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "selectedPixels": 1090,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "selectedPixels": 1079,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "selectedPixels": 1080,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "selectedPixels": 1091,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 6,
+          "selectedPixels": 1101,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 7,
+          "selectedPixels": 1047,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 8,
+          "selectedPixels": 1021,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 9,
+          "selectedPixels": 1128,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "selectedPixels": 1059,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "selectedPixels": 1038,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "selectedPixels": 1034,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 5,
+          "column": 3,
+          "selectedPixels": 1023,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 5,
+          "column": 4,
+          "selectedPixels": 1007,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 5,
+          "column": 5,
+          "selectedPixels": 1021,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 5,
+          "column": 6,
+          "selectedPixels": 1026,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 5,
+          "column": 7,
+          "selectedPixels": 1073,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 5,
+          "column": 8,
+          "selectedPixels": 955,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 5,
+          "column": 9,
+          "selectedPixels": 1022,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "selectedPixels": 841,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "selectedPixels": 845,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "selectedPixels": 887,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 3,
+          "selectedPixels": 941,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 4,
+          "selectedPixels": 893,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 5,
+          "selectedPixels": 975,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 6,
+          "column": 6,
+          "selectedPixels": 977,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 6,
+          "column": 7,
+          "selectedPixels": 943,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 6,
+          "column": 8,
+          "selectedPixels": 745,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 9,
+          "selectedPixels": 790,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 7,
+          "column": 0,
+          "selectedPixels": 1071,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 1,
+          "selectedPixels": 1063,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 2,
+          "selectedPixels": 923,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 3,
+          "selectedPixels": 889,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 7,
+          "column": 4,
+          "selectedPixels": 951,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 7,
+          "column": 5,
+          "selectedPixels": 960,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 6,
+          "selectedPixels": 930,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 7,
+          "column": 7,
+          "selectedPixels": 906,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 8,
+          "selectedPixels": 979,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 9,
+          "selectedPixels": 1098,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        }
+      ]
+    },
+    {
+      "id": "christian-combat",
+      "character": "christian",
+      "bodyImage": "directional/christian-combat.png",
+      "bodySha256": "a4c978d05f7f0f266e3bd6459df2ebf68c4eafa344e528e20010bbda56a55ebc",
+      "image": "garment-masks/christian-combat.png",
+      "sha256": "8f5696882c1bada32e4b17818f741d3921360e50e90a709a1744354c523ef956",
+      "selectedPixels": 97271,
+      "protectedPixels": 217341,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "selectedPixels": 1049,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "selectedPixels": 974,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "selectedPixels": 1016,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "selectedPixels": 947,
+          "standing": true,
+          "protectedHeadUntil": 53.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "selectedPixels": 1003,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "selectedPixels": 999,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "selectedPixels": 1040,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "selectedPixels": 1003,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "selectedPixels": 1036,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 0,
+          "column": 9,
+          "selectedPixels": 1165,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 0,
+          "column": 10,
+          "selectedPixels": 815,
+          "standing": true,
+          "protectedHeadUntil": 85.9
+        },
+        {
+          "row": 0,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 106.9
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "selectedPixels": 1162,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "selectedPixels": 1069,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "selectedPixels": 1128,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "selectedPixels": 1047,
+          "standing": true,
+          "protectedHeadUntil": 52.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "selectedPixels": 1147,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "selectedPixels": 1070,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "selectedPixels": 1107,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "selectedPixels": 986,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 8,
+          "selectedPixels": 1114,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 9,
+          "selectedPixels": 1072,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006
+        },
+        {
+          "row": 1,
+          "column": 10,
+          "selectedPixels": 964,
+          "standing": true,
+          "protectedHeadUntil": 74.9
+        },
+        {
+          "row": 1,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 103.9
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "selectedPixels": 1044,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "selectedPixels": 971,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "selectedPixels": 1043,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "selectedPixels": 1017,
+          "standing": true,
+          "protectedHeadUntil": 52.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "selectedPixels": 1059,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "selectedPixels": 1065,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "selectedPixels": 1040,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 7,
+          "selectedPixels": 1016,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 8,
+          "selectedPixels": 1103,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 9,
+          "selectedPixels": 1184,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 10,
+          "selectedPixels": 1097,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 2,
+          "column": 11,
+          "selectedPixels": 706,
+          "standing": true,
+          "protectedHeadUntil": 89.9
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "selectedPixels": 1240,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "selectedPixels": 1135,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "selectedPixels": 1147,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "selectedPixels": 1212,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "selectedPixels": 1109,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "selectedPixels": 1162,
+          "standing": true,
+          "protectedHeadUntil": 64.9
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "selectedPixels": 1209,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "selectedPixels": 1165,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 3,
+          "column": 8,
+          "selectedPixels": 1234,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "selectedPixels": 1297,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 3,
+          "column": 10,
+          "selectedPixels": 1232,
+          "standing": true,
+          "protectedHeadUntil": 71.9
+        },
+        {
+          "row": 3,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 103.9
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "selectedPixels": 1328,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "selectedPixels": 1260,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "selectedPixels": 1265,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "selectedPixels": 1287,
+          "standing": true,
+          "protectedHeadUntil": 57.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "selectedPixels": 1282,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "selectedPixels": 1250,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 6,
+          "selectedPixels": 1269,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 7,
+          "selectedPixels": 1284,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 8,
+          "selectedPixels": 1312,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 9,
+          "selectedPixels": 1270,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 4,
+          "column": 10,
+          "selectedPixels": 1075,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 4,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 95.9
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "selectedPixels": 1121,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "selectedPixels": 1116,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "selectedPixels": 1143,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 3,
+          "selectedPixels": 1169,
+          "standing": true,
+          "protectedHeadUntil": 55.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 4,
+          "selectedPixels": 1201,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 5,
+          "selectedPixels": 1132,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 6,
+          "selectedPixels": 1092,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 7,
+          "selectedPixels": 1101,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 8,
+          "selectedPixels": 1184,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 9,
+          "selectedPixels": 1184,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 5,
+          "column": 10,
+          "selectedPixels": 1018,
+          "standing": true,
+          "protectedHeadUntil": 74.9
+        },
+        {
+          "row": 5,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 102.9
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "selectedPixels": 1077,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "selectedPixels": 1069,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "selectedPixels": 1092,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 3,
+          "selectedPixels": 1149,
+          "standing": true,
+          "protectedHeadUntil": 57.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 4,
+          "selectedPixels": 1098,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 5,
+          "selectedPixels": 1059,
+          "standing": true,
+          "protectedHeadUntil": 58.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 6,
+          "selectedPixels": 1117,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 7,
+          "selectedPixels": 1083,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 8,
+          "selectedPixels": 1118,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 9,
+          "selectedPixels": 1060,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 6,
+          "column": 10,
+          "selectedPixels": 975,
+          "standing": true,
+          "protectedHeadUntil": 77.9
+        },
+        {
+          "row": 6,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 94.9
+        },
+        {
+          "row": 7,
+          "column": 0,
+          "selectedPixels": 1065,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 1,
+          "selectedPixels": 986,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 2,
+          "selectedPixels": 1105,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 3,
+          "selectedPixels": 955,
+          "standing": true,
+          "protectedHeadUntil": 42.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 4,
+          "selectedPixels": 878,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 7,
+          "column": 5,
+          "selectedPixels": 926,
+          "standing": true,
+          "protectedHeadUntil": 67.9
+        },
+        {
+          "row": 7,
+          "column": 6,
+          "selectedPixels": 1121,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 7,
+          "selectedPixels": 1058,
+          "standing": true,
+          "protectedHeadUntil": 66.9
+        },
+        {
+          "row": 7,
+          "column": 8,
+          "selectedPixels": 968,
+          "standing": true,
+          "protectedHeadUntil": 65.9
+        },
+        {
+          "row": 7,
+          "column": 9,
+          "selectedPixels": 1111,
+          "standing": true,
+          "protectedHeadUntil": 56.900000000000006
+        },
+        {
+          "row": 7,
+          "column": 10,
+          "selectedPixels": 458,
+          "standing": true,
+          "protectedHeadUntil": 85.9
+        },
+        {
+          "row": 7,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 111.9
+        }
+      ]
+    },
+    {
+      "id": "natalie-locomotion",
+      "character": "natalie",
+      "bodyImage": "directional/natalie-locomotion.png",
+      "bodySha256": "9771791bae0ea2767faece94d5f19706fb4ab192cfc6c99d3fe26a304fe48512",
+      "image": "garment-masks/natalie-locomotion.png",
+      "sha256": "3dc3cfef7b316f4e36d34edca51452e12643174aed34efdfe63b64a2f4639bfe",
+      "selectedPixels": 145603,
+      "protectedPixels": 183063,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "selectedPixels": 1801,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "selectedPixels": 1896,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "selectedPixels": 1957,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "selectedPixels": 1882,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "selectedPixels": 1976,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "selectedPixels": 1962,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "selectedPixels": 1924,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "selectedPixels": 2017,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "selectedPixels": 1983,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 9,
+          "selectedPixels": 1849,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "selectedPixels": 1835,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "selectedPixels": 1785,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "selectedPixels": 1898,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "selectedPixels": 1827,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "selectedPixels": 1895,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "selectedPixels": 1859,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "selectedPixels": 1903,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "selectedPixels": 1836,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 1,
+          "column": 8,
+          "selectedPixels": 1906,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 1,
+          "column": 9,
+          "selectedPixels": 1830,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "selectedPixels": 1655,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "selectedPixels": 1675,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "selectedPixels": 1774,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "selectedPixels": 1710,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "selectedPixels": 1818,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "selectedPixels": 1747,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "selectedPixels": 1681,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 7,
+          "selectedPixels": 1765,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 8,
+          "selectedPixels": 1830,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 9,
+          "selectedPixels": 1872,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "selectedPixels": 1792,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "selectedPixels": 1780,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "selectedPixels": 1852,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "selectedPixels": 1838,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "selectedPixels": 1851,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "selectedPixels": 1884,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "selectedPixels": 1909,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "selectedPixels": 1890,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 3,
+          "column": 8,
+          "selectedPixels": 1915,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "selectedPixels": 1889,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "selectedPixels": 1828,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "selectedPixels": 1827,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "selectedPixels": 1914,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "selectedPixels": 1917,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "selectedPixels": 1900,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "selectedPixels": 1936,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 6,
+          "selectedPixels": 1945,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 7,
+          "selectedPixels": 1969,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 8,
+          "selectedPixels": 2023,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 9,
+          "selectedPixels": 2012,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "selectedPixels": 1744,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "selectedPixels": 1799,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "selectedPixels": 1828,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 5,
+          "column": 3,
+          "selectedPixels": 1742,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 5,
+          "column": 4,
+          "selectedPixels": 1745,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 5,
+          "column": 5,
+          "selectedPixels": 1820,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 5,
+          "column": 6,
+          "selectedPixels": 1845,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 5,
+          "column": 7,
+          "selectedPixels": 1794,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 5,
+          "column": 8,
+          "selectedPixels": 1915,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 5,
+          "column": 9,
+          "selectedPixels": 1946,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "selectedPixels": 1610,
+          "standing": true,
+          "protectedHeadUntil": 109.64
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "selectedPixels": 1710,
+          "standing": true,
+          "protectedHeadUntil": 109.64
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "selectedPixels": 1632,
+          "standing": true,
+          "protectedHeadUntil": 109.64
+        },
+        {
+          "row": 6,
+          "column": 3,
+          "selectedPixels": 1720,
+          "standing": true,
+          "protectedHeadUntil": 109.64
+        },
+        {
+          "row": 6,
+          "column": 4,
+          "selectedPixels": 1648,
+          "standing": true,
+          "protectedHeadUntil": 109.64
+        },
+        {
+          "row": 6,
+          "column": 5,
+          "selectedPixels": 1721,
+          "standing": true,
+          "protectedHeadUntil": 109.64
+        },
+        {
+          "row": 6,
+          "column": 6,
+          "selectedPixels": 1696,
+          "standing": true,
+          "protectedHeadUntil": 109.64
+        },
+        {
+          "row": 6,
+          "column": 7,
+          "selectedPixels": 1676,
+          "standing": true,
+          "protectedHeadUntil": 109.64
+        },
+        {
+          "row": 6,
+          "column": 8,
+          "selectedPixels": 1877,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 6,
+          "column": 9,
+          "selectedPixels": 1738,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 7,
+          "column": 0,
+          "selectedPixels": 1774,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 7,
+          "column": 1,
+          "selectedPixels": 1774,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 7,
+          "column": 2,
+          "selectedPixels": 1682,
+          "standing": true,
+          "protectedHeadUntil": 116.64
+        },
+        {
+          "row": 7,
+          "column": 3,
+          "selectedPixels": 1721,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 7,
+          "column": 4,
+          "selectedPixels": 1716,
+          "standing": true,
+          "protectedHeadUntil": 118.64
+        },
+        {
+          "row": 7,
+          "column": 5,
+          "selectedPixels": 1714,
+          "standing": true,
+          "protectedHeadUntil": 119.64
+        },
+        {
+          "row": 7,
+          "column": 6,
+          "selectedPixels": 1800,
+          "standing": true,
+          "protectedHeadUntil": 120.64
+        },
+        {
+          "row": 7,
+          "column": 7,
+          "selectedPixels": 1740,
+          "standing": true,
+          "protectedHeadUntil": 119.64
+        },
+        {
+          "row": 7,
+          "column": 8,
+          "selectedPixels": 1658,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 7,
+          "column": 9,
+          "selectedPixels": 1599,
+          "standing": true,
+          "protectedHeadUntil": 116.64
+        }
+      ]
+    },
+    {
+      "id": "natalie-combat",
+      "character": "natalie",
+      "bodyImage": "directional/natalie-combat.png",
+      "bodySha256": "3550d6dedf595f3b7ceabd8e75a3e5efbb181e05f8ab691d90f5c64c1113f96b",
+      "image": "garment-masks/natalie-combat.png",
+      "sha256": "e1fe02239376065627dae525c13cef9828334c9880915dcb72de0ac64a03e46e",
+      "selectedPixels": 161091,
+      "protectedPixels": 303985,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "selectedPixels": 1974,
+          "standing": true,
+          "protectedHeadUntil": 117.64
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "selectedPixels": 1812,
+          "standing": true,
+          "protectedHeadUntil": 117.64
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "selectedPixels": 1707,
+          "standing": true,
+          "protectedHeadUntil": 121.64
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "selectedPixels": 1772,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "selectedPixels": 1613,
+          "standing": true,
+          "protectedHeadUntil": 103.64
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "selectedPixels": 2020,
+          "standing": true,
+          "protectedHeadUntil": 121.64
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "selectedPixels": 1905,
+          "standing": true,
+          "protectedHeadUntil": 120.64
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "selectedPixels": 1946,
+          "standing": true,
+          "protectedHeadUntil": 120.64
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "selectedPixels": 1938,
+          "standing": true,
+          "protectedHeadUntil": 119.64
+        },
+        {
+          "row": 0,
+          "column": 9,
+          "selectedPixels": 1956,
+          "standing": true,
+          "protectedHeadUntil": 119.64
+        },
+        {
+          "row": 0,
+          "column": 10,
+          "selectedPixels": 1414,
+          "standing": true,
+          "protectedHeadUntil": 134.64
+        },
+        {
+          "row": 0,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 177.64
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "selectedPixels": 1866,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "selectedPixels": 1793,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "selectedPixels": 1928,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "selectedPixels": 1977,
+          "standing": true,
+          "protectedHeadUntil": 108.64
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "selectedPixels": 1575,
+          "standing": true,
+          "protectedHeadUntil": 97.64
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "selectedPixels": 2036,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "selectedPixels": 1872,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "selectedPixels": 1839,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 1,
+          "column": 8,
+          "selectedPixels": 1892,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 1,
+          "column": 9,
+          "selectedPixels": 1877,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 1,
+          "column": 10,
+          "selectedPixels": 1449,
+          "standing": true,
+          "protectedHeadUntil": 136.64
+        },
+        {
+          "row": 1,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 173.64
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "selectedPixels": 1893,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "selectedPixels": 1815,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "selectedPixels": 1886,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "selectedPixels": 1968,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "selectedPixels": 1920,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "selectedPixels": 1819,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "selectedPixels": 1980,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 7,
+          "selectedPixels": 1829,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 2,
+          "column": 8,
+          "selectedPixels": 1851,
+          "standing": true,
+          "protectedHeadUntil": 113.64
+        },
+        {
+          "row": 2,
+          "column": 9,
+          "selectedPixels": 1871,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 2,
+          "column": 10,
+          "selectedPixels": 1907,
+          "standing": true,
+          "protectedHeadUntil": 121.64
+        },
+        {
+          "row": 2,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 162.64
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "selectedPixels": 1807,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "selectedPixels": 1843,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "selectedPixels": 1849,
+          "standing": true,
+          "protectedHeadUntil": 108.64
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "selectedPixels": 1889,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "selectedPixels": 1157,
+          "standing": true,
+          "protectedHeadUntil": 96.64
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "selectedPixels": 1732,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "selectedPixels": 1722,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "selectedPixels": 1841,
+          "standing": true,
+          "protectedHeadUntil": 108.64
+        },
+        {
+          "row": 3,
+          "column": 8,
+          "selectedPixels": 1768,
+          "standing": true,
+          "protectedHeadUntil": 107.64
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "selectedPixels": 1837,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 3,
+          "column": 10,
+          "selectedPixels": 1841,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 3,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 154.64
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "selectedPixels": 1836,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "selectedPixels": 1852,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "selectedPixels": 1769,
+          "standing": true,
+          "protectedHeadUntil": 110.64
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "selectedPixels": 1805,
+          "standing": true,
+          "protectedHeadUntil": 108.64
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "selectedPixels": 1817,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "selectedPixels": 1817,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 6,
+          "selectedPixels": 1788,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 7,
+          "selectedPixels": 1796,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 8,
+          "selectedPixels": 1896,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 4,
+          "column": 9,
+          "selectedPixels": 1840,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 4,
+          "column": 10,
+          "selectedPixels": 1908,
+          "standing": true,
+          "protectedHeadUntil": 119.64
+        },
+        {
+          "row": 4,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 163.64
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "selectedPixels": 1863,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "selectedPixels": 1887,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "selectedPixels": 1949,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 5,
+          "column": 3,
+          "selectedPixels": 1874,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 5,
+          "column": 4,
+          "selectedPixels": 2064,
+          "standing": true,
+          "protectedHeadUntil": 117.64
+        },
+        {
+          "row": 5,
+          "column": 5,
+          "selectedPixels": 1988,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 5,
+          "column": 6,
+          "selectedPixels": 1787,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 5,
+          "column": 7,
+          "selectedPixels": 1805,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 5,
+          "column": 8,
+          "selectedPixels": 1869,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 5,
+          "column": 9,
+          "selectedPixels": 1975,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 5,
+          "column": 10,
+          "selectedPixels": 1707,
+          "standing": true,
+          "protectedHeadUntil": 129.64
+        },
+        {
+          "row": 5,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 168.64
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "selectedPixels": 1776,
+          "standing": true,
+          "protectedHeadUntil": 119.64
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "selectedPixels": 1812,
+          "standing": true,
+          "protectedHeadUntil": 119.64
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "selectedPixels": 1869,
+          "standing": true,
+          "protectedHeadUntil": 120.64
+        },
+        {
+          "row": 6,
+          "column": 3,
+          "selectedPixels": 1929,
+          "standing": true,
+          "protectedHeadUntil": 121.64
+        },
+        {
+          "row": 6,
+          "column": 4,
+          "selectedPixels": 1840,
+          "standing": true,
+          "protectedHeadUntil": 121.64
+        },
+        {
+          "row": 6,
+          "column": 5,
+          "selectedPixels": 1763,
+          "standing": true,
+          "protectedHeadUntil": 120.64
+        },
+        {
+          "row": 6,
+          "column": 6,
+          "selectedPixels": 1829,
+          "standing": true,
+          "protectedHeadUntil": 120.64
+        },
+        {
+          "row": 6,
+          "column": 7,
+          "selectedPixels": 1929,
+          "standing": true,
+          "protectedHeadUntil": 121.64
+        },
+        {
+          "row": 6,
+          "column": 8,
+          "selectedPixels": 1915,
+          "standing": true,
+          "protectedHeadUntil": 120.64
+        },
+        {
+          "row": 6,
+          "column": 9,
+          "selectedPixels": 1849,
+          "standing": true,
+          "protectedHeadUntil": 121.64
+        },
+        {
+          "row": 6,
+          "column": 10,
+          "selectedPixels": 1323,
+          "standing": true,
+          "protectedHeadUntil": 137.64
+        },
+        {
+          "row": 6,
+          "column": 11,
+          "selectedPixels": 1079,
+          "standing": true,
+          "protectedHeadUntil": 146.64
+        },
+        {
+          "row": 7,
+          "column": 0,
+          "selectedPixels": 2007,
+          "standing": true,
+          "protectedHeadUntil": 108.64
+        },
+        {
+          "row": 7,
+          "column": 1,
+          "selectedPixels": 1856,
+          "standing": true,
+          "protectedHeadUntil": 111.64
+        },
+        {
+          "row": 7,
+          "column": 2,
+          "selectedPixels": 1851,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 7,
+          "column": 3,
+          "selectedPixels": 1592,
+          "standing": true,
+          "protectedHeadUntil": 93.64
+        },
+        {
+          "row": 7,
+          "column": 4,
+          "selectedPixels": 1705,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 7,
+          "column": 5,
+          "selectedPixels": 1728,
+          "standing": true,
+          "protectedHeadUntil": 125.64
+        },
+        {
+          "row": 7,
+          "column": 6,
+          "selectedPixels": 1739,
+          "standing": true,
+          "protectedHeadUntil": 112.64
+        },
+        {
+          "row": 7,
+          "column": 7,
+          "selectedPixels": 1747,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 7,
+          "column": 8,
+          "selectedPixels": 1771,
+          "standing": true,
+          "protectedHeadUntil": 115.64
+        },
+        {
+          "row": 7,
+          "column": 9,
+          "selectedPixels": 1872,
+          "standing": true,
+          "protectedHeadUntil": 114.64
+        },
+        {
+          "row": 7,
+          "column": 10,
+          "selectedPixels": 1232,
+          "standing": true,
+          "protectedHeadUntil": 140.64
+        },
+        {
+          "row": 7,
+          "column": 11,
+          "selectedPixels": 0,
+          "standing": false,
+          "protectedHeadUntil": 164.64
+        }
+      ]
+    }
+  ],
+  "dodgeRecords": [
+    {
+      "id": "christian-dodge",
+      "character": "christian",
+      "bodyImage": "directional/christian-dodge.png",
+      "bodySha256": "779e6bdab3e5cf2c92dd1782d06fe96de69a857d5328c999bd55e4c0063e3b79",
+      "image": "garment-masks/christian-dodge.png",
+      "sha256": "587a0649a8cb7e43d2f4f85ad65cff8e9cbc9a4567178b3a2449d655b11c6e1c",
+      "selectedPixels": 10952,
+      "protectedPixels": 145594,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "selectedPixels": 255,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006,
+          "region": {
+            "x": [
+              58.03835616438356,
+              72.87260273972603
+            ],
+            "y": [
+              74.7082191780822,
+              101.34931506849315
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "selectedPixels": 161,
+          "standing": true,
+          "protectedHeadUntil": 91.9,
+          "region": {
+            "x": [
+              56.192808219178076,
+              79.95787671232877
+            ],
+            "y": [
+              72.6472602739726,
+              82.60273972602741
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "selectedPixels": 224,
+          "standing": true,
+          "protectedHeadUntil": 69.9,
+          "region": {
+            "x": [
+              54.80136986301372,
+              71.45205479452056
+            ],
+            "y": [
+              67.66952054794521,
+              87.02739726027397
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "selectedPixels": 108,
+          "standing": true,
+          "protectedHeadUntil": 83.9,
+          "region": {
+            "x": [
+              57.298972602739724,
+              76.52294520547945
+            ],
+            "y": [
+              67.23287671232876,
+              76.75171232876711
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "selectedPixels": 164,
+          "standing": true,
+          "protectedHeadUntil": 83.9,
+          "region": {
+            "x": [
+              58.27123287671236,
+              76.1328767123288
+            ],
+            "y": [
+              85.30410958904109,
+              99.13698630136986
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "selectedPixels": 428,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006,
+          "region": {
+            "x": [
+              57.671575342465836,
+              72.65719178082199
+            ],
+            "y": [
+              62.1095890410959,
+              97.91438356164385
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "selectedPixels": 221,
+          "standing": true,
+          "protectedHeadUntil": 63.900000000000006,
+          "region": {
+            "x": [
+              53.81164383561644,
+              68.94863013698631
+            ],
+            "y": [
+              74.70821917808217,
+              101.34931506849314
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "selectedPixels": 149,
+          "standing": true,
+          "protectedHeadUntil": 92.9,
+          "region": {
+            "x": [
+              56.34417808219179,
+              79.80650684931507
+            ],
+            "y": [
+              74.0794520547945,
+              83.72054794520547
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "selectedPixels": 218,
+          "standing": true,
+          "protectedHeadUntil": 71.9,
+          "region": {
+            "x": [
+              55.686301369863024,
+              71.73150684931508
+            ],
+            "y": [
+              69.56164383561645,
+              88.19178082191783
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "selectedPixels": 124,
+          "standing": true,
+          "protectedHeadUntil": 86.9,
+          "region": {
+            "x": [
+              52.98493150684928,
+              73.26849315068489
+            ],
+            "y": [
+              70.02739726027396,
+              79.02226027397259
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "selectedPixels": 187,
+          "standing": true,
+          "protectedHeadUntil": 81.9,
+          "region": {
+            "x": [
+              55.79109589041096,
+              73.95547945205479
+            ],
+            "y": [
+              84.39589041095891,
+              98.61301369863014
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "selectedPixels": 430,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006,
+          "region": {
+            "x": [
+              55.92500000000003,
+              70.91061643835619
+            ],
+            "y": [
+              63.599999999999994,
+              98.45
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "selectedPixels": 282,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006,
+          "region": {
+            "x": [
+              49.759589041095886,
+              63.68561643835616
+            ],
+            "y": [
+              72.89178082191779,
+              100.65068493150683
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "selectedPixels": 169,
+          "standing": true,
+          "protectedHeadUntil": 89.9,
+          "region": {
+            "x": [
+              49.68390410958905,
+              71.32979452054795
+            ],
+            "y": [
+              71.21506849315068,
+              81.4849315068493
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "selectedPixels": 253,
+          "standing": true,
+          "protectedHeadUntil": 69.9,
+          "region": {
+            "x": [
+              55.837671232876716,
+              71.58013698630137
+            ],
+            "y": [
+              68.04794520547948,
+              87.26027397260276
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "selectedPixels": 140,
+          "standing": true,
+          "protectedHeadUntil": 83.9,
+          "region": {
+            "x": [
+              47.80924657534244,
+              68.54691780821915
+            ],
+            "y": [
+              67.23287671232873,
+              76.7517123287671
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "selectedPixels": 201,
+          "standing": true,
+          "protectedHeadUntil": 83.9,
+          "region": {
+            "x": [
+              51.564383561643794,
+              70.03150684931502
+            ],
+            "y": [
+              85.30410958904112,
+              99.13698630136989
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "selectedPixels": 243,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006,
+          "region": {
+            "x": [
+              57.22328767123288,
+              69.03013698630139
+            ],
+            "y": [
+              62.48219178082189,
+              98.04828767123286
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "selectedPixels": 325,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006,
+          "region": {
+            "x": [
+              57.67157534246576,
+              72.65719178082192
+            ],
+            "y": [
+              73.8,
+              101
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "selectedPixels": 239,
+          "standing": true,
+          "protectedHeadUntil": 88.9,
+          "region": {
+            "x": [
+              60.57089041095891,
+              83.7304794520548
+            ],
+            "y": [
+              70.73767123287672,
+              81.11232876712329
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "selectedPixels": 211,
+          "standing": true,
+          "protectedHeadUntil": 74.9,
+          "region": {
+            "x": [
+              56.699315068493156,
+              73.04726027397261
+            ],
+            "y": [
+              71.07534246575342,
+              89.12328767123287
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "selectedPixels": 209,
+          "standing": true,
+          "protectedHeadUntil": 80.9,
+          "region": {
+            "x": [
+              58.13732876712329,
+              79.1777397260274
+            ],
+            "y": [
+              65.36986301369862,
+              75.23801369863011
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "selectedPixels": 206,
+          "standing": true,
+          "protectedHeadUntil": 81.9,
+          "region": {
+            "x": [
+              59.77910958904114,
+              78.70034246575347
+            ],
+            "y": [
+              84.39589041095888,
+              98.61301369863011
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "selectedPixels": 405,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006,
+          "region": {
+            "x": [
+              57.392123287671254,
+              71.77226027397262
+            ],
+            "y": [
+              63.599999999999994,
+              98.45
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "selectedPixels": 327,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006,
+          "region": {
+            "x": [
+              56.96130136986301,
+              71.03869863013699
+            ],
+            "y": [
+              73.19452054794522,
+              100.76712328767124
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "selectedPixels": 205,
+          "standing": true,
+          "protectedHeadUntil": 86.9,
+          "region": {
+            "x": [
+              44.77020547945207,
+              64.59965753424659
+            ],
+            "y": [
+              68.82808219178078,
+              79.62191780821914
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "selectedPixels": 196,
+          "standing": true,
+          "protectedHeadUntil": 73.9,
+          "region": {
+            "x": [
+              56.41986301369863,
+              72.16232876712328
+            ],
+            "y": [
+              70.69691780821918,
+              88.89041095890411
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "selectedPixels": 190,
+          "standing": true,
+          "protectedHeadUntil": 82.9,
+          "region": {
+            "x": [
+              60.20993150684936,
+              79.43390410958908
+            ],
+            "y": [
+              66.76712328767121,
+              76.37328767123284
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "selectedPixels": 191,
+          "standing": true,
+          "protectedHeadUntil": 78.9,
+          "region": {
+            "x": [
+              54.28321917808219,
+              71.38801369863013
+            ],
+            "y": [
+              82.88219178082196,
+              97.7397260273973
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "selectedPixels": 420,
+          "standing": true,
+          "protectedHeadUntil": 59.900000000000006,
+          "region": {
+            "x": [
+              56.59452054794517,
+              70.82328767123285
+            ],
+            "y": [
+              62.48219178082198,
+              98.04828767123294
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "selectedPixels": 307,
+          "standing": true,
+          "protectedHeadUntil": 61.900000000000006,
+          "region": {
+            "x": [
+              58.317808219178076,
+              73.75753424657535
+            ],
+            "y": [
+              73.8,
+              101
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "selectedPixels": 158,
+          "standing": true,
+          "protectedHeadUntil": 92.9,
+          "region": {
+            "x": [
+              57.165068493150685,
+              79.56780821917808
+            ],
+            "y": [
+              73.6020547945206,
+              83.3479452054795
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "selectedPixels": 245,
+          "standing": true,
+          "protectedHeadUntil": 70.9,
+          "region": {
+            "x": [
+              56.48390410958905,
+              72.68047945205481
+            ],
+            "y": [
+              68.80479452054801,
+              87.72602739726034
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 3,
+          "selectedPixels": 178,
+          "standing": true,
+          "protectedHeadUntil": 85.9,
+          "region": {
+            "x": [
+              60.12260273972608,
+              80.10342465753429
+            ],
+            "y": [
+              69.09589041095887,
+              78.26541095890407
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 4,
+          "selectedPixels": 196,
+          "standing": true,
+          "protectedHeadUntil": 83.9,
+          "region": {
+            "x": [
+              60.29726027397264,
+              78.76438356164387
+            ],
+            "y": [
+              85.30410958904112,
+              99.13698630136989
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 5,
+          "selectedPixels": 277,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006,
+          "region": {
+            "x": [
+              60.90856164383556,
+              74.07773972602735
+            ],
+            "y": [
+              63.22739726027392,
+              98.3160958904109
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "selectedPixels": 229,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006,
+          "region": {
+            "x": [
+              62.52705479452055,
+              74.78801369863015
+            ],
+            "y": [
+              74.40547945205479,
+              101.23287671232877
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "selectedPixels": 140,
+          "standing": false,
+          "protectedHeadUntil": 93.9,
+          "region": {
+            "x": [
+              57.33972602739726,
+              78.22876712328768
+            ],
+            "y": [
+              74.55684931506853,
+              84.09315068493154
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "selectedPixels": 218,
+          "standing": true,
+          "protectedHeadUntil": 72.9,
+          "region": {
+            "x": [
+              56.20445205479453,
+              71.79554794520548
+            ],
+            "y": [
+              69.9400684931507,
+              88.42465753424659
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 3,
+          "selectedPixels": 136,
+          "standing": true,
+          "protectedHeadUntil": 90.9,
+          "region": {
+            "x": [
+              59.237671232876764,
+              79.82397260273977
+            ],
+            "y": [
+              72.82191780821924,
+              81.29280821917814
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 4,
+          "selectedPixels": 110,
+          "standing": true,
+          "protectedHeadUntil": 85.9,
+          "region": {
+            "x": [
+              54.67328767123291,
+              70.41575342465757
+            ],
+            "y": [
+              86.21232876712324,
+              99.66095890410955
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 5,
+          "selectedPixels": 270,
+          "standing": true,
+          "protectedHeadUntil": 62.900000000000006,
+          "region": {
+            "x": [
+              59.010616438356124,
+              72.4825342465753
+            ],
+            "y": [
+              64.34520547945205,
+              98.71780821917808
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 0,
+          "selectedPixels": 179,
+          "standing": true,
+          "protectedHeadUntil": 79.9,
+          "region": {
+            "x": [
+              57.730536912751674,
+              75.9741610738255
+            ],
+            "y": [
+              82.99597315436245,
+              104.53691275167787
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 1,
+          "selectedPixels": 201,
+          "standing": true,
+          "protectedHeadUntil": 83.9,
+          "region": {
+            "x": [
+              55.654026845637595,
+              78.05067114093961
+            ],
+            "y": [
+              66.07583892617447,
+              77.47382550335568
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 2,
+          "selectedPixels": 265,
+          "standing": true,
+          "protectedHeadUntil": 60.900000000000006,
+          "region": {
+            "x": [
+              55.17483221476512,
+              72.82516778523491
+            ],
+            "y": [
+              62.00838926174497,
+              83.54362416107384
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 3,
+          "selectedPixels": 157,
+          "standing": true,
+          "protectedHeadUntil": 79.9,
+          "region": {
+            "x": [
+              58.29530201342281,
+              80.54362416107382
+            ],
+            "y": [
+              64.6040268456376,
+              74.61577181208055
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 4,
+          "selectedPixels": 128,
+          "standing": true,
+          "protectedHeadUntil": 76.9,
+          "region": {
+            "x": [
+              49.783892617449666,
+              69.65906040268456
+            ],
+            "y": [
+              81.80939597315435,
+              97.12080536912751
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 5,
+          "selectedPixels": 477,
+          "standing": true,
+          "protectedHeadUntil": 57.900000000000006,
+          "region": {
+            "x": [
+              59.761409395973104,
+              76.22516778523485
+            ],
+            "y": [
+              61.04429530201341,
+              97.53154362416106
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "natalie-dodge",
+      "character": "natalie",
+      "bodyImage": "directional/natalie-dodge.png",
+      "bodySha256": "ad646934e43d0394c57bd472242199a3658c4d60ef13eec3aa3f8ec4f2220276",
+      "image": "garment-masks/natalie-dodge.png",
+      "sha256": "20774dc3a765cdb4d4a2fec7c827698d5926ae12e812cf6dd94de128e73db9cb",
+      "selectedPixels": 13486,
+      "protectedPixels": 191631,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "selectedPixels": 329,
+          "standing": true,
+          "protectedHeadUntil": 120.64,
+          "region": {
+            "x": [
+              88.11280575539568,
+              103.19654676258992
+            ],
+            "y": [
+              130.67136690647482,
+              159.18129496402878
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "selectedPixels": 3,
+          "standing": true,
+          "protectedHeadUntil": 146.64,
+          "region": {
+            "x": [
+              89.25928057553956,
+              107.57525179856114
+            ],
+            "y": [
+              125.46388489208633,
+              136.776690647482
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "selectedPixels": 374,
+          "standing": true,
+          "protectedHeadUntil": 114.64,
+          "region": {
+            "x": [
+              86.16517985611512,
+              103.76287769784173
+            ],
+            "y": [
+              115.4978417266187,
+              139.1525179856115
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "selectedPixels": 9,
+          "standing": false,
+          "protectedHeadUntil": 150.64,
+          "region": {
+            "x": [
+              85.67482014388484,
+              106.32517985611506
+            ],
+            "y": [
+              130.0359712230216,
+              138.84172661870502
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "selectedPixels": 218,
+          "standing": true,
+          "protectedHeadUntil": 146.64,
+          "region": {
+            "x": [
+              86.31712230215828,
+              104.99223021582736
+            ],
+            "y": [
+              144.31856115107914,
+              158.1453237410072
+            ]
+          }
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "selectedPixels": 417,
+          "standing": true,
+          "protectedHeadUntil": 115.64,
+          "region": {
+            "x": [
+              89.26618705035969,
+              102.73381294964027
+            ],
+            "y": [
+              116.88604316546761,
+              155.39654676258994
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "selectedPixels": 374,
+          "standing": true,
+          "protectedHeadUntil": 126.64,
+          "region": {
+            "x": [
+              88.95539568345325,
+              105.11654676258993
+            ],
+            "y": [
+              133.90359712230213,
+              160.42446043165467
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "selectedPixels": 15,
+          "standing": true,
+          "protectedHeadUntil": 139.64,
+          "region": {
+            "x": [
+              89.79107913669067,
+              111.87798561151081
+            ],
+            "y": [
+              119.23424460431656,
+              131.91453237410073
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "selectedPixels": 415,
+          "standing": true,
+          "protectedHeadUntil": 110.64,
+          "region": {
+            "x": [
+              86.67625899280576,
+              104.63309352517986
+            ],
+            "y": [
+              112.80431654676258,
+              137.49496402877696
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "selectedPixels": 24,
+          "standing": true,
+          "protectedHeadUntil": 148.64,
+          "region": {
+            "x": [
+              85.82676258992802,
+              107.55453237410069
+            ],
+            "y": [
+              128.37841726618706,
+              137.494964028777
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "selectedPixels": 234,
+          "standing": true,
+          "protectedHeadUntil": 140.64,
+          "region": {
+            "x": [
+              84.54906474820146,
+              105.37899280575542
+            ],
+            "y": [
+              141.0863309352518,
+              156.28057553956836
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "selectedPixels": 579,
+          "standing": true,
+          "protectedHeadUntil": 113.64,
+          "region": {
+            "x": [
+              90.69582733812953,
+              106.13870503597127
+            ],
+            "y": [
+              115.55999999999997,
+              154.91999999999996
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "selectedPixels": 343,
+          "standing": true,
+          "protectedHeadUntil": 123.64,
+          "region": {
+            "x": [
+              87.82964028776979,
+              104.17035971223021
+            ],
+            "y": [
+              132.10791366906474,
+              159.7338129496403
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "selectedPixels": 135,
+          "standing": true,
+          "protectedHeadUntil": 143.64,
+          "region": {
+            "x": [
+              89.14877697841726,
+              113.21093525179856
+            ],
+            "y": [
+              122.63223021582735,
+              134.56661870503598
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "selectedPixels": 410,
+          "standing": true,
+          "protectedHeadUntil": 109.64,
+          "region": {
+            "x": [
+              89.00374100719426,
+              107.14014388489211
+            ],
+            "y": [
+              111.90647482014384,
+              136.94244604316543
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "selectedPixels": 70,
+          "standing": false,
+          "protectedHeadUntil": 152.64,
+          "region": {
+            "x": [
+              84.67338129496403,
+              108.01726618705038
+            ],
+            "y": [
+              131.1410071942446,
+              139.73956834532373
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "selectedPixels": 254,
+          "standing": true,
+          "protectedHeadUntil": 140.64,
+          "region": {
+            "x": [
+              83.24374100719425,
+              104.61237410071942
+            ],
+            "y": [
+              141.08633093525177,
+              156.2805755395683
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "selectedPixels": 415,
+          "standing": true,
+          "protectedHeadUntil": 112.64,
+          "region": {
+            "x": [
+              91.84920863309351,
+              105.67597122302158
+            ],
+            "y": [
+              114.67597122302155,
+              154.60230215827335
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "selectedPixels": 489,
+          "standing": true,
+          "protectedHeadUntil": 118.64,
+          "region": {
+            "x": [
+              87.29093525179856,
+              104.70906474820144
+            ],
+            "y": [
+              129.59395683453232,
+              158.76690647482008
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "selectedPixels": 109,
+          "standing": true,
+          "protectedHeadUntil": 141.64,
+          "region": {
+            "x": [
+              83.6788489208633,
+              104.86791366906475
+            ],
+            "y": [
+              120.93323741007194,
+              133.24057553956834
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "selectedPixels": 340,
+          "standing": true,
+          "protectedHeadUntil": 115.64,
+          "region": {
+            "x": [
+              87.29093525179856,
+              104.70906474820144
+            ],
+            "y": [
+              115.94676258992807,
+              139.4287769784173
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "selectedPixels": 79,
+          "standing": true,
+          "protectedHeadUntil": 141.64,
+          "region": {
+            "x": [
+              86.36546762589931,
+              107.01582733812953
+            ],
+            "y": [
+              122.30071942446037,
+              132.55683453237404
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "selectedPixels": 288,
+          "standing": true,
+          "protectedHeadUntil": 135.64,
+          "region": {
+            "x": [
+              87.8020143884892,
+              105.57928057553957
+            ],
+            "y": [
+              138.5723741007194,
+              154.83021582733812
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "selectedPixels": 586,
+          "standing": true,
+          "protectedHeadUntil": 107.64,
+          "region": {
+            "x": [
+              88.29237410071941,
+              103.01697841726619
+            ],
+            "y": [
+              111.58187050359713,
+              153.49035971223023
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "selectedPixels": 430,
+          "standing": true,
+          "protectedHeadUntil": 118.64,
+          "region": {
+            "x": [
+              88.69985611510792,
+              104.68143884892086
+            ],
+            "y": [
+              129.59395683453238,
+              158.76690647482013
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "selectedPixels": 85,
+          "standing": true,
+          "protectedHeadUntil": 133.64,
+          "region": {
+            "x": [
+              87.44287769784174,
+              105.93841726618706
+            ],
+            "y": [
+              114.70359712230211,
+              128.378417266187
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "selectedPixels": 226,
+          "standing": true,
+          "protectedHeadUntil": 114.64,
+          "region": {
+            "x": [
+              84.78388489208635,
+              102.38158273381296
+            ],
+            "y": [
+              115.49784172661876,
+              139.15251798561155
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "selectedPixels": 89,
+          "standing": true,
+          "protectedHeadUntil": 141.64,
+          "region": {
+            "x": [
+              85.75079136690645,
+              106.9398561151079
+            ],
+            "y": [
+              122.30071942446037,
+              132.55683453237404
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "selectedPixels": 320,
+          "standing": true,
+          "protectedHeadUntil": 132.64,
+          "region": {
+            "x": [
+              86.82820143884894,
+              105.86244604316548
+            ],
+            "y": [
+              137.1358273381295,
+              154.00143884892086
+            ]
+          }
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "selectedPixels": 424,
+          "standing": true,
+          "protectedHeadUntil": 111.64,
+          "region": {
+            "x": [
+              88.87942446043168,
+              104.50187050359715
+            ],
+            "y": [
+              114.23395683453236,
+              154.44345323741007
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "selectedPixels": 516,
+          "standing": true,
+          "protectedHeadUntil": 118.64,
+          "region": {
+            "x": [
+              85.29496402877697,
+              103.25179856115108
+            ],
+            "y": [
+              129.59395683453238,
+              158.76690647482013
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "selectedPixels": 160,
+          "standing": true,
+          "protectedHeadUntil": 141.64,
+          "region": {
+            "x": [
+              84.77697841726618,
+              107.22302158273382
+            ],
+            "y": [
+              120.93323741007188,
+              133.24057553956828
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "selectedPixels": 261,
+          "standing": true,
+          "protectedHeadUntil": 110.64,
+          "region": {
+            "x": [
+              87.214964028777,
+              104.09438848920865
+            ],
+            "y": [
+              112.35539568345317,
+              137.21870503597117
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 3,
+          "selectedPixels": 115,
+          "standing": true,
+          "protectedHeadUntil": 143.64,
+          "region": {
+            "x": [
+              88.94848920863308,
+              109.9579856115108
+            ],
+            "y": [
+              124.51079136690652,
+              134.35251798561154
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 4,
+          "selectedPixels": 323,
+          "standing": true,
+          "protectedHeadUntil": 132.64,
+          "region": {
+            "x": [
+              86.21352517985608,
+              105.78647482014385
+            ],
+            "y": [
+              136.77669064748204,
+              153.7942446043166
+            ]
+          }
+        },
+        {
+          "row": 5,
+          "column": 5,
+          "selectedPixels": 527,
+          "standing": true,
+          "protectedHeadUntil": 112.64,
+          "region": {
+            "x": [
+              85.5021582733813,
+              101.66330935251798
+            ],
+            "y": [
+              115.11798561151083,
+              154.76115107913674
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "selectedPixels": 330,
+          "standing": true,
+          "protectedHeadUntil": 117.64,
+          "region": {
+            "x": [
+              87.60172661870503,
+              102.3263309352518
+            ],
+            "y": [
+              129.2348201438848,
+              158.6287769784172
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "selectedPixels": 149,
+          "standing": true,
+          "protectedHeadUntil": 144.64,
+          "region": {
+            "x": [
+              83.36805755395683,
+              107.25064748201439
+            ],
+            "y": [
+              123.76489208633083,
+              135.4506474820143
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "selectedPixels": 284,
+          "standing": true,
+          "protectedHeadUntil": 111.64,
+          "region": {
+            "x": [
+              86.88345323741007,
+              103.04460431654675
+            ],
+            "y": [
+              113.25323741007193,
+              137.77122302158273
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 3,
+          "selectedPixels": 50,
+          "standing": false,
+          "protectedHeadUntil": 149.64,
+          "region": {
+            "x": [
+              84.44546762589925,
+              106.17323741007192
+            ],
+            "y": [
+              128.93093525179856,
+              137.94388489208632
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 4,
+          "selectedPixels": 224,
+          "standing": true,
+          "protectedHeadUntil": 136.64,
+          "region": {
+            "x": [
+              90.30906474820142,
+              107.90676258992804
+            ],
+            "y": [
+              139.2906474820144,
+              155.24460431654677
+            ]
+          }
+        },
+        {
+          "row": 6,
+          "column": 5,
+          "selectedPixels": 411,
+          "standing": true,
+          "protectedHeadUntil": 112.64,
+          "region": {
+            "x": [
+              87.70532374100715,
+              101.53208633093521
+            ],
+            "y": [
+              115.11798561151072,
+              154.76115107913662
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 0,
+          "selectedPixels": 378,
+          "standing": true,
+          "protectedHeadUntil": 125.64,
+          "region": {
+            "x": [
+              89.52,
+              110.67512195121951
+            ],
+            "y": [
+              133.47219512195124,
+              160.25853658536587
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 1,
+          "selectedPixels": 110,
+          "standing": true,
+          "protectedHeadUntil": 132.64,
+          "region": {
+            "x": [
+              81.95121951219511,
+              104.78048780487804
+            ],
+            "y": [
+              114.11999999999999,
+              127.92292682926828
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 2,
+          "selectedPixels": 534,
+          "standing": true,
+          "protectedHeadUntil": 93.64,
+          "region": {
+            "x": [
+              84.5560975609756,
+              105.10243902439024
+            ],
+            "y": [
+              101.6634146341463,
+              130.6390243902439
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 3,
+          "selectedPixels": 117,
+          "standing": true,
+          "protectedHeadUntil": 131.64,
+          "region": {
+            "x": [
+              84.20487804878053,
+              107.79512195121956
+            ],
+            "y": [
+              114.71707317073168,
+              126.3951219512195
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 4,
+          "selectedPixels": 276,
+          "standing": true,
+          "protectedHeadUntil": 131.64,
+          "region": {
+            "x": [
+              85.96682926829268,
+              105.44780487804879
+            ],
+            "y": [
+              136.21170731707318,
+              153.46829268292683
+            ]
+          }
+        },
+        {
+          "row": 7,
+          "column": 5,
+          "selectedPixels": 638,
+          "standing": true,
+          "protectedHeadUntil": 109.64,
+          "region": {
+            "x": [
+              84.73170731707314,
+              103.75609756097558
+            ],
+            "y": [
+              112.93756097560978,
+              153.97756097560978
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

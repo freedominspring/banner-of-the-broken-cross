@@ -1,0 +1,23 @@
+{
+  "build": {
+    "frontendDist": "../desktop-native/launcher-front",
+    "beforeBuildCommand": ""
+  },
+  "bundle": {
+    "resources": {
+      "../desktop-native/build/runtime/": "native-runtime/",
+      "../COPYRIGHT-AND-SHARING.txt": "COPYRIGHT-AND-SHARING.txt",
+      "../NOTICE": "NOTICE",
+      "../LICENSE-CONTENT": "LICENSE-CONTENT",
+      "../LICENSE-MIT": "LICENSE-MIT",
+      "../LICENSE-APACHE": "LICENSE-APACHE",
+      "../THIRD_PARTY_LICENSES.txt": "THIRD_PARTY_LICENSES.txt",
+      "../TRADEMARKS.md": "TRADEMARKS.md"
+    },
+    "windows": {
+      "webviewInstallMode": {
+        "type": "skip"
+      }
+    }
+  }
+}

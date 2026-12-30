@@ -1,0 +1,33 @@
+{
+  "schema": "book-cover-portraits-v1",
+  "records": [
+    {
+      "character": "christian",
+      "source": "directional/christian-locomotion.png",
+      "sourceSha256": "15a923c89c73ff91e5fd90b11f1ad052ee0cc26885ddb919bfcd267be40ec37d",
+      "sourceRect": [
+        37,
+        33,
+        55,
+        55
+      ],
+      "image": "portraits/christian.png",
+      "sha256": "c623beb7cb74104e8a0b0fce381b1bb2efdd3d945443e2b2f18ee6777ea7a6e2",
+      "method": "Uniform square head/shoulder crop of the actual approved front idle sprite, nearest-neighbor presentation; no repaint or changes to original portraits."
+    },
+    {
+      "character": "natalie",
+      "source": "directional/natalie-locomotion.png",
+      "sourceSha256": "9771791bae0ea2767faece94d5f19706fb4ab192cfc6c99d3fe26a304fe48512",
+      "sourceRect": [
+        65,
+        83,
+        62,
+        62
+      ],
+      "image": "portraits/natalie.png",
+      "sha256": "0a5bf169e782aca64e53f8fa8b2e583f4966fc34aa9974c34920a3d5bdd5e8e3",
+      "method": "Uniform square head/shoulder crop of the actual approved front idle sprite, nearest-neighbor presentation; no repaint or changes to original portraits."
+    }
+  ]
+}

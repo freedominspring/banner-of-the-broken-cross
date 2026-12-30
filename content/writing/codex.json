@@ -1,0 +1,377 @@
+[
+  {
+    "id": "codex_enemy_orc_grunt",
+    "text": "The brethren. That is what Peter's archivist called them, and the word fits the way a chain fits a wrist. Orc Grunts come in mismatched iron, Dominion plate over medieval mail, armor that \"carried no common history.\" They are not clever. They do not need to be. \"Their numbers are endless and there are more and more arriving.\"",
+    "sourceRef": "eaebe9.txt:L10856 (B2 ch40); ab29b6.txt:L2205 (B1 ch14)"
+  },
+  {
+    "id": "codex_enemy_orc_shieldbearer",
+    "text": "Where the Orc line holds, it holds behind shields. The Shieldbearer plants itself in the aisle and lets the brethren behind it press forward. A heavy blow, a shoulder-check, or a step around its flank will open it. Waiting will not.",
+    "sourceRef": "[EXTRAPOLATED] subtype invented per design doc §8.2/§23.1; based on the Orc line of swords and spears at eaebe9.txt:L10856 (B2 ch40)"
+  },
+  {
+    "id": "codex_enemy_orc_spearman",
+    "text": "The Spearman fights at the length of its spear and punishes anyone who charges straight in. It braces, it waits, and it gives no ground to the reckless. Come at it sideways, or bait the thrust and step inside.",
+    "sourceRef": "[EXTRAPOLATED] per design doc §8.2 'three spears' (B2 ch40); behavior invented"
+  },
+  {
+    "id": "codex_enemy_orc_archer",
+    "text": "At the rear of every Orc line stands an archer with a black-shafted arrow on the string. They aim for lamps, orbs, and anything that lets you see. On the bridge above the flaming pool, one \"placed a black-shafted arrow against the string and sighted upon the cracked orb.\"",
+    "sourceRef": "eaebe9.txt:L10856 (B2 ch40)"
+  },
+  {
+    "id": "codex_enemy_orc_banner_dragger",
+    "text": "It drags a banner \"burned clean of every symbol,\" and the ground around it is burned clean too: stand near it and your blessings are stripped away, Lamp gifts and battle-glows alike. Nobody remembers what the banner once said. The Orcs don't seem to care. Cut it down first.",
+    "sourceRef": "eaebe9.txt:L10856 (B2 ch40); buff-cleanse aura per design doc v0.6 §8.2, §26 item 12"
+  },
+  {
+    "id": "codex_enemy_cultist_invoker",
+    "text": "Followers of the Dreadful King who have learned to throw his darkness. Invokers hurl spheres of dark force and fire. Christian's sword can drink that magic, and the Wayward Prince's blade can turn it aside. In London, Wayward caught one such sphere on his father's sword and \"angled the blade upward so the force broke against an empty office facade.\"",
+    "sourceRef": "ab29b6.txt:L2839 (B1 ch26)"
+  },
+  {
+    "id": "codex_enemy_cultist_ritualist",
+    "text": "The Ritualist builds an altar from whatever it can steal and starts a circle. In one city the cultists built \"an altar made from traffic barriers and a stolen church door\" and then claimed their captives had volunteered. Break the circle before it closes, with steel, or by dousing it with water from the nearest barrel or hose, or something worse will step out of it.",
+    "sourceRef": "ab29b6.txt:L2837 (B1 ch26); douse interrupt per design doc v0.6 §9.1 (Cultist Rite), §26 item 12; hold-Interact douse per Chief of Staff ruling, Oct 4, 2026"
+  },
+  {
+    "id": "codex_enemy_masked_servant",
+    "text": "Black-clad, armored, and silent, they wear the animal masks of corrupted creatures and come at you from behind. When the hood falls there is \"no human face beneath it, only smoke constrained into the shape of one.\" They are servants, not men. They burst into smoke when they fall.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); ab29b6.txt:L3167 (B1 ch32)"
+  },
+  {
+    "id": "codex_enemy_winged_servant",
+    "text": "\"It wore bronze plates over a body too narrow for armor. Its wings were stitched from black hide and strips of Magisterium banners.\" Each one carries a hooked lance with a small bell under the blade. The bells talk in Paimon's voice. Fire burns these wings from the inside.",
+    "sourceRef": "eaebe9.txt:L2860 (B2 ch12); eaebe9.txt:L2922 (B2 ch12)"
+  },
+  {
+    "id": "codex_enemy_gray_hound",
+    "text": "Gray hounds \"whose mouths opened along their backs.\" They run in packs and close the distance before you can think. The House that bred them \"did not need to invent monsters. It assembled them from every fear its guests had already paid to acquire.\"",
+    "sourceRef": "eaebe9.txt:L5930 (B2 ch23)"
+  },
+  {
+    "id": "codex_enemy_skeleton",
+    "text": "Skeletons \"carrying weapons too heavy for their narrow arms.\" Every swing is slow and every swing is murderous. Somewhere under the bone a binding holds the thing together, and when the light catches it, a human face can briefly show beneath the skull.",
+    "sourceRef": "eaebe9.txt:L5930 (B2 ch23); eaebe9.txt:L5932 (B2 ch23)"
+  },
+  {
+    "id": "codex_enemy_axe_creature",
+    "text": "Bark plates, a fungal face, and an axe. Cut one open and yellow dust bursts out. Look closer and there is \"a thin human shadow bound to the wood.\" Christian found the binding beneath the ribs, and when he cut it, \"the inner shadow tore free with a sound like a person gasping after long submersion.\"",
+    "sourceRef": "eaebe9.txt:L5898 (B2 ch23); eaebe9.txt:L5910 (B2 ch23)"
+  },
+  {
+    "id": "codex_enemy_giant_spider",
+    "text": "They drop from above, through the cut-out eyes of portraits, on \"legs jointed in human fingers.\" In the Library they come down out of the high stacks instead. Their webs slow you down, so keep moving.",
+    "sourceRef": "eaebe9.txt:L7416 (B2 ch27); Library placement extrapolated (non-canon horde mode)"
+  },
+  {
+    "id": "codex_enemy_borrowed_courier",
+    "text": "A corpse in Magisterium red with a satchel of blank warrants and bottles of black oil. Something else walks it. It heads for walls, barricades, and lamps, smashes a bottle, and the oil \"ignited without flame.\" Even pinned to the floor, it keeps crawling toward its target.",
+    "sourceRef": "eaebe9.txt:L2772 (B2 ch11); eaebe9.txt:L2778 (B2 ch11)"
+  },
+  {
+    "id": "codex_enemy_iron_masked_servant",
+    "text": "Their iron masks are shaped into \"an expression of grateful relief.\" They carry chains, books, bowls, and keys. Walls and barricades do not stop them. They climb, they crawl along rigging, and when they strike siding they all strike at once.",
+    "sourceRef": "eaebe9.txt:L7330 (B2 ch27); eaebe9.txt:L9440 (B2 ch35)"
+  },
+  {
+    "id": "codex_enemy_white_shelled_servant",
+    "text": "\"A smooth white shell covered its head, transparent enough to show a human face asleep within.\" Six articulated arms carry hooks, clamps, and glass syringes. Somebody is sleeping in there, and when they stopped, \"the people sleeping within their masks opened their eyes together.\" Break the shell gently and free the sleeper. Mercy is worth more than the kill.",
+    "sourceRef": "eaebe9.txt:L8468 (B2 ch31); eaebe9.txt:L8574 (B2 ch31); freeing mechanic per §8.2/§23"
+  },
+  {
+    "id": "codex_enemy_magisterium_veiled_officer",
+    "text": "On Dominion Earth the conquest could be heard \"in the sermons broadcast from rusted loudspeakers.\" The Veiled Officer brings that voice to Barbelo. Its sermon drains your courage and makes the resistance lamps flicker. Interrupt it, or it will preach the lamps dark. It serves a counterfeit church, and it can be silenced without being slaughtered.",
+    "sourceRef": "ab29b6.txt:L331 (B1 ch1); counterfeit framing per §23"
+  },
+  {
+    "id": "codex_enemy_wraith_standard_bearer",
+    "text": "\"Its shape was smoke caught inside ceremonial armor.\" On the stair above the pool, \"a wraith raised a standard bearing Peter's counterfeit crown.\" The armor is the only thing there. When the light finds a joint, the armor breaks, \"because the wraith had placed no body inside the joint.\"",
+    "sourceRef": "eaebe9.txt:L7438 (B2 ch27); eaebe9.txt:L9480 (B2 ch35); eaebe9.txt:L7484 (B2 ch27)"
+  },
+  {
+    "id": "codex_enemy_echo",
+    "text": "An echo speaks in the voice of someone you love: their breathlessness, their rasp, their name for you. It wants you to test it, because it already knows the answers. Christian refused: \"Because it wants a test it already knows how to pass.\" Listen for orders instead. An echo commands, because its master \"had learned the distinction between command and permission and now counterfeited both.\" And watch its shadow, which falls the wrong way: \"It had only borrowed theirs.\" No spell will expose it. Refuse it.",
+    "sourceRef": "eaebe9.txt:L2512 (B2 ch10); eaebe9.txt:L4004 (B2 ch15); eaebe9.txt:L2552 (B2 ch10); imperative-bark and wrong-way-shadow tells, no magic reveal, per design doc v0.6 §8.2, §26 item 12"
+  },
+  {
+    "id": "codex_enemy_hooded_servant",
+    "text": "One of Ship-wrecked Soul's servants. Smoke wearing a robe. When Bard-prophet knocked one's hood back, \"there was no human face beneath it, only smoke constrained into the shape of one.\" The robe belongs to no order and keeps no rule. It is a disguise, and nobody was ever inside it. Cut one down and \"the empty robe did not remain empty\": its smoke crawls into the servants nearby and makes them taller. Shred the cloth with one more hit or a heavy before the transfer finishes.",
+    "sourceRef": "ab29b6.txt:L3167 (B1 ch32); ab29b6.txt:L3169 (B1 ch32); robe-shred rule per design doc v0.6 §8.2; [FAITH RULE: FINAL, §23] counterfeit, not a religious habit; ab29b6.txt:L3169 (B1 ch32); master per Chief of Staff ruling, Oct 4, 2026"
+  },
+  {
+    "id": "codex_enemy_hook_blade_elite",
+    "text": "It carries \"a sword shaped to catch and break another blade,\" and your guard will not hold against it. Worse, it is not here for you. \"The hooked blade had been made for this room\": when it struck stone, \"runes along its inner curve awakened and pulled at the wards.\" It goes for the reading tables and the codex lectern, because the orders Ship-wrecked Soul gave it are old and simple: \"kill the witness if possible, corrupt the record if not.\" Stand between the hook and the pages.",
+    "sourceRef": "ab29b6.txt:L3149 (B1 ch31); ab29b6.txt:L3163 (B1 ch32); ab29b6.txt:L3163 (B1 ch32); guard break and record targeting per design doc v0.6 §8.2; ab29b6.txt:L3169 (B1 ch32); master per Chief of Staff ruling, Oct 4, 2026"
+  },
+  {
+    "id": "codex_enemy_shadow_chain_binder",
+    "text": "Ship-wrecked Soul's servants fight to hold you still while he watches. It throws \"a chain of shadow\" around the arm you cast with, and while it holds, your spells die in your hand. Struggling makes it worse: \"The chain around his casting arm tightened each time he resisted.\" Bard-prophet found the way out. He \"let the servant pull him forward, then followed the force faster than expected.\" Walk into the pull, not away from it.",
+    "sourceRef": "ab29b6.txt:L3193 (B1 ch32); ab29b6.txt:L3195 (B1 ch32); silence and move-toward escape per design doc v0.6 §8.2; ab29b6.txt:L3169 (B1 ch32); master per Chief of Staff ruling, Oct 4, 2026; ab29b6.txt:L3197 (B1 ch32)"
+  },
+  {
+    "id": "codex_enemy_bead_thrower",
+    "text": "Ship-wrecked Soul told Bard-prophet that \"a lie need not invent its materials,\" and his servants throw lies made of likely things. It scatters glass beads across the floor, and \"each bead opened into an eye that showed a different false future.\" You will see fire where there is none and allies who never came. None of it is true. Bard-prophet \"did not attempt to decide which image might be true. He stamped the beads beneath his heel.\" A heavy attack crushes them, and ignoring them works too. \"Prophecy offered by an enemy in the middle of a sword stroke deserved, at minimum, poor manners.\"",
+    "sourceRef": "ab29b6.txt:L3165 (B1 ch32); ab29b6.txt:L3165 (B1 ch32); fake hazards and allies, stomp to clear, per design doc v0.6 §8.2; [FAITH RULE: FINAL, §23] glass eye-beads of false prophecy, never strung or counted; ab29b6.txt:L3169 (B1 ch32); master per Chief of Staff ruling, Oct 4, 2026; ab29b6.txt:L3175 (B1 ch32)"
+  },
+  {
+    "id": "codex_boss_masked_eight",
+    "text": "In the open hall of the Library the room goes silent and a golden goblet moves across the floor. Then \"eight masked figures walked out of the darkness, wearing terrible animal masks of corrupted creatures.\" They wear black and they wear armor, and they always split to come at you from both flanks, with \"a method, a strategy.\" Once they pinned a scholar against \"the cold wall opposite the grand bookshelf,\" until \"one of the great flying machines above their heads crashed and landed in the library.\" Halfway through the fight it happens again: a sky-machine falls, the grand bookshelf comes down, and fire starts running through the aisles. Keep fighting while you run. Their masks trade roles as they fight: the hare runs, the bull guards, and each of the eight has its own entry below. When one falls the others grow fiercer, so spread your blows evenly. They are servants, not bodies. Strike the bindings.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); ab29b6.txt:L1967 (B1 ch12); [EXTRAPOLATED] Open Stacks arena, pincer AI, mask roles, shared HP and the 50% sky-machine crash per design doc v0.6 §9.2, §11.1; 'servants, not bodies' from eaebe9.txt:L5900 (B2 ch23)"
+  },
+  {
+    "id": "codex_boss_ship_wrecked_soul_projection",
+    "text": "In Barbelo, he says, \"lost people travel in circles. A patient host needs only to wait at the table.\" Ship-wrecked Soul is a courteous guide, a generous host, and a projection of the Dreadful King. He offers apples that taste ordinary and leave you feeling that he is familiar. Steel passes through him unless light shows where he really is. In a pool he splits into reflections. Mind his shadow, which sometimes points away from the sun.",
+    "sourceRef": "ab29b6.txt:L1645 (B1 ch8); ab29b6.txt:L1681 (B1 ch8); ab29b6.txt:L1685 (B1 ch8)"
+  },
+  {
+    "id": "codex_boss_masked_eight_mask_hare",
+    "text": "The hare-mask is the quickest of the Eight. Its ears are cracked and its eyeholes stretched wide, like a frightened animal made into a hunter. It darts from aisle to aisle and never stays to trade blows. Pin it with a trap or a hard lock before it circles behind you. Under the mask is smoke in the shape of a face. Strike the binding.",
+    "sourceRef": "[DESIGN DOC §9.2] mask role named in the doc ('hare = speed, bull = guard'); the books name no mask species (ab29b6.txt:L1967 (B1 ch12)); visual details [INVENTED FOR THE GAME]"
+  },
+  {
+    "id": "codex_boss_masked_eight_mask_bull",
+    "text": "The bull-mask plants its feet and guards. Blows ring off its iron and go nowhere, and the others shelter behind it while it holds. Break the guard with a charged heavy, or step around it and let it turn too slowly. When a brother falls, it guards harder.",
+    "sourceRef": "[DESIGN DOC §9.2] mask role named in the doc ('hare = speed, bull = guard'); the books name no mask species (ab29b6.txt:L1967 (B1 ch12)); visual details [INVENTED FOR THE GAME]"
+  },
+  {
+    "id": "codex_boss_masked_eight_mask_owl",
+    "text": "The owl-mask hangs back on the high shelves and watches. Its round eyeholes never blink. It throws hooked knives from the dark at whoever stands still longest. Bring it down off the stacks with magic, or close in quickly. Once it has chosen a perch, it is slow to leave it.",
+    "sourceRef": "[INVENTED FOR THE GAME, NOT FROM THE BOOKS; APPROVED BY THE AUTHOR (Tiny Tim), Oct 4, 2026] mask 'owl' (slow, ranged) is defined in src/game/data/enemies.ts MASKS and listed as game-defined in design doc v0.6 §9.2; not named in the books; masked figures per ab29b6.txt:L1967 (B1 ch12); smoke beneath the mask per ab29b6.txt:L3167 (B1 ch32)"
+  },
+  {
+    "id": "codex_boss_masked_eight_mask_wolf",
+    "text": "The wolf-mask hunts beside the hare but strikes harder. It circles at the edge of your sight and comes in when your back is turned, the way the masked servants always do. Keep a shelf behind you and listen for the step.",
+    "sourceRef": "[INVENTED FOR THE GAME, NOT FROM THE BOOKS; APPROVED BY THE AUTHOR (Tiny Tim), Oct 4, 2026] mask 'wolf' (fast, hard-hitting melee) is defined in src/game/data/enemies.ts MASKS and listed as game-defined in design doc v0.6 §9.2; not named in the books; masked figures per ab29b6.txt:L1967 (B1 ch12); smoke beneath the mask per ab29b6.txt:L3167 (B1 ch32)"
+  },
+  {
+    "id": "codex_boss_masked_eight_mask_ram",
+    "text": "The ram-mask guards like the bull, then charges. When its horns drop, it means to break through whatever is in front of it, a barricade or a raised guard. Sidestep and let the shelves take the blow, then strike while it shakes off the impact.",
+    "sourceRef": "[INVENTED FOR THE GAME, NOT FROM THE BOOKS; APPROVED BY THE AUTHOR (Tiny Tim), Oct 4, 2026] mask 'ram' (guarding, heavy melee) is defined in src/game/data/enemies.ts MASKS and listed as game-defined in design doc v0.6 §9.2; not named in the books; masked figures per ab29b6.txt:L1967 (B1 ch12); smoke beneath the mask per ab29b6.txt:L3167 (B1 ch32)"
+  },
+  {
+    "id": "codex_boss_masked_eight_mask_serpent",
+    "text": "The serpent-mask fights from a distance, coiled low between the reading tables, and its knives come in beneath your line of sight. It slides away when you close in. Light that reveals its binding will hold it still long enough to strike.",
+    "sourceRef": "[INVENTED FOR THE GAME, NOT FROM THE BOOKS; APPROVED BY THE AUTHOR (Tiny Tim), Oct 4, 2026] mask 'serpent' (ranged) is defined in src/game/data/enemies.ts MASKS and listed as game-defined in design doc v0.6 §9.2; not named in the books; masked figures per ab29b6.txt:L1967 (B1 ch12); smoke beneath the mask per ab29b6.txt:L3167 (B1 ch32)"
+  },
+  {
+    "id": "codex_boss_masked_eight_mask_raven",
+    "text": "The raven-mask is quick and fights at range. It flits from shelf-top to shelf-top and throws as it lands. The Library's paper birds scatter wherever it perches. Watch the birds and you will find the raven.",
+    "sourceRef": "[INVENTED FOR THE GAME, NOT FROM THE BOOKS; APPROVED BY THE AUTHOR (Tiny Tim), Oct 4, 2026] mask 'raven' (fast, ranged) is defined in src/game/data/enemies.ts MASKS and listed as game-defined in design doc v0.6 §9.2; not named in the books; masked figures per ab29b6.txt:L1967 (B1 ch12); smoke beneath the mask per ab29b6.txt:L3167 (B1 ch32)"
+  },
+  {
+    "id": "codex_boss_masked_eight_mask_boar",
+    "text": "The boar-mask hits hardest of the Eight. It doesn't guard and it doesn't hide. It comes straight down the aisle with its tusks low. Parry it, punish it, and never stand in front of it twice.",
+    "sourceRef": "[INVENTED FOR THE GAME, NOT FROM THE BOOKS; APPROVED BY THE AUTHOR (Tiny Tim), Oct 4, 2026] mask 'boar' (heaviest melee damage) is defined in src/game/data/enemies.ts MASKS and listed as game-defined in design doc v0.6 §9.2; not named in the books; masked figures per ab29b6.txt:L1967 (B1 ch12); smoke beneath the mask per ab29b6.txt:L3167 (B1 ch32)"
+  },
+  {
+    "id": "codex_location_bronze_doors_landing",
+    "text": "The Burned Wing Threshold. Every run begins here, at the Barbelo end of the relation, in the burned outer wing. \"Beyond the burned wing stood two bronze doors, each taller than a house. One belonged to Barbelo. The other occupied the Dominion-Earth end of the relation, beneath the Eternal City's forbidden library.\" The doors stay at your back as your way out. Ahead of you are a broken axe haft and a pilgrim's staff on their racks, a Ward Lamp, rubble you can rebuild, and charred shelves that still fall on whoever stands beneath them. Orc warbands come in through the breaches.",
+    "sourceRef": "eaebe9.txt:L3758 (B2 ch15); start zone per design doc v0.6 §11.1; framing per §2.1 (non-canon horde premise)"
+  },
+  {
+    "id": "codex_location_central_reading_hall",
+    "text": "\"In the very center of the library was a vast open space that contained many comfortable seats and beautiful reading tables.\" Natalie climbed onto one of these tables and promised to resist the Dreadful King \"until my dying breath.\" The Library didn't applaud. \"Dust continued descending through the shafts of light. Somewhere beyond sight, a page turned.\" The ring of tables still makes good cover. A quiet door at its edge leads to the Chamber of the Speaking Book.",
+    "sourceRef": "ab29b6.txt:L1401 (B1 ch7); ab29b6.txt:L1409 (B1 ch7); ab29b6.txt:L1413 (B1 ch7); quiet door per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_location_theological_stacks",
+    "text": "\"The Library possessed its own weather. A cold current moved through theological shelves.\" The chill slows everyone, the horde and the hero alike. Old arguments are shelved here beside true ones. As Bard-prophet warned, a library is \"a multitude of witnesses, including liars, fools, saints, and frightened people.\"",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); ab29b6.txt:L1429 (B1 ch7)"
+  },
+  {
+    "id": "codex_location_extinct_kingdoms_wing",
+    "text": "\"The section devoted to extinct kingdoms smelled of rain on stone.\" The floors are wet and broken statues of kings no one remembers watch the aisles. A paper bird once brought Christian a slip folded from \"a legal decree abolishing a nation that had never existed in his world.\" The Grand Door stands at its far end.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); statues per design doc §11.1 [EXTRAPOLATED]; Grand Door per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_location_paper_bird_loft",
+    "text": "\"Ladders climbed without visible ropes and stopped beside books requested only in thought. Paper birds carried slips from distant desks, occasionally delivering a citation to the wrong century.\" The Catalogue desk keeps its home here, with a free Catalogue Slip that a bird will carry to Ember-Rain Hollow. For 500 Valor the desk will also send out a Scouting Slip.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); Catalogue Slip and Scouting Slip per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_location_banquet_hall",
+    "text": "\"Meat, bread, fruit, and wine covered a table long enough for a royal household, though no servant attended it and no steam rose from the food.\" Ship-wrecked Soul sat at its far end with an apple in his hand. \"You look starved,\" he said. \"Sit before caution makes a religion of your hunger.\" The food heals you, and it also teaches him your scent.",
+    "sourceRef": "ab29b6.txt:L1639 (B1 ch8); ab29b6.txt:L1641 (B1 ch8)"
+  },
+  {
+    "id": "codex_location_burned_wing",
+    "text": "Ember-Rain Hollow, the deep burned wing. \"Half the roof had fallen. Rain from no visible sky hissed on buried coals. Shelves that once rose four stories ended in charred spears.\" Fire and water meet here. Pages still drift on no wind, and each one's line of text vanishes when you try to read it. \"Near the central desk, one book had escaped the fire,\" and \"three iron clasps held it shut.\" The Storm-Tempering Font burns here, the Witness-Copy Desk trades here, and the Book-Carved Pillars lead on.",
+    "sourceRef": "eaebe9.txt:L2960 (B2 ch12); eaebe9.txt:L2998 (B2 ch12); zone contents per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_location_chamber_of_the_speaking_book",
+    "text": "\"A blank book stood upon a stone pedestal. Before it lay a pool still enough to resemble polished glass.\" Natalie came here following a voice that was \"powerful but warm and deeply welcoming.\" When she approached, letters appeared \"without a visible hand\": I desire you to become a heroine, not because heroes are spared fear, but because they act while fear speaks. The chamber is a quiet sanctum. It opens only between rounds, and its doors close gently when the fighting starts. No enemy enters, nothing is sold here, and nothing here makes you stronger. The Book is not for use. It is only witnessed.",
+    "sourceRef": "ab29b6.txt:L1479 (B1 ch7); quiet sanctum per design doc v0.6 §11.1; [FAITH RULE: FINAL, §23] Speaking Book non-interactive; codex excerpt only"
+  },
+  {
+    "id": "codex_location_open_stacks",
+    "text": "The Open Stacks and the Grand Bookshelf. In \"the open hall of the Library of Barbelo,\" Bard-prophet spent \"possible months\" skimming thousands of books, until the room went silent and eight masks walked out of the dark. The Masked Eight fight here. Flying machines cross the sky above, and one of them is going to fall. A forward rack holds an Arc Repeater, a turret torn from an older wreck, and a second Catalogue desk waits for the paper birds when they move.",
+    "sourceRef": "ab29b6.txt:L1965 (B1 ch12); [INVENTED] Arc Repeater turret origin; arena and desk per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_feature_storm_tempering_font",
+    "text": "A basin where fire and water meet over a crack that opens onto the Storm of the Worlds. The old rite gives the rule: \"Fire must call to the lightning of the Storm; water must give that lightning a shore.\" Pay at the basin, set a weapon in it and wait while the Storm works the steel, and remember that you can't defend yourself while it does. The third tempering asks more. You stand at the basin for a slow count of three while the Library sends four enemies at you. Their blows won't break the relight. Letting go will, and so will falling, and either way your Valor comes back. The Font burns in Ember-Rain Hollow, never in the Chamber of the Speaking Book.",
+    "sourceRef": "ab29b6.txt:L1187 (B1 ch5); Font, relight step and placement per design doc v0.6 §10.5, §11.1"
+  },
+  {
+    "id": "codex_feature_paper_bird_catalogue",
+    "text": "Ask the desk for a weapon and a paper bird goes looking across every merged world. Sometimes it comes back with a blade. Sometimes it comes back with a citation for the wrong century. Christian once caught a bird and found that \"its wings were made from a legal decree abolishing a nation that had never existed in his world.\" When that happens, the desk moves, sometimes as far as the Open Stacks.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); mystery-box mechanic per design doc §10.4; relocation desk 2 per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_feature_crashed_sky_machine",
+    "text": "The Sky-Machine Wreck. Barbelo's sky is crossed by \"machines of impossible design,\" and \"one of the great flying machines above their heads crashed and landed in the library.\" Its hull still lies across the stacks. Its hold carried seized Dominion arms: service pistols, ration-guard SMGs, checkpoint shotguns, Magisterium carbines. Behind the 2,500-Valor door, that cargo is the Dominion Armory.",
+    "sourceRef": "ab29b6.txt:L1267 (B1 ch6); ab29b6.txt:L1967 (B1 ch12); [INVENTED] Dominion Armory cargo per design doc v0.6 §10.9, §11.1"
+  },
+  {
+    "id": "codex_feature_scouting_slip",
+    "text": "Paper birds \"carried slips from distant desks, occasionally delivering a citation to the wrong century.\" Pay 500 Valor at the Loft desk and one carries a Scouting Slip forward instead of back. It returns with the name of the next special round. The desk sends one slip a round.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); Scouting Slip (replaces the Vision Pool) per design doc v0.6 §11.1, §26 item 10; once per round per Chief of Staff ruling, Oct 4, 2026"
+  },
+  {
+    "id": "codex_feature_witness_copy_desk",
+    "text": "In the burned wing, \"near the central desk, one book had escaped the fire.\" Natalie did not touch it. \"Perhaps the book spared the flames,\" Aseel said. A nameless custodian keeps that desk now and sells rare spoils across it at twice the usual price. One of Kayfa's silver blades is always on the counter.",
+    "sourceRef": "eaebe9.txt:L2998 (B2 ch12); eaebe9.txt:L3004 (B2 ch12); [INVENTED] custodian, 2x price and Kayfa's Silver Blade per design doc v0.6 §11.1, §26 item 9"
+  },
+  {
+    "id": "codex_feature_library_closes_ranks",
+    "text": "Wake the intact Library and it remembers how it once sheltered a scholar: \"Shelves shifted like ranks closing around a breach.\" A corridor seals for eight seconds. It crushes no one. Bard-prophet \"asked the room only for shelter,\" and that is all it gives.",
+    "sourceRef": "ab29b6.txt:L3185 (B1 ch32); ab29b6.txt:L3187 (B1 ch32); trap per design doc v0.6 §10.8 (no crush, intact Library only)"
+  },
+  {
+    "id": "codex_feature_toppling_charred_shelves",
+    "text": "Only in the burned wing. \"Shelves that once rose four stories ended in charred spears,\" and what is left of them no longer stands straight. Knock one loose and it falls on whatever is beneath it.",
+    "sourceRef": "eaebe9.txt:L2960 (B2 ch12); trap per design doc v0.6 §10.8 (Burned Wing only)"
+  },
+  {
+    "id": "codex_door_bronze_doors",
+    "text": "The doors at your back from the first round, and your way home. When the city side was barred, Aseel called through her orb: \"Archivist Salome,\" she said, \"open the Barbelo relation.\" Brother Nicanor answered from inside: \"We are already open,\" he said. \"We are merely deciding whether to admit the people standing in the wound.\" The doors reopen after each boss round, and you can leave with what you carry.",
+    "sourceRef": "eaebe9.txt:L3768 (B2 ch15); eaebe9.txt:L3788 (B2 ch15); extraction at the start zone per design doc v0.6 §9, §11.1"
+  },
+  {
+    "id": "codex_door_theological_stacks",
+    "text": "750 Valor. Cold air comes through before the door finishes opening, the cold current that moves through the theological shelves. Bring a warm coat and a short sword.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); cost per design doc §11.1"
+  },
+  {
+    "id": "codex_door_extinct_kingdoms_wing",
+    "text": "1,250 Valor, from the Central Reading Hall. The hinges are wet. Beyond them the air \"smelled of rain on stone,\" and broken kings stand in the dark with no names left on their plinths.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); cost per design doc §11.1"
+  },
+  {
+    "id": "codex_door_paper_bird_loft",
+    "text": "1,000 Valor. Wings rustle above the lintel as you push through. Paper birds flock above the ropeless ladders. Grab the Catalogue Slip while it's there. Buy a Scouting Slip if you want to know what's coming.",
+    "sourceRef": "ab29b6.txt:L1439 (B1 ch7); cost per design doc §11.1; Scouting Slip per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_door_banquet_hall",
+    "text": "1,250 Valor, from the Central Reading Hall. The smell reaches you first, food that should be warm and gives off no steam. The table is long enough for a royal household and nobody is serving it. Someone is always waiting at the far end.",
+    "sourceRef": "ab29b6.txt:L1639 (B1 ch8); cost and adjacency per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_door_burned_wing",
+    "text": "2,000 Valor, and it won't open until a paper bird delivers the Catalogue Slip. The door to Ember-Rain Hollow is hot. Behind it, \"rain from no visible sky\" hisses on coals and the shelves end in charred spears. The Font is in there, and so is the desk that sells what survived.",
+    "sourceRef": "eaebe9.txt:L2960 (B2 ch12); cost and Catalogue Slip requirement per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_door_chamber_of_the_speaking_book",
+    "text": "Not for sale. The quiet door at the edge of the Central Reading Hall opens only between rounds and closes gently when the next one begins. Natalie found this room by following a voice that called her name, deep into the labyrinthine library. You only have to wait for the quiet.",
+    "sourceRef": "ab29b6.txt:L1475 (B1 ch7); intermission-only quiet door per design doc v0.6 §11.1; [FAITH RULE: FINAL, §23]"
+  },
+  {
+    "id": "codex_door_storm_ward_threshold",
+    "text": "The Grand Door, in the Extinct Kingdoms Wing, closed until Warden Rank 6. The travelers first came in through \"a grand door, a gateway that opened and revealed a vast and magical Library.\" This one opens the other way. Bard-prophet once escaped \"through the doors of the castle,\" and past this door lie the luminous Tree and a castle remembered by someone who hated its king.",
+    "sourceRef": "ab29b6.txt:L1399 (B1 ch7); ab29b6.txt:L2317 (B1 ch15); Grand Door (replaces the Storm-ward Threshold), Rank gate per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_door_central_reading_hall",
+    "text": "1,000 Valor, from the Theological Stacks or the Paper-Bird Loft. The door opens on light falling through dust: \"Dust continued descending through the shafts of light.\" The ring of tables beyond it is the best cover in the Library.",
+    "sourceRef": "ab29b6.txt:L1413 (B1 ch7); cost per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_door_open_stacks",
+    "text": "1,500 Valor, from the Extinct Kingdoms Wing or the Banquet Hall. The aisles widen into an open hall with a grand bookshelf on one side and a cold wall on the other. Look up before you go in. The sky is full of machines.",
+    "sourceRef": "ab29b6.txt:L1967 (B1 ch12); cost per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_door_sky_machine_wreck",
+    "text": "2,500 Valor, from the Open Stacks. The door opens onto a hull lying on its side. Barbelo's \"machines of impossible design\" were never meant to come to rest in a library, and this one is still smoking.",
+    "sourceRef": "ab29b6.txt:L1267 (B1 ch6); cost per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_door_book_carved_pillars",
+    "text": "In Ember-Rain Hollow, closed until Warden Rank 14. \"Two pillars leaned together ahead, their inner faces carved with shelves and open books.\" Beyond them is the Pilgrim Road.",
+    "sourceRef": "eaebe9.txt:L2918 (B2 ch12); Rank gate per design doc v0.6 §11.1"
+  },
+  {
+    "id": "codex_location_cage_fourteen",
+    "text": "Threshold Archive hub. \"Low stone aisles radiated from a circular catalog floor. Books rested in copper cages.\" Brother Nicanor once carried a damaged book to the desk and said: \"It is a Barbelo witness-copy. The original is in cage fourteen, aisle nine. When this one crossed the door, the original began rewriting its catalog.\" Aisle nine keeps the archive's vignettes and one of its secrets. Nothing is sold here and no guns are kept here.",
+    "sourceRef": "eaebe9.txt:L3816 (B2 ch15); eaebe9.txt:L3836 (B2 ch15); moved to the hub per design doc v0.6 §13.1, §26 item 9"
+  },
+  {
+    "id": "codex_feature_archivist_salome_counter",
+    "text": "Threshold Archive hub. Archivist Salome, \"a small woman with iron-grey hair, brown skin, and the shoulders of someone who had spent a lifetime lifting books others assumed weightless,\" keeps the Eternal City's forbidden library. She has rules: \"If the aisles move, ring once. If a book speaks in the voice of someone you love, ring twice.\" Her desk holds the codex, the Library's lore and your Map Secret records, and from Warden Rank 40 the Vault. At the start of every run she opens the city side of the Bronze Doors.",
+    "sourceRef": "eaebe9.txt:L3794 (B2 ch15); eaebe9.txt:L3838 (B2 ch15); Salome's Desk moved to the hub per design doc v0.6 §13.1, §26 item 9"
+  },
+  {
+    "id": "codex_door_cage_fourteen",
+    "text": "Threshold Archive hub, cage fourteen. Brass wheels on the cage offer four words: PERSON. RELIC. THREAT. WEAPON. \"It will accept only one.\" Natalie turned the wheel to PERSON, and the cage opened. What you choose here decides whether someone joins you, and the right answer is a person.",
+    "sourceRef": "eaebe9.txt:L4026 (B2 ch15); recruitment lock-wheel vignette moved to the hub per design doc v0.6 §6, §13.1"
+  },
+  {
+    "id": "codex_hub_threshold_archive",
+    "text": "The Eternal City's forbidden library, on the city side of the Bronze Doors. It \"survived by refusing grandeur\": stone halls, copy desks, lamp vaults and caged stacks, with the Great Lothen glowing through the high windows. Every run starts with a short walk from here through the doors.",
+    "sourceRef": "eaebe9.txt:L3814 (B2 ch15); hub per design doc v0.6 §13.1"
+  },
+  {
+    "id": "codex_hub_bronze_doors",
+    "text": "The city side of the relation. One door belonged to Barbelo; \"the other occupied the Dominion-Earth end of the relation, beneath the Eternal City's forbidden library.\" Salome opens it, you step through, and the burned wing of the Library is waiting on the far side.",
+    "sourceRef": "eaebe9.txt:L3758 (B2 ch15); run launcher per design doc v0.6 §13.1"
+  },
+  {
+    "id": "codex_hub_kayfa_lamp_vault",
+    "text": "Kayfa spends his afternoons \"in the maintenance chambers beneath the Great Lothen\" and comes up with gold dust on his cuff. His vault under the archive is where weapons are upgraded, salvaged and rerolled. He will not tell you a weapon is better than it is.",
+    "sourceRef": "eaebe9.txt:L514 (B2 ch2); [INVENTED] vault location; forge per design doc v0.6 §13.1"
+  },
+  {
+    "id": "codex_hub_copy_hall_exchange",
+    "text": "Librarians copy folios at the long desks here, and between copies they trade. The vendors and the Drift-Market board share the hall.",
+    "sourceRef": "[INVENTED] marketplace per design doc v0.6 §13.1"
+  },
+  {
+    "id": "codex_hub_wardens_gallery",
+    "text": "The city's wardens drill here between watches. Practice dummies, combo drills and the skill trees.",
+    "sourceRef": "[INVENTED] training per design doc v0.6 §13.1"
+  },
+  {
+    "id": "codex_hub_infirmary",
+    "text": "The city clinic keeps a room for anyone who comes back through the doors hurt. Rest here and rethink your skills.",
+    "sourceRef": "respec per design doc v0.6 §13.1 (the city clinic, B2 ch40)"
+  },
+  {
+    "id": "codex_hub_parliament_notice_board",
+    "text": "Parliament posts what the city needs on a board by the archive stairs: challenges, and the weekly Pilgrimage contracts.",
+    "sourceRef": "challenge board per design doc v0.6 §13.1 (Parliament, B2 ch8)"
+  },
+  {
+    "id": "codex_hub_wardrobe",
+    "text": "A tailor's alcove off the copy hall. Wayward Prince would like it known that his coat was repaired in three fabrics on purpose.",
+    "sourceRef": "[INVENTED] skins per design doc v0.6 §13.1; coat per §19 look sheet (B1 ch1, ch6)"
+  },
+  {
+    "id": "codex_feature_dispersed_word",
+    "text": "A paper bird once delivered \"a catalogue reference written in three languages: Restoration by Dispersed Word.\" The volume was gone. \"In its place lay a narrow strip of ash and the impression of several smaller books once stacked together.\" The writing had been divided on purpose, and what is divided can be gathered. Find the seven slips and lay them on the reading table. Gathering is slower than burning. Guard the table anyway.",
+    "sourceRef": "[INVENTED] Map Secret text per design doc §17.2 (\"Restoration by Dispersed Word\"); quotes from ab29b6.txt:L1463 (B1 ch7)"
+  },
+  {
+    "id": "codex_feature_caiaphas_strip",
+    "text": "Caiaphas wrote the official report as he was ordered. Then, \"in a private strip concealed inside his sleeve, he wrote four names,\" and beneath them \"he added Aseel, though he did not know whether she breathed.\" \"The strip of paper could save no city.\" He kept it anyway, because erasure had been his profession. A small act, honestly recorded.",
+    "sourceRef": "[INVENTED] framing; the five names follow design doc §17.2; quotes from ab29b6.txt:L2289 (B1 ch14) and ab29b6.txt:L2291 (B1 ch14)"
+  },
+  {
+    "id": "codex_enemy_orc_brute",
+    "text": "Caiaphas told his king that the brethren \"are brave and never stopping.\" The Brute is the proof of it. It carries no shield and no spear, only its own weight, and it walks through the Orc line instead of fighting in it, pushing its own kind aside to reach the barricade or the Warden behind it. Strength without restraint is only weight. Do not trade blows with it. Make it miss, then answer.",
+    "sourceRef": "[INVENTED] the Orc Brute is a game-original heavy (design doc v0.8 §27.1 #9); first written by the build team, voice pass by the writer (Oct 4, 2026); quote from ab29b6.txt:L2205 (B1 ch14)"
+  }
+]

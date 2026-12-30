@@ -1,0 +1,88 @@
+{
+  "mode": "built-in image_gen",
+  "generated": "2026-10-08",
+  "promptSet": "prompts.json",
+  "processing": "Only fixed-grid slicing, scaling and transparent gutters. No procedural spell artwork; source alpha retained.",
+  "sources": [
+    {
+      "id": "christian",
+      "source": "generated-images/exec-eb47b632-7329-4aaf-ac78-07e2a4955303.png",
+      "saved": "art-source/spell-fx/christian.png",
+      "runtime": "assets/sprites/spells/christian.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "wayward",
+      "source": "generated-images/exec-4b67afe0-65c7-4682-ac61-c43c84d0d998.png",
+      "saved": "art-source/spell-fx/wayward.png",
+      "runtime": "assets/sprites/spells/wayward.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "natalie",
+      "source": "generated-images/exec-4d493d5c-6b2f-47e7-849b-636e5b50453a.png",
+      "saved": "art-source/spell-fx/natalie.png",
+      "runtime": "assets/sprites/spells/natalie.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "edmund",
+      "source": "generated-images/exec-520d9c94-93ee-4273-ada6-7cee04933e82.png",
+      "saved": "art-source/spell-fx/edmund.png",
+      "runtime": "assets/sprites/spells/edmund.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "bard",
+      "source": "generated-images/exec-c392446c-f392-4fd1-b371-480dc2c5dc0c.png",
+      "saved": "art-source/spell-fx/bard.png",
+      "runtime": "assets/sprites/spells/bard.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "aseel",
+      "source": "generated-images/exec-a1ca0b66-39ae-442e-85ec-26573433b7a2.png",
+      "saved": "art-source/spell-fx/aseel.png",
+      "runtime": "assets/sprites/spells/aseel.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "kayfa",
+      "source": "generated-images/exec-5dc9570c-f53b-4c86-b57f-3515f06a3031.png",
+      "saved": "art-source/spell-fx/kayfa.png",
+      "runtime": "assets/sprites/spells/kayfa.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "stone",
+      "source": "generated-images/exec-18b55691-88f2-4843-9a08-36f11dc045a0.png",
+      "saved": "art-source/spell-fx/stone.png",
+      "runtime": "assets/sprites/spells/stone.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "amara",
+      "source": "generated-images/exec-e48a3e60-4b45-4c07-a1ad-5a60958aca89.png",
+      "saved": "art-source/spell-fx/amara.png",
+      "runtime": "assets/sprites/spells/amara.png",
+      "rows": 5,
+      "framesPerRow": 6
+    },
+    {
+      "id": "walter",
+      "source": "generated-images/exec-1fda66d5-a3c5-49c3-9c4b-3d5ad42ac84d.png",
+      "saved": "art-source/spell-fx/walter.png",
+      "runtime": "assets/sprites/spells/walter.png",
+      "rows": 5,
+      "framesPerRow": 6
+    }
+  ]
+}

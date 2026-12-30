@@ -1,0 +1,118 @@
+{
+  "manifestSha256": "ce31297075996619ce1491de0491c54651776373c3c6f18bc8015604e4cb7114",
+  "receiptsSha256": "dca049a868f29533fd83da5a344b88bf2df330c78375a4c31c5e148c7829ecc3",
+  "packingSha256": "24a20df9f80c7585799a198fd33f940f013ad18e0c3316a4c3b7d3a71e535faf",
+  "garmentsSha256": "3555ac57b5bf4795af92eaebee30a746e394720a82bec29fad87a771c35945f2",
+  "gpu": {
+    "schema": "sprite-direction-gpu-v2",
+    "manifestSha256": "ce31297075996619ce1491de0491c54651776373c3c6f18bc8015604e4cb7114",
+    "startedAt": "2026-10-10T05:08:50.695Z",
+    "strictEightWay": true,
+    "strictModular": true,
+    "combatFullCycle": false,
+    "galleriesOnly": false,
+    "checks": [
+      "natural world movement selects run and advances visible gait",
+      "stopped displacement returns to idle/ready",
+      "held movement into a real wall does not run in place",
+      "real co-op viewports select independent directions without advancing animation twice",
+      "pause freezes simulation and sprite frame"
+    ],
+    "humanApprovalRequired": true,
+    "rosterCoverage": {
+      "roster": 90,
+      "strictEightWay": true,
+      "byAction": {
+        "eightAuthoredRows": 358
+      },
+      "clips": 358,
+      "pixelGaps": [],
+      "note": "Pixel uniqueness detects exact duplicates; semantic facing and identity still require artwork review."
+    },
+    "equipment": {
+      "heroes": 10,
+      "styles": 14,
+      "actions": 4,
+      "cameras": 8,
+      "GPUsubmissions": 4480
+    },
+    "mechanicalPass": true,
+    "completedAt": "2026-10-10T05:10:49.155Z",
+    "errors": [],
+    "assetFailures": [],
+    "archiveRequests": [],
+    "nonSpriteResourceGaps": []
+  },
+  "galleries": [
+    {
+      "character": "christian",
+      "path": "screenshots/directional-review/live-fit/dodge-christian.png",
+      "sha256": "d3a94b8d9dc07f9b5cf2c14f2645bd6f6aa080e8261257b18d85135725e1d132"
+    },
+    {
+      "character": "wayward",
+      "path": "screenshots/directional-review/live-fit/dodge-wayward.png",
+      "sha256": "83f771979382c082a9ba92c44839109cffd0a71e9733f07dfdf8a752f8752a5c"
+    },
+    {
+      "character": "natalie",
+      "path": "screenshots/directional-review/live-fit/dodge-natalie.png",
+      "sha256": "35bc3b603793bf23a8e0378dcabd9a92def90394e95378e07af04ec661b5b687"
+    },
+    {
+      "character": "masked_eight",
+      "path": "screenshots/directional-review/live-fit/dodge-masked_eight.png",
+      "sha256": "8848b33003d2e508d2f25360ce3d22bc23a3f400fa0e246306dc23dc48323660"
+    },
+    {
+      "character": "masked_eight_hare",
+      "path": "screenshots/directional-review/live-fit/dodge-masked_eight_hare.png",
+      "sha256": "de78b288c8cfda308c6c38ba24289d0209ebce03e9ea816e0bfa452497b3c7d4"
+    },
+    {
+      "character": "edmund",
+      "path": "screenshots/directional-review/live-fit/dodge-edmund.png",
+      "sha256": "1692b60ebf57115427a1c5e81a7bea2ac6a4aa82b2af86cdc7d355f0f42a45f2"
+    },
+    {
+      "character": "kayfa",
+      "path": "screenshots/directional-review/live-fit/dodge-kayfa.png",
+      "sha256": "b214ead3086a06795d6eea405ff98b240caa278e48eaf1fe07236614844d89e2"
+    },
+    {
+      "character": "bard",
+      "path": "screenshots/directional-review/live-fit/dodge-bard.png",
+      "sha256": "3262c2f066dcd69d6832d112450d0c730e022f148aec958820e30a9cf9dcb8a6"
+    },
+    {
+      "character": "aseel",
+      "path": "screenshots/directional-review/live-fit/dodge-aseel.png",
+      "sha256": "820f728ffcfeb9a733abf4a13606cb6051b5fc0d88f8e9d96cdb9fc234ade9d9"
+    },
+    {
+      "character": "stone",
+      "path": "screenshots/directional-review/live-fit/dodge-stone.png",
+      "sha256": "91f76f25fcec40716a509a7a141b4aa8cc1320995d7fafa5bf0b2eea67aac495"
+    },
+    {
+      "character": "amara",
+      "path": "screenshots/directional-review/live-fit/dodge-amara.png",
+      "sha256": "7e90975eafd8697e4f8ca75fdc543233f22a44369d294dbc3b5586b8dae5a798"
+    },
+    {
+      "character": "walter",
+      "path": "screenshots/directional-review/live-fit/dodge-walter.png",
+      "sha256": "b313c3a045dddcf66a10dcbf19dbce6203fca50e8eae2be36ea3f7fbe7c23bed"
+    }
+  ],
+  "schema": "painted-dodge-release-review-v1",
+  "version": "0.19.2",
+  "review": {
+    "approved": true,
+    "reviewer": "Main agent",
+    "date": "2026-10-10",
+    "scope": "Reviewed all 12 raw source sheets and authored repair strips, packed bodies, and 12 real WebGL galleries containing idle and all six roll frames at eight genuine directions. Compared canonical costume/face/hair/props, tuck/inversion/landing/recovery, physical size at one fixed camera distance, and pose-specific stowed weapons.",
+    "notes": "Belt/back weapons rotate with torso; palms are empty/ground-supporting. Camera framing edge contacts are diagnostic long props, not source atlas clipping. Previous paints and all 3D archives unchanged.",
+    "verification": "Full suite: 71 passed files / 1457 passed tests, 8 environment-gated files and 13 tests skipped; final expanded dodge file: 72 passed; TypeScript/Vite production build passed; strict GPU movement/walls/pause/real-coop and 4480 equipment-camera submissions passed without errors."
+  }
+}

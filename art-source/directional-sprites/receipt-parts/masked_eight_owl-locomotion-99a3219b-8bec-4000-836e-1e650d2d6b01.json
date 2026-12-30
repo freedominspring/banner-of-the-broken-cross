@@ -1,0 +1,45 @@
+{
+  "job": {
+    "id": "masked_eight_owl-locomotion",
+    "character": "masked_eight_owl",
+    "kind": "locomotion",
+    "columns": 8,
+    "rows": 8,
+    "reference": "art-source/directional-sprites/references/masked_eight_owl.png",
+    "originalReference": "assets/sprites/refresh/masked_eight_owl.png",
+    "referenceRect": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "description": "The exact original masked eight owl character in the reference.",
+    "rig": "humanoid",
+    "actorHeight": 2.4,
+    "clips": [
+      {
+        "name": "idle",
+        "startColumn": 0,
+        "frames": 2,
+        "loop": true
+      },
+      {
+        "name": "run",
+        "startColumn": 2,
+        "frames": 6,
+        "loop": true
+      }
+    ],
+    "prompt": "Use case: identity-preserve. Asset type: production transparent retro action-RPG animation atlas.\nInput Image 1 is the CANONICAL CHARACTER DESIGN reference, not a layout template. Create brand-new directional artwork of the SAME masked eight owl. The exact original masked eight owl character in the reference. Preserve the exact reference face, age, hair, clothing, accessories, palette, silhouette, species and proportions. Improve hand-painted fabric/leather/metal detail to polished early-2000s console fantasy quality; not a mannequin, chibi, voxel or live 3D model. Retain the reference props/weapons naturally in the hands, with no newly added weapons.\nEXACT production layout: EXACTLY EIGHT equal columns and EIGHT equal rows, 64 separate full-body sprites, generous transparent gutters between every cell. Truly transparent RGBA background, no text, labels, grids, scene, floor, cast shadows or borders. Same body scale and centered root/foot baseline in every cell. No cut-off heads, feet, tails, wings, hair or props. Fixed moderately elevated gameplay camera. Rotate the SAME character around the vertical axis; do not change camera elevation.\nEight rows strictly in this order: 1 FRONT facing viewer S; 2 FRONT-LEFT three-quarter SW; 3 LEFT PROFILE W; 4 BACK-LEFT three-quarter NW; 5 FULL BACK facing away N; 6 BACK-RIGHT three-quarter NE; 7 RIGHT PROFILE E; 8 FRONT-RIGHT three-quarter SE. Back rows must show the BACK, without a face; profiles one eye. Each direction must be genuinely different, not a repeated front view or all mirrored three-quarter views. Anatomy and garment design remain identical around the body.\n\nWithin EACH row columns1-2: two relaxed IDLE/breathing poses. Columns3-8: SIX DISTINCT connected in-place natural walk cycle with alternating planted heels, passing feet, bent knees and counter-swinging arms poses. First contact column3, opposite contact column6. Do not translate across cells. Constant scale and rooted baseline, all props/full anatomy within each cell. No duplicate cutouts. Input2 is ONLY a neutral 8-column/8-row pose/direction guide, never a design reference. Precisely match its eight row directions; use Image1 for the beautiful painted character design. ALL EIGHT ROWS and EIGHT COLUMNS must be present. Right-profile row7 must face RIGHT. No omitted back-right row6, extra idle column, duplicate front view or blank bottom row. Same face, outfit and proportions across all SIXTY-FOUR sprites.",
+    "guide": "art-source/directional-sprites/guides/movement.png"
+  },
+  "receipt": {
+    "id": "masked_eight_owl-locomotion",
+    "source": "generated-images/exec-99a3219b-8bec-4000-836e-1e650d2d6b01.png",
+    "asset": "art-source/directional-sprites/generated/masked_eight_owl-locomotion-99a3219b-8bec-4000-836e-1e650d2d6b01.png",
+    "selected": false,
+    "reviewStatus": "pending",
+    "review": "New eight-direction painted artwork; awaiting main visual and pixel QA",
+    "prompt": "Use case: identity-preserve. Asset type: production transparent retro action-RPG animation atlas.\nInput Image 1 is the CANONICAL CHARACTER DESIGN reference, not a layout template. Create brand-new directional artwork of the SAME masked eight owl. The exact original masked eight owl character in the reference. Preserve the exact reference face, age, hair, clothing, accessories, palette, silhouette, species and proportions. Improve hand-painted fabric/leather/metal detail to polished early-2000s console fantasy quality; not a mannequin, chibi, voxel or live 3D model. Retain the reference props/weapons naturally in the hands, with no newly added weapons.\nEXACT production layout: EXACTLY EIGHT equal columns and EIGHT equal rows, 64 separate full-body sprites, generous transparent gutters between every cell. Truly transparent RGBA background, no text, labels, grids, scene, floor, cast shadows or borders. Same body scale and centered root/foot baseline in every cell. No cut-off heads, feet, tails, wings, hair or props. Fixed moderately elevated gameplay camera. Rotate the SAME character around the vertical axis; do not change camera elevation.\nEight rows strictly in this order: 1 FRONT facing viewer S; 2 FRONT-LEFT three-quarter SW; 3 LEFT PROFILE W; 4 BACK-LEFT three-quarter NW; 5 FULL BACK facing away N; 6 BACK-RIGHT three-quarter NE; 7 RIGHT PROFILE E; 8 FRONT-RIGHT three-quarter SE. Back rows must show the BACK, without a face; profiles one eye. Each direction must be genuinely different, not a repeated front view or all mirrored three-quarter views. Anatomy and garment design remain identical around the body.\n\nWithin EACH row columns1-2: two relaxed IDLE/breathing poses. Columns3-8: SIX DISTINCT connected in-place natural walk cycle with alternating planted heels, passing feet, bent knees and counter-swinging arms poses. First contact column3, opposite contact column6. Do not translate across cells. Constant scale and rooted baseline, all props/full anatomy within each cell. No duplicate cutouts. Input2 is ONLY a neutral 8-column/8-row pose/direction guide, never a design reference. Precisely match its eight row directions; use Image1 for the beautiful painted character design. ALL EIGHT ROWS and EIGHT COLUMNS must be present. Right-profile row7 must face RIGHT. No omitted back-right row6, extra idle column, duplicate front view or blank bottom row. Same face, outfit and proportions across all SIXTY-FOUR sprites."
+  }
+}

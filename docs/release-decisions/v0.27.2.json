@@ -1,0 +1,8 @@
+{
+  "version": "0.27.2",
+  "date": "2026-10-26",
+  "reason": "The frozen v0.27.1 parent setup failed with NSIS internal compiler error 12345, error mmapping file (1210153987, 33554432) out of range, while embedding the complete 1811743039-byte source ZIP beside the 640665340-byte desktop child and browser payload. No installation/publication occurred. The v0.27.1 tag and actual passed source/runtime/rendered-child receipts remain preserved.",
+  "formatEvidence": "https://nsis.sourceforge.io/I_get_an_error_when_compiling_large_installers",
+  "correction": "A15/A16-complete delivery ZIP contains the actual setup EXE and Source Code Data companion with the complete matching Windows source ZIP and metadata. Optional source selection validates hashes before game writes and copies only its three declared files. Normal zlib compression and an explicit 2-GiB EXE size check keep the installer practical. Existing ownership, modified-file, identity, source-retention, save and registry safeguards remain required.",
+  "qaStatus": "Pending actual v0.27.2 qualification; no previous v0.27.1 runtime receipt is represented as a passing v0.27.2 result."
+}

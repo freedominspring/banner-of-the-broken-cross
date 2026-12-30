@@ -1,0 +1,149 @@
+.currency-hud {
+  position: absolute;
+  inset-inline: clamp(8px, 1.3vw, 22px);
+  top: clamp(8px, 1.3vw, 18px);
+  display: grid;
+  gap: 12px;
+  align-items: start;
+  pointer-events: none;
+  color: #f1e1c4;
+  font: 500 clamp(10px, 1.12vw, 13px)/1.25 Georgia, serif;
+}
+
+.currency-hud[data-split="true"] {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.currency-hud[data-mode="archive"],
+.currency-hud[data-mode="horde"],
+.currency-hud[data-mode="training"] {
+  justify-items: end;
+}
+
+.currency-hud[data-mode="horde"],
+.currency-hud[data-mode="training"] {
+  top: clamp(86px, 24vh, 205px);
+}
+
+.currency-hud__wallet[data-player="guest"] {
+  justify-self: end;
+}
+
+.currency-hud[data-mode="campaign"] {
+  top: auto;
+  bottom: clamp(42px, 8vh, 84px);
+}
+
+.currency-hud__wallet {
+  width: max-content;
+  max-width: min(100%, 340px);
+  box-sizing: border-box;
+  padding: .45em .65em;
+  border: 1px solid rgba(228, 191, 130, .24);
+  border-radius: 5px;
+  background: rgba(13, 10, 15, .81);
+}
+
+.currency-hud__header,
+.currency-hud__line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .12em .65em;
+  align-items: baseline;
+}
+
+.currency-hud__header {
+  justify-content: space-between;
+}
+
+.currency-hud__wallet > .currency-hud__line {
+  margin-top: .2em;
+  padding-top: .2em;
+  border-top: 1px solid rgba(228, 191, 130, .18);
+}
+
+.currency-hud__owner {
+  color: #c9ac7a;
+}
+
+.currency-hud dl,
+.currency-hud dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin: 0;
+  gap: .08em .7em;
+}
+
+.currency-hud dl > div {
+  flex-wrap: nowrap;
+  gap: .28em;
+}
+
+.currency-hud dd {
+  margin: 0;
+  color: #fff1cb;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.currency-hud [data-currency="valor"] {
+  color: #efc982;
+  font-weight: 700;
+}
+
+.currency-hud [data-currency="saved-valor"],
+.currency-hud [data-currency="saved-valor"] dd {
+  color: #c9ac7a;
+}
+
+.currency-hud[data-mode="horde"] [data-currency="valor"] {
+  max-width: 100%;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+  gap: 0 .35em;
+  padding: .12em .42em;
+  border: 1px solid #d6ab5f;
+  border-radius: 3px;
+  background: #342515;
+  color: #ffdda0;
+  font-weight: 700;
+}
+
+.currency-hud[data-mode="horde"] [data-currency="valor"] dd {
+  min-width: 0;
+  color: #fff4d8;
+  font-size: clamp(18px, 1.8vw, 25px);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+@media (max-height: 440px) {
+  .currency-hud {
+    line-height: 1.12;
+  }
+
+  .currency-hud__wallet {
+    padding: .34em .55em;
+  }
+
+  .currency-hud__wallet > .currency-hud__line {
+    margin-top: .14em;
+    padding-top: .14em;
+  }
+
+  .currency-hud[data-mode="horde"] [data-currency="valor"] {
+    padding: .08em .34em;
+  }
+
+  .currency-hud[data-mode="horde"] [data-currency="valor"] dd {
+    font-size: clamp(16px, 2.3vw, 20px);
+  }
+}
+
+.currency-hud[hidden],
+.currency-hud [hidden] {
+  display: none;
+}

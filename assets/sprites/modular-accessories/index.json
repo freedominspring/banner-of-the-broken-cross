@@ -1,0 +1,898 @@
+{
+  "schema": "modular-accessory-packing-v1",
+  "version": 1,
+  "generatedAt": "2026-10-09T04:21:20.958Z",
+  "selected": false,
+  "reviewStatus": "art-approved-live-fit-pending",
+  "provenance": {
+    "method": "Byte-for-byte native RGBA cell extraction of the AI-painted atlas. Full measured cells retained; transparent padding added. No retained-model bakes, new painted pixels or pose generation.",
+    "source": "art-source/directional-sprites/cleaned/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.png",
+    "sourceSha256": "19ab3077974b9d7c6c7d82790163fa9f1d9486f84c0d6234256a2360a9761a4b",
+    "rawSource": "art-source/directional-sprites/generated/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.png",
+    "rawSourceSha256": "0e649e34253f84caf1180db0125810d274cbb1f6c95ac2c1d7d8f7db99705783",
+    "usingCleaned": true,
+    "cleanup": {
+      "report": "art-source/directional-sprites/cleaned/cleanup-report.json",
+      "reportSha256AtRead": "ae95997ca12bee0c1926b50da4f02f5632d3666812df517b9d05a8ef655f7517",
+      "entry": {
+        "source": "art-source/directional-sprites/generated/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.png",
+        "sourceSha256": "0e649e34253f84caf1180db0125810d274cbb1f6c95ac2c1d7d8f7db99705783",
+        "asset": "art-source/directional-sprites/cleaned/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.png",
+        "sha256": "19ab3077974b9d7c6c7d82790163fa9f1d9486f84c0d6234256a2360a9761a4b",
+        "width": 1265,
+        "height": 1243,
+        "recipe": {
+          "version": 1,
+          "connectivity": 8,
+          "coreAlphaThreshold": 16,
+          "minimumComponentArea": "max(12, floor(largest * 0.002))",
+          "antialiasReach": 2,
+          "removeSyntheticChroma": true,
+          "transparentPadding": 0,
+          "operation": "alpha removal only; original RGB retained by browser canvas within nonzero-alpha pixels; no painting or pose synthesis"
+        },
+        "largestComponent": 11366,
+        "minimumArea": 22,
+        "components": 65,
+        "discardedComponents": 1,
+        "removedPixels": 150680,
+        "removedChroma": 2762,
+        "retainedPixels": 526659
+      }
+    },
+    "receiptPath": "art-source/directional-sprites/receipt-parts/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.json",
+    "receiptSha256": "4707f3ede8d291642bceed55ba91f06d9186a7af4c8ae04955dc13e59dbba44a",
+    "receiptId": "modular-accessories",
+    "sourceReviewStatus": "pending",
+    "sourceSelected": false,
+    "sourceDimensions": [
+      1265,
+      1243
+    ],
+    "sourcePixelScale": 1,
+    "note": "Receipt remains untouched. Exact source family has main material/angle/edge approval; body anchors, roots, size and live fit remain provisional. No runtime manifest/inventory/body anchors were changed."
+  },
+  "attachments": {
+    "accessory_pouch": {
+      "frameWidth": 171,
+      "frameHeight": 174,
+      "worldHeight": 0.4565504587155964,
+      "worldWidth": 0.44867889908256886,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "mirror": false,
+      "fullFrame": false,
+      "jointLayer": true,
+      "attachmentFamily": "accessory_pouch",
+      "directionOrder": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "image": "modular-accessories/accessory_pouch.png",
+          "frames": 1,
+          "fps": 1,
+          "loop": true,
+          "rows": 8,
+          "directions": 8,
+          "frameWidth": 171,
+          "frameHeight": 174,
+          "grips": [
+            [
+              {
+                "x": 0.5359786634176035,
+                "y": 0.33620689655172414,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.340599770653059,
+                "y": 0.2413793103448276,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.48769508481829627,
+                "y": 0.20977011494252873,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.671354143607453,
+                "y": 0.22988505747126436,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5358715304965314,
+                "y": 0.3132183908045977,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.6966985385250158,
+                "y": 0.21551724137931033,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5659081960012785,
+                "y": 0.22126436781609196,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.37763866925957473,
+                "y": 0.1810344827586207,
+                "rotation": 0
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "accessory_satchel": {
+      "frameWidth": 160,
+      "frameHeight": 174,
+      "worldHeight": 0.5383125,
+      "worldWidth": 0.495,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "mirror": false,
+      "fullFrame": false,
+      "jointLayer": true,
+      "attachmentFamily": "accessory_satchel",
+      "directionOrder": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "image": "modular-accessories/accessory_satchel.png",
+          "frames": 1,
+          "fps": 1,
+          "loop": true,
+          "rows": 8,
+          "directions": 8,
+          "frameWidth": 160,
+          "frameHeight": 174,
+          "grips": [
+            [
+              {
+                "x": 0.2724688702298014,
+                "y": 0.22413793103448276,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.2951529377010146,
+                "y": 0.16379310344827586,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.31907887127197665,
+                "y": 0.1810344827586207,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5354277741469455,
+                "y": 0.16379310344827586,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.24452348218213812,
+                "y": 0.20689655172413793,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.32600888104605413,
+                "y": 0.1810344827586207,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5322768545077278,
+                "y": 0.15804597701149425,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.3304431124693461,
+                "y": 0.1235632183908046,
+                "rotation": 0
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "accessory_scarf": {
+      "frameWidth": 162,
+      "frameHeight": 174,
+      "worldHeight": 0.5682187500000001,
+      "worldWidth": 0.5290312500000001,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "mirror": false,
+      "fullFrame": false,
+      "jointLayer": true,
+      "attachmentFamily": "accessory_scarf",
+      "directionOrder": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "image": "modular-accessories/accessory_scarf.png",
+          "frames": 1,
+          "fps": 1,
+          "loop": true,
+          "rows": 8,
+          "directions": 8,
+          "frameWidth": 162,
+          "frameHeight": 174,
+          "grips": [
+            [
+              {
+                "x": 0.5092592592592593,
+                "y": 0.5373563218390804,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5061728395061729,
+                "y": 0.5057471264367817,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.49074074074074076,
+                "y": 0.5,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.48148148148148145,
+                "y": 0.5057471264367817,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.49074074074074076,
+                "y": 0.5172413793103449,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5092592592592593,
+                "y": 0.5057471264367817,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.49382716049382713,
+                "y": 0.49712643678160917,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5092592592592593,
+                "y": 0.46551724137931033,
+                "rotation": 0
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "accessory_pauldron": {
+      "frameWidth": 173,
+      "frameHeight": 174,
+      "worldHeight": 0.41470000000000007,
+      "worldWidth": 0.4123166666666667,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "mirror": false,
+      "fullFrame": false,
+      "jointLayer": true,
+      "attachmentFamily": "accessory_pauldron",
+      "directionOrder": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "image": "modular-accessories/accessory_pauldron.png",
+          "frames": 1,
+          "fps": 1,
+          "loop": true,
+          "rows": 8,
+          "directions": 8,
+          "frameWidth": 173,
+          "frameHeight": 174,
+          "grips": [
+            [
+              {
+                "x": 0.4595375722543353,
+                "y": 0.5373563218390804,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.430635838150289,
+                "y": 0.5086206896551724,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.43352601156069365,
+                "y": 0.5,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.4884393063583815,
+                "y": 0.49712643678160917,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.476878612716763,
+                "y": 0.4885057471264368,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.48554913294797686,
+                "y": 0.49712643678160917,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.47398843930635837,
+                "y": 0.5201149425287356,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5,
+                "y": 0.4425287356321839,
+                "rotation": 0
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "accessory_bracer": {
+      "frameWidth": 129,
+      "frameHeight": 174,
+      "worldHeight": 0.35684745762711867,
+      "worldWidth": 0.2645593220338983,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "mirror": false,
+      "fullFrame": false,
+      "jointLayer": true,
+      "attachmentFamily": "accessory_bracer",
+      "directionOrder": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "image": "modular-accessories/accessory_bracer.png",
+          "frames": 1,
+          "fps": 1,
+          "loop": true,
+          "rows": 8,
+          "directions": 8,
+          "frameWidth": 129,
+          "frameHeight": 174,
+          "grips": [
+            [
+              {
+                "x": 0.5155038759689923,
+                "y": 0.5459770114942529,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.49224806201550386,
+                "y": 0.5114942528735632,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.4883720930232558,
+                "y": 0.5229885057471264,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.49612403100775193,
+                "y": 0.5028735632183908,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5077519379844961,
+                "y": 0.5344827586206896,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.49612403100775193,
+                "y": 0.5316091954022989,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.47674418604651164,
+                "y": 0.5028735632183908,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5310077519379846,
+                "y": 0.43103448275862066,
+                "rotation": 0
+              }
+            ]
+          ]
+        }
+      },
+      "pairable": true
+    },
+    "accessory_boot": {
+      "frameWidth": 177,
+      "frameHeight": 174,
+      "worldHeight": 0.4090992366412215,
+      "worldWidth": 0.4161526717557253,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "mirror": false,
+      "fullFrame": false,
+      "jointLayer": true,
+      "attachmentFamily": "accessory_boot",
+      "directionOrder": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "image": "modular-accessories/accessory_boot.png",
+          "frames": 1,
+          "fps": 1,
+          "loop": true,
+          "rows": 8,
+          "directions": 8,
+          "frameWidth": 177,
+          "frameHeight": 174,
+          "grips": [
+            [
+              {
+                "x": 0.5169491525423728,
+                "y": 0.5201149425287356,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5141242937853108,
+                "y": 0.4942528735632184,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.480225988700565,
+                "y": 0.4942528735632184,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.4943502824858757,
+                "y": 0.5,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5169491525423728,
+                "y": 0.5028735632183908,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5423728813559322,
+                "y": 0.5057471264367817,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5649717514124294,
+                "y": 0.5028735632183908,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.6045197740112994,
+                "y": 0.4511494252873563,
+                "rotation": 0
+              }
+            ]
+          ]
+        }
+      },
+      "pairable": true
+    },
+    "accessory_collar": {
+      "frameWidth": 173,
+      "frameHeight": 174,
+      "worldHeight": 0.5742,
+      "worldWidth": 0.5709,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "mirror": false,
+      "fullFrame": false,
+      "jointLayer": true,
+      "attachmentFamily": "accessory_collar",
+      "directionOrder": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "image": "modular-accessories/accessory_collar.png",
+          "frames": 1,
+          "fps": 1,
+          "loop": true,
+          "rows": 8,
+          "directions": 8,
+          "frameWidth": 173,
+          "frameHeight": 174,
+          "grips": [
+            [
+              {
+                "x": 0.4653179190751445,
+                "y": 0.47413793103448276,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.47398843930635837,
+                "y": 0.4482758620689655,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.4913294797687861,
+                "y": 0.4367816091954023,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.4595375722543353,
+                "y": 0.46551724137931033,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.47109826589595377,
+                "y": 0.47988505747126436,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.4682080924855491,
+                "y": 0.4942528735632184,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.4682080924855491,
+                "y": 0.45977011494252873,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.4682080924855491,
+                "y": 0.43103448275862066,
+                "rotation": 0
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "accessory_pendant": {
+      "frameWidth": 152,
+      "frameHeight": 174,
+      "worldHeight": 0.23532786885245902,
+      "worldWidth": 0.20557377049180328,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "mirror": false,
+      "fullFrame": false,
+      "jointLayer": true,
+      "attachmentFamily": "accessory_pendant",
+      "directionOrder": [
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE",
+        "E",
+        "SE"
+      ],
+      "animations": {
+        "idle": {
+          "image": "modular-accessories/accessory_pendant.png",
+          "frames": 1,
+          "fps": 1,
+          "loop": true,
+          "rows": 8,
+          "directions": 8,
+          "frameWidth": 152,
+          "frameHeight": 174,
+          "grips": [
+            [
+              {
+                "x": 0.525696121439644,
+                "y": 0.22413793103448276,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.44247965734630873,
+                "y": 0.1839080459770115,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.43701648904066914,
+                "y": 0.16379310344827586,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5003402903811253,
+                "y": 0.16954022988505746,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.48348847221293384,
+                "y": 0.22988505747126436,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5162646506809341,
+                "y": 0.21839080459770116,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5187247310973252,
+                "y": 0.20689655172413793,
+                "rotation": 0
+              }
+            ],
+            [
+              {
+                "x": 0.5564906104773307,
+                "y": 0.11781609195402298,
+                "rotation": 0
+              }
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "suggestedEquipmentLayers": {
+    "accessory_pouch": [
+      {
+        "id": "accessory_pouch",
+        "slot": "waist",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      }
+    ],
+    "accessory_satchel": [
+      {
+        "id": "accessory_satchel",
+        "slot": "back",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      }
+    ],
+    "accessory_scarf": [
+      {
+        "id": "accessory_scarf",
+        "slot": "chest",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      }
+    ],
+    "accessory_pauldron": [
+      {
+        "id": "accessory_pauldron",
+        "slot": "shoulder",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      }
+    ],
+    "accessory_bracer": [
+      {
+        "id": "accessory_bracer",
+        "slot": "hands_left",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      },
+      {
+        "id": "accessory_bracer",
+        "slot": "hands_right",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      }
+    ],
+    "accessory_boot": [
+      {
+        "id": "accessory_boot",
+        "slot": "feet_left",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      },
+      {
+        "id": "accessory_boot",
+        "slot": "feet_right",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      }
+    ],
+    "accessory_collar": [
+      {
+        "id": "accessory_collar",
+        "slot": "neck",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      }
+    ],
+    "accessory_pendant": [
+      {
+        "id": "accessory_pendant",
+        "slot": "chest",
+        "kind": "accessory",
+        "showWhenUnarmed": true
+      }
+    ]
+  },
+  "blockedAttachments": {},
+  "integration": {
+    "activation": "Main only after catalog/root/size/species/occlusion review. This sidecar is not selected or merged into the runtime manifest.",
+    "anchors": "Use main-authored per-direction/per-frame body slots; grips/pivots here are accessory-local normalized coordinates, never guessed hands.",
+    "static": "One independent authored accessory frame per view; body gait/animation remains independent. No duplicate gait frames are invented.",
+    "layerFormat": "suggestedEquipmentLayers maps attachment ID to layer[]; boots and bracers require two separate feet_left/right or hands_left/right slots. No reflected artwork.",
+    "pairing": "pairable=true is reviewed individual-prop capability, not body fit certification. Engine requires both distinct authored anchors; no production anchors supplied.",
+    "species": "Collar proposes neck, pendant also core. No jaw/head/weapon artwork, species fit, production pair fit or all-90 coverage is supplied by this atlas."
+  }
+}

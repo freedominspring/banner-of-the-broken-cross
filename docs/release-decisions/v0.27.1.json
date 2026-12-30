@@ -1,0 +1,22 @@
+{
+  "version": "0.27.1",
+  "date": "2026-10-17",
+  "scope": "Historical personal release. This approval applies only to v0.27.1.",
+  "deferredByUser": [
+    "full regression suite",
+    "visible installer inspection",
+    "desktop/browser gameplay and recorded-audio runtime checks",
+    "Android emulator/device gameplay, controller and lifecycle checks",
+    "Horde icon visual/acting review"
+  ],
+  "status": "Deferred tests were not performed.",
+  "retainedSafeguards": [
+    "compilation and focused mechanical checks",
+    "production package/signing identity",
+    "annotated release tag and exact source/asset/package hashes",
+    "complete game data and optional embedded PC/Android source",
+    "installer ownership, no downgrade, primary component selection and save preservation",
+    "only this game's stable latest and OneDrive files",
+    "no unrelated process termination or storage cleanup"
+  ]
+}

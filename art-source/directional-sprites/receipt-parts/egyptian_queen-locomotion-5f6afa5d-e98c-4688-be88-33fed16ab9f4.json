@@ -1,0 +1,45 @@
+{
+  "job": {
+    "id": "egyptian_queen-locomotion",
+    "character": "egyptian_queen",
+    "kind": "locomotion",
+    "columns": 8,
+    "rows": 8,
+    "reference": "art-source/directional-sprites/references/egyptian_queen.png",
+    "originalReference": "assets/sprites/refresh/egyptian_queen.png",
+    "referenceRect": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "description": "Composed Egyptian queen, warm medium-brown skin, dark braided hair, white linen dress, lapis-blue and restrained gold collar, historically inspired dignified stance.",
+    "rig": "humanoid",
+    "actorHeight": 2.112,
+    "clips": [
+      {
+        "name": "idle",
+        "startColumn": 0,
+        "frames": 2,
+        "loop": true
+      },
+      {
+        "name": "run",
+        "startColumn": 2,
+        "frames": 6,
+        "loop": true
+      }
+    ],
+    "prompt": "Use case: identity-preserve. Asset type: production transparent retro action-RPG animation atlas.\nInput Image 1 is the CANONICAL CHARACTER DESIGN reference, not a layout template. Create brand-new directional artwork of the SAME egyptian queen. Composed Egyptian queen, warm medium-brown skin, dark braided hair, white linen dress, lapis-blue and restrained gold collar, historically inspired dignified stance. Preserve the exact reference face, age, hair, clothing, accessories, palette, silhouette, species and proportions. Improve hand-painted fabric/leather/metal detail to polished early-2000s console fantasy quality; not a mannequin, chibi, voxel or live 3D model. Retain the reference props/weapons naturally in the hands, with no newly added weapons.\nEXACT production layout: EXACTLY EIGHT equal columns and EIGHT equal rows, 64 separate full-body sprites, generous transparent gutters between every cell. Truly transparent RGBA background, no text, labels, grids, scene, floor, cast shadows or borders. Same body scale and centered root/foot baseline in every cell. No cut-off heads, feet, tails, wings, hair or props. Fixed moderately elevated gameplay camera. Rotate the SAME character around the vertical axis; do not change camera elevation.\nEight rows strictly in this order: 1 FRONT facing viewer S; 2 FRONT-LEFT three-quarter SW; 3 LEFT PROFILE W; 4 BACK-LEFT three-quarter NW; 5 FULL BACK facing away N; 6 BACK-RIGHT three-quarter NE; 7 RIGHT PROFILE E; 8 FRONT-RIGHT three-quarter SE. Back rows must show the BACK, without a face; profiles one eye. Each direction must be genuinely different, not a repeated front view or all mirrored three-quarter views. Anatomy and garment design remain identical around the body.\n\nWithin EACH row columns1-2: two natural relaxed IDLE breathing frames. Columns3-8: SIX DISTINCT consecutive in-place WALK cycle frames, grounded alternating left and right heel contacts, bent knees, restrained arm counterswing and cloth follow-through. First contact column3, opposite contact column6. EVERY cell has the same full-body character, constant scale and feet baseline. No world translation or duplicated poses. Input2 is ONLY a neutral pose/layout guide: copy its exact EIGHT-column/EIGHT-row layout and rotation directions, not the mannequin identity or material. Use Input1 for the face, clothing and painterly art. ALL EIGHT ROWS must be present, and the right-profile row7 must face RIGHT. No omitted back-right row6, and no extra idle column or blank bottom row.",
+    "guide": "art-source/directional-sprites/guides/movement.png"
+  },
+  "receipt": {
+    "id": "egyptian_queen-locomotion",
+    "source": "generated-images/exec-5f6afa5d-e98c-4688-be88-33fed16ab9f4.png",
+    "asset": "art-source/directional-sprites/generated/egyptian_queen-locomotion-5f6afa5d-e98c-4688-be88-33fed16ab9f4.png",
+    "selected": false,
+    "reviewStatus": "pending",
+    "review": "Pending main visual and pixel review",
+    "prompt": "Use case: identity-preserve. Asset type: production transparent retro action-RPG animation atlas.\nInput Image 1 is the CANONICAL CHARACTER DESIGN reference, not a layout template. Create brand-new directional artwork of the SAME egyptian queen. Composed Egyptian queen, warm medium-brown skin, dark braided hair, white linen dress, lapis-blue and restrained gold collar, historically inspired dignified stance. Preserve the exact reference face, age, hair, clothing, accessories, palette, silhouette, species and proportions. Improve hand-painted fabric/leather/metal detail to polished early-2000s console fantasy quality; not a mannequin, chibi, voxel or live 3D model. Retain the reference props/weapons naturally in the hands, with no newly added weapons.\nEXACT production layout: EXACTLY EIGHT equal columns and EIGHT equal rows, 64 separate full-body sprites, generous transparent gutters between every cell. Truly transparent RGBA background, no text, labels, grids, scene, floor, cast shadows or borders. Same body scale and centered root/foot baseline in every cell. No cut-off heads, feet, tails, wings, hair or props. Fixed moderately elevated gameplay camera. Rotate the SAME character around the vertical axis; do not change camera elevation.\nEight rows strictly in this order: 1 FRONT facing viewer S; 2 FRONT-LEFT three-quarter SW; 3 LEFT PROFILE W; 4 BACK-LEFT three-quarter NW; 5 FULL BACK facing away N; 6 BACK-RIGHT three-quarter NE; 7 RIGHT PROFILE E; 8 FRONT-RIGHT three-quarter SE. Back rows must show the BACK, without a face; profiles one eye. Each direction must be genuinely different, not a repeated front view or all mirrored three-quarter views. Anatomy and garment design remain identical around the body.\n\nWithin EACH row columns1-2: two natural relaxed IDLE breathing frames. Columns3-8: SIX DISTINCT consecutive in-place WALK cycle frames, grounded alternating left and right heel contacts, bent knees, restrained arm counterswing and cloth follow-through. First contact column3, opposite contact column6. EVERY cell has the same full-body character, constant scale and feet baseline. No world translation or duplicated poses. Input2 is ONLY a neutral pose/layout guide: copy its exact EIGHT-column/EIGHT-row layout and rotation directions, not the mannequin identity or material. Use Input1 for the face, clothing and painterly art. ALL EIGHT ROWS must be present, and the right-profile row7 must face RIGHT. No omitted back-right row6, and no extra idle column or blank bottom row."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "types": ["vite/client", "node"] },
+  "include": [
+    "src",
+    "tests/audio.test.ts",
+    "tests/cinematic-voice-lifecycle.test.ts",
+    "tests/horde-wall-signs.test.ts",
+    "tests/horde-kills.test.ts",
+    "tests/horde-run-receipt.test.ts",
+    "tests/horde-receipt-integration.test.ts",
+    "tests/horde-debrief.test.ts",
+    "tests/horde-floor-content.test.ts",
+    "tests/horde-ammo.test.ts",
+    "tests/horde-firearm-upgrade.test.ts",
+    "tests/horde-firearms-save.test.ts",
+    "tests/horde-field-perks.test.ts",
+    "tests/first-person-weapon.test.ts",
+    "tests/horde-floor-inventory.test.ts",
+    "tests/banner-combat-regressions.test.ts",
+    "tests/combat-feel.test.ts",
+    "tests/execution.test.ts",
+    "tests/execution-input.test.ts",
+    "tests/campaign-progression-review.test.ts",
+    "tests/horde-balance-regressions.test.ts",
+    "tests/pc-progression-audit.test.ts",
+    "tests/client-weapon-integration.test.ts",
+    "tests/windows-installer.test.ts",
+    "tests/windows-cloud-placeholder.test.ts",
+    "tests/native-instance.test.ts",
+    "tests/native-test-storage.test.ts"
+  ]
+}

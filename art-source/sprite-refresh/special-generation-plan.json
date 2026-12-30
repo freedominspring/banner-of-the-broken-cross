@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "release": "0.15.0",
+  "generator": "Built-in ChatGPT Images image_gen tool",
+  "jobs": [
+    {
+      "id": "storm-swimmers",
+      "columns": 6,
+      "rows": 6,
+      "kind": "noncombat",
+      "characters": [
+        {
+          "id": "christian_vision",
+          "target": "christian",
+          "sourceRow": 0
+        },
+        {
+          "id": "natalie_vision",
+          "target": "natalie",
+          "sourceRow": 3
+        }
+      ],
+      "clipNames": [
+        "swim",
+        "struggle",
+        "cough"
+      ],
+      "prompt": "Using the Christian laborer (brown work coat, brown hair/beard) and Natalie (copper-red hair, blue-gray work coat, gray scarf) in the reference ONLY for character identity, create a NEW animation atlas. ORIGINAL painted retro dark-fantasy GAME SPRITES, same clothing/faces. True transparent RGBA background, no water, scene, text, labels, grid lines or shadows. EXACTLY SIX columns and SIX rows,36 equal square cells. Every cell contains ONE complete character, generous transparent margins, same scale, fixed elevated front-three-quarter-left view. Rows1-3 CHRISTIAN only, rows4-6 NATALIE only. First row of eachcharacter: SIX distinct frames of full-body horizontal SWIMMING crawl, alternate reaching arms and kicking legs, coherent loop. Second row: SIX distinct frames of upright TREADING WATER/struggling in a storm, arms sweeping and legs kicking. Third row: SIX distinct frames of coughing and catching breath after surfacing, hand to mouth, bent shoulders, then regaining composure. No weapons, no other characters. Entire bodies in EVERY frame, not head-only portraits; animate each row left-to-right, natural anatomical proportions, never chibi. Canvas square, six equal rows/columns."
+    }
+  ]
+}

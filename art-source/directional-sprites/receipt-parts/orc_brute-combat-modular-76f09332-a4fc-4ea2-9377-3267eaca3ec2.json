@@ -1,0 +1,75 @@
+{
+  "job": {
+    "id": "orc_brute-combat",
+    "character": "orc_brute",
+    "kind": "combat",
+    "columns": 12,
+    "rows": 8,
+    "reference": "art-source/directional-sprites/references/orc_brute.png",
+    "originalReference": "assets/sprites/orc_brute/idle.png",
+    "referenceRect": [
+      0,
+      0,
+      160,
+      160
+    ],
+    "description": "The exact original orc brute character in the reference.",
+    "rig": "humanoid",
+    "actorHeight": 2.9,
+    "clips": [
+      {
+        "name": "light1",
+        "startColumn": 0,
+        "frames": 3,
+        "loop": false,
+        "hitFrame": 1
+      },
+      {
+        "name": "heavy",
+        "startColumn": 3,
+        "frames": 3,
+        "loop": false,
+        "hitFrame": 1
+      },
+      {
+        "name": "ranged",
+        "startColumn": 6,
+        "frames": 2,
+        "loop": false,
+        "hitFrame": 1
+      },
+      {
+        "name": "block",
+        "startColumn": 8,
+        "frames": 1,
+        "loop": true
+      },
+      {
+        "name": "hit",
+        "startColumn": 9,
+        "frames": 1,
+        "loop": false
+      },
+      {
+        "name": "death",
+        "startColumn": 10,
+        "frames": 2,
+        "loop": false
+      }
+    ],
+    "prompt": "Use case: identity-preserve. Brand-new production MODULAR CHARACTER BODY animation atlas. Input1 is the exact canonical painted orc_brute identity: The exact original orc brute character in the reference. Preserve that EXACT face/age/hair/beard/skin/species/proportions/costume/palette/jewelry/pouches in EVERY pose. Beautiful grounded hand-painted early-2000s fantasy console shading, not chibi/voxel/mannequin/model-baked. Input2 is ONLY the grey neutral pose/grid guide, NOT the character design. Use it for exact directions and action layout; paint Input1 identity.\nEXACTLY TWELVE equal columns by EIGHT equal rows,96 FULL-BODY separate sprites. Transparent RGBA background: no floor/castshadow/glow/backgroundgradient/text/labels/grid. Everycellgeneroustransparentmargin, no overlappingneighbors or clippedhands/feet. Same body scale and rootedfeetbaseline acrossallposes. Cameraelevationfixed. Rows1FRONT/S;2FRONTLEFT/SW;3pureLEFTPROFILE/W,noseLEFT;4BACKLEFT/NW;5FULLBACK/N;6BACKRIGHT/NE,showbacknotprofile;7pureRIGHTPROFILE/E,noseRIGHT;8FRONTRIGHT/SE. All8realrotations, norepeatedview/mirroredduplicates/omittedrow.\nWithin EVERYrow cols1-3LIGHTATTACK: windup,contact,followthrough; cols4-6HEAVYATTACK:deepwindup,forcefulcontact,regainbalance; cols7-8ranged/spell: gathering/aiming then releasing; col9BLOCK;col10HITrecoil;cols11-12DEATH:falling/kneeling then fullydown,nogore. Natural plantedweight, coherent hip/shouldertwist and anatomy. IMPORTANT: NO REAL WEAPONS, detachedweapons, projectiles, spellflames or effectpaint in the body layer. All fightinghands use natural grip as if holding replaceable gear. Remove sword/staff/chain/hook/beads/oiljugs held in hands; keepinherentcharacterprops likebacklute/waistlantern/jewelry.\nPRODUCTION REGISTRATION in ALL96cells includingblock/hit/cast/death: a small very clear PURE CYAN grip dot centered at dominantweaponpalm/griplocus (3pxradius, cleanflatcolor), and a SHORT THIN PURE MAGENTA calibration baton pointingoutfromthatgripalongintendedweaponaxis, roughly1/5ofbodyheight. Dot MUST be at GRIP, notoutertip. Baton replaces weapon, fingersnaturallygraspitsroot. Cyan dotmustremainvisible, notcoveredbyfingers/body. All96cellsneed BOTH dot+bar, evenemptyspellhands/falling/deadposes. No extracyan/magenta in costume/background. These temporaryflat registration marks are removedmechanically, and runtime equipmentlayers follow theseexactpoints. Preservepaintedhandsaroundmarker. Notmagenta gloves orrealmagics. Everycalibrationmark remainsinsideitsowncellwithmargin. Fullbodyremainsvisibleinall96cells.",
+    "guide": "art-source/directional-sprites/guides/combat.png",
+    "sourceKind": "modular-ai-body",
+    "registration": "Authored cyan grip dot + magenta axis baton; remove markers and register before runtime use"
+  },
+  "receipt": {
+    "id": "orc_brute-combat",
+    "source": "generated-images/exec-76f09332-a4fc-4ea2-9377-3267eaca3ec2.png",
+    "asset": "art-source/directional-sprites/generated/orc_brute-modular-body-76f09332-a4fc-4ea2-9377-3267eaca3ec2.png",
+    "selected": false,
+    "reviewStatus": "pending",
+    "sourceKind": "modular-ai-body",
+    "prompt": "Use case: identity-preserve. Brand-new production MODULAR CHARACTER BODY animation atlas. Input1 is the exact canonical painted orc_brute identity: The exact original orc brute character in the reference. Preserve that EXACT face/age/hair/beard/skin/species/proportions/costume/palette/jewelry/pouches in EVERY pose. Beautiful grounded hand-painted early-2000s fantasy console shading, not chibi/voxel/mannequin/model-baked. Input2 is ONLY the grey neutral pose/grid guide, NOT the character design. Use it for exact directions and action layout; paint Input1 identity.\nEXACTLY TWELVE equal columns by EIGHT equal rows,96 FULL-BODY separate sprites. Transparent RGBA background: no floor/castshadow/glow/backgroundgradient/text/labels/grid. Everycellgeneroustransparentmargin, no overlappingneighbors or clippedhands/feet. Same body scale and rootedfeetbaseline acrossallposes. Cameraelevationfixed. Rows1FRONT/S;2FRONTLEFT/SW;3pureLEFTPROFILE/W,noseLEFT;4BACKLEFT/NW;5FULLBACK/N;6BACKRIGHT/NE,showbacknotprofile;7pureRIGHTPROFILE/E,noseRIGHT;8FRONTRIGHT/SE. All8realrotations, norepeatedview/mirroredduplicates/omittedrow.\nWithin EVERYrow cols1-3LIGHTATTACK: windup,contact,followthrough; cols4-6HEAVYATTACK:deepwindup,forcefulcontact,regainbalance; cols7-8ranged/spell: gathering/aiming then releasing; col9BLOCK;col10HITrecoil;cols11-12DEATH:falling/kneeling then fullydown,nogore. Natural plantedweight, coherent hip/shouldertwist and anatomy. IMPORTANT: NO REAL WEAPONS, detachedweapons, projectiles, spellflames or effectpaint in the body layer. All fightinghands use natural grip as if holding replaceable gear. Remove sword/staff/chain/hook/beads/oiljugs held in hands; keepinherentcharacterprops likebacklute/waistlantern/jewelry.\nPRODUCTION REGISTRATION in ALL96cells includingblock/hit/cast/death: a small very clear PURE CYAN grip dot centered at dominantweaponpalm/griplocus (3pxradius, cleanflatcolor), and a SHORT THIN PURE MAGENTA calibration baton pointingoutfromthatgripalongintendedweaponaxis, roughly1/5ofbodyheight. Dot MUST be at GRIP, notoutertip. Baton replaces weapon, fingersnaturallygraspitsroot. Cyan dotmustremainvisible, notcoveredbyfingers/body. All96cellsneed BOTH dot+bar, evenemptyspellhands/falling/deadposes. No extracyan/magenta in costume/background. These temporaryflat registration marks are removedmechanically, and runtime equipmentlayers follow theseexactpoints. Preservepaintedhandsaroundmarker. Notmagenta gloves orrealmagics. Everycalibrationmark remainsinsideitsowncellwithmargin. Fullbodyremainsvisibleinall96cells.",
+    "review": "New modular body: requires source layout/facing/anatomy review, marker extraction and grip registration before approval."
+  }
+}

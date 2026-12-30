@@ -1,0 +1,70 @@
+{
+  "schema": "sprite-hand-repair-experiments-v1",
+  "date": "2026-10-09",
+  "release": "0.17.0",
+  "generator": "Built-in ChatGPT Images; model version and seed not exposed",
+  "runtimeManifestSha256": "81792400d09849f9fea4261114994133de74962dad433841779403c1f02a716f",
+  "note": "Preview experiments only. No selected runtime asset or new release. Generated outputs remain non-production previews at the returned tool paths; immutable original source artwork and current runtime art were not replaced.",
+  "records": [
+    {
+      "character": "christian",
+      "original": "art-source/directional-sprites\\generated\\christian-modular-body-679a7dda-f104-48b3-8fc2-04b41dd162b9.png",
+      "output": "generated-images/exec-7e6818b3-f852-468f-8806-f9d227ce9580.png",
+      "transparentBackground": false,
+      "selected": false,
+      "runtimeIntegrated": false,
+      "status": "rejected: opaque output and palm registration drift",
+      "prompt": "Use case: precise-object-edit. Asset type: production game sprite atlas repair. Image 1 is the EDIT TARGET, not a style reference. Primary request: remove ALL neon cyan palm dots, ALL neon magenta registration sticks, and their coloured spill/halos from every single pose; restore natural empty hands and fingers where the dot covered them. This is the same original bearded brown-haired Christian in a brown sleeveless long coat, rolled ivory sleeves, blue trousers, brown boots, leather cuffs. Invariants: preserve the EXACT 1536x1024 atlas layout, eight rows, twelve pose columns, every character's position, scale, silhouette, facing angle, costume, face, lighting and pose. DO NOT rearrange or redraw bodies; change only the tiny marked hand areas and remove external marker sticks. Do not add weapons or props: actual weapons are separate layers. Every pose must retain the SAME identifiable character. Preserve ordinary brown leather hand cuffs, skin, blue trousers and ivory sleeves. Keep the original background outside removed sticks as-is; do not introduce any new background. No glowing or coloured hands, no cyan or magenta markers, no axis sticks, no symbols, no text. Precise sprite-cleanup edit, not new design."
+    },
+    {
+      "character": "edmund",
+      "original": "art-source/directional-sprites\\generated\\edmund-modular-body-f3f86c21-d811-42ce-abe6-e7b63bb01c3b.png",
+      "output": "generated-images/exec-37cde38d-5f84-43e0-b26a-e0a7d9d24250.png",
+      "transparentBackground": false,
+      "prompt": "Use case: precise-object-edit. Asset type: production game sprite atlas cleanup. Image 1 is the EDIT TARGET, not a style reference. Remove ALL artificial neon cyan palm dots, ALL neon magenta straight registration batons, and their coloured spill/halos in every cell. Restore natural empty hand/finger or glove detail where each registration dot hid it. Same grey-brown-haired, bearded adult Edmund, brown leather apron/tabard, dark sleeves, boots, tan satchel, original costume and skin. Restore natural leather-cuffed empty hands. Invariants: preserve the EXACT original 1536x1024 atlas layout, eight rows, twelve pose columns, every character's pixel position, size, silhouette, facing, face, costume, lighting and pose. DO NOT rearrange/redesign bodies or change the camera. Change only the tiny marked hand areas and remove marker sticks from the existing background. Do not add weapons, sticks, swords, staffs, props or any new equipment: actual weapons are separate layers. All hands must be empty, apart from genuine costume/prosthetic details already present. Keep original background and all unmarked body areas unchanged. No registration marks, no cyan dots, no magenta batons, no spill, no symbols, no text.",
+      "selected": false,
+      "runtimeIntegrated": false,
+      "status": "rejected: opaque background; no production registration review"
+    },
+    {
+      "character": "walter",
+      "original": "art-source/directional-sprites\\generated\\walter-modular-body-f2fc307e-271e-4955-b9ea-d20d10bbb7dc.png",
+      "output": "generated-images/exec-1c91ef52-6bf6-4e0f-9ddd-cb8d6e95f17d.png",
+      "transparentBackground": false,
+      "prompt": "Use case: precise-object-edit. Asset type: production game sprite atlas cleanup. Image 1 is the EDIT TARGET, not a style reference. Remove ALL artificial neon cyan palm dots, ALL neon magenta straight registration batons, and their coloured spill/halos in every cell. Restore natural empty hand/finger or glove detail where each registration dot hid it. Same young brown-haired Walter, dark blue long coat and dark trousers. His OTHER LEFT HAND is intentionally a violet/lavender magical glove: KEEP that genuine lavender glove entirely unchanged! Remove only artificial cyan circular registration dots and neon magenta straight batons attached to the RIGHT weapon hand. Preserve the original magical glove, skin, cuffs and costume. Invariants: preserve the EXACT original 1536x1024 atlas layout, eight rows, twelve pose columns, every character's pixel position, size, silhouette, facing, face, costume, lighting and pose. DO NOT rearrange/redesign bodies or change the camera. Change only the tiny marked hand areas and remove marker sticks from the existing background. Do not add weapons, sticks, swords, staffs, props or any new equipment: actual weapons are separate layers. All hands must be empty, apart from genuine costume/prosthetic details already present. Keep original background and all unmarked body areas unchanged. No registration marks, no cyan dots, no magenta batons, no spill, no symbols, no text.",
+      "selected": false,
+      "runtimeIntegrated": false,
+      "status": "rejected: opaque background; no production registration review"
+    },
+    {
+      "character": "kayfa",
+      "original": "art-source/directional-sprites\\generated\\kayfa-modular-body-82cf6baf-a188-47f4-9d44-a973f87f0142.png",
+      "output": "generated-images/exec-1cfa73c9-40dd-4a72-83c2-fc7d4dd9634a.png",
+      "transparentBackground": false,
+      "prompt": "Use case: precise-object-edit. Asset type: production game sprite atlas cleanup. Image 1 is the EDIT TARGET, not a style reference. Remove ALL artificial neon cyan palm dots, ALL neon magenta straight registration batons, and their coloured spill/halos in every cell. Restore natural empty hand/finger or glove detail where each registration dot hid it. Same bearded dark-haired Kayfa, cream-grey long coat with blue trim, gold belt and pouches, blue cuffs/gloves. Restore natural empty hands matching his original gloves/materials; keep all genuine blue cloth and gold equipment. Invariants: preserve the EXACT original 1536x1024 atlas layout, eight rows, twelve pose columns, every character's pixel position, size, silhouette, facing, face, costume, lighting and pose. DO NOT rearrange/redesign bodies or change the camera. Change only the tiny marked hand areas and remove marker sticks from the existing background. Do not add weapons, sticks, swords, staffs, props or any new equipment: actual weapons are separate layers. All hands must be empty, apart from genuine costume/prosthetic details already present. Keep original background and all unmarked body areas unchanged. No registration marks, no cyan dots, no magenta batons, no spill, no symbols, no text.",
+      "selected": false,
+      "runtimeIntegrated": false,
+      "status": "rejected: opaque background; no production registration review"
+    },
+    {
+      "character": "christian",
+      "original": "art-source/directional-sprites\\generated\\christian-modular-body-679a7dda-f104-48b3-8fc2-04b41dd162b9.png",
+      "output": "generated-images/exec-846f05fd-91a5-4a7f-8290-a6bda90270be.png",
+      "transparentBackground": true,
+      "prompt": "Use case: precise-object-edit. Asset type: transparent production game sprite atlas repair. Image 1 is the EDIT TARGET. Remove ALL neon cyan palm dots, ALL neon magenta registration sticks, and their coloured spill/halos from every pose. Restore natural empty hands and fingers where the dot covered them. This is the SAME bearded brown-haired Christian in a brown sleeveless long coat, rolled ivory sleeves, blue trousers, brown boots, leather cuffs. Preserve EXACT 1536x1024 atlas layout, eight rows, twelve pose columns, ALL frame positions, scales, silhouettes, facing angles, costumes, faces, lighting and poses. Change only marked hands and registration sticks, nothing else. Remove any tiny leftover baton/weapon fragments around the hands too (including the overhead pose): actual weapons are separately layered. All hands are EMPTY. Do not add weapons, props, symbols or text. Keep EXACT original true transparent background and edge alpha: replace registration-stick pixels outside the character with TRANSPARENCY, not a painted brown/grey/black backdrop. Every separate sprite must be cut out on genuinely transparent RGBA with no coloured halos. DO NOT respace/rearrange/redesign the characters. Tiny anatomy repair only.",
+      "selected": false,
+      "runtimeIntegrated": false,
+      "status": "rejected: some registration sticks became orange rather than removed"
+    },
+    {
+      "character": "christian",
+      "original": "generated-images/exec-7e6818b3-f852-468f-8806-f9d227ce9580.png",
+      "output": "generated-images/exec-4c84be2a-99f5-47c2-ba7a-022095f9575c.png",
+      "transparentBackground": true,
+      "prompt": "Use case: background-extraction. Image 1 is the EDIT TARGET: an already-repaired 1536x1024 game sprite atlas with clean natural EMPTY hands. CHANGE ONLY THE BACKGROUND: remove the brown/grey background completely and replace with genuine TRANSPARENCY around each of the 96 separate sprites. Keep every original character pixel/edge/detail, face, hair, skin, clothing, clean fingers, position, size, pose, eight-row twelve-column layout entirely unchanged. Do not repaint or redesign any part of the people. No coloured matte, no halos, no checkerboard painted into pixels. NO NEW OBJECTS OR REGISTRATION MARKS; do not add sticks, weapons, lights or symbols. Exact layout and already-clean hand artwork must be preserved. Transparent RGBA production atlas, not a new drawing.",
+      "selected": false,
+      "runtimeIntegrated": false,
+      "status": "unapproved candidate: transparent clean-hand artwork; requires fresh palms/weapon registration and full visual fit review"
+    }
+  ]
+}

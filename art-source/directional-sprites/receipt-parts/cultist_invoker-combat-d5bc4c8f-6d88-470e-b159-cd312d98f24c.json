@@ -1,0 +1,72 @@
+{
+  "job": {
+    "id": "cultist_invoker-combat",
+    "character": "cultist_invoker",
+    "kind": "combat",
+    "columns": 12,
+    "rows": 8,
+    "reference": "art-source/directional-sprites/references/cultist_invoker.png",
+    "originalReference": "assets/sprites/refresh/cultist_invoker.png",
+    "referenceRect": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "description": "The exact original cultist invoker character in the reference.",
+    "rig": "humanoid",
+    "actorHeight": 2.2,
+    "clips": [
+      {
+        "name": "light1",
+        "startColumn": 0,
+        "frames": 3,
+        "loop": false,
+        "hitFrame": 1
+      },
+      {
+        "name": "heavy",
+        "startColumn": 3,
+        "frames": 3,
+        "loop": false,
+        "hitFrame": 1
+      },
+      {
+        "name": "ranged",
+        "startColumn": 6,
+        "frames": 2,
+        "loop": false,
+        "hitFrame": 1
+      },
+      {
+        "name": "block",
+        "startColumn": 8,
+        "frames": 1,
+        "loop": true
+      },
+      {
+        "name": "hit",
+        "startColumn": 9,
+        "frames": 1,
+        "loop": false
+      },
+      {
+        "name": "death",
+        "startColumn": 10,
+        "frames": 2,
+        "loop": false
+      }
+    ],
+    "prompt": "Use case: identity-preserve. Production hand-painted retro fantasy ACTION sprite atlas. Input1 is the exact canonical painted cultist invoker identity. The exact original cultist invoker character in the reference. Keep the identical face, hair, beard, age, physique, costume, colors, accessories, species and scale in all action poses. This is NOT a different costume or character. Detailed painterly early-2000s console action-RPG shading, not voxel/chibi or a plain model render. Draw the character's signature staff wielded with believable hand grips, elbow/shoulder rotation and planted feet.\nExact layout: TWELVE equal columns, EIGHT equal rows, 96 full-subject cells. True transparent RGBA, no background, floor, cast shadow, text, labels, grid or borders. Generous transparent gutters. Consistent body scale and root/foot placement; feet and weapons never clipped. Same fixed moderately elevated gameplay viewpoint. Each row is the same character rotated: row1 FRONT/S, row2 FRONT-LEFT/SW, row3 LEFT PROFILE/W, row4 BACK-LEFT/NW, row5 FULL BACK/N, row6 BACK-RIGHT/NE, row7 RIGHT PROFILE/E, row8 FRONT-RIGHT/SE. Show the back in rear views, not a face. Eight genuinely authored rotations, no omitted row or repeated front view.\nIn EVERY row columns1-3 are THREE connected LIGHT ATTACK poses: anticipation/weapon windup, powerful contact at mid swing, recovery/follow-through. Columns4-6 are THREE different HEAVY ATTACK poses: deeper whole-body windup, forceful sweeping/slamming contact, follow-through and regaining balance. Columns7-8 are TWO spell/ranged gestures: gathering/aiming, releasing magic/projectile; never include detached projectile-only cells, body stays visible. Column9 braced natural BLOCK/GUARD. Column10 recoiling HIT reaction with readable body weight. Columns11-12 TWO DEATH poses: falling/kneeling then completely down, no gore or blood. Stable anatomy, natural hip/shoulder counterrotation, a coherent same-side weapon grip. No extra arms/weapons or changing clothing.\nInput2 is ONLY the neutral pose/grid guide, NOT a design reference. Follow its precise 12-column/8-row direction layout, but paint the Input1 character and signature weapon, not the mannequin. Keep every row present.",
+    "guide": "art-source/directional-sprites/guides/combat.png"
+  },
+  "receipt": {
+    "id": "cultist_invoker-combat",
+    "source": "generated-images/exec-d5bc4c8f-6d88-470e-b159-cd312d98f24c.png",
+    "asset": "art-source/directional-sprites/generated/cultist_invoker-combat-d5bc4c8f-6d88-470e-b159-cd312d98f24c.png",
+    "selected": false,
+    "reviewStatus": "pending",
+    "review": "Awaiting mechanical grid and visual identity/action/facing review.",
+    "prompt": "Use case: identity-preserve. Production hand-painted retro fantasy ACTION sprite atlas. Input1 is the exact canonical painted cultist invoker identity. The exact original cultist invoker character in the reference. Keep the identical face, hair, beard, age, physique, costume, colors, accessories, species and scale in all action poses. This is NOT a different costume or character. Detailed painterly early-2000s console action-RPG shading, not voxel/chibi or a plain model render. Draw the character's signature staff wielded with believable hand grips, elbow/shoulder rotation and planted feet.\nExact layout: TWELVE equal columns, EIGHT equal rows, 96 full-subject cells. True transparent RGBA, no background, floor, cast shadow, text, labels, grid or borders. Generous transparent gutters. Consistent body scale and root/foot placement; feet and weapons never clipped. Same fixed moderately elevated gameplay viewpoint. Each row is the same character rotated: row1 FRONT/S, row2 FRONT-LEFT/SW, row3 LEFT PROFILE/W, row4 BACK-LEFT/NW, row5 FULL BACK/N, row6 BACK-RIGHT/NE, row7 RIGHT PROFILE/E, row8 FRONT-RIGHT/SE. Show the back in rear views, not a face. Eight genuinely authored rotations, no omitted row or repeated front view.\nIn EVERY row columns1-3 are THREE connected LIGHT ATTACK poses: anticipation/weapon windup, powerful contact at mid swing, recovery/follow-through. Columns4-6 are THREE different HEAVY ATTACK poses: deeper whole-body windup, forceful sweeping/slamming contact, follow-through and regaining balance. Columns7-8 are TWO spell/ranged gestures: gathering/aiming, releasing magic/projectile; never include detached projectile-only cells, body stays visible. Column9 braced natural BLOCK/GUARD. Column10 recoiling HIT reaction with readable body weight. Columns11-12 TWO DEATH poses: falling/kneeling then completely down, no gore or blood. Stable anatomy, natural hip/shoulder counterrotation, a coherent same-side weapon grip. No extra arms/weapons or changing clothing.\nInput2 is ONLY the neutral pose/grid guide, NOT a design reference. Follow its precise 12-column/8-row direction layout, but paint the Input1 character and signature weapon, not the mannequin. Keep every row present."
+  }
+}

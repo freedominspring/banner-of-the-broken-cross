@@ -1,0 +1,68 @@
+.bh-overlay.bc-access {
+  background: linear-gradient(90deg, rgba(7, 8, 8, .94) 0%, rgba(9, 10, 10, .76) 40%, rgba(8, 10, 10, .3) 76%),
+    linear-gradient(0deg, #080908, transparent 65%), url('/cinematics/intro/frame_02_library.png') center / cover;
+  color: #e1d0a5; justify-content: flex-start; overflow: auto;
+}
+.bc-access::before { content: ''; position: absolute; inset: 18px; border: 1px solid #9d804344; pointer-events: none; }
+.bc-embers { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: .55; }
+.bc-content { position: relative; width: min(590px, 72vw); max-height: calc(100dvh - 130px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #9d8043 transparent; margin: 40px 0 80px clamp(32px, 8vw, 160px); }
+.bc-emblem { color: #ba9a57; width: 44px; margin-bottom: 12px; filter: drop-shadow(0 2px 6px #000); }
+.bc-emblem svg { display: block; width: 100%; }
+.bc-logo { margin: 0; width: fit-content; font-family: Cinzel, Georgia, serif; text-transform: uppercase; text-align: center; font-weight: 500; line-height: 1; filter: drop-shadow(0 3px 1px #000); }
+.bc-banner, .bc-cross { display: block; background: linear-gradient(#f7ebc8, #c9ac6e 48%, #8e713e 52%, #e9d49b); color: transparent; background-clip: text; -webkit-background-clip: text; }
+.bc-banner { font-size: clamp(34px, 5vw, 68px); letter-spacing: .19em; padding-left: .19em; }
+.bc-of { display: flex; align-items: center; justify-content: center; gap: 13px; margin: 8px 0 10px; font-size: 13px; letter-spacing: .28em; color: #bb9d61; }
+.bc-of::before, .bc-of::after { content: ''; width: 60px; height: 1px; background: linear-gradient(90deg, transparent, #a88c50); }
+.bc-of::after { transform: rotate(180deg); }
+.bc-cross { font-size: clamp(23px, 3.4vw, 45px); letter-spacing: .07em; }
+.bc-heading { font: 400 15px Cinzel, Georgia, serif; text-transform: uppercase; letter-spacing: .18em; color: #a99571; margin: 34px 0 14px; }
+.bc-list { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-top: 35px; }
+.bc-heading + .bc-list { margin-top: 0; }
+.bc-menu-item { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; width: 100%; border: 0; border-left: 2px solid transparent; padding: 12px 16px 12px 24px; cursor: pointer; background: transparent; color: #b9ac90; text-align: left; font: 400 clamp(20px, 2vw, 28px) Cinzel, Georgia, serif; text-transform: uppercase; letter-spacing: .09em; transition: color .15s, background .15s; }
+.bc-menu-item.sel { color: #fff0c7; border-left-color: #c9a965; background: linear-gradient(90deg, #ae813124, transparent 90%); text-shadow: 0 0 16px #c3944777, 0 2px 2px #000; }
+.bc-menu-item.sel::before { content: '◆'; position: absolute; left: 7px; top: 18px; font-size: 10px; color: #d0ae67; }
+.bc-menu-item:disabled { color: #827c70; cursor: default; }
+.bc-menu-item[data-locked="true"] .bc-label::after { content: ' · Locked'; font-size: .56em; letter-spacing: .12em; }
+.bc-menu-item:focus-visible, .bc-back:focus-visible { outline: 1px solid #dcc18b; outline-offset: 3px; }
+.bc-description { font: 17px 'EB Garamond', Georgia, serif; color: #b9a988; letter-spacing: .015em; text-transform: none; text-shadow: 0 1px 3px #000; }
+.bc-menu-item:disabled .bc-description { color: #938c7d; }
+.bc-note { font: 16px 'EB Garamond', Georgia, serif; color: #b9a988; line-height: 1.4; margin: 18px 0 0 24px; max-width: 480px; }
+.bc-footer { position: absolute; bottom: 30px; left: clamp(32px, 8vw, 160px); right: 110px; display: flex; align-items: center; gap: 30px; flex-wrap: wrap; color: #b7a989; font: 15px 'EB Garamond', Georgia, serif; }
+.bc-prompts { display: flex; gap: 20px; }
+.bc-back { border: 0; background: transparent; color: #c5b595; padding: 4px 0; font: inherit; cursor: pointer; }
+.bc-version { position: absolute; right: 32px; bottom: 34px; color: #b7a989; font: 13px Cinzel, Georgia, serif; letter-spacing: .08em; }
+.bh-overlay.bc-access.bc-splash { justify-content: center; background: linear-gradient(#06080865, #060808b3), url('/cinematics/intro/frame_02_library.png') center / cover; }
+.bc-splash .bc-content { width: min(780px, 85vw); margin: 32px auto 100px; text-align: center; }
+.bc-splash .bc-emblem { width: 68px; margin: 0 auto 22px; }
+.bc-splash .bc-logo { margin: auto; }
+.bc-splash .bc-banner { font-size: clamp(44px, 7.5vw, 112px); }
+.bc-splash .bc-cross { font-size: clamp(29px, 5vw, 74px); }
+.bc-splash .bc-of { font-size: clamp(12px, 1.3vw, 19px); margin: 12px 0 18px; }
+.bc-splash .bc-list { align-items: center; margin-top: clamp(30px, 8vh, 90px); }
+.bc-splash .bc-menu-item { width: auto; border: 0; padding: 12px 28px; align-items: center; font-size: clamp(20px, 2vw, 28px); letter-spacing: .2em; animation: bc-start 2.8s ease-in-out infinite; }
+.bc-splash .bc-menu-item.sel { background: none; }
+.bc-splash .bc-menu-item.sel::before { display: none; }
+.bc-splash .bc-footer { justify-content: center; left: 20px; right: 20px; bottom: 48px; font-size: 14px; }
+@keyframes bc-start { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+.campaign-map .bh-body { max-height: min(58vh, 620px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #9d8043 transparent; }
+.campaign-map .bh-row { border-left: 3px solid transparent; transition: background .15s, border-color .15s, color .15s; }
+.campaign-map .bh-row.sel { border-left-color: #c9a965; background: linear-gradient(90deg, #ae813124, transparent 90%); color: #fff0c7; }
+.campaign-map .bh-row.disabled { opacity: .6; color: #827c70; }
+.campaign-map .bh-row.disabled.sel { opacity: .82; }
+.campaign-map-note { border-top: 1px solid rgba(157,128,67,.35); margin-top: 12px; padding: 12px 4px 0; color: #6f512b; font: 16px/1.35 'EB Garamond', Georgia, serif; }
+@media (max-height: 650px) {
+  .bc-content { margin-top: 28px; margin-bottom: 75px; }
+  .bc-emblem { width: 30px; margin-bottom: 8px; }
+  .bc-banner { font-size: 40px; } .bc-cross { font-size: 27px; }
+  .bc-list { margin-top: 22px; gap: 0; } .bc-heading { margin-top: 20px; }
+  .bc-menu-item { padding-top: 9px; padding-bottom: 9px; font-size: 22px; }
+  .bc-menu-item.sel::before { top: 15px; }
+  .bc-splash .bc-emblem { width: 48px; margin-bottom: 15px; }
+}
+@media (max-width: 620px) {
+  .bc-content { width: calc(100vw - 64px); }
+  .bc-access::before { inset: 10px; } .bc-footer { bottom: 20px; gap: 12px; right: 78px; }
+  .bc-prompts { gap: 10px; } .bc-version { right: 20px; bottom: 24px; font-size: 11px; }
+  .bc-description { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { .bc-splash .bc-menu-item { animation: none; } }

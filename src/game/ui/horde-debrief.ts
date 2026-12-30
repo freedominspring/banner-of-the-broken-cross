@@ -1,0 +1,189 @@
+import { HEROES } from '../data/heroes';
+import { hordeKillRows, type HordeKillBreakdown, type HordeKillRow } from '../horde-kills';
+import type { HordeReceiptCurrencies, HordeReceiptOwner, HordeRunReceiptView } from '../horde-run-receipt';
+import './horde-debrief.css';
+
+export interface DebriefEarning { label: string; amount: number }
+export interface DebriefWave { wave: number; cleared: boolean; earnings: DebriefEarning[] }
+export interface DebriefOwner { label: string; earnings: DebriefEarning[]; weapons: string[] }
+export interface HordeDebriefData { kills: HordeKillRow[]; waves: DebriefWave[]; banked: DebriefOwner[] }
+interface Tally { node: HTMLElement; amount: number; current: number; delay: number; duration: number }
+const number = new Intl.NumberFormat('en-US');
+
+const CURRENCIES: Record<keyof HordeReceiptCurrencies, string> = {
+  silver: 'Horde Silver', gold: 'Profile Gold', dust: 'Battle-Dust', glass: 'Storm Glass', marks: 'Pilgrim Marks', attributePoints: 'Attribute points',
+};
+
+const ownerLabel = (owner: HordeReceiptOwner) => `${owner.role === 'P1' ? 'You' : owner.role === 'P2' ? 'Partner' : 'Companion'} · ${HEROES[owner.hero].name}`;
+function receiptEarnings(currencies: HordeReceiptCurrencies, owner?: HordeReceiptOwner): DebriefEarning[] {
+  return (Object.keys(CURRENCIES) as (keyof HordeReceiptCurrencies)[]).flatMap(key => {
+    const amount = currencies[key];
+    const label = owner ? `${CURRENCIES[key]} · ${ownerLabel(owner)}` : CURRENCIES[key];
+    return amount > 0 ? [{ label, amount }] : [];
+  });
+}
+
+export function hordeDebriefData(kills: HordeKillBreakdown | undefined, receipt?: HordeRunReceiptView): HordeDebriefData {
+  return {
+    kills: hordeKillRows(kills),
+    waves: (receipt?.waves ?? []).map(({ wave, cleared, valor, currencies }) => ({
+      wave, cleared,
+      earnings: [...(valor > 0 ? [{ label: 'Valor', amount: valor }] : []), ...currencies.flatMap(({ owner, amounts }) => receiptEarnings(amounts, owner.role === 'P1' && currencies.length === 1 ? undefined : owner))],
+    })),
+    banked: (receipt?.banked ?? []).map(({ owner, currencies, weapons }) => ({
+      label: ownerLabel(owner), earnings: receiptEarnings(currencies),
+      weapons: weapons.map(({ name, tier }) => tier > 0 ? `${name} · Temper ${tier}` : name),
+    })),
+  };
+}
+
+export function tallyNumber(amount: number, elapsed: number, duration: number): number {
+  if (amount <= 0 || elapsed <= 0) return 0;
+  if (elapsed >= duration) return amount;
+  const fraction = elapsed / duration;
+  return Math.min(amount, Math.floor((amount + 1) * (1 - (1 - fraction) ** 1.6)));
+}
+
+export function buildHordeDebrief(doc: Document, data: HordeDebriefData, sound?: (id: string) => void) {
+  const create = <Tag extends keyof HTMLElementTagNameMap>(tag: Tag, className?: string, text?: string) => {
+    const node = doc.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  };
+  const root = create('section', 'horde-debrief');
+  root.setAttribute('aria-label', 'Horde battle tally');
+  const view = doc.defaultView!;
+  const counters: Tally[] = [];
+  const art = create('header', 'horde-debrief__header');
+  const heading = create('h3', undefined, 'Battle tally');
+  const finishButton = create('button', 'horde-debrief__skip', 'Finish tally');
+  finishButton.type = 'button';
+  art.append(heading, finishButton);
+  root.append(art);
+  const count = (amount: number, delay: number, className = 'horde-debrief__amount') => {
+    const node = create('span', className, '0');
+    node.dataset.target = String(amount);
+    counters.push({ node, amount, current: 0, delay, duration: 490 + Math.min(320, Math.sqrt(amount) * 13) });
+    return node;
+  };
+  const roster = data.kills.filter(row => row.total > 0).sort((a, b) => b.total - a.total || a.name.localeCompare(b.name, 'en'));
+  const total = roster.reduce((sum, row) => sum + row.total, 0);
+  const credited = roster.reduce((sum, row) => sum + row.p1, 0);
+  const showPartner = roster.some(row => row.p2 > 0), showOther = roster.some(row => row.other > 0);
+  const breakdown = showPartner || showOther;
+  const summary = create('div', 'horde-debrief__summary');
+  const stat = (label: string, value: number) => {
+    const box = create('div');
+    box.append(create('span', 'horde-debrief__caption', label), count(value, 0, 'horde-debrief__total'));
+    return box;
+  };
+  summary.append(stat('Kills credited to you', credited));
+  if (breakdown) summary.append(stat('All enemies defeated', total));
+  root.append(summary);
+  if (roster.length) {
+    const table = create('table', 'horde-debrief__roster');
+    const head = create('thead'), headings = create('tr'), body = create('tbody');
+    for (const label of ['Enemy defeated', 'You', ...(showPartner ? ['Partner'] : []), ...(showOther ? ['Allies / arena'] : [])]) {
+      const cell = create('th', undefined, label); cell.scope = 'col'; headings.append(cell);
+    }
+    head.append(headings);
+    roster.forEach((entry, i) => {
+      const row = create('tr'); row.dataset.enemy = entry.id;
+      const label = create('th', undefined, entry.name); label.scope = 'row'; row.append(label);
+      const delay = i * Math.min(95, 810 / Math.max(1, roster.length - 1));
+      for (const scored of [entry.p1, ...(showPartner ? [entry.p2] : []), ...(showOther ? [entry.other] : [])]) {
+        const cell = create('td'); cell.append(count(scored, delay)); row.append(cell);
+      }
+      body.append(row);
+    });
+    table.append(head, body); root.append(table);
+  } else root.append(create('p', 'horde-debrief__empty', 'No enemies defeated in this run.'));
+
+  const putEarnings = (target: HTMLElement, earnings: DebriefEarning[], delay: number) => {
+    const list = create('ul', 'horde-debrief__earnings');
+    for (const { label, amount } of earnings) {
+      const row = create('li'); row.append(create('span', undefined, label), count(amount, delay)); list.append(row);
+    }
+    target.append(list);
+    if (!earnings.length) target.append(create('span', 'horde-debrief__empty', 'No earnings'));
+  };
+  if (data.waves.length) {
+    root.append(create('h4', undefined, 'Earnings by wave'));
+    const waves = create('ol', 'horde-debrief__waves');
+    data.waves.forEach((wave, i) => {
+      const row = create('li');
+      const name = wave.wave ? `Wave ${wave.wave}${wave.cleared ? '' : ' · unfinished'}` : 'Before Wave 1';
+      row.append(create('strong', undefined, name));
+      putEarnings(row, wave.earnings, 400 + i * Math.min(55, 720 / data.waves.length));
+      waves.append(row);
+    });
+    root.append(waves);
+  }
+  if (data.banked.length) {
+    root.append(create('h4', undefined, 'Banked after the run'));
+    for (const owner of data.banked) {
+      const block = create('div', 'horde-debrief__banked');
+      block.append(create('strong', undefined, owner.label));
+      if (owner.earnings.length) putEarnings(block, owner.earnings, 750);
+      const weapons = create('ul', 'horde-debrief__weapons');
+      block.append(create('span', 'horde-debrief__caption', 'Weapons returned to the Archive'));
+      for (const weapon of owner.weapons) weapons.append(create('li', undefined, weapon));
+      if (owner.weapons.length) block.append(weapons);
+      else block.append(create('p', 'horde-debrief__empty', 'No carried weapons'));
+      root.append(block);
+    }
+  }
+  let frame = 0, running = false, lastTick = -Infinity;
+  const active = counters.filter(tally => tally.amount > 0);
+  const duration = active.reduce((end, tally) => Math.max(end, tally.delay + tally.duration), 0);
+  const captions = create('span', 'horde-debrief__status');
+  captions.setAttribute('role', 'status');
+  root.append(captions);
+  const write = (tally: Tally, value: number) => {
+    if (value === tally.current) return false;
+    tally.current = value; tally.node.textContent = number.format(value);
+    if (value === tally.amount) tally.node.dataset.counted = 'true';
+    return true;
+  };
+  const finish = (withSound: boolean) => {
+    if (frame) view.cancelAnimationFrame(frame);
+    running = false; frame = 0;
+    for (const tally of counters) write(tally, tally.amount);
+    root.setAttribute('aria-busy', 'false');
+    finishButton.hidden = true;
+    captions.textContent = `Tally complete. ${number.format(credited)} ${credited === 1 ? 'kill' : 'kills'} credited to you.`;
+    if (withSound) sound?.('ui.tally.complete');
+  };
+  const skip = () => {
+    if (!running) return false;
+    finish(false);
+    return true;
+  };
+  finishButton.addEventListener('click', skip);
+  return {
+    root,
+    start(animateTally: boolean) {
+      if (running) return;
+      if (!animateTally || !duration || view.matchMedia?.('(prefers-reduced-motion: reduce)').matches) { finish(false); return; }
+      const started = view.performance.now();
+      root.setAttribute('aria-busy', 'true');
+      running = true;
+      const animate = (now: number) => {
+        const elapsed = now - started;
+        if (elapsed >= duration) { finish(true); return; }
+        let changed = false;
+        for (const tally of active) changed = write(tally, tallyNumber(tally.amount, elapsed - tally.delay, tally.duration)) || changed;
+        if (changed && now - lastTick >= 73) {
+          lastTick = now;
+          const beat = elapsed / duration;
+          sound?.(beat < .34 ? 'ui.tally.tick.low' : beat < .69 ? 'ui.tally.tick.mid' : 'ui.tally.tick.high');
+        }
+        frame = view.requestAnimationFrame(animate);
+      };
+      frame = view.requestAnimationFrame(animate);
+    },
+    skip,
+    close() { if (frame) view.cancelAnimationFrame(frame); running = false; frame = 0; },
+  };
+}

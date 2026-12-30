@@ -1,0 +1,1001 @@
+{
+  "schema": "modular-accessory-packing-v1",
+  "version": 1,
+  "id": "accessory_pendant",
+  "kind": "accessory",
+  "item": "pendant",
+  "sourceColumn": 7,
+  "sourceColumnNumber": 8,
+  "image": "modular-accessories/accessory_pendant.png",
+  "sha256": "b19a796bfdef7a6106357392807131b466b318e16c80fc895323bdc861506cef",
+  "width": 152,
+  "height": 1392,
+  "frameWidth": 152,
+  "frameHeight": 174,
+  "frames": 1,
+  "rows": 8,
+  "directions": 8,
+  "directionOrder": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+  ],
+  "mirror": false,
+  "fullFrame": false,
+  "sourcePixelScale": 1,
+  "uniformScaleAllViews": true,
+  "alphaMode": "original straight RGBA bytes; no thresholding or cleanup",
+  "worldHeight": 0.23532786885245902,
+  "worldWidth": 0.20557377049180328,
+  "sizeCalibration": {
+    "status": "provisional",
+    "referenceActorHeight": 2.2,
+    "maximumVisibleHeightRatio": 0.075,
+    "maxMeasuredCoreHeightPx": 122,
+    "worldUnitsPerSourcePixel": 0.0013524590163934427,
+    "basis": "Largest alpha>16 core height across all eight views; whole-frame worldHeight includes transparent padding. Same world scale for every row."
+  },
+  "suggestedLayer": {
+    "id": "accessory_pendant",
+    "slot": "chest",
+    "kind": "accessory",
+    "showWhenUnarmed": true
+  },
+  "suggestedLayers": [
+    {
+      "id": "accessory_pendant",
+      "slot": "chest",
+      "kind": "accessory",
+      "showWhenUnarmed": true
+    }
+  ],
+  "logicalInventorySlot": "chest",
+  "candidateBodySlots": [
+    "neck",
+    "chest",
+    "core"
+  ],
+  "requiredBodySlots": [
+    "chest"
+  ],
+  "bodyAnchors": null,
+  "bodyAnchorsInferred": false,
+  "rootMethod": "upper-chain-band",
+  "gripVerified": false,
+  "artReviewStatus": "main-approved-material-angle-complete-edges",
+  "runtimeReady": false,
+  "selected": false,
+  "pixelChecks": {
+    "distinctCoreViews": 8,
+    "duplicateOrMirroredViewPairs": [],
+    "nativeCropRgbaExact": true,
+    "everyNonzeroAlphaPixelRetained": true,
+    "noGeneratedPoses": true,
+    "semanticFacingApproval": true,
+    "anatomyAndMaterialReview": "Main personally approved full catalog material, angle and complete edges; packed boot E/right confirmed at full eight-row resolution."
+  },
+  "views": [
+    {
+      "direction": "S",
+      "row": 0,
+      "frame": 0,
+      "sourceColumn": 7,
+      "sourceRect": [
+        1117,
+        0,
+        148,
+        157
+      ],
+      "sourcePixelScale": 1,
+      "packedSourceRect": [
+        2,
+        8,
+        148,
+        157
+      ],
+      "frameRect": [
+        0,
+        0,
+        152,
+        174
+      ],
+      "sourceInk": {
+        "pixels": 4487,
+        "partialAlphaPixels": 4487,
+        "alphaSum": 746707,
+        "bounds": [
+          24,
+          23,
+          114,
+          141
+        ]
+      },
+      "measuredCore": {
+        "pixels": 3495,
+        "partialAlphaPixels": 3495,
+        "alphaSum": 741794,
+        "bounds": [
+          26,
+          25,
+          112,
+          139
+        ]
+      },
+      "packedInk": {
+        "pixels": 4487,
+        "partialAlphaPixels": 4487,
+        "alphaSum": 746707,
+        "bounds": [
+          26,
+          31,
+          116,
+          149
+        ]
+      },
+      "cropRgbaSha256": "eec65733a0a060a13048f0ab789f21e1dd1d1ed62a0cbf84ae126eeac3638a3f",
+      "visiblePoseSha256": "aae770875a7de927a73ff8a58d9f0f5e88bff8dc53b7332062919537732a9258",
+      "mirroredVisiblePoseSha256": "3272b41b5c05285bfa2b0602524a5f595afb611bf92698121b556ff2f66603fb",
+      "sourceRootPx": [
+        1194.905810458826,
+        31
+      ],
+      "rootInSourceCellPx": [
+        77.90581045882588,
+        31
+      ],
+      "rootMeasurement": {
+        "px": [
+          77.90581045882588,
+          31
+        ],
+        "method": "upper-chain-band: alpha-weighted X in top 10% of visible core, band mid-Y; provisional art-only root",
+        "band": [
+          25,
+          37
+        ]
+      },
+      "gripPx": [
+        79.90581045882588,
+        39
+      ],
+      "pivot": [
+        0.525696121439644,
+        0.22413793103448276
+      ],
+      "grip": {
+        "x": 0.525696121439644,
+        "y": 0.22413793103448276,
+        "rotation": 0
+      },
+      "rootSemanticApproval": "pending",
+      "bodyAnchorProvided": false,
+      "visibleCoreWorldHeight": 0.15418032786885247
+    },
+    {
+      "direction": "SW",
+      "row": 1,
+      "frame": 0,
+      "sourceColumn": 7,
+      "sourceRect": [
+        1117,
+        157,
+        148,
+        151
+      ],
+      "sourcePixelScale": 1,
+      "packedSourceRect": [
+        2,
+        185,
+        148,
+        151
+      ],
+      "frameRect": [
+        0,
+        174,
+        152,
+        174
+      ],
+      "sourceInk": {
+        "pixels": 4535,
+        "partialAlphaPixels": 4535,
+        "alphaSum": 771978,
+        "bounds": [
+          32,
+          13,
+          107,
+          135
+        ]
+      },
+      "measuredCore": {
+        "pixels": 3582,
+        "partialAlphaPixels": 3582,
+        "alphaSum": 767330,
+        "bounds": [
+          34,
+          15,
+          105,
+          133
+        ]
+      },
+      "packedInk": {
+        "pixels": 4535,
+        "partialAlphaPixels": 4535,
+        "alphaSum": 771978,
+        "bounds": [
+          34,
+          24,
+          109,
+          146
+        ]
+      },
+      "cropRgbaSha256": "5229ac0d6ae636568d1961d669e3fa9590ae5f1c64cc6fc300498563e4b1efc6",
+      "visiblePoseSha256": "81fe7b051ff99fdcb7564216af952b4537a93c5f5d7ab24d8ff40ae731d0cb6a",
+      "mirroredVisiblePoseSha256": "7b884a69664b13c9d5db6933b81ade93f5341fd22df917917ee971dcd0183ec5",
+      "sourceRootPx": [
+        1182.256907916639,
+        178
+      ],
+      "rootInSourceCellPx": [
+        65.25690791663892,
+        21
+      ],
+      "rootMeasurement": {
+        "px": [
+          65.25690791663892,
+          21
+        ],
+        "method": "upper-chain-band: alpha-weighted X in top 10% of visible core, band mid-Y; provisional art-only root",
+        "band": [
+          15,
+          27
+        ]
+      },
+      "gripPx": [
+        67.25690791663892,
+        32
+      ],
+      "pivot": [
+        0.44247965734630873,
+        0.1839080459770115
+      ],
+      "grip": {
+        "x": 0.44247965734630873,
+        "y": 0.1839080459770115,
+        "rotation": 0
+      },
+      "rootSemanticApproval": "pending",
+      "bodyAnchorProvided": false,
+      "visibleCoreWorldHeight": 0.15959016393442624
+    },
+    {
+      "direction": "W",
+      "row": 2,
+      "frame": 0,
+      "sourceColumn": 7,
+      "sourceRect": [
+        1117,
+        308,
+        148,
+        155
+      ],
+      "sourcePixelScale": 1,
+      "packedSourceRect": [
+        2,
+        357,
+        148,
+        155
+      ],
+      "frameRect": [
+        0,
+        348,
+        152,
+        174
+      ],
+      "sourceInk": {
+        "pixels": 4521,
+        "partialAlphaPixels": 4521,
+        "alphaSum": 781088,
+        "bounds": [
+          37,
+          11,
+          106,
+          136
+        ]
+      },
+      "measuredCore": {
+        "pixels": 3604,
+        "partialAlphaPixels": 3604,
+        "alphaSum": 776357,
+        "bounds": [
+          39,
+          13,
+          104,
+          134
+        ]
+      },
+      "packedInk": {
+        "pixels": 4521,
+        "partialAlphaPixels": 4521,
+        "alphaSum": 781088,
+        "bounds": [
+          39,
+          20,
+          108,
+          145
+        ]
+      },
+      "cropRgbaSha256": "717d93c25483423fa33b3bb8f4647685d744d3104c0c82f0c30fd655ba9a727b",
+      "visiblePoseSha256": "4a025fc9a68fdfc9ea2fd60d0b3643d3e95baf45f51f88555804043fd299c53a",
+      "mirroredVisiblePoseSha256": "599974e950e2b218e61ee50c14015adf8205bfed9562e9e539f6b56b2c3f3bb0",
+      "sourceRootPx": [
+        1181.4265063341818,
+        327.5
+      ],
+      "rootInSourceCellPx": [
+        64.42650633418171,
+        19.5
+      ],
+      "rootMeasurement": {
+        "px": [
+          64.42650633418171,
+          19.5
+        ],
+        "method": "upper-chain-band: alpha-weighted X in top 10% of visible core, band mid-Y; provisional art-only root",
+        "band": [
+          13,
+          26
+        ]
+      },
+      "gripPx": [
+        66.42650633418171,
+        28.5
+      ],
+      "pivot": [
+        0.43701648904066914,
+        0.16379310344827586
+      ],
+      "grip": {
+        "x": 0.43701648904066914,
+        "y": 0.16379310344827586,
+        "rotation": 0
+      },
+      "rootSemanticApproval": "pending",
+      "bodyAnchorProvided": false,
+      "visibleCoreWorldHeight": 0.16364754098360657
+    },
+    {
+      "direction": "NW",
+      "row": 3,
+      "frame": 0,
+      "sourceColumn": 7,
+      "sourceRect": [
+        1117,
+        463,
+        148,
+        157
+      ],
+      "sourcePixelScale": 1,
+      "packedSourceRect": [
+        2,
+        530,
+        148,
+        157
+      ],
+      "frameRect": [
+        0,
+        522,
+        152,
+        174
+      ],
+      "sourceInk": {
+        "pixels": 5153,
+        "partialAlphaPixels": 5153,
+        "alphaSum": 882862,
+        "bounds": [
+          25,
+          13,
+          118,
+          138
+        ]
+      },
+      "measuredCore": {
+        "pixels": 4110,
+        "partialAlphaPixels": 4110,
+        "alphaSum": 877503,
+        "bounds": [
+          27,
+          15,
+          116,
+          137
+        ]
+      },
+      "packedInk": {
+        "pixels": 5153,
+        "partialAlphaPixels": 5153,
+        "alphaSum": 882862,
+        "bounds": [
+          27,
+          21,
+          120,
+          146
+        ]
+      },
+      "cropRgbaSha256": "0fa44c759aa580e742db75070c485b98e87c4d2a399834495655b7eb12e15fed",
+      "visiblePoseSha256": "e5c05aab76d70e28cf9a627d2b02cf03cef8e0e5aa336d814ce7f43ef48e753f",
+      "mirroredVisiblePoseSha256": "fc381e2ccfbaf43c3adf92dfc7ddf68bae9140d2a69ce9692505502d4e94411d",
+      "sourceRootPx": [
+        1191.051724137931,
+        484.5
+      ],
+      "rootInSourceCellPx": [
+        74.05172413793103,
+        21.5
+      ],
+      "rootMeasurement": {
+        "px": [
+          74.05172413793103,
+          21.5
+        ],
+        "method": "upper-chain-band: alpha-weighted X in top 10% of visible core, band mid-Y; provisional art-only root",
+        "band": [
+          15,
+          28
+        ]
+      },
+      "gripPx": [
+        76.05172413793103,
+        29.5
+      ],
+      "pivot": [
+        0.5003402903811253,
+        0.16954022988505746
+      ],
+      "grip": {
+        "x": 0.5003402903811253,
+        "y": 0.16954022988505746,
+        "rotation": 0
+      },
+      "rootSemanticApproval": "pending",
+      "bodyAnchorProvided": false,
+      "visibleCoreWorldHeight": 0.165
+    },
+    {
+      "direction": "N",
+      "row": 4,
+      "frame": 0,
+      "sourceColumn": 7,
+      "sourceRect": [
+        1117,
+        620,
+        148,
+        154
+      ],
+      "sourcePixelScale": 1,
+      "packedSourceRect": [
+        2,
+        706,
+        148,
+        154
+      ],
+      "frameRect": [
+        0,
+        696,
+        152,
+        174
+      ],
+      "sourceInk": {
+        "pixels": 4564,
+        "partialAlphaPixels": 4564,
+        "alphaSum": 765886,
+        "bounds": [
+          25,
+          22,
+          118,
+          139
+        ]
+      },
+      "measuredCore": {
+        "pixels": 3583,
+        "partialAlphaPixels": 3583,
+        "alphaSum": 761172,
+        "bounds": [
+          27,
+          24,
+          116,
+          137
+        ]
+      },
+      "packedInk": {
+        "pixels": 4564,
+        "partialAlphaPixels": 4564,
+        "alphaSum": 765886,
+        "bounds": [
+          27,
+          32,
+          120,
+          149
+        ]
+      },
+      "cropRgbaSha256": "bd3a7be4a02faee04354f39fadf47ea2a22404ab6df941571dd2e95c91392328",
+      "visiblePoseSha256": "b9ef6dae13a68b8cb33b3aafd443edfab2f1ab2ba6f323b2b0fbddaecd748670",
+      "mirroredVisiblePoseSha256": "240a6a49fc9704a784fd6cee1da52a63b0d0857d466f95f8b01a567ff7c9dedd",
+      "sourceRootPx": [
+        1188.490247776366,
+        650
+      ],
+      "rootInSourceCellPx": [
+        71.49024777636595,
+        30
+      ],
+      "rootMeasurement": {
+        "px": [
+          71.49024777636595,
+          30
+        ],
+        "method": "upper-chain-band: alpha-weighted X in top 10% of visible core, band mid-Y; provisional art-only root",
+        "band": [
+          24,
+          36
+        ]
+      },
+      "gripPx": [
+        73.49024777636595,
+        40
+      ],
+      "pivot": [
+        0.48348847221293384,
+        0.22988505747126436
+      ],
+      "grip": {
+        "x": 0.48348847221293384,
+        "y": 0.22988505747126436,
+        "rotation": 0
+      },
+      "rootSemanticApproval": "pending",
+      "bodyAnchorProvided": false,
+      "visibleCoreWorldHeight": 0.15282786885245903
+    },
+    {
+      "direction": "NE",
+      "row": 5,
+      "frame": 0,
+      "sourceColumn": 7,
+      "sourceRect": [
+        1117,
+        774,
+        148,
+        148
+      ],
+      "sourcePixelScale": 1,
+      "packedSourceRect": [
+        2,
+        883,
+        148,
+        148
+      ],
+      "frameRect": [
+        0,
+        870,
+        152,
+        174
+      ],
+      "sourceInk": {
+        "pixels": 4265,
+        "partialAlphaPixels": 4265,
+        "alphaSum": 730027,
+        "bounds": [
+          42,
+          17,
+          106,
+          136
+        ]
+      },
+      "measuredCore": {
+        "pixels": 3377,
+        "partialAlphaPixels": 3377,
+        "alphaSum": 725737,
+        "bounds": [
+          44,
+          19,
+          104,
+          134
+        ]
+      },
+      "packedInk": {
+        "pixels": 4265,
+        "partialAlphaPixels": 4265,
+        "alphaSum": 730027,
+        "bounds": [
+          44,
+          30,
+          108,
+          149
+        ]
+      },
+      "cropRgbaSha256": "b0772f9a3c7bb7e054c7c36614db3362ea508b44717d3b254ccb89f464f48969",
+      "visiblePoseSha256": "8ef36ef83fef483acdfab17d6e39bcd88db319b6d485cc88b3e777679565c4e5",
+      "mirroredVisiblePoseSha256": "f4c28c01f2661b69ae78d3677df83b653a1d1931132279e451238a38633f352a",
+      "sourceRootPx": [
+        1193.472226903502,
+        799
+      ],
+      "rootInSourceCellPx": [
+        76.47222690350198,
+        25
+      ],
+      "rootMeasurement": {
+        "px": [
+          76.47222690350198,
+          25
+        ],
+        "method": "upper-chain-band: alpha-weighted X in top 10% of visible core, band mid-Y; provisional art-only root",
+        "band": [
+          19,
+          31
+        ]
+      },
+      "gripPx": [
+        78.47222690350198,
+        38
+      ],
+      "pivot": [
+        0.5162646506809341,
+        0.21839080459770116
+      ],
+      "grip": {
+        "x": 0.5162646506809341,
+        "y": 0.21839080459770116,
+        "rotation": 0
+      },
+      "rootSemanticApproval": "pending",
+      "bodyAnchorProvided": false,
+      "visibleCoreWorldHeight": 0.1555327868852459
+    },
+    {
+      "direction": "E",
+      "row": 6,
+      "frame": 0,
+      "sourceColumn": 7,
+      "sourceRect": [
+        1117,
+        922,
+        148,
+        151
+      ],
+      "sourcePixelScale": 1,
+      "packedSourceRect": [
+        2,
+        1055,
+        148,
+        151
+      ],
+      "frameRect": [
+        0,
+        1044,
+        152,
+        174
+      ],
+      "sourceInk": {
+        "pixels": 4177,
+        "partialAlphaPixels": 4177,
+        "alphaSum": 712167,
+        "bounds": [
+          43,
+          17,
+          102,
+          136
+        ]
+      },
+      "measuredCore": {
+        "pixels": 3316,
+        "partialAlphaPixels": 3316,
+        "alphaSum": 707790,
+        "bounds": [
+          45,
+          19,
+          100,
+          134
+        ]
+      },
+      "packedInk": {
+        "pixels": 4177,
+        "partialAlphaPixels": 4177,
+        "alphaSum": 712167,
+        "bounds": [
+          45,
+          28,
+          104,
+          147
+        ]
+      },
+      "cropRgbaSha256": "b19016f14b0bac8c3925c424f4cef765a377469ed1e9ef63a7ef2682da9866d8",
+      "visiblePoseSha256": "6569d2a6578a70bbcaa31f71f5434453d3673508c978999024ad5194bbb1dfb2",
+      "mirroredVisiblePoseSha256": "2d0d7bcfca49250030ff50d299a0a4cf9c0c3592abacd0491dafead39b1fd8bd",
+      "sourceRootPx": [
+        1193.8461591267935,
+        947
+      ],
+      "rootInSourceCellPx": [
+        76.84615912679344,
+        25
+      ],
+      "rootMeasurement": {
+        "px": [
+          76.84615912679344,
+          25
+        ],
+        "method": "upper-chain-band: alpha-weighted X in top 10% of visible core, band mid-Y; provisional art-only root",
+        "band": [
+          19,
+          31
+        ]
+      },
+      "gripPx": [
+        78.84615912679344,
+        36
+      ],
+      "pivot": [
+        0.5187247310973252,
+        0.20689655172413793
+      ],
+      "grip": {
+        "x": 0.5187247310973252,
+        "y": 0.20689655172413793,
+        "rotation": 0
+      },
+      "rootSemanticApproval": "pending",
+      "bodyAnchorProvided": false,
+      "visibleCoreWorldHeight": 0.1555327868852459
+    },
+    {
+      "direction": "SE",
+      "row": 7,
+      "frame": 0,
+      "sourceColumn": 7,
+      "sourceRect": [
+        1117,
+        1073,
+        148,
+        170
+      ],
+      "sourcePixelScale": 1,
+      "packedSourceRect": [
+        2,
+        1220,
+        148,
+        170
+      ],
+      "frameRect": [
+        0,
+        1218,
+        152,
+        174
+      ],
+      "sourceInk": {
+        "pixels": 4748,
+        "partialAlphaPixels": 4747,
+        "alphaSum": 796699,
+        "bounds": [
+          24,
+          10,
+          114,
+          136
+        ]
+      },
+      "measuredCore": {
+        "pixels": 3728,
+        "partialAlphaPixels": 3727,
+        "alphaSum": 791239,
+        "bounds": [
+          26,
+          12,
+          112,
+          134
+        ]
+      },
+      "packedInk": {
+        "pixels": 4748,
+        "partialAlphaPixels": 4747,
+        "alphaSum": 796699,
+        "bounds": [
+          26,
+          12,
+          116,
+          138
+        ]
+      },
+      "cropRgbaSha256": "2c34e556425d6b77465446d04da97ed0142fa094655969a83bb04f96b1e91b28",
+      "visiblePoseSha256": "bdcbb04f01dab8afee46dbef7475495b84e7cc4b11552a275e2248bff324c5d4",
+      "mirroredVisiblePoseSha256": "327d31ed8b4849718134d00d15a497eeef6cadda630326ea0e77655daa907186",
+      "sourceRootPx": [
+        1199.5865727925543,
+        1091.5
+      ],
+      "rootInSourceCellPx": [
+        82.58657279255426,
+        18.5
+      ],
+      "rootMeasurement": {
+        "px": [
+          82.58657279255426,
+          18.5
+        ],
+        "method": "upper-chain-band: alpha-weighted X in top 10% of visible core, band mid-Y; provisional art-only root",
+        "band": [
+          12,
+          25
+        ]
+      },
+      "gripPx": [
+        84.58657279255426,
+        20.5
+      ],
+      "pivot": [
+        0.5564906104773307,
+        0.11781609195402298
+      ],
+      "grip": {
+        "x": 0.5564906104773307,
+        "y": 0.11781609195402298,
+        "rotation": 0
+      },
+      "rootSemanticApproval": "pending",
+      "bodyAnchorProvided": false,
+      "visibleCoreWorldHeight": 0.165
+    }
+  ],
+  "manifest": {
+    "frameWidth": 152,
+    "frameHeight": 174,
+    "worldHeight": 0.23532786885245902,
+    "worldWidth": 0.20557377049180328,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "mirror": false,
+    "fullFrame": false,
+    "jointLayer": true,
+    "attachmentFamily": "accessory_pendant",
+    "directionOrder": [
+      "S",
+      "SW",
+      "W",
+      "NW",
+      "N",
+      "NE",
+      "E",
+      "SE"
+    ],
+    "animations": {
+      "idle": {
+        "image": "modular-accessories/accessory_pendant.png",
+        "frames": 1,
+        "fps": 1,
+        "loop": true,
+        "rows": 8,
+        "directions": 8,
+        "frameWidth": 152,
+        "frameHeight": 174,
+        "grips": [
+          [
+            {
+              "x": 0.525696121439644,
+              "y": 0.22413793103448276,
+              "rotation": 0
+            }
+          ],
+          [
+            {
+              "x": 0.44247965734630873,
+              "y": 0.1839080459770115,
+              "rotation": 0
+            }
+          ],
+          [
+            {
+              "x": 0.43701648904066914,
+              "y": 0.16379310344827586,
+              "rotation": 0
+            }
+          ],
+          [
+            {
+              "x": 0.5003402903811253,
+              "y": 0.16954022988505746,
+              "rotation": 0
+            }
+          ],
+          [
+            {
+              "x": 0.48348847221293384,
+              "y": 0.22988505747126436,
+              "rotation": 0
+            }
+          ],
+          [
+            {
+              "x": 0.5162646506809341,
+              "y": 0.21839080459770116,
+              "rotation": 0
+            }
+          ],
+          [
+            {
+              "x": 0.5187247310973252,
+              "y": 0.20689655172413793,
+              "rotation": 0
+            }
+          ],
+          [
+            {
+              "x": 0.5564906104773307,
+              "y": 0.11781609195402298,
+              "rotation": 0
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "artReview": {
+    "authority": "User/main personal visual review",
+    "materialAndAngleApproved": true,
+    "completeEdgesApproved": true,
+    "rootAndLiveFitApproved": false,
+    "supersedes": "Earlier downsized-catalog boot E-row misread retracted; no boot repair required."
+  },
+  "provenance": {
+    "method": "Byte-for-byte native RGBA cell extraction of the AI-painted atlas. Full measured cells retained; transparent padding added. No retained-model bakes, new painted pixels or pose generation.",
+    "source": "art-source/directional-sprites/cleaned/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.png",
+    "sourceSha256": "19ab3077974b9d7c6c7d82790163fa9f1d9486f84c0d6234256a2360a9761a4b",
+    "rawSource": "art-source/directional-sprites/generated/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.png",
+    "rawSourceSha256": "0e649e34253f84caf1180db0125810d274cbb1f6c95ac2c1d7d8f7db99705783",
+    "usingCleaned": true,
+    "cleanup": {
+      "report": "art-source/directional-sprites/cleaned/cleanup-report.json",
+      "reportSha256AtRead": "ae95997ca12bee0c1926b50da4f02f5632d3666812df517b9d05a8ef655f7517",
+      "entry": {
+        "source": "art-source/directional-sprites/generated/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.png",
+        "sourceSha256": "0e649e34253f84caf1180db0125810d274cbb1f6c95ac2c1d7d8f7db99705783",
+        "asset": "art-source/directional-sprites/cleaned/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.png",
+        "sha256": "19ab3077974b9d7c6c7d82790163fa9f1d9486f84c0d6234256a2360a9761a4b",
+        "width": 1265,
+        "height": 1243,
+        "recipe": {
+          "version": 1,
+          "connectivity": 8,
+          "coreAlphaThreshold": 16,
+          "minimumComponentArea": "max(12, floor(largest * 0.002))",
+          "antialiasReach": 2,
+          "removeSyntheticChroma": true,
+          "transparentPadding": 0,
+          "operation": "alpha removal only; original RGB retained by browser canvas within nonzero-alpha pixels; no painting or pose synthesis"
+        },
+        "largestComponent": 11366,
+        "minimumArea": 22,
+        "components": 65,
+        "discardedComponents": 1,
+        "removedPixels": 150680,
+        "removedChroma": 2762,
+        "retainedPixels": 526659
+      }
+    },
+    "receiptPath": "art-source/directional-sprites/receipt-parts/modular-accessories-3a9c5a53-52ca-45d4-a44a-901ae00bf0e7.json",
+    "receiptSha256": "4707f3ede8d291642bceed55ba91f06d9186a7af4c8ae04955dc13e59dbba44a",
+    "receiptId": "modular-accessories",
+    "sourceReviewStatus": "pending",
+    "sourceSelected": false,
+    "sourceDimensions": [
+      1265,
+      1243
+    ],
+    "sourcePixelScale": 1,
+    "note": "Receipt remains untouched. Exact source family has main material/angle/edge approval; body anchors, roots, size and live fit remain provisional. No runtime manifest/inventory/body anchors were changed."
+  }
+}

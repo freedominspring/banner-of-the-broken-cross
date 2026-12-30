@@ -1,0 +1,3488 @@
+# Campaign Dialogue Ledger
+
+This ledger preserves every source paragraph containing direct speech from the two supplied manuscripts. Source wording, speaker tags, and surrounding action are retained. Paragraph identifiers point to the source DOCX paragraph order. Non-ASCII source characters are represented as numeric HTML entities so Markdown renders them without loss. The campaign levels use these passages as the verbatim script source; added gameplay lines must be marked separately in implementation.
+
+## Book One The Storm of Worlds
+
+## Source Chapter 01 Prologue:
+
+- P0386: &#x201C;In the beginning there was darkness, and into the darkness came light. The light did not make one world only. It filled worlds beyond number, each hidden from the next, and between them raged a sea without a shore. Its waves broke upon no coast. Its lightning opened doors. Its creatures had never learned the boundaries that keep mortal things in their appointed places. That sea was the Storm of the Worlds.&#x201D;
+- P0388: &#x201C;But there was one who could not enter,&#x201D; he sang. &#x201C;The Third King who became the Eighth, a prince of Hell whose appetite exceeded his dominion. He could command cities, corrupt rulers, and borrow the hands of the possessed, yet the Storm refused him. It admitted those who desired no throne in it. Therefore he hunted the dreamers. If he could not cross by innocence, he would counterfeit innocence; if he could not open the door, he would persuade another soul to open it for him.&#x201D;
+- P0393: &#x201C;Sir,&#x201D; Thomas called, &#x201C;you carry more knowledge than any priest or scholar I have heard.&#x201D;
+- P0394: Bard-prophet stopped without turning. &#x201C;More than one man can bear, it would seem.&#x201D;
+- P0395: &#x201C;Then tell me how a man becomes so wise.&#x201D;
+- P0396: &#x201C;By suffering,&#x201D; Bard-prophet said. &#x201C;And by discovering that suffering does not make a man wise unless he is willing to learn the right lesson from it.&#x201D;
+- P0397: Thomas stepped closer. Rain shone in his hair. &#x201C;Have you seen the Storm of the Worlds?&#x201D;
+- P0398: At last Bard-prophet looked at him. His expression held neither pride nor the pleasure of a teller admired for his tale. &#x201C;There are many things a man wishes he has not seen.&#x201D;
+- P0399: &#x201C;Was it beautiful?&#x201D; Thomas asked.
+- P0400: &#x201C;Yes.&#x201D;
+- P0401: The answer disturbed Thomas more than any description of monsters. &#x201C;Then why regret it?&#x201D;
+- P0402: &#x201C;Because beauty invites love, and love can be twisted into hunger to possess. The Storm shows a man worlds he was not given. Some return grateful for their own. Some return unable to forgive any boundary.&#x201D;
+- P0403: Thomas looked toward the river, where rain troubled the black surface. &#x201C;And which kind were you?&#x201D;
+- P0404: Bard-prophet tightened the strap around his lute. &#x201C;I am still deciding.&#x201D;
+- P0406: Thomas should have let him go. Instead he asked the question already ruling him. &#x201C;Do you fear what might happen if the Dreadful King seeks this world again?&#x201D;
+- P0407: Bard-prophet drew his cloak around the lute. &#x201C;No world is safe from his wrath.&#x201D; He walked toward the river and vanished behind the rain. Thomas never saw him again, though for the rest of his life he would remember the exact cadence of that warning and wonder whether it had been given to save him or to summon him.
+
+## Source Chapter 02 Chapter One: A Demon from Our Past
+
+- P0426: The guard struck Christian behind the ear. White light flashed across his vision. &#x201C;You were ordered to release it.&#x201D;
+- P0427: &#x201C;It would have broken,&#x201D; Christian said.
+- P0428: &#x201C;The stone?&#x201D;
+- P0429: Christian looked at Tomas&#x2019;s bleeding hands. &#x201C;Yes.&#x201D;
+- P0438: Christian did not know who this man was, but he would describe him only as &#x201C;The Teacher.&#x201D;
+- P0440: &#x201C;Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are those who mourn, for they shall be comforted. Blessed are the meek, for they shall inherit the earth. Blessed are those who hunger and thirst for righteousness, for they shall be filled. Blessed are the merciful, for they shall obtain mercy. Blessed are the pure in heart, for they shall see God. Blessed are the peacemakers, for they shall be called children of God. Blessed are those who are persecuted for righteousness sake, for theirs is the kingdom of heaven.&#x201D;
+- P0447: An Egyptian queen whose brother had died in the last battle demanded that the essence be destroyed. &#x201C;If it can feel pain, let it feel the pain it gave us. If it can die, let it die before another mother must learn its name.&#x201D; Across the table an Arabian king warned that every failed attempt to destroy a spirit had strengthened its attachment to the physical world. Vengeance, he said, was not a method.
+- P0448: An English lord proposed a vault below the royal fortress. Bard-prophet asked how many keys the lord would make, how many guards would know the route, and what ambition might be offered to the least contented among them. &#x201C;Every prison built by men,&#x201D; he said, &#x201C;already contains the idea of its own escape.&#x201D;
+- P0449: &#x201C;Then we must remove it from the reach of men,&#x201D; Bard-prophet continued. &#x201C;I have crossed between worlds by a grace I did not earn. There are realms made barren by ancient judgment, places where no mortal kingdom stands. Send the essence beyond this world and bind it there. Distance will become another wall.&#x201D; He spoke with confidence because the council required confidence. He did not tell them that the Storm never showed the whole of any destination.
+- P0450: The Egyptian queen struck the table with her palm. &#x201C;You say barren. Do you mean empty, or only empty of people you have met?&#x201D; The question divided the chamber. Some feared the demon more than they feared an unseen world. Others refused to purchase safety with the lives of strangers. Their argument no longer concerned magic. It concerned which unknown souls could be treated as expendable.
+- P0451: King Charles raised one hand. The room quieted by degrees. &#x201C;Bard-prophet, if we follow you, speak without the language of legend. What do you know? What do you assume? And what will happen if your assumption is wrong?&#x201D;
+- P0452: &#x201C;I know that spiritual prison-worlds exist because I have entered three,&#x201D; Bard-prophet said. &#x201C;I know that an unbodied spirit can be carried through the Storm if it is fixed to a vessel. I assume the world I have observed is empty. If I am wrong, then we will have carried our war to people who never declared it.&#x201D;
+- P0455: &#x201C;Before you condemn a world, bury a demon, or appoint another committee to discuss the proper length of the shovel,&#x201D; he said, &#x201C;I ask one word.&#x201D;
+- P0456: &#x201C;One word from you has descendants,&#x201D; the English lord muttered. &#x201C;But speak.&#x201D;
+- P0457: Wayward Prince rested both hands on the table. &#x201C;Thomas was my friend. The demon entered him by offering the corrupted form of something he wanted. It took my kingdom through people who believed they were saving it. My father exiled me. My daughter Ruth paid for our mistakes. I have earned the right to recognize a bad solution, and every solution in this room is presently competing for the honor.&#x201D;
+- P0459: The skeptical councilor leaned back. &#x201C;And what miracle have you carried in your pocket, Your Highness?&#x201D;
+- P0460: &#x201C;Not a bottle, if that disappoints you. Bottles are notorious for being opened by fishermen, children, and men who have been told not to open bottles.&#x201D;
+- P0462: Bard-prophet turned on the council. &#x201C;He held the western line after every banner around him fell. Hear him as you would demand to be heard.&#x201D;
+- P0463: Then he faced his friend. &#x201C;What have you found?&#x201D;
+- P0465: &#x201C;In the archives beneath my father&#x2019;s chapel,&#x201D; the Prince said, &#x201C;I found records of an incantation older than our present kingdoms. It does not destroy a spirit or merely build walls around it. It joins the spirit to a chosen vessel so that its movement becomes the vessel&#x2019;s movement.&#x201D;
+- P0467: &#x201C;The spell is called the Binding of the Tormentor,&#x201D; Wayward Prince said. &#x201C;If it succeeds, the Eighth King will be trapped within this amulet. If the amulet is sent to the prison-world, the demon goes with it.&#x201D;
+- P0468: The English lord stared at the object. &#x201C;And if the amulet breaks?&#x201D;
+- P0469: &#x201C;Then the spirit is released,&#x201D; the Prince answered. &#x201C;I have not brought you a harmless answer. Harmless answers are popular because they require no courage and exist nowhere.&#x201D;
+- P0471: &#x201C;The caster must hold the whole structure of the spell in mind while the spirit fights to enter his fear,&#x201D; Wayward Prince said. &#x201C;A broken line can kill the caster. A reversed line can bind the caster instead. Even a correct performance causes pain in body and soul. The binding has been attempted seven times in the records I found.&#x201D;
+- P0472: &#x201C;How many times did it succeed?&#x201D; asked the Egyptian queen. Wayward Prince&#x2019;s mouth tightened. &#x201C;The records call four of them successes. The records were written by people who did not have to live afterward with what success meant.&#x201D;
+- P0473: Bard-prophet bent over the copied signs. &#x201C;The pattern is coherent. The outer circle prevents possession. The inner invocation fixes identity. But where did your father&#x2019;s priests obtain this?&#x201D;
+- P0474: &#x201C;That page had been removed.&#x201D; Wayward Prince met his eyes. &#x201C;Which is why I would rather you distrust the spell now than worship it later.&#x201D;
+- P0475: The old playfulness had left him. Without it, he looked younger and far more tired. &#x201C;I brought the amulet because the essence is already loosening its chains. We have little time, but little time is not permission to lie.&#x201D;
+- P0476: Bard-prophet read the incantation once in silence. &#x201C;The Binding of the Tormentor,&#x201D; he said. He recognized elements from three schools of magic that were never meant to be joined. That impossible union frightened him. It also awakened the scholar&#x2019;s hunger he had mistaken many times for vocation.
+- P0478: &#x201C;The spell bends distance by naming the prisoner, the vessel, and the destination as one thing,&#x201D; Bard-prophet explained. &#x201C;For several hours the caster becomes the bridge. Concentration cannot be broken. If the prisoner discovers a hidden contradiction in the caster, it will use that contradiction as a door.&#x201D;
+- P0479: Wayward Prince touched the amulet with two fingers. &#x201C;Then the caster must not pretend he has no contradictions.&#x201D;
+- P0480: &#x201C;Candor will not remove the danger,&#x201D; Bard-prophet said. &#x201C;The body may fail. Memory may fracture. The spirit may survive with some faculty burned away. Whoever undertakes this must accept that there may be no visible glory - only a corpse beside an amulet that remains empty.&#x201D;
+- P0481: The Egyptian queen asked the question no one else had wanted to form. &#x201C;Did your daughter die obtaining this?&#x201D;
+- P0482: Wayward Prince looked at the vacant chair at last. &#x201C;Ruth died because the demon taught people I loved to call cruelty obedience. The amulet did not kill her. But if I use her death to make you agree with me, then I have learned the demon&#x2019;s language.&#x201D; He drew a breath. &#x201C;Judge the spell by the truth, not by my grief.&#x201D;
+- P0484: Bard-prophet rose. The decision entered him before wisdom had finished speaking. &#x201C;No. You found the spell. I have spent my life studying the forces it joins. If anyone can survive the bridge, it is I.&#x201D;
+- P0485: &#x201C;That is not an argument,&#x201D; Wayward Prince said quietly. &#x201C;It is confidence wearing the clothes of duty.&#x201D;
+- P0486: &#x201C;Perhaps,&#x201D; Bard-prophet replied. &#x201C;But knowledge creates an obligation. I know the necessary arts, and I am Protector of this realm. I will not ask another soul to bear a danger I understand better.&#x201D; He did not add that he also could not endure another failure he lacked the power to correct.
+- P0488: Wayward Prince nodded at last, but there was no admiration in it. &#x201C;Then I will stand beside the circle. If you begin to lie to yourself, I will be near enough to say so.&#x201D;
+- P0489: King Charles returned to the question of the destination. &#x201C;You have observed this prison-world, Bard-prophet. Swear before this council that you found no living people there.&#x201D;
+- P0490: Bard-prophet looked from the amulet to the rain beyond the high windows. &#x201C;I found no one,&#x201D; he said. It was the precise truth and not the whole truth. He had not searched every shore. The council approved preparations for the ritual, and the first error of the next age entered the record as a unanimous act of wisdom.
+- P0502: A man at the rear of the basement took a government prayer-card from his pocket and held it beyond the pale circle. The printed cross darkened. He moved it inside the circle, and the ink returned to ordinary black. &#x201C;The watchers have lost us,&#x201D; he said.
+- P0503: &#x201C;For now,&#x201D; Natalie answered. &#x201C;Do not give a temporary mercy the name of certainty.&#x201D;
+- P0504: From inside her coat she unfolded the surviving manuscript. &#x201C;Weary with toil,&#x201D; she said, touching the opening line. &#x201C;He wrote this before our rulers burned his plays and killed him. They believed death would finish the sentence.&#x201D; She looked around the circle. &#x201C;It did not.&#x201D; Then she began to read.
+- P0521: When Natalie spoke the final line, no one hurried to praise it. The poem had entered the room too completely for that. Their bodies had worked all day for the Dominion; now the poem named the second labor, the journey of the mind toward someone absent. The young machinist beside Natalie closed his eyes. An older woman repeated &#x201C;no quiet find&#x201D; as though the words had discovered her rather than the other way around.
+- P0522: A third listener, barely seventeen, asked why the poet had written of a person absent from him. &#x201C;Because absence has weight,&#x201D; Natalie said. She glanced toward the Lothen. &#x201C;And because a tyrant can regulate where your body goes more easily than where your love goes.&#x201D;
+- P0523: &#x201C;Is that why you keep dreaming of someone?&#x201D; the older woman asked.
+- P0524: Natalie&#x2019;s hand tightened around the pages. She had told none of them about the red-brown-haired man in the Storm. &#x201C;Tonight is not about my dreams.&#x201D;
+- P0526: The Lothen dimmed once. Natalie folded the pages but did not dismiss the gathering. &#x201C;Tell me what they fear in this,&#x201D; she said. One friend answered, &#x201C;That a prisoner can travel while lying still.&#x201D; Another said, &#x201C;That darkness can be made beautiful without pretending it is light.&#x201D; Natalie listened. The Dominion gave them conclusions and demanded repetition; here, disagreement itself became proof that their minds remained alive.
+- P0527: &#x201C;Tonight the light of our world is fading,&#x201D; Natalie said. &#x201C;I will not insult you by promising that words alone can stop soldiers. But soldiers have burned libraries for a reason. A sword can force the mouth to silence; it cannot decide what a remembered line will become inside the person who carries it. Learn one line. Give it to someone you trust. If every page is taken, we will become the pages.&#x201D;
+
+## Source Chapter 03 Chapter Two: Christian&#x2019;s Arrival Through the Fire and the Flames
+
+- P0540: Suddenly, without warning, just as the dream had begun, it began to fade with water flooding the coffee shop the entire coffee shop was submerged in the Storm of the Worlds, and Natalie briefly saw glimpses into other realities and worlds, until suddenly she returned to sleep, and quickly found herself in her own reality, the smog-filled light leaking in through her bedroom window, and she awoke, wondering if there was any truth to the dream, forgetting that she was actually feeling and seeing and tasting and hearing things and was not simply dreaming but was really there. Nonetheless, she convinced herself it was a true dream and nothing more. The memory of the coffee shop and lively conversations she listened to lingered in her mind for a few moments, but then she convinced herself that this &#x201C;dream&#x201D; was nonsense, in her heart, deep down would fuel her quiet determination to break free from the Dominion&#x2019;s all-consuming grasp.
+- P0542: &#x201C;All of your concerns are valid, but more importantly I must tell you about the Dreadful King&#x2019;s persuasive power of temptation and manipulation.&#x201D; Wayward Prince then began to describe tales from the Scriptures, misdeeds which he ultimately attributed to the Dreadful King of Hell.
+- P0543: &#x201C;First, there was that one time the demon convinced a young man to trade his entire birthright for a bowl of stew. Can you believe it? Who in their right mind would trade a birthright! For stew! And that&#x2019;s not all, not even the worst of it. There was that time he tempted a group of people to build a great tower to foolishly try to reach heaven, but told him to make it all wrong. The plans had flaws by design that were put there on purpose by this dastardly demon! And what do you expect? The tower came tumbling down like the walls of Jericho and killed everyone inside! And we shall not forget that time he managed to convince a man to betray his friends and family for a few measly pieces of silver! In fact, this last case happened multiple times. How unoriginal!&#x201D;
+- P0545: &#x201C;I must speak of the war in Heaven, which led the Dreadful King to become so very wrathful, seeking domination or destruction of all worlds, if only he could enter them all in tangible form,&#x201D; Bard-prophet spoke those words a solemn declaration. &#x201C;His treachery and his cunning caused him to even betray those who believed in him, neigh, even worshipped him, offering them always false promises of power, only to brazenly betray them and completely destroy them without mercy in the end.&#x201D;
+- P0548: Bard-prophet then spoke of the Crown of King David, a magical artifact that all in the room knew well and its power was so immense that even when simply mentioned in the course of solemn conversation its magic could be somehow felt throughout the room. &#x201C;The Crown of King David is the only object or weapon with the power to defeat the Dark Lord.&#x201D; As the Bard-prophet spoke these words the magic invoked by the object caused lights in the room to go out momentarily but then they came flickering back to life a moment later. All in the room were shocked but Bard-prophet shouted at them, advising them not to fear, before continuing his presentation. &#x201C;As you all know in an epic battle, the Dreadful King of Hell was almost permanently defeated. However, as you see he took the Crown, from&#x2026;the little one who wielded it and banished the Crown to Barbelo where it remains to this day, Barbelo is a dangerous realm frequented by angels, torn by eternal warfare between the forces of the Eighth King of Hell and those who follow the angels of God. It is indeed a place where the very fabric of existence sinks into itself, a merging of universes in a way into one plane. This is why in this place you will find an endless library with mile-high shelves of books as far as the eye can see. Not far from here is a vast desert, and a rainforest, all somehow within a mile&#x2019;s walk. There the Crown remains and we, not even I, have any way to enter this realm, I assure you. I have tried for many years to find a way to enter it, but the key to finding an entrance is lost to time, like the sands of the desert of Barbelo, it would be like finding a single specific grain with no knowledge of where to start. Impossible! Which is why I have such trust in the Wayward Prince&#x2019;s plan. Nothing happens by accident. We are all of us here in this place for a reason, the tides of the worlds have brought us here, at long last and we must stand together against a force that would destroy all that we hold dear. A brutal force.&#x201D; Bard-prophet paused and then continued to detail the traditional understanding of the Eighth King of Hell&#x2019;s horrific actions. &#x201C;He is known for the brutal methods with which he treats his victims, decapitating them without mercy.&#x201D; Bard-prophet said, his voice trembling. &#x201C;This demon possesses terrifying attributes and powers, and he has caused immeasurable suffering throughout the worlds.&#x201D;
+- P0549: Bard-prophet paused again before adding. &#x201C;Some know him by another name but I dare not speak it here, because the simple mention of it can summon the very devils we seek to defeat.&#x201D;
+- P0555: The council had survived visitors who promised rescue and delivered possession. Suspicion traveled around the room faster than explanation. Christian saw it in the tightening hands and shifting feet. He lifted his empty palms. &#x201C;I don't know where I am,&#x201D; he said. &#x201C;I don't know how I came here. But if any of you intend to send me back, allow me one minute before you do.&#x201D;
+- P0557: &#x201C;That mark,&#x201D; the Prince said. &#x201C;Did you choose it?&#x201D; Christian looked down. The question itself was strange; no guard had ever imagined consent mattered. &#x201C;No. Every slave receives one.&#x201D;
+- P0559: Wayward Prince caught the blow on his own blade. &#x201C;Stay your hand.&#x201D; His voice had none of its tavern music. &#x201C;The mark of a jailer is not evidence against the prisoner.&#x201D;
+- P0560: The two swords remained locked. Bard-prophet studied the water spreading from Christian's clothes and the charred outline left where the portal had closed. &#x201C;Lower your weapons,&#x201D; he said. &#x201C;If deception brought him, questioning may uncover it. Murder will uncover nothing.&#x201D; One blade after another returned to its sheath, although no face became friendly.
+- P0562: Wayward Prince took him to a smaller chamber with one door, two chairs, a basin of water, and a window overlooking fields damaged by war. &#x201C;This is an interrogation,&#x201D; the Prince said, pouring water into a cup. &#x201C;But thirst makes men answer the wrong questions, so drink first.&#x201D;
+- P0563: &#x201C;Who are you?&#x201D;
+- P0564: &#x201C;Christian Ehrlichman.&#x201D; He gave only the name. In the Dominion a biography was an inventory of what could be threatened.
+- P0565: &#x201C;Christian,&#x201D; Wayward Prince repeated. &#x201C;A dangerous name to carry beneath that sigil.&#x201D;
+- P0566: &#x201C;I didn't choose the sigil.&#x201D;
+- P0567: &#x201C;You may discover that I am more interested in what a man chooses after a mark has been forced upon him.&#x201D; The Prince sat opposite him. &#x201C;Tell me how it was done.&#x201D;
+- P0568: &#x201C;My country was Canada. The Dominion took it when I was young.&#x201D;
+- P0569: &#x201C;Canada,&#x201D; the Prince said carefully, as if testing a word from an unknown language. &#x201C;I know no kingdom by that name.&#x201D;
+- P0570: Christian described the surrender, the labor trains, the monument to Peter, and the branding rooms where children learned not to look at one another. He did not embellish. The plain facts sounded impossible enough. &#x201C;Those who resisted were killed. Those who lived were marked. I never learned what the symbol meant.&#x201D;
+- P0571: Wayward Prince turned Christian's arm toward the window. &#x201C;It is the sign of the Dreadful King of Hell, the same power that entered my friend Thomas and broke my kingdom. I cannot promise that our worlds obey the same history. I can tell you that your oppressor is older than the government built in his name.&#x201D; He released Christian's arm. &#x201C;That is knowledge, not yet friendship.&#x201D;
+- P0572: &#x201C;Good,&#x201D; Christian said. &#x201C;Where I come from, men who call you friend too quickly are usually writing a report.&#x201D; The Prince's surprise became a brief laugh. Christian looked through the window at scorched fields turning green along their edges. &#x201C;Tell me what happened here. Then tell me why this place looks wounded and still alive.&#x201D;
+- P0574: The Prince noticed. &#x201C;You may inspect it for politics. I have found none.&#x201D;
+- P0575: Christian turned the apple in his hand. &#x201C;Where I come from, gifts create debts.&#x201D;
+- P0576: &#x201C;Where I come from, too. The trick is to offer gifts badly enough that no one mistakes you for a banker.&#x201D;
+- P0578: &#x201C;It would seem,&#x201D; said the Prince, &#x201C;that the same demon who has wrought destruction upon your world has also brought devastation to ours.&#x201D;
+- P0579: &#x201C;How can the same demon act in two different worlds?&#x201D; Christian asked. &#x201C;If he is imprisoned here, who rules mine?&#x201D;
+- P0580: Wayward Prince did not pretend to possess an answer. &#x201C;Perhaps one spirit wears more than one face. Perhaps time touches the worlds in a different order. Perhaps what we bound was only the part of him that entered Thomas. I have learned to distrust any sentence beginning with &#x2018;even a demon cannot.' His power is not almighty, but I do not yet know the shape of its limits.&#x201D;
+- P0583: &#x201C;Are you afraid of what comes next?&#x201D; the Prince asked.
+- P0584: &#x201C;Yes,&#x201D; Christian said. &#x201C;But fear is familiar. What unsettles me is having choices. I don't yet know whether I have the tools to use them.&#x201D;
+- P0585: &#x201C;A tool does not make a man free,&#x201D; Wayward Prince replied. &#x201C;It gives his intention a way to enter the world. We shall begin with food, sleep, and questions. Grand destinies are often improved by breakfast.&#x201D;
+- P0588: Christian kept waiting for someone to demand their work papers. &#x201C;Who assigns them?&#x201D; he asked.
+- P0589: &#x201C;Assigns whom?&#x201D;
+- P0590: &#x201C;The roofers. The baker. The woman selling onions.&#x201D;
+- P0591: &#x201C;Need, hunger, payment, pride, family, debt, vocation, vanity,&#x201D; Wayward Prince said. &#x201C;Freedom has many supervisors. The difference is that most can be argued with.&#x201D;
+- P0592: They entered a cookshop where a widow served stew to soldiers and refugees from the same pot. Christian tried to hand back the bowl after three mouthfuls, certain that consuming more than the labor ration would deprive someone else. The widow pushed it toward him. &#x201C;You are thin enough to be a theological error,&#x201D; she said. &#x201C;Finish.&#x201D;
+- P0593: Wayward Prince covered a smile with his cup. Christian ate slowly. Meat, carrot, and salt tasted almost violent after years of gray broth. He thought of Tomas at the labor camp and felt shame at enjoying what his companion could not. The Prince seemed to understand. &#x201C;Gratitude and guilt are cousins,&#x201D; he said. &#x201C;They resemble each other until one asks what they make you do.&#x201D;
+- P0594: &#x201C;What should gratitude make me do?&#x201D;
+- P0595: &#x201C;Remember the cook. Remember the empty bowl. When you possess enough to feed another person, do not call the bowl yours.&#x201D;
+- P0596: Outside, bells announced evening prayer rather than curfew. Christian stopped beneath them. &#x201C;This world is not free of suffering.&#x201D;
+- P0597: &#x201C;No,&#x201D; Wayward Prince said. &#x201C;That is why you must not worship it merely because it is kinder than your prison. A freer world can still betray itself. Mine did.&#x201D;
+
+## Source Chapter 04 Chapter Three: The Magic of the Storm
+
+- P0606: &#x201C;Is this your ship?&#x201D; she called over the wind.
+- P0607: He turned with a gentle smile. &#x201C;Nothing in the Storm belongs to one traveler for long. I am called Ship-wrecked Soul. I have crossed these waters in search of truth, though truth has not always welcomed the search.&#x201D;
+- P0608: Natalie kept one hand near the portable Lothen beneath her coat. &#x201C;That sounds like the sort of answer given by someone who prefers not to give his name.&#x201D;
+- P0609: His smile deepened without becoming offended. &#x201C;And that sounds like the caution of a woman who has lived where names become evidence. You are right to be careful. A regime that burns poems teaches its enemies to read omissions.&#x201D; Natalie went still. She had not mentioned the poems, the Dominion, or herself.
+- P0610: &#x201C;How do you know where I come from?&#x201D; she asked. Ship-wrecked Soul looked toward a flash of lightning. Within it Natalie saw the factory floor for less than a second. &#x201C;The Storm remembers what touches it. Your world has wounded these waters for many years.&#x201D; He spoke of the sea as the first passage between created worlds, a place where realities approached one another without becoming one. Much of what he said answered things Natalie had observed. The accuracy made the unanswered part more dangerous.
+- P0611: As they spoke, the waves around the ship quieted. &#x201C;Tell no one about me yet,&#x201D; Ship-wrecked Soul said. &#x201C;Not because knowledge is evil, but because frightened rulers make prisons out of incomplete truths. Decide what you believe before another person decides it for you.&#x201D; The warning resembled every lesson Natalie had learned under the Magisterium, except that it flattered her independence. That resemblance persuaded her.
+- P0612: &#x201C;For how long?&#x201D; she asked. &#x201C;A secret without an end becomes another master.&#x201D; Ship-wrecked Soul inclined his head as though she had pleased him. &#x201C;Until we meet again, Natalie.&#x201D;
+- P0620: Natalie returned to the abandoned basement with three salvaged reports and a ledger stolen from the factory office. The young machinist from the reading group watched her arrange them beside the dormant Lothen. &#x201C;Is this another poem?&#x201D; he asked.
+- P0621: &#x201C;It may be another kind of poem. The Magisterium calls these outbreaks of shared delusion.&#x201D; She pointed to dates separated by decades. &#x201C;But the witnesses in Ontario, New York, Scotland, and Brazil all describe the same lightning and the same taste of salt. Official language changes when officials need to hide a pattern. They have changed this language five times.&#x201D;
+- P0622: The older woman traced one censor's line with a bent finger. &#x201C;Why keep the reports if they want the events forgotten?&#x201D;
+- P0623: &#x201C;Because a government must record what it denies in order to punish the people who remember it.&#x201D;
+- P0625: &#x201C;You found something,&#x201D; the machinist said.
+- P0627: Before they left, the older woman asked Natalie what the Storm wanted. &#x201C;I don't know that it wants anything,&#x201D; Natalie replied. &#x201C;A road is not responsible for every traveler. A book is not responsible for every reader. We should be careful whenever someone speaks as though the Storm itself has chosen his interpretation.&#x201D; The advice was meant for her friends. Only afterward did she hear how urgently she needed it herself.
+- P0630: Half-confused, half out of her mind she asked hesitantly &#x201C;Is it possible, for me to stay here forever? I&#x2019;ve never seen people having fun and drinking like this before?&#x201D;
+- P0631: Regardless of how out of place Natalie looked after appearing without warning on a barstool, Bard-prophet approached her and said, &#x201C;That will never be possible&#x2014;not as long as this war rages against your world and mine. Even now, the Dreadful King of Hell and his armies rage against us.&#x201D;
+- P0633: &#x201C;I don&#x2019;t understand,&#x201D; Natalie murmured, her heart filled with deep apprehension at the weight of this revelation. &#x201C;What demon? And why is he waging war against us?&#x201D;
+- P0634: Bard-prophet sighed and said, &#x201C;Not all creatures are good, some seek destruction of all worlds, and revenge, when they are given power, they will stop at nothing to achieve it, but there is hope if only we raise arms to fight against it.&#x201D;
+- P0635: Just as Natalie was trying to understand not only the sights and sounds of clanking tankards and music and dancing around her but also the dire circumstance she was learning about, in strode Wayward Prince, dressed in his normal flamboyant garb. His boisterous laughter filled the room and was infectious as he joined the party, and raised a toast to the patrons of the tavern. &#x201C;Here! Here! To a night we&#x2019;ll never remember! And friends we&#x2019;ll never forget!&#x201D;
+- P0639: Charles II of England, the Leader of the Alliance stood in the center of the room, in front of his throne, a commanding figure whose presence drew everyone&#x2019;s attention. Bard-prophet approached and the King asked about Natalie, Bard-prophet explained everything that Natalie had told him, that she was from another world like Christian was, the same world, controlled by the Demon, they had fought and sacrificed so long to defeat. The topic of the War of the Consuming Fire came up again and Charles said to Natalie, &#x201C;You will learn much of our world, and the war that devastated it, the Demon that plagues us both is full of deceit, and as I feared, he will lead to the downfall of all worlds.&#x201D;
+- P0642: Eventually, the King addressed Natalie directly saying &#x201C;These tidings must be overwhelming for the soul of someone from another world. I know you have your troubles. And our intention was never to burden your heart further.&#x201D;
+- P0644: The King then continued speaking &#x201C;Understand please we have the same enemy and we are doing everything in our power to heal this world from the vicious wounds inflicted upon it by the Eighth King of Hell and there is a chance for a brighter future.&#x201D;
+- P0646: At the war council, King Charles spoke of a dream that had returned for seven nights. &#x201C;A figure bearing Saint Michael's armor commanded me to erase every memory of the Dreadful King. He said the Binding will fail unless the name, the war, and all knowledge of the enemy are removed from the minds of men.&#x201D; The King spoke with conviction, but his right hand closed and opened against the arm of the throne as though some part of him resisted the words.
+- P0647: Natalie listened to the sentence rather than the title attached to it. &#x201C;Did the figure say erase the evil,&#x201D; she asked, &#x201C;or erase the knowledge of the evil?&#x201D;
+- P0648: Bard-prophet turned toward her. The difference had reached him too. &#x201C;Knowledge can summon pride,&#x201D; he said slowly, &#x201C;but ignorance can make the same crime possible again.&#x201D;
+- P0649: The King's adviser stepped forward before Charles answered. He was called by different names in different records, and none of those who later described the room agreed upon his face. From his sleeve he produced an invocation already written. &#x201C;The distinction is needless,&#x201D; he said. &#x201C;When the name disappears, the path by which the demon returns disappears with it. I can join this charm to the Binding.&#x201D;
+- P0650: Natalie asked what else the charm would remove: grief, testimony, the names of the dead, the knowledge needed to recognize another possession. The adviser answered each question with the same calm phrase. &#x201C;Only what must be forgotten.&#x201D;
+- P0651: King Charles raised his voice. &#x201C;I will trust Saint Michael above our fear. The spells will be combined.&#x201D; Yet the command sounded less like a decision than a line he had been compelled to repeat.
+- P0654: Wayward Prince entered, saw the page, and raised one eyebrow. &#x201C;Combining unknown spells under a deadline. At last, a plan worthy of every cautionary tale ever written.&#x201D;
+- P0655: Bard-prophet did not smile. &#x201C;The King believes Saint Michael commanded it.&#x201D;
+- P0656: &#x201C;Then Saint Michael will survive one honest question,&#x201D; the Prince replied. &#x201C;Did you hear the command?&#x201D;
+- P0657: &#x201C;No.&#x201D;
+- P0658: &#x201C;Nor did I. We have a frightened king, an adviser with a prepared answer, and a spell that asks the world to surrender its memory. I do not call that divine light. I call it convenient.&#x201D;
+- P0659: Bard-prophet folded the page. &#x201C;If I refuse now, the essence may escape before another binding can be prepared. If I obey, I may protect the future by wounding its memory.&#x201D;
+- P0660: &#x201C;Then do not pretend either choice is pure,&#x201D; Wayward Prince said. &#x201C;Choose, and remember that you chose.&#x201D; Bard-prophet kept the invocation. His doubt did not vanish; it became the burden he believed only he was strong enough to carry.
+- P0671: Natalie spoke first. &#x201C;Show me your arm.&#x201D;
+- P0672: Christian did not move. &#x201C;That is a strange introduction.&#x201D;
+- P0673: &#x201C;In our world it would be a dangerous one. Here it may be the only proof I have.&#x201D; She pulled back her own sleeve. The broken-cross sigil was smaller on her arm but formed from the same burned lines.
+- P0674: Christian exposed his mark. For a moment they compared the injuries the way travelers might compare documents at a border. &#x201C;Ontario,&#x201D; he said.
+- P0675: &#x201C;New York.&#x201D;
+- P0676: &#x201C;The monument works?&#x201D;
+- P0677: &#x201C;Book-pulp factory.&#x201D; Natalie studied the charcoal beneath one of his fingernails. &#x201C;You write.&#x201D;
+- P0678: He looked at her too quickly. &#x201C;How did you know?&#x201D;
+- P0679: &#x201C;A laborer cannot keep charcoal there by accident. I read.&#x201D;
+
+## Source Chapter 05 Chapter Four: A Reunion in Flesh and Blood
+
+- P0685: &#x201C;You're from the Dominion,&#x201D; Natalie said. It was not a question. &#x201C;Show me something the Dominion would rather you forget.&#x201D;
+- P0686: Christian considered her before answering. &#x201C;Children used to play a game called laser tag. The lights were red and blue, and for an hour being hunted was supposed to be fun.&#x201D; The memory sounded absurd in a city built of stone. &#x201C;My name is Christian.&#x201D;
+- P0687: Natalie's suspicion softened. &#x201C;Natalie.&#x201D; She offered her hand, then almost withdrew it. Christian took it without pulling her closer.
+- P0688: &#x201C;It is incredible to meet someone from home here,&#x201D; he said. &#x201C;But I do not want to make you into an answer before I know what questions you carry.&#x201D;
+- P0692: &#x201C;My new friends,&#x201D; he said, &#x201C;I see you have survived an entire conversation without a sword being drawn. You are already improving our politics.&#x201D; His grin faded as he looked across the burned fields. &#x201C;You should know what happened here. Beauty without history is only scenery, and we have paid too much for these ruins to become scenery.&#x201D;
+- P0694: &#x201C;The skies turned black,&#x201D; Wayward Prince said. &#x201C;The ground shook, and men called the shaking victory whenever it killed the people they had been taught to hate. We defeated the body our enemy wore. We did not defeat the appetite that made room for him.&#x201D;
+- P0695: His thumb rubbed the pale place where a ring had once rested. Natalie noticed the gesture and looked away to give his grief privacy. Christian had no child and did not pretend to understand the loss. He said only, &#x201C;I am sorry for Ruth.&#x201D;
+- P0696: Wayward Prince attempted a smile. &#x201C;She would be offended by how solemnly I tell the story. She once informed a bishop that his hat resembled a frightened cake.&#x201D; The joke reached the air and fell. This time he did not rescue it with another.
+- P0698: At last the Prince lifted an abandoned tankard, discovered it empty, and regarded this as a personal betrayal. &#x201C;I must repair two disasters: the future of the worlds and the condition of this cup. I shall begin with the one that has ale.&#x201D; He left them, but the humor no longer concealed the cost of his history.
+- P0699: Christian and Natalie watched him cross the square. &#x201C;He jokes when the truth gets near him,&#x201D; Natalie said. Christian nodded. &#x201C;So do people at the camp. The difference is that his jokes are louder.&#x201D; When they resumed their conversation, there was more trust between them because neither had promised that trust would conquer every obstacle.
+- P0702: &#x201C;The books recognize something in you,&#x201D; he said.
+- P0703: Natalie drew back her hand. &#x201C;Books do not recognize people.&#x201D;
+- P0704: &#x201C;Ordinary books do not. Nor does ordinary fire refuse to burn a page. Magic is often an old relationship whose rules have been forgotten.&#x201D; Bard-prophet approached no closer. &#x201C;Some mages placed descendants in many worlds. Crossing the Storm can awaken what distance kept quiet.&#x201D;
+- P0705: &#x201C;Then it was mine before I came here?&#x201D;
+- P0706: &#x201C;Perhaps. But inheritance is not permission. Power does not become good merely because it answers you.&#x201D;
+- P0707: Natalie looked at the illuminated histories. &#x201C;Men are capable of darkness without magic.&#x201D;
+- P0708: &#x201C;Yes,&#x201D; Bard-prophet said. &#x201C;Which is why magic reveals character more often than it repairs it. Learn what your gift does when you are afraid, angry, praised, or certain that you alone are right. Those are the hours in which every power seeks its true master.&#x201D;
+- P0710: The following afternoon Bard-prophet brought Natalie back to the bookshop after the owner closed the shutters. He placed three volumes on a table: a prayer book, a military chronicle, and a collection of songs whose author had died unnamed. &#x201C;Light the words,&#x201D; he said.
+- P0711: Natalie extended one hand. Blue radiance crossed the prayer book first, then stopped at the chronicle. &#x201C;It refuses.&#x201D;
+- P0712: &#x201C;Magic does not refuse. It reveals a relation you have not understood.&#x201D;
+- P0714: &#x201C;It follows truth,&#x201D; she said.
+- P0715: &#x201C;A dangerous conclusion,&#x201D; Bard-prophet replied. &#x201C;It may follow your present judgment of truth. Those are not always the same thing.&#x201D;
+- P0716: He altered one line in the songbook with a piece of charcoal, exchanging mercy for victory. Natalie read the stanza twice. The meter failed around the substituted word, and the blue light stuttered at the place. &#x201C;Someone changed it.&#x201D;
+- P0717: &#x201C;How did you know?&#x201D;
+- P0718: &#x201C;The sentence still makes sense, but the song no longer does. The new word wants the line to end too soon.&#x201D;
+- P0719: Bard-prophet restored the original. &#x201C;Remember that. Falsehood rarely replaces an entire world at once. It changes one word whose consequences arrive several lines later.&#x201D;
+- P0720: Natalie thought of the King's adviser, who had treated erase the evil and erase the knowledge of evil as though they meant the same thing. She thought of Ship-wrecked Soul, whose warnings against manipulation always placed him beyond suspicion. &#x201C;Can magic identify a lie?&#x201D;
+- P0721: &#x201C;Not reliably. A liar may believe his words. A truthful sentence may be used toward an evil end. Your best defense is not a color around the letters. It is attention, humility, and people permitted to disagree with you.&#x201D;
+- P0723: Meanwhile Wayward Prince led Christian through the market toward an abandoned blacksmith's workshop. &#x201C;You spoke of lacking a tool,&#x201D; he said. &#x201C;I possess a tool whose principal defect is its enthusiasm.&#x201D;
+- P0724: He wrestled an iron case onto a table and spoke a magical password. Nothing happened. He tried a second and a third. &#x201C;The maker believed security meant humiliating the owner.&#x201D; On the fourth attempt the lock opened upon an empty case. Christian laughed before he could stop himself. Wayward Prince snapped his fingers three times, and a sword appeared above the case hard enough to dent the table.
+- P0725: Christian stared. &#x201C;You are giving me a sword I can summon?&#x201D;
+- P0726: &#x201C;That is the short and dangerously appealing version.&#x201D;
+- P0727: Wayward Prince lifted the weapon. &#x201C;It is called the Sword of Isaiah. My people say it was wielded by the prophet, though my people also improve stories whenever a plain history fails to sparkle. Whatever its first bearer, the sword has resisted dark enchantment for centuries.&#x201D; Flame moved along the blade without consuming it.
+- P0728: &#x201C;It answers a deliberate summons, not panic,&#x201D; he continued. &#x201C;It feeds upon hostile magic in the room, which means using it among friends requires care. It will not make you free, Christian. A weapon cannot do that. But this sword may keep another power from taking your freedom before you have chosen what to do with it.&#x201D;
+- P0739: As Christian paced, a figure bearing the signs of Saint Michael appeared in sudden light. &#x201C;The Binding will restrain the serpent, not destroy him. In confinement his vengeance will deepen. When he rises, follow the Song of the Sparrow. Victory will require a sacrifice that cannot be compelled.&#x201D; Then the figure vanished before Christian could test the message.
+- P0742: &#x201C;I saw the same figure,&#x201D; Natalie said. &#x201C;But agreement between our visions proves only that they share a source. It does not prove the source is holy.&#x201D;
+- P0745: &#x201C;We act on what we can verify,&#x201D; Natalie said. &#x201C;The Binding has begun. If stopping it may prevent the future we saw, we warn the King. If the warning is false, he can judge it with more knowledge than we have.&#x201D;
+- P0746: &#x201C;And if he refuses?&#x201D; Christian asked. Natalie picked up the portable Lothen and tested its fading light. &#x201C;Then we decide what obedience to truth costs when authority will not listen.&#x201D;
+- P0749: &#x201C;Your Majesty,&#x201D; Christian said, &#x201C;we ask you to halt the Binding of the Tormentor until the two messages attributed to Saint Michael can be examined.&#x201D;
+- P0750: The King's irritation sharpened into attention. &#x201C;You accuse my vision of being false?&#x201D;
+- P0751: &#x201C;I accuse all of us of being capable of deception,&#x201D; Natalie said. &#x201C;Bard-prophet has begun the ritual. That makes caution more urgent, not less.&#x201D;
+- P0753: &#x201C;The message said the demon will rise stronger,&#x201D; Natalie concluded. &#x201C;The forgetting charm may help that rise by removing every witness who could recognize him.&#x201D;
+- P0755: Christian said, &#x201C;If our vision is counterfeit, let Bard-prophet prove it. If yours is counterfeit, every hour makes the deception harder to undo.&#x201D;
+- P0757: &#x201C;I will not order the ritual broken from this room,&#x201D; he said. &#x201C;But you may go to the island with my seal. Bard-prophet must hear the contradiction and decide whether the spell can still be stopped safely.&#x201D;
+- P0762: Natalie caught his wrist. &#x201C;Look at the outer line.&#x201D; Where Christian saw flour, ash, and blood, she saw syntax: each sign depended upon the next. &#x201C;Breaking his concentration may not cancel the spell. It may open him.&#x201D;
+- P0764: Bard-prophet saw them without turning his head. Relief, fear, and resentment crossed his face. &#x201C;You should not be here.&#x201D;
+- P0765: &#x201C;Neither should that second invocation,&#x201D; Natalie said. &#x201C;The message to the King may be false.&#x201D;
+- P0766: Christian raised the royal seal. &#x201C;A second vision warned that the Binding will strengthen the demon's revenge and carry it into our world.&#x201D;
+- P0767: Bard-prophet's voice strained between ritual phrases. &#x201C;The spirit is halfway joined to the amulet. If I stop, it will seek the nearest living mind capable of holding it. Mine first. Then yours.&#x201D;
+- P0768: &#x201C;Can you finish the Binding without the forgetting charm?&#x201D; Natalie asked. Bard-prophet looked at the intertwined signs. &#x201C;Not now. I joined them at the King's command. Separating them would require beginning before the first word.&#x201D; His confession did not absolve him. It made the choice visible.
+- P0770: Natalie stepped to the edge of the circle and read the added invocation aloud. One phrase did not say that knowledge would sleep; it said that testimony would lose its hearers. &#x201C;The charm is designed to isolate the witnesses,&#x201D; she said. &#x201C;Bard-prophet, if you finish, leave a flaw. Preserve one path by which memory can return.&#x201D;
+- P0771: Wayward Prince arrived carrying the original archive page. He took in the blood, the floating amulet, and Christian's drawn sword. &#x201C;I see the plan has achieved its promised simplicity.&#x201D; Then his attention settled upon the corrupted line.
+- P0772: He did not congratulate Bard-prophet. He knelt outside the circle and placed the archive beside the altered charm. &#x201C;The binding name remains unchanged. The destination does not. Someone has taught this spell to choose a populated world.&#x201D;
+- P0775: &#x201C;Finish the Binding,&#x201D; Christian said, though the command tasted like defeat. &#x201C;Keep the flaw she found. We cannot free him here to prevent what he may do there.&#x201D; It was not the pure choice of a hero. It was the decision of a man who understood that refusing every compromised action could become another form of abandoning the living.
+- P0777: Wayward Prince stared at the motionless vessel. &#x201C;We bound what entered Thomas,&#x201D; he said. &#x201C;Do not let anyone say we have measured the whole of him.&#x201D;
+- P0778: His attempted smile failed. &#x201C;What have we done?&#x201D;
+- P0779: &#x201C;We chose against an immediate possession,&#x201D; Natalie said. &#x201C;We may have chosen another world's suffering. We do not honor that choice by calling it victory.&#x201D;
+- P0780: Wayward Prince rose with his father's grief and his daughter's name visible in the way he held himself. &#x201C;Then we prepare. We preserve what the charm tries to erase. And if the demon rises in their world, we do not leave them to pay our debt alone.&#x201D;
+- P0788: Tomas noticed the difference in him. &#x201C;You look as if you slept for a year.&#x201D;
+- P0789: &#x201C;I may have.&#x201D;
+- P0790: &#x201C;Was it restful?&#x201D;
+- P0791: Christian glanced toward the guard. &#x201C;No.&#x201D;
+- P0792: During the noon ration he drew the Binding's outer sign in spilled broth. Tomas watched him erase it with bread. &#x201C;What was that?&#x201D;
+- P0793: &#x201C;A mistake someone called wisdom.&#x201D; Christian could not explain the council, the amulet, or the other world without sounding mad. He began with what mattered. &#x201C;If the Magisterium says no life existed before Peter, it is lying. If it says the mark on our arms is protection, it is lying. And if it tells you forgetting will make you safe, remember that someone benefits from what you forget.&#x201D;
+- P0794: Tomas ate the piece of bread that had erased the sign. &#x201C;That is a large sermon for a spoonful of soup.&#x201D;
+- P0795: &#x201C;It was all I could afford.&#x201D;
+- P0798: &#x201C;If the world was made to forget,&#x201D; the young machinist said, &#x201C;why do you remember?&#x201D;
+- P0799: &#x201C;Because I was not entirely inside the world when the spell passed through it. Or because the spell failed. Or because someone left a flaw.&#x201D; Natalie thought of Bard-prophet struggling inside the circle. &#x201C;I don't know which answer is true.&#x201D;
+
+## Source Chapter 06 Chapter Five: The Haze of Regret
+
+- P0807: He stopped at the pear stall. "Your son was wounded at the western gate," he said. "His name is Aled. I bound his shoulder with the hem of my cloak.
+- P0808: The woman drew the basket closer to herself. "I have no son by that name, sir." A boy of twelve emerged from behind the stall carrying empty crates. The scar Bard-prophet remembered had vanished from the child's shoulder. The boy looked at him without recognition.
+- P0814: Wayward Prince sat at the end of the bar with a cup of beer and an untouched plate. When Bard-prophet entered, the Prince looked first at his face, then at the slight weight beneath his tunic. "You look," he said, "like a man who has won an argument with God and discovered the prize is another argument.
+- P0815: Bard-prophet sat beside him. "I am not in a humor for humor.
+- P0816: "Excellent. Then you cannot accuse me of competition." The Prince pushed the untouched bread toward him. "Eat.
+- P0818: The Prince's smile vanished. "You brought it here.
+- P0819: "I brought nothing.
+- P0820: "That answer would deceive a child who had been instructed to assist you." Wayward Prince lowered his voice. "Give it to the council guard. Better yet, divide the watch among people who distrust one another. No one man should carry a prison containing that thing.
+- P0821: "The council has forgotten what it is.
+- P0822: "Then teach three people. Not thirty. Three.
+- P0823: Bard-prophet heard accusation where his friend had offered caution. "You brought me the spell. You urged me to cast it.
+- P0824: Wayward Prince received the blow without moving. "Yes. Ruth is still dead whether I confess my part or hide it. That is why I am asking you not to make secrecy into a second spell.
+- P0825: A patron behind them laughed at the name. "Ruth? Is that another hero from the old man's imaginary war?
+- P0826: Bard-prophet turned. The speaker wore a laborer's coat and kept one hand beneath the table. There was nothing remarkable in his face except the precision with which he had chosen the wound. "What did you say?" Bard-prophet asked.
+- P0827: "I said the war never happened." The man smiled. "Everyone knows that.
+- P0828: Wayward Prince rose between them. "And everyone knows a man may be a fool in peace without proving himself one aloud.
+- P0830: Wayward Prince tried to pull Bard-prophet toward the door. "The amulet!" he shouted. "Forget the insult and guard the amulet!
+- P0846: A spirit was reborn inside Christian, driving him toward salvation with indomitable passion. The motorcycle&#x2019;s fuel was siphoned from Dominion reserves with the help of Sandra, a skilled hacker and spy whom Christian met during his travels. She asked for no repayment, but she knew deep inside that Christian&#x2019;s mission could help bring down the Magisterium. &#x201C;Love is enough. It must be,&#x201D; she said. &#x201C;Nothing else matters.&#x201D;
+- P0849: That night Natalie dreamed of Bard-prophet in a chamber whose walls were crowded with maps of worlds. He looked older than he had on the island, and less certain. A small blue flame burned in his palm, but the light did not reach the corners. "I have asked too much of you already," he said. "I will not disguise another demand as destiny. I can only tell you what has happened and ask what you choose to do with it.
+- P0851: "The child was Ruth," Bard-prophet said. "Wayward Prince's daughter. She did not die because she lacked courage. She died because courage was asked to do the work of wisdom, preparation, and an army. The Dreadful King seized the Crown from her. What he could not command, he shattered, and the fragments were cast into Barbelo.
+- P0852: Natalie looked at the floating pieces. Some were bright; others appeared no more valuable than burned metal. "Then there is no Crown to retrieve.
+- P0853: "There is no whole Crown waiting upon a cushion," he answered. "That was my hope, not my knowledge. Our purpose in Barbelo must be more exact. Find what remains. Learn whether the shards still answer one another. Search the library for the record of how two crowns became one. If restoration is possible, the method will matter more than possession of the gold.
+- P0854: "And if it is not possible?
+- P0855: Bard-prophet did not offer her a heroic certainty. "Then we keep the remains from the enemy and return with the truth. A failed quest honestly understood may save more lives than a false victory.
+- P0857: "You said the ritual relies upon me," Natalie replied. "That sounds very much like alone.
+- P0858: Bard-prophet lowered his eyes. "The Ritual of Fire and Water must begin with a dreamer in your universe. You are the dreamer I can reach. That is a fact. What I do not know is whether the fact makes you chosen, or merely available. I have caused enough harm by confusing those things.
+- P0859: The honesty frightened her more than prophecy would have. "What will it cost?
+- P0860: "Pain. Exhaustion. The possibility that the portal opens upon the wrong current. Fire must call to the lightning of the Storm; water must give that lightning a shore. If the forces fall out of balance, the ritual may separate everyone who enters. The Lothen can conceal the opening briefly, but it cannot make the passage safe.
+- P0861: Natalie thought of the factory, the broken pages hidden inside her coat, and Christian somewhere beyond any road she knew. "Do not tell me that I must do it," she said.
+- P0862: "I will not.
+- P0863: "Then I choose to try. Not because I am a heroine in your plan. Because I have seen what happens when everyone waits for another person to risk the first step.
+- P0864: Bard-prophet bowed his head. He gave her the words of the ritual, the order in which fire and water must be joined, and three signs by which she would know the opening was false. Before the dream released her, he added, "If you hear a guide promising that the Crown can restore every loss, leave him. Evil is most persuasive when it offers a good thing without the grief by which that good thing must be honored.
+
+## Source Chapter 07 Chapter Six: The Prodigal Prince
+
+- P0870: He passed a ration queue in which a mother surrendered half her bread because a clerk claimed her papers bore the wrong seal. Wayward Prince stepped forward before prudence could restrain him. "The seal is correct," he announced. "The trouble is that your eye has been printed upside down.
+- P0890: "Do not move," Natalie said.
+- P0891: "I have spent most of my life being told that." Christian tried to sit and failed. "It has never improved the situation.
+- P0892: Natalie laughed once, almost angrily, because relief had nowhere else to go. "Then remain rebellious very quietly.
+- P0893: Bard-prophet examined Christian's shoulder and ribs. Nothing appeared broken. Wayward Prince retrieved the Sword of Isaiah from the grass and offered it hilt-first. "Your chariot is less fortunate. I counted no horses escaping, so I assume they were all inside when it died.
+- P0894: Christian looked from the ruined motorcycle to the Prince. "You are real.
+- P0895: "I have received complaints to that effect.
+- P0898: "You knew the Crown was broken?" Christian asked Wayward Prince.
+- P0899: The Prince looked toward the portal. "I knew what I saw when Ruth fell. I did not know whether Barbelo had preserved, changed, or imitated it. Hope is entitled to evidence. It is not entitled to lie.
+- P0900: Christian accepted the sword. "And what do you need from me?
+- P0901: "The Storm recognizes you," Bard-prophet said. "When the ritual opened, it pulled at your blade and nearly killed you. That same affinity may keep our return path from closing. But I will not call danger an honor. You may refuse.
+- P0902: Christian looked at the Dominion road, the monument haze in the distance, and the motorcycle that had carried him through one day of freedom. "If I remain, they will take me back to the camp. If I go, I may learn how the camp became possible. I am coming.
+- P0904: Natalie entered first because she had opened the way. Christian followed close enough to see her red hair vanish beneath black water. Bard-prophet stepped after him, carrying the ritual notes. Wayward Prince looked once at the ruined road and said, "If this is a trap, it has at least shown admirable commitment to presentation." Then he jumped.
+- P0907: "We do not assume the Crown is in the castle," Bard-prophet said. "We establish where the fragments fell. We search for Ruth's mark. We find the library. If Barbelo offers us what we most desire, we test it before we touch it.
+- P0908: "An excellent rule," Wayward Prince said, brushing soot from his sleeve. "I regret that no one gave it to me before I became interesting.
+- P0909: Natalie heard the bitterness beneath the joke. "You recognize this place.
+- P0910: "I recognize what it wants me to recognize." He pointed toward a jousting ground from his childhood and a forest that had once bordered Ruth's nursery. "That is not the same thing.
+- P0916: "You are quieter than the men who keep telling me what I must do," Natalie said.
+- P0917: "Because you have been commanded enough." Ship-wrecked Soul watched the reflection of clouds. "The Dominion called your labor sacred. Bard-prophet calls your suffering necessary. Different words can place the same burden upon a person.
+- P0918: The comparison struck her because part of it was true. Bard-prophet had admitted that the ritual required her. The Crown had once been placed upon a child. "He gave me a choice.
+- P0919: "Did he give you a life in which refusal was possible? Your world burns. Christian is endangered. A dead child waits behind the Crown. When every answer except yes is made unbearable, consent can become another ceremonial word.
+- P0921: "What would you have me do?" she asked.
+- P0922: "Rest long enough to decide which part of the quest is yours. Find Christian. Preserve the people you already love. Let kings, princes, and immortal scholars carry the crowns they have spent centuries discussing.
+- P0923: "And let the Dominion remain?
+- P0924: "No. Resist it where resistance is human. Teach the forbidden poem. Protect the frightened worker. Love is a weapon no demon can manufacture." He smiled sadly. "That is precisely why those who worship weapons persuade good people that love is insufficient.
+- P0926: "You speak as if you know what demons can manufacture," she said.
+- P0927: For the first time his reflection moved a fraction later than his body. "I have watched them for a very long time.
+- P0937: &#x201C;I think we&#x2019;ve finally found a way to keep him quiet for a while. But someone has to take over as comic relief while he sleeps, I&#x2019;m not that good at it if I&#x2019;m being honest.&#x201D; Bard-prophet said the words with a grin.
+- P0945: "It has been destroyed," Christian said.
+- P0946: "Or divided," Bard-prophet replied. The scholar in him heard possibility and leaned toward it too quickly. "Fragments can preserve a structure. If we locate enough of them -
+- P0947: "Enough?" Natalie asked. "How many?
+- P0950: "You abandoned me beneath a magical tree," he said. "I would complain, but the tree was a better conversationalist than many courts I have attended.
+- P0951: No one smiled. He looked at the empty pedestal. "So you found the absence.
+- P0952: Natalie saw how tightly he held the bundle. "What did you find?
+- P0955: "I should have told you as soon as I woke," he said. "I did not. That failure is mine. But I will not apologize for remembering that before this was a weapon, it was on my daughter's head.
+- P0958: "Ask.
+- P0960: "You have spent the day speaking of what knowledge obliges you to take," the Prince said. "Ask her father.
+- P0961: Bard-prophet lowered his hand. "May I examine them?
+- P0962: After a moment, Wayward Prince released him. "Yes.
+- P0964: "There is no hope left," Wayward Prince said, but the cold triumph of the old words had become grief laid bare. "That is what I told myself when Ruth died. It was easier to believe the Dreadful King had won than to accept that we might still be required to live after losing her.
+- P0965: Natalie touched neither him nor the shards. "What do you believe now?
+- P0966: "I believe the Crown cannot simply be found. If it ever returns, it must be made to live again, and no one in this room knows how. I believe any person who promises otherwise is selling Ruth's death back to me as power.
+- P0967: Christian wrapped the pieces again. "Then our first objective is complete. We know its condition.
+- P0968: "Our second is in the library," Natalie said. "We learn what the notes mean.
+- P0969: Wayward Prince looked at her, ashamed of the accusation he had made before leaving. "If you are still willing to have me beside you.
+- P0970: "Beside us," she answered. "Not ahead of us. Not holding the truth in your pocket.
+
+## Source Chapter 08 Chapter Seven: Entering the Library of Barbelo
+
+- P0980: &#x201C;There will come a time when my voice will be heard, it will never be silenced, and our tale of how we defeated that devil will be written and our story will be a book in this library. People will tell it and pass it down about the hopeless plight of the hopeful&#x2026;I will resist that Dreadful King of Hell, until my dying breath.&#x201D;
+- P0983: Wayward Prince placed the wrapped Crown fragments on a reading table. He did so carefully, though his voice recovered some of its familiar brightness. "There. The most disappointing royal treasury in three worlds. No throne, no scepter, and the crown arrives in a handkerchief.
+- P0984: Bard-prophet did not reach for the bundle. He remembered the Prince catching his wrist in the chamber. "May I begin with the inscribed piece?
+- P0985: "You may begin by telling us what question you intend to ask it.
+- P0986: The correction reddened Bard-prophet's face. For a moment Natalie expected rank and age to answer. Instead he said, "Whether the surviving letters identify the joining rite by which the two crowns became one. If I know the rite, I may identify the class of books in which its reversal or restoration was recorded.
+- P0987: Wayward Prince unfolded the cloth. "Then examine it.
+- P0988: Christian watched the exchange. "We should agree on what we will not do. We do not put a shard on anyone's head. We do not perform a spell one person has read once. We do not separate without leaving a route.
+- P0989: "And we do not accept a book's answer merely because the answer is written," Natalie added. "This place has already shown me true things in ways that could still be used to direct me.
+- P0990: Bard-prophet looked toward the endless shelves with something close to pain. "A library is not an oracle. It is a multitude of witnesses, including liars, fools, saints, and frightened people who wrote before understanding what they had seen. We compare.
+- P0991: "That may be the wisest thing you have said since I met you," Wayward Prince replied.
+- P0992: "You met me before the war.
+- P0993: "I stand by my chronology.
+- P0996: At noon - if the dimming of the high windows could be trusted - Natalie found a volume titled On Crowns That Refuse the Wearer. The cover opened only when she said what she feared the Crown would do. "Turn a person into an instrument," she answered. The clasp released.
+- P0998: "That is why Paimon could not use it," Christian said when she read the passage aloud. "He can imitate judgment. He cannot repent.
+- P0999: Wayward Prince traced the blackened edge of one fragment. "And Ruth?
+- P1001: Wayward Prince closed the book. "Enough.
+- P1002: Bard-prophet objected. "The page may contain the mechanism we need.
+- P1003: "The page has just named our mechanism. We place a burden on someone smaller, call the burden destiny, and become offended when grief interrupts our research.
+- P1004: Bard-prophet's first answer was anger. His second, after a silence, was shame. "You are right.
+- P1008: "Someone divided the method," Bard-prophet said.
+- P1009: "Or protected it," Natalie replied.
+- P1010: Wayward Prince wrapped the shards. "Either way, the answer is not here waiting for the cleverest hand. We know enough to continue: the Crown's relation survives, its restoration was written, and the writing has been dispersed. We do not know where, by whom, or at what cost.
+- P1023: Then the house disappeared beneath unquenchable fire. Natalie saw the old woman cast headlong toward Hell, knowing too late that the thing she had loved had deceived her. A voice rolled through the flames: "Depart from me, you accursed. I never knew you." Her final pleas seemed to fall into a dreadful silence. Yet the extended hand remained in the vision longer than Natalie expected, and the woman, trained by the amulet to hate mercy, still called that hand her enemy. Judgment and refused rescue stood together, each making the other more terrible.
+- P1049: Natalie leaned over the pool. "How do I stop it?
+- P1055: Wayward Prince found her by following the crash. He dropped beside her and checked first for blood at the back of her head. "Natalie. Look at me. Tell me how many fingers.
+- P1057: Her mouth opened soundlessly, and her chest convulsed against the spell that had emptied it. Wayward's alarm sharpened when he understood that her silence was not refusal. He held her upright without shaking her, one hand bracing her neck while the other steadied her shoulder. "Do not speak. Not yet. Look at me. Stay here."
+- P1059: She could form only broken phrases. "The boy...the crown...his followers," she gasped, her eyes wide, wild, and unfocused upon the ceiling. "They worshiped him. The Dreadful King...the amulet...War...Eternal Fire." Her gaze found Wayward's face and widened with renewed fear. "You too. Consumed by rage. You became..." The last word failed with her breath. His concern became grave curiosity as he recognized that the cryptic warning concerned him.
+- P1060: "The city was burning," she whispered.
+- P1061: "What city?
+- P1062: "The Eternal City. Here - not here, but on our Earth. Hidden in Brazil.
+- P1063: Her eyes focused upon him and widened. "You were there.
+- P1064: The rest came out as her breath allowed it. "The demon wanted the old woman's grandson. It possessed him while he was still a boy. The boy grew into the Dreadful King, and he gathered followers who worshiped the darkness inside him. When he gained power, he sent them into a war that destroyed the world." She swallowed air painfully. "And I saw you consumed by rage, Wayward, as if you had become part of the very darkness you meant to fight."
+- P1065: "Do you believe the vision was true?" Wayward asked. "Was it a warning of what may take place? What does it mean for us and for our quest?" Natalie shook her head, uncertainty and heartbreak crossing her face. "I do not know. I only know we have to fight to make sure none of it happens. Darkness cannot be permitted to win against the light."
+- P1066: Wayward Prince's hands became still. "What was I doing?
+- P1067: Natalie remembered the two possible blows. If she told him he was destined for wrath, she might place the sword in his hand. If she concealed everything, she would imitate the secrecy that had already ruined them. "I saw you in pain," she said. "I saw you deciding what the pain would become.
+- P1068: "That is not an answer.
+- P1069: "It is the answer I understand.
+- P1070: He helped her sit against the shelf, but his care had acquired urgency. "Did I serve him? Did I harm Christian? Did I destroy the Crown?
+- P1071: "I do not know. The vision divided.
+- P1072: "Then tell me both divisions.
+- P1073: Natalie shook her head. "Not while I can barely tell this room from the pool. I will not turn a fragment into a sentence merely because you are frightened.
+- P1074: The accuracy of the word frightened wounded him. "Ruth died because people withheld danger until it became fate.
+- P1075: "And Thomas fell because he believed knowledge gave him the right to master what he did not understand.
+- P1076: Concern and anxiety turned visibly into irritation. Wayward's voice tightened with each breath until anger possessed it. His fists closed, and his face contorted with subtle hints of the future wrath Natalie had just seen. "If there is any chance I become part of that darkness, I need to know exactly what I become so I can prevent it. Do you not understand? The fate of our world and our lives may depend upon what you tell me. Please, Natalie. Tell me."
+- P1077: Her reasoned boundary collapsed beneath exhaustion and grief. Tears flooded her eyes, and her answer became barely audible. "I can't, Wayward Prince. I just...I can't." She began to sob while he stood over her. She shook her head again and again because no fuller answer would come.
+- P1079: "Keep your secrets, then," he said. "But if your silence becomes another prison, do not claim no one warned you.
+- P1080: His heart boiled over before he turned away. "And if we all become permanent slaves of the Dark Lord, remember this: it may be because you could not bring yourself to share the truth." The accusation was snide and cruel. It laid the possible defeat of worlds upon the breathless woman at his feet, and for an instant the anger on his face looked like the wrath in the pool.
+- P1081: "And if your fear becomes wrath," Natalie answered through tears, "do not claim the vision commanded it.
+
+## Source Chapter 09 Chapter Eight: Natalie and Christian&#x2019;s Adventure
+
+- P1088: A flame appeared at the end of one corridor. Christian emerged behind the Sword of Isaiah. He took in the bruising along her arm, the wetness of her face, and the empty space behind her. "Where is the Prince?
+- P1089: "Gone.
+- P1090: "Did he hurt you?
+- P1091: Natalie almost said no, then almost said yes. "He frightened me. I frightened him first.
+- P1092: Christian lowered the sword so the fire would not stand between them. He did not ask whether the mysterious book was good, whether Wayward Prince was evil, or whether Natalie had interpreted everything correctly. "Tell me what you can tell me," he said. "Leave out what you cannot.
+- P1094: "The voice may have shown truth," he said at last. "Truth is not proof that the speaker is good. The Magisterium has built an empire from true facts placed beside false conclusions.
+- P1095: "That is what Ship-wrecked Soul told me in the dream - not to trust voices.
+- P1096: Christian's expression changed. "Then we test his voice by the same rule.
+- P1099: "You look starved," he said. "Sit before caution makes a religion of your hunger.
+- P1100: Christian remained standing. "How did you know where we were?
+- P1101: "In Barbelo, lost people travel in circles. A patient host needs only to wait at the table." Ship-wrecked Soul turned to Natalie. "You found the speaking book.
+- P1104: "A disembodied voice instructed you to eat flesh and drink blood," Ship-wrecked Soul said. He did not laugh. "You were wise to be disturbed. Cruel gods have always called appetite a sacrament.
+- P1105: "The word was freely," Natalie replied. "Freely redeemed.
+- P1106: "Then perhaps the giver consented. That matters." He inclined his head, conceding the point so readily that Natalie trusted him more. "But consent in a sentence does not establish the identity of the speaker.
+- P1107: Christian studied him. "You warn us against strange guides while offering yourself as one.
+- P1108: "Exactly. You should question me. I will not demand the exemption.
+- P1111: "Perhaps creation contains two impulses," he said. "One builds boundaries, laws, bodies, and death. The other teaches consciousness to exceed those boundaries. People have called the second impulse a rebel, a light-bearer, even an enemy. Names are written by the power that wins.
+- P1112: Natalie felt the appeal. The Dominion called every liberator an enemy. "So obedience is evil?
+- P1113: "Unexamined obedience is the instrument by which evil borrows good hands.
+- P1114: Christian answered, "And unexamined rebellion can become obedience to the first voice that flatters it.
+- P1115: Ship-wrecked Soul smiled with genuine appreciation. "That is why you need one another.
+- P1118: For the road, Ship-wrecked Soul tossed Natalie a red apple. "No hidden wisdom," he said. "Only fruit.
+- P1123: "Aseel," Ship-wrecked Soul said before he could prevent the name.
+- P1125: Christian had time to say, "Some guide," before the fissure widened under the camels. He caught Natalie's wrist. Together they dropped into darkness, carrying the shared apple in their blood and the unanswered question of why Aseel had attacked the gentlest man they thought they knew.
+- P1127: They chose the middle tunnel because a faint current moved through it. While they walked, Natalie told Christian about the factory where her parents had disappeared and about the years in which she had treated every kindness as the first step in a betrayal. She did not describe herself as brave. "I learned to strike first," she said. "Sometimes that saved me. Sometimes it only made loneliness arrive earlier.
+- P1128: Christian told her that he had burned his account of their first journey. "I was afraid that wanting the dream to be true had made me invent you.
+- P1129: "And now?
+- P1130: "Now I am afraid that wanting you to be what I dreamed will keep me from seeing who you are.
+- P1131: Natalie had expected devotion and discovered respect. "Then ask me," she said. "Do not decide me.
+- P1133: "It does not give me power," she said. "It gives me a few minutes in which another power cannot decide what I am doing.
+- P1136: They continued toward a current of cooler air. Natalie spoke of Wayward Prince's grief. Christian did not excuse the accusation. "Mercy is not pretending he did no harm," he said. "It is leaving him a road by which he may do something other than repeat it.
+- P1137: "And if he refuses the road?
+- P1138: "Then we do not let his refusal become ours.
+
+## Source Chapter 10 Chapter Nine: A Tale of Two Lords
+
+- P1147: Peter said nothing. The silence forced his worshippers to invent approval. A priest raised black bread and a cup of bitter wine. "Take and become his body," he commanded. "Your will broken for him, your blood poured out for his dominion." No gift moved from the throne toward the people. Everything moved from the people toward the throne.
+- P1148: Putrid incense concealed the smell of damp stone and frightened bodies. The final response rose: "The throne shall remain in shadow. The great lamp shall never be lit." Peter's crown caught the light behind him, and for a moment the human eye beneath it blinked as if smoke had caused pain. Then the possessing will made the face still again.
+- P1150: The priest began, "Blessed is the Kingdom of the Father and of the Son and of the Holy Spirit." The people answered "Amen" without being compelled to compete in volume. Their assent was not proof that fear had vanished. It was the decision to direct fear toward trust rather than toward a throne that fed upon it.
+- P1152: At the Eucharist the priest repeated the promise once: "Take, eat. This is my Body, broken for you, for the remission of sins." He raised the chalice. No second speech was needed. The meaning was enacted in the movement that followed - the giver came toward the hungry, and the hungry received without becoming property.
+
+## Source Chapter 11 Chapter Ten: That Glorious Day of Judgment
+
+- P1161: The Teacher spoke to those upon his right: "Come, you blessed of my Father. Inherit the kingdom prepared for you from the foundation of the world. I was hungry and you gave me food; thirsty and you gave me drink; a stranger and you welcomed me; naked and you clothed me; sick and you visited me; in prison and you came to me.
+- P1162: They did not receive the words like heroes accepting praise. They asked when they had seen him. The Teacher answered, "As you did it to one of the least of these my brethren, you did it to me.
+- P1165: The Teacher turned toward those upon his left. "Depart from me into the fire prepared for the devil and his angels. I was hungry and you gave me no food; thirsty and you gave me no drink; a stranger and you did not welcome me; naked and you did not clothe me; sick and in prison and you did not visit me.
+- P1167: "As you did not do it to one of the least of these," the Teacher said, "you did not do it to me.
+- P1170: He cried out, "What of those who murdered a family and never gave back what they took?
+- P1171: The Teacher looked directly at him. "Truth will not call the wound unreal. Mercy will not name the murderer innocent. But if you require another soul to remain forever incapable of repentance so that your love for the victim may be proven, the murderer has begun to govern your heart.
+- P1174: "You were comforted by that part," she said.
+- P1175: "For a moment." He did not defend himself. "I wanted the people who took your parents to suffer enough that the world would become balanced.
+- P1176: "The world cannot return my parents by making another pain equal theirs.
+- P1177: "Then what is justice?
+- P1178: "The truth told completely. The guilty stopped. What can be restored, restored. What cannot be restored, mourned without pretending. And a door left open for repentance that does not require the victim to stand in the doorway.
+- P1179: Christian looked into the darkness. "I do not know whether I can desire that door.
+- P1180: "Neither do I," Natalie admitted. "Perhaps mercy begins before desire, when we refuse to lock it.
+- P1183: In Christian&#x2019;s extended version of the vision, he experienced, The Teacher called all of his disciples, including Matthias but excluding Judas, around him and The Teacher lovingly looked at him and pointed at him saying &#x201C;This one, this one belongs to me.&#x201D;
+- P1184: One by one, each of the apostles approached Christian, each having a unique message. Simon Peter was the first to approach. He approached with a stern look on his face saying: &#x201C;Christian, always remember the true sword is not of metal, but of the words of the Spirit, that flow through the world even now, bringing light to dark places.&#x201D;
+- P1186: &#x201C;You must be ever watchful, even in the night, for you have no idea at what time the Master is coming. But remember your faith, like the lamp in the dark.&#x201D;
+- P1187: The next to come was John, son of Zebedee and also called the Beloved. He approached with a warm and welcoming look on his face. &#x201C;Remember, dear Christian, to love others just as The Teacher has loved us. For this is Eternal Life, that we may know Jesus Christ who shows the way to the Father.&#x201D;
+- P1188: The next to approach was Bartholomew, also called Nathaniel. He approached cautiously, aware of his surroundings saying: &#x201C;Christian, you are a pilgrim on the journey, never let your eyes stray from the narrow path and mercy will follow you all the days of your life.&#x201D;
+- P1189: James son of Alpheus was next and told Christian: &#x201C;His rod and his staff will guide you all the days of your life. The world is quickly approaching its end. Remember that there shall be many false prophets, but there is one voice of God, heard softly, even as a whisper.&#x201D;
+- P1191: Next Thaddeus, also called Jude came forward saying: &#x201C;Christian, you must be a light that leads others out of the darkness and into the light. Courageous virtue will lead you to his mercy if only you let grace flood in and the world pass away.&#x201D;
+- P1192: Next Andrew, the brother of Peter, the First Called approached saying: &#x201C;Always be ready to listen for the voice of God, uplifting the poor and bringing hope to the hopeless.&#x201D;
+- P1193: At last Matthew, also called Levi, the Tax Collector approached saying: &#x201C;Never think you are too far gone to fall into the mercy that calls the world.&#x201D;
+- P1194: Philip, the fisherman approached and said: &#x201C;There are things you can see with your eyes, but your soul has sight too. Never let the sight of your soul be darkened.&#x201D;
+- P1195: Simon, also called The Zealot, approached telling Christian: &#x201C;Never rely on your own strength. Only rely on the strength of the one who bore the cross.&#x201D;
+- P1196: And finally Thomas, also called the Doubter approached, saying: &#x201C;Never be afraid to confront your doubts honestly, but always know that there will always be mercy because the battle is already won.&#x201D;
+- P1197: When the disciples had finished speaking, Christian&#x2019;s heart was filled with gratitude that he had been graced with such a message and had received such guidance. He looked at Natalie, studying her eyes to understand her response. She looked at him with wonder as she realized that she had no recollection of the final part of the dream in which the disciples approached Christian. Christian knew that he would never forget the words of these holy apostles and that they had an otherworldly power and grace to them, and he would carry the wisdom of these men until his last breath with Natalie by his side. Christian realized something he had not recalled before suddenly. Another and the twelfth disciple had also approached him, Matthias, who said something unique that stood out amidst what the others said. Christian recalled Matthias leaning in closer to Christian with bright twinkles in his eyes, saying, &#x201C;There is one more thing you should know. When the devil was cast out of heaven, an angel took his place. This angel is also named Matthias, just like me. But I assure you, my place at the side of the Teacher is even more blessed.&#x201D;
+- P1199: &#x201C;Natalie, Matthias also told me something else. He said that the devil was thrown out of heaven, and another angel named Matthias took his place. Matthias mentioned that his own place at the side of the teacher is even better than that of the angels. This confused me, but I wanted to tell you what I saw.&#x201D;
+- P1201: &#x201C;I&#x2019;ve never heard of the devil before either, Christian. But it sounds like a great enemy, another enemy, a figure holding some evil significance for our journey.&#x201D;
+
+## Source Chapter 12 Chapter Eleven: Christian and Natalie Raise Their Lights
+
+- P1207: Thirst reduced speech to necessary words. At one dead end Natalie leaned against the wall and said, "I can walk or hold the light. I cannot do both much longer.
+- P1208: Christian took her pack but not the Lothen. "Then hold the light. Tell me where to put my feet.
+- P1210: At the edge of surrender Christian raised the Sword of Isaiah. He did not command a miracle. "Father, Son, and Holy Spirit," he said, using names learned in vision, "if there is a road, let us see enough of it to take one step.
+- P1230: At the same moment, Christian stood up in his room the next morning and read all the words that he had written on the wall, many times in a row he had repeated the words of the Teacher, &#x201C;Depart from me, you accursed into the everlasting fire&#x2026;&#x201D; He echoed the words in his mind, as the emotions and longing for justice swelled within him.
+- P1234: At the sorting line she showed the lamp to no one. She activated it only after the supervisor entered the far storeroom. Pale light spread no more than twenty feet and bent the nearest listening charm away from the workers. "We have minutes," Natalie said. "Perhaps fewer.
+- P1236: A younger worker asked, "Who is the King in the song?
+- P1237: Natalie did not pretend to possess a theology she had only glimpsed. "I do not know everything yet. I know this King comes to be given as food rather than demanding that we become food for him. I know that difference matters.
+- P1239: The Lothen clicked once - its ordinary warning. Natalie checked the crystal. The dark line had spread. "Finish the verse," she said.
+- P1242: The supervisor entered the line and looked from face to face. "What song is that?
+- P1243: "A work song," Natalie said.
+- P1244: He listened to the final Alleluia. Something like recognition troubled him, though his world had removed the history from which the word came. "It is not approved.
+- P1245: "Then approve it," Mara said, surprising herself.
+
+## Source Chapter 13 Chapter Twelve: The Journey of Jonah
+
+- P1251: &#x201C;My sweetheart,&#x201D; the Wayward Prince asked, &#x201C;Do you know how important this item on your head is?&#x201D;
+- P1252: She immediately shook her head, and replied, &#x201C;No, father, but I know that it was meant for another.&#x201D; As she spoke there was a surge of electric-like power through the crown that made the Wayward Prince fall backward. When he came to his senses and stood back up the Wayward Prince looked at his daughter with a mixture of uncertainty and determination. &#x201C;I promise I&#x2019;ll return to you in our world,&#x201D; he said, half out of his mind.
+- P1253: His daughter looked at him sternly sharing a cryptic message: &#x201C;The three are the only ones who can save us.&#x201D; Wayward Prince believed she must be referring to God, The Holy Trinity. He then shared his understanding of the matter with his little daughter.
+- P1254: &#x201C;My dear, I do believe the Holy Trinity will intervene directly to save us from...that vicious demon. The Father, the Son, The Holy Spirit will guide us in our war and our quest.&#x201D;
+- P1257: &#x201C;Father, how can we be sure that God will help us?&#x201D;
+- P1258: Wayward Prince tenderly touched his daughter&#x2019;s shoulder, no longer afraid of the great power that rested on her head. &#x201C;What he has is faith, and that is all we have ever had. Somewhere in the twisted path of the world, there is to be found providence and I assure you, it shall guide us home.&#x201D;
+- P1259: Ruth looked older for one instant and then became ten again. "You decide too quickly what my words mean, Father.
+- P1260: Wayward Prince glanced at the Crown. "You said the three can save us. What else could three mean but the Holy Trinity?
+- P1261: "It could mean what you said. It could mean three people. Three vows. Three pieces you have not found. A true mystery is not an empty cup into which you pour the answer you already wanted.
+- P1262: The rebuke sounded like Ruth and like no child he remembered. That contradiction made the vision more painful. He knelt so they were level. "I wanted the Crown to protect you.
+- P1263: "You wanted what it could do, and then you wanted me to be strong enough to do it. Those are not the same as wanting me.
+- P1265: "I should have taken it from you," he said.
+- P1266: "Perhaps. Or stood beside me. Or admitted you did not know. You keep imagining one perfect act that would repair the past. That is how he will tempt you.
+- P1267: The Crown pulsed and a fracture appeared over Ruth's forehead. Wayward Prince reached for it, but his hand passed through the gold. "Can the shards restore you?
+- P1268: Ruth's expression filled with compassion he did not believe he deserved. "If you gather them in order to possess me again, you will gather a prison. If you gather them to protect the living and tell the truth, what they become is not yours to command.
+- P1269: The water of the Storm entered beneath the throne-room doors. Ruth stepped down and placed both hands around her father's face. "Do not make your grief prove that hope is false. Do not make hope prove that grief is over.
+- P1270: "Are you truly Ruth?" he asked.
+- P1271: "You are in Barbelo," she said. "That is not an answer anyone here can give safely.
+- P1274: There he was now, inside the belly of the serpent and all rested in darkness. When he tumbled into the serpent, he joked to himself although no one was there to hear. &#x201C;Could have been worse, at least now I know I won&#x2019;t be shark-bait like I always feared as a child.&#x201D; At that moment all faded to darkness, and eventually, the first terrible night within the belly of the serpent ended.
+- P1279: Now standing at the helm, a subtle smile appeared on his face, and he looked over the horizon after he spotted a massive serpent, the size of the Eiffel Tower, swimming and ducking its head above the water, through the tempest-covered sea. He was filled with motivation now and steered his ship toward the beast, for he knew inside the beast, must be something precious. His mind was filled with his plans of what he would do when he acquired whatever object of value he might find inside it. He murmured to himself, but the only words the wind could hear were mutterings of the good deeds he would accomplish with the precious object inside. &#x201C;You won&#x2019;t hold the treasure for long!&#x201D; he whispered to the serpent as he continued to see it dive in and out of the waters. The ship carved a path through the waters and the raging storm each second taking it closer to the serpent. He laughed quietly, but the laughter echoed through the wind.
+- P1282: &#x201C;To whom do I owe the pleasure of being saved?&#x201D; Wayward Prince asked with a subtle smile appearing on his face.
+- P1283: &#x201C;The name is not important, my friend,&#x201D; said Ship-wrecked Soul. &#x201C;Most people on my journey call me &#x2018;Ship-wrecked Soul.&#x2019;&#x201D;
+- P1285: &#x201C;How&#x2026;how did you find me?&#x201D; Wayward Prince asked as he was still coughing up water.
+- P1286: Ship-wrecked Soul offered him a hand and a warm smile. &#x201C;The saying is true. Fortune favors the bold, my friend. I saw the serpent going in and out of the waves and my intuition told me that this creature might have swallowed something of value. I have been rewarded for my belief. Or rather you have, my fortunate friend.&#x201D;
+- P1287: Wayward Prince looked at his savior, grateful to be alive but still did not quite realize where he was or what was happening. &#x201C;Thank you, sire&#x2026;I don&#x2019;t think I can repay you, however.&#x201D;
+- P1288: &#x201C;I never ask for repayment.&#x201D; Ship-wrecked Soul quickly replied, seeming genuine and friendly. &#x201C;But we must leave this place and continue our journey.&#x201D;
+- P1289: Half out of his mind as they prepared to sail away, Wayward Prince thought of his lost friends. &#x201C;On your journey, have you by chance encountered friends dear to me? They are named Natalie and Christian. They are young, no more than twenty-five years of age.&#x201D; Ship-wrecked Soul smiled, though he seemed to be hiding something. &#x201C;I have met many people on my journey. It is hard to keep track of them all, but I am sure we are all interconnected. The Storm is vast and chaotic, like the worlds it joins. It could lead us anywhere.&#x201D;
+- P1294: &#x201C;Eat this,&#x201D; advised Ship-wrecked Soul, &#x201C;This should tide you over until we reach more silent waters.&#x201D;
+- P1299: Wayward Prince then proceeded to inquire Ship-wrecked Soul with several questions hoping to gain more information. &#x201C;So, my rescuer, how did you find yourself traversing through the Storm of the Worlds on this great and mighty vessel? It seems to be of magic origin, it is completely unfazed by the waves crashing against it.&#x201D;
+- P1300: Ship-wrecked Soul responded with excitement. &#x201C;That is a tale of adventure. It is a long one but the short of it is I long ago was a simple wanderer and I traversed the realms, as one of the Chosen ones. I found this vessel in a distant universe. It was abandoned and in disrepair. I knew it had a use for me so I restored it to working condition and indeed most of all restored its magic.&#x201D;
+- P1301: Wayward Prince feigned excitement. &#x201C;That is quite an interesting tale. I would love to hear it in full. And what of your name, The Ship-wrecked Soul? I think it&#x2019;s very unique.&#x201D;
+- P1302: Ship-wrecked Soul laughed in response. &#x201C;That story, I perhaps might tell another time, but the name suits me perfectly and has served me well for my purposes on my journey.&#x201D;
+- P1303: Wayward Prince responded saying &#x201C;Certainly. Do you ever wish you could go back to the time before you started your voyage through the Storm of the Worlds? I am sure it is a very stressful life but you probably had a grand one before this.&#x201D;
+- P1305: Ship-wrecked Soul responded again saying &#x201C;Perhaps yes I do wish I could go back but it is no good thinking about the past now. All life changes, but the currents of The Storm of the Worlds have guided me the best. That is all I want. One man and the Storm of the Worlds.&#x201D;
+- P1306: Wayward Prince attempted to probe for more information without trying to seem obvious that this was his intention. &#x201C;Have you ever encountered any extraordinary magical, or unusual entities in your journey or voyage? Anything you encounter, makes you fearful or questioning of reality?&#x201D;
+- P1307: A smirk appeared now on Ship-wrecked Soul&#x2019;s face &#x201C;Oh yes, certainly, Prince. I think we all have. There is no way around that. If you travel long enough, this is completely unavoidable. We won&#x2019;t always understand it, just simply embrace it.&#x201D;
+- P1308: Wayward Prince asked a new question, pressing his luck, growing even more suspicious. &#x201C;Indeed we should not question the life that is thrown at us, even a life of navigating this Storm, my friend. What philosophy or spirit guides you on this trek, obviously something must be motivating you.&#x201D;
+- P1309: Ship-wrecked Soul smiled widely saying: &#x201C;The Spirit of Melody, the spirit of song of the purpose of human adventure. Your words are wise, and I will always be on my guard for strange entities on my voyage.&#x201D;
+- P1311: "You restored the vessel alone?" the Prince asked.
+- P1312: "Over many years.
+- P1313: "Where did you obtain timber that does not rot in these waters?
+- P1314: "A forest in a world whose trees remember being stars.
+- P1315: "And the sail?
+- P1316: "Woven by people who no longer require ships.
+- P1317: Every answer was possible in the Storm and therefore difficult to disprove. Wayward Prince changed the nature of the questions. "Who taught you to tie that knot?
+- P1318: Ship-wrecked Soul looked down. The knot at the rail was a naval binding used in the Prince's kingdom during the First War. "A dead sailor.
+- P1319: "Name him.
+- P1320: "Must gratitude become an inventory?
+- P1321: "When a stranger knows my friends, my daughter, and the knots of my father's fleet, inventory seems a modest beginning.
+- P1322: Ship-wrecked Soul's expression did not harden. He allowed hurt to enter it. "Suspicion has kept you alive. I would not take that instrument from you. But a blade used for every task eventually cuts the hand that holds it.
+- P1324: "You said you ask no repayment," the Prince replied. "Yet you remind me how costly my suspicion is. That sounds like an invoice written in sympathy.
+- P1325: Ship-wrecked Soul laughed, and for a breath the warmth disappeared from the sound. "Very well. Keep your questions. I hope they comfort you when those you distrust cease waiting for your trust.
+
+## Source Chapter 14 Chapter Thirteen: The Death of a Sacred Heart
+
+- P1334: He rubbed his eyes, got up, and stepped outside his door, hearing the obnoxious boom of Magisterium priests preaching. He was also handed a religious Magisterium leaflet. He opened the pamphlet and saw that it promoted religion, containing quotes from the sacred text &#x201C;The Book of the Mother&#x201D; Although he did not realize it, this work was authored directly by the Dreadful King of Hell. He read the pamphlet carefully.
+- P1335: &#x201C;In the beginning, there was a light of consciousness that appeared, a gift from The Mother who appeared to guide her children on the true path of self-sufficiency and reason. Have faith only in her commands to find your salvation. The commandments of the Mother are the light and bring harmony to the universe and ground this very existence.
+- P1342: Submit yourself to the Magisterium, the true teaching. Spit on those who seek another path, for they are worthy of death. Reject false prophets for their delusions will lead you away from the narrow path. Reject the mother&#x2019;s commands and you shall find nothing but outer darkness where there will be eternal misery. We pray in the name of the Mother of Peter, and The Agent.&#x201D;
+- P1349: &#x201C;My dear brethren, we must all be vigilant against the ever-growing cacophony of whispers, and temptations that build in our hearts that lead us to hellfire. Peter is the Rock on which the Church is built, to question his teachings is to question God because he was appointed. No matter what he does we must follow him. Follow him through the fire, into the darkness, his teachings will lead to nirvana.
+- P1351: The eternal pits of Hell will bring us joy when we realize those enemies of ours are suffering there forever. But we shall forever cling to the teachings of Peter who protects us with his teachings. We should constantly pray for guidance and strength to find ourselves away from this same hellfire. Resist false prophets and their teachings. Amen.&#x201D;
+- P1357: He placed the bread in her tin. "Eat before a priest discovers a doctrine against it.
+- P1358: The girl broke the piece and offered half back. "You look hungry too.
+- P1360: The angry priest from the cathedral had followed them down the steps. Christian prepared for denunciation. The priest looked at the bread, at the girl, and at the leaflet still crushed in Christian's hand. "Charity without obedience breeds pride," he said, reciting the approved line.
+- P1361: "Then why does obedience breed so little charity?" Christian asked.
+- P1365: "He will report you," Edmund said.
+- P1366: "He had the whistle in his hand and did not use it.
+- P1367: "Delay is not repentance.
+- P1368: Christian heard self-accusation beneath the severity. "No. But perhaps repentance must have a first second.
+- P1369: Edmund opened his bag as though searching for a tool. From beneath two wrenches he removed an early edition of the leaflet Christian had crushed. Several sentences were marked in his handwriting. "I helped compose this version. The command to spit upon false prophets was mine. I thought harshness would prove conviction. Later they used the sentence at a trial, and a boy repeated it before informing against his father.
+- P1370: Christian wanted to step away. Edmund had repaired the motorcycle with patient hands; those same hands had helped build a language that repaired nothing. "Why show me?
+- P1371: "Because you keep looking at me as if leaving the priesthood made me innocent. It made me absent when the consequences arrived.
+- P1372: The cathedral bells sounded, a recorded peal broadcast through a speaker because the old bells had been melted for war. Edmund flinched at the first note. "The Magisterium teaches that authority moves downward. Peter speaks; the priests explain; the people obey. Any suffering produced below is blamed on imperfect obedience. The system cannot confess because it has defined confession as treason.
+- P1373: "The Teacher in my dream spoke as if authority moved toward the hungry," Christian said. "Not downward. Toward.
+- P1374: Edmund studied him. "Then do not make the Teacher into another Peter who happens to approve your side.
+- P1375: The warning angered Christian because it named a real temptation. He had repeated the judgment sentence while imagining his enemies in the fire. "How do I fight them without becoming soft about what they have done?
+- P1376: "Name the act exactly. Stop it if you can. Protect the person being harmed. Refuse the pleasure of pretending the one who commits it has ceased to be human. I know the words," Edmund said. "Living them has proven less convenient.
+- P1378: "Keep adding names," Christian said. "Then help the people who are still here.
+- P1379: Edmund returned the paper to his bag. "That sounds almost like an order.
+- P1380: "It is advice from a motorcycle owner to his mechanic.
+
+## Source Chapter 15 Chapter Fourteen: The Mirror of the Dark Mother
+
+- P1387: &#x201C;Caiaphas,&#x201D; he cried out, and his voice echoed across the walls of the chamber. A robed servant with a bald head with age in his eyes bowed before Peter, with utter and pathetic reverence. &#x201C;Walk with me, my friend.&#x201D;
+- P1390: Peter, Dreadful King of Hell stood and gazed with staring eyes at the dark pool and explained its mystery to Caiaphas. &#x201C;This pool is a gift from the Mother. Through it, we can briefly see things close and far away.&#x201D;
+- P1392: Caiaphas was intrigued and gazed at the pool with enthusiasm. &#x201C;Tell me, my friend, what do you see?&#x201D;
+- P1397: When the Arabian woman fell, Caiaphas's voice faltered. The image called her an enemy; the blood called her a person. "She may be dead," he said.
+- P1398: Peter leaned close. "May be?
+- P1399: "The pool is disturbed by fire, my lord. It shows impact, not the state beyond it.
+- P1400: The qualification was professionally defensible and spiritually dangerous. Peter watched him for several seconds. "You hope she lives.
+- P1401: Caiaphas lowered his head. "Hope is not required for uncertainty.
+- P1402: "A careful answer.
+- P1403: "Care is why you summoned me.
+- P1405: &#x201C;I see&#x2026; a group of formidable enemies, my lord,&#x201D; Caiaphas stated with fear in his voice. &#x201C;They are fighting a long and terrible war against us. They have shed much blood and oppose us bitterly. They are surrounded by our brethren.&#x201D;
+- P1406: The vision in the pool swirled and changed into a new sight. &#x201C;These enemies are fighting against the brethren, the Orcs, using all of their power and exhausting it all, with swords, shields, and other deadly weapons, and neigh even sorcery. The air even crackles with the whip of magic, and the sparks of their power. Their spells shake the ground in anger.&#x201D;
+- P1407: Caiaphas continued to describe the unfolding scene as the Dreadful King listened closely and his eyes never left the pool. &#x201C;Our brethren are brave and never stopping. Their numbers are endless and there are more and more arriving but even more being slain. Our enemies refuse to surrender and are seemingly invincible. They draw strength from each other facing us with unyielding resistance.&#x201D;
+- P1408: Once more the vision changed and Caiaphas&#x2019;s voice crackled once more with fear. His expression turned serious and filled with concern. &#x201C;The Arabian woman, even she has lost strength, my lord. She being an unrelenting enemy has fallen dead on the ground, her magical orb shattered by an Orc&#x2019;s arrow. She is caught off guard and hit by swords and falls to the ground. One of the brethren executed her with a swift and brutal motion. She falls to the ground, motionless, blood soiling the hellish ground beneath her.&#x201D;
+- P1412: &#x201C;In this pool, I see&#x2026;&#x201D; his voice was still shaking. &#x201C;I see Christian, who stands on the edge of the cliff, and was overlooking the tumultuous Storm of the Worlds.&#x201D;
+- P1413: Peter&#x2019;s lips were curling with sinister glee as he spoke addressing Christian directly. &#x201C;Christian, Is your heart strong enough to hold the world and save it, if it is torn asunder?&#x201D;
+- P1414: He stared at Christian&#x2019;s face in the vision and addressed him again. &#x201C;Nothing will allow you to stand firm against the tempest that I will unleash against you, every good thing about life will flee from you.&#x201D;
+- P1416: Peter glanced again cruelly at his enemies with a hissing face. &#x201C;Do not be deceived by appearances, Caiaphas. They may seem powerful, but they have no clue of what awaits them. They will suffer and I will relish in the suffering.&#x201D;
+- P1420: &#x201C;Natalie, your visions are the answer to secrets but are you prepared my dear for what they may lead you to in the end?&#x201D;
+- P1423: Peter then whispered, &#x201C;Deception will either blind you or consume you.&#x201D;
+- P1425: &#x201C;She is about to learn a new secret, a truth. Will she find what she is looking for?&#x201D;
+- P1427: &#x201C;She will find the truth, but it will be too late for her I&#x2019;m afraid.&#x201D;
+- P1429: &#x201C;Wayward Prince you are bold, but when faced with what I offer, will you remain untainted by my corruption? And Bard-prophet your quest for knowledge has always served you, but what will happen when you learn what will consume your mind?&#x201D;
+- P1434: &#x201C;My Lord, before my eyes I see a Prince, and his sword flashes at lightning speed. His noble training is evidenced by his every move, but he made a mistake and fell.&#x201D;
+- P1435: Peter edged closer to the pool and said &#x201C;Prince, you have not the strength or the friends to stand against what I shall unleash.&#x201D;  His voice was filled with confidence as he annunciated the words.
+- P1440: Peter responded to the vision by saying: &#x201C;At last the knowledge you see will consume you and blind your heart, leaving you at last to be handed to me as my victim.&#x201D;
+- P1443: Peter spoke again with an even more booming voice. &#x201C;Know that I will be here watching waiting to strike the killing blow at the perfect time when you are weak and most vulnerable.&#x201D;
+- P1446: Peter ordered him to continue. The pool showed Bard-prophet hiding written fragments across distant places. Caiaphas counted eight objects in one reflection and seven in another. He reported neither number as certainty. "The spell has been dispersed," he said. "Its division appears intentional.
+- P1447: "Fear," Peter replied. "He scatters knowledge because he fears me.
+- P1448: "Or because he has learned what concentrated knowledge does to its keeper." Caiaphas heard the sentence after he spoke it.
+- P1450: "Do you instruct me now?" Peter asked.
+- P1451: "No, my lord. I interpret why an enemy would choose an inefficient method.
+- P1457: The Dreadful King&#x2019;s voice was now stronger than before and he alluded to the fates of his enemies. &#x201C;Your trust will be shattered, and when you turn against each other, I will pounce and consume you all.&#x201D;
+- P1462: His voice was cold and fierce: &#x201C;You shall bow to me as your lord or even your life will slip through your fingers like the unresisting air.&#x201D; His words echoed with vibrancy off the walls.
+
+## Source Chapter 16 Chapter Fifteen: The Flight from the Flames
+
+- P1475: "There is a relic I have sought for years," Ship-wrecked Soul said. "The Crown of King David. Not the imitation crowns worn by conquerors, but the joined authority of two histories. Properly restored, it can do what armies cannot. It can bring the Dreadful King beneath judgment.
+- P1476: Wayward Prince kept his face empty. "You speak confidently of a thing most worlds remember only as a bedtime warning.
+- P1477: "Because I have seen the wounds it left upon him. The Crown does not make its wearer a hundred times stronger like some merchant's charm. It makes counterfeit authority unable to maintain its lie. Against ordinary flesh that may be useless. Against the King of Hell, truth is force.
+- P1478: This was closer to the truth than the claims Wayward Prince expected. His suspicion did not diminish. It acquired respect. "And where is this relic?
+- P1479: "Broken, perhaps. Dispersed in Barbelo, perhaps. But broken things may be restored when the right love gathers them." Ship-wrecked Soul let the next sentence arrive softly. "Ruth need not be the final word of your life.
+- P1480: The Prince's hand closed around the rail. He had never spoken his daughter's name aboard the ship. "What did you call her?
+- P1481: Ship-wrecked Soul did not retreat from the mistake. "The Storm carries grief farther than speech. I know what the Dreadful King took from you. Defeat him, and histories bent by his intrusion may straighten. Doors thought closed may open. Would you refuse even the possibility of seeing your child because hope arrived from a stranger?
+- P1483: He whispered a prayer without asking for a sign. Then he stepped away from the rail. "At the market where I was raised, a man who knew the name of your dead child before meeting you was not called a fortunate stranger. He was called a reason to leave by the nearest exit. Unfortunately, your exits are mostly water.
+- P1484: Ship-wrecked Soul's patience broke only at the edges. "Jump, then. Abandon Christian and Natalie again. Leave Bard-prophet to his pride. Call flight discernment and grief loyalty. You have practiced those names before.
+- P1487: "I may be a coward," Wayward Prince said. "I may also owe every friend you named an apology. Neither truth gives you authority over my next step.
+- P1493: &#x201C;NO!&#x201D; screamed Ship-wrecked Soul as the magic he was now trying to use to catch the Wayward Prince failed him. He was powerless to stop Wayward Prince from plummeting downwards and falling into the water below, creating a massive splash.
+
+## Source Chapter 17 Chapter Sixteen: The Bright Prince&#x2019;s Arrival in Our World
+
+- P1500: A young woman at the bus stop laughed. "The Renaissance fair isn't until October.
+- P1501: "Then your kingdom is fortunate," he replied. "In mine, the Renaissance rarely arrived according to schedule." He asked what province he had entered. Her answer - West Virginia, United States - clarified geography but not reality. The road signs used familiar letters; the machines obeyed rules he did not know; no broken cross stood above the municipal building.
+- P1502: He followed a row of bright vehicles into a dealership because their polished armor suggested wealth and because a sign promised freedom. A salesman named Mr. Bell approached with the fixed welcome of a man trained to greet every possible source of commission. "Looking for something sporty?
+- P1504: Mr. Bell pointed to a red car and said it possessed two hundred and fifty horsepower. Wayward Prince walked around it twice, crouched to examine the empty space beneath, and finally asked, "Have the horses been rendered invisible, compressed, or persuaded to cooperate spiritually?
+- P1505: The explanation of an engine led to credit, identification, insurance, registration, and money. Each answer created four new institutions. The Prince listened with increasing solemnity. "In my world," he said, "a horse requires oats, a stable, and occasional forgiveness. Your chariot requires an entire parliament.
+- P1506: When Mr. Bell asked for a driver's license, Wayward Prince presented a royal signet. The salesman turned it over and saw that the gold was old and the crest unknown. His amusement softened into concern. "Do you have somewhere to stay?
+- P1507: Wayward Prince looked through the glass at a world where strangers moved freely and still managed to be lonely. "Not yet," he said. It was the first answer he had given in the modern world without clothing uncertainty in a joke.
+- P1512: "Maybe the spelling is different," Mrs. Alvarez offered.
+- P1513: "Or the world has been taught to forget.
+- P1516: Mrs. Alvarez showed him a telephone. He tried to call a number from memory that had never existed in this century. The recorded voice informing him of failure was courteous, tireless, and entirely unmoved by royal authority. "Your smallest oracles are remarkably firm," he observed.
+- P1520: "That is both name and public criticism.
+- P1521: "The form needs two names.
+- P1523: The shelter required weapons to be locked overnight. He refused at first. Lewis did not threaten him. "You can sleep outside with it, or inside while it sleeps in the office. Same rule for everyone.
+- P1527: Lewis found him watching. "First night out?
+- P1528: "Very far out.
+- P1529: "You looking for family?
+- P1530: Wayward Prince thought of Ruth, then of Natalie and Christian. "Friends. I behaved badly before we were separated.
+- P1531: Lewis nodded as if portals and demons were unnecessary to the category. "Then when you find them, lead with that.
+- P1534: "Can you use a pallet jack?" she asked.
+- P1535: "Does it have teeth?
+- P1536: "No.
+- P1537: "Then I am confident.
+- P1543: "I used your fear against you," he said to the empty bench. "If I see you again, I will not explain why until after I say I was wrong.
+
+## Source Chapter 18 Chapter Seventeen: The Bard-prophet Awakens
+
+- P1552: Varsale entered carrying correspondence. Bard-prophet asked him to name the War of the Consuming Fire. The servant's polite expression remained blank. "My lord, there has been no war in my lifetime. You returned late from your travels and require sleep.
+- P1553: He summoned Edmund, who had held the eastern line and lost two fingers there. Both fingers were present. "Tell me where you received the wound that is no longer on your hand," Bard-prophet demanded.
+- P1554: Edmund stepped back. "I was born with ten fingers. If this is an examination, I do not understand its purpose.
+- P1562: He remembered the angelic gift he had once called immortality when pride required a grand name. The angel had promised longer years, not exemption from death: "Future generations will need what you have witnessed." Bard-prophet now understood the rebuke hidden inside the gift. Witness was not ownership. Long life did not make his judgment infallible; it merely allowed his errors to cast longer shadows.
+
+## Source Chapter 19 Chapter Eighteen: The Voice Inside the Amulet
+
+- P1578: The voice inside the amulet had not begun with commands. It began by remembering. It named the song her husband used to hum while washing dishes. It repeated the last kind sentence spoken by her daughter. Only after many nights did it identify enemies, and only after identifying enemies did it ask for protection. Now bodies lay beyond the hall, and the woman still called what she had done protection. When the telephone rang, she stepped over the blood, lifted the receiver, and heard Peter say, "You have kept it safe for me." A small smile entered her reflection before it entered her face.
+- P1579: Peter's voice on the telephone was younger and more ordinary than the voice in the amulet. "How many resisted?" he asked.
+- P1580: The woman looked back along the hallway. "They were trying to take him from me.
+- P1581: "Of course. And you protected what loves you.
+- P1583: Silence passed over the line. Then Peter said, "Someone who remembers what the world took from us both.
+- P1585: "Bring the amulet when I call again," Peter said. "A child will carry what an old heart can only guard.
+- P1586: The woman thought of her grandson. The last clean impulse in her rose in terror. She tightened her hand around the receiver and said, "No.
+- P1587: The light in her eyes flickered. Peter did not threaten her. "Rest," he said gently. "We will speak when fear is no longer confusing you." The line went dead.
+
+## Source Chapter 20 Chapter Nineteen: The Rising Incense of the Poem
+
+- P1597: Christian stopped writing and felt inspiration again and he continued writing and wrote the lines. &#x201C;not against flesh and blood but against principalities and the Prince of the Air we fight.&#x201D; He did not know where the words came from but knew their significance, a truth he had not fully understood. His hand continued to write as if guided by an unseen force saying &#x201C;In the world you will have chaos and death, but fear not I have overcome the world.&#x201D; He wondered what had inspired him, but then his mind turned to other things. He gazed at the walls of his quarters the graffiti that was written there and the symbols on the walls he had drawn. It had been one month since his adventure in the Storm of the Worlds, but time had dragged on since then.
+- P1605: &#x201C;It seems that power is the rule of justice in this world. I&#x2019;ve always wanted to experience something different and have always known that there is more to authority than raw power. That there are deeper truths that you can find if you look hard enough. All I want is to see Christian again. I felt like we had something together that was different and existed despite this power and not because of it. Everything in this world of mine is ruled by power. But please let grace come and this world pass away. May the Storm of the Worlds guide us to a place far from here where we can be together.&#x201D;
+- P1606: She did not stop with the first paragraph. "I confess that I want Christian partly because he is Christian and partly because he represents a door out of this place. Those desires have become tangled. I do not want to call escape love or make another person carry the whole weight of my freedom. If I see him again, let me see the man and not only the shore I imagined while drowning.
+- P1607: "The rulers of this world say power proves truth. Ship-wrecked Soul says rebellion proves light. Both arguments begin by asking which force wins. The Teacher in my vision began with the hungry, the stranger, and the prisoner. If authority is real, perhaps it is known not by what it can compel but by what it is willing to give.
+- P1608: "I am angry with Wayward Prince. I am also afraid for him. I saw wrath in his face and a city burning on this same Earth, hidden somewhere beneath the green of Brazil. I saw two endings to the blow he was preparing. If I tell him carelessly, I may make the worse ending feel inevitable. If I hide it forever, I may help it arrive. Give me the courage to tell truth at the speed love can bear, not at the speed fear demands.
+- P1609: "I am angry with Bard-prophet because he places burdens upon us and calls them necessities. I pity him because he has survived long enough to believe only his knowledge stands between worlds and ruin. Do not let pity make me obedient to his pride. Do not let anger make me blind to his repentance.
+- P1610: "I want justice for my parents. I want the people who killed them stopped and named. Part of me also wants them to feel every fear they gave me. The judgment dream showed me that this second desire can wear the clothing of the first. I do not know how to forgive what has not been confessed. Keep me from turning unforgiveness into the only monument I build for the dead.
+- P1611: "The Lothen has failed. I thought its light was the proof that I was not alone. Tonight it is dark on the table. If grace is real, let it remain real without the evidence I selected. If the Storm carries this letter nowhere, let writing it still make me more truthful than I was before.
+- P1612: "And if sacrifice is coming, do not permit me to seek pain in order to feel important. The Dominion sacrifices other people and calls the act holy. Teach me the difference between giving myself in love and allowing someone else to spend me for power.
+- P1618: &#x201C;Natalie,&#x201D; he began, his voice quiet, &#x201C;I have assumed the disguise of a sparrow and I&#x2019;ve been watching you on your quest. There will be terrible choices and ordeals ahead of you.&#x201D;
+- P1619: Natalie was not sure whether or not to believe her eyes but she was in awe at his presence. &#x201C;Why are you here, sir of all places, it is an honor, but I am confused.&#x201D;
+- P1621: His eyes were filled with compassion as he responded. &#x201C;There is a providence that undergirds the universe, my dear, and you will play a part in it and you must remain strong. I&#x2019;ve also spoken with your boyfriend, Christian. You&#x2019;re lucky to have him frankly especially given what you&#x2019;ve faced together. I compared him to Tom Brady in this spiritual battle but I held my tongue quickly remembering that such references would only make sense in a much different time and place, and would be wholly unfamiliar to you.&#x201D;
+- P1623: Matthias saw her confusion and laughed without ridicule. "Forgive me. I have watched more centuries than is healthy for a man's sense of reference. In another place I compared Christian to an athlete named Tom Brady and immediately discovered that providence does not guarantee a joke an audience.
+- P1624: Natalie folded her arms. "You have spoken to Christian?
+- P1625: "Yes.
+- P1626: "Is he safe?
+- P1627: Matthias's expression became sober. "He is alive. Safe is a larger word than I can honestly give you. He is learning that love cannot be preserved by turning you into an ideal. You are learning the same lesson from the other shore.
+- P1628: "Can you take me to him?
+- P1629: "No. A saint is not a portal employed by longing. There are boundaries I am not permitted to break, and others I do not understand.
+- P1630: Natalie wanted to be angry. His refusal contained no pleasure, and so anger found no easy surface. "Then why come?
+- P1631: "Because guidance is not the same as transport. Because you asked how authority can give rather than compel. Because the counterfeit you face imitates mysteries you have never been allowed to learn.
+- P1632: Next Saint Matthias indicated to the crown on his forehead saying: &#x201C;This is the crown of martyrdom, the highest honor one can receive in heaven. When the darkness falls on what you have and you still choose to do what is right with no avenue of saving your life, you will find something more valuable.&#x201D;
+- P1635: &#x201C;In dark times always remember these mysteries. Victory sometimes is only achieved through sacrificing the most important parts of yourself.&#x201D; Saint Matthias referenced the crown on his head reminding Natalie that evil would only be defeated with a terrible sacrifice. He then explained the Christian teachings of the Trinity and the Incarnation to Natalie who sat there amazed at the teaching but confused. Noticing Natalie&#x2019;s visible confusion, he said &#x201C;These are glorious mysteries that cannot be understood, but they bring life. Your world has been deprived of these mysteries for the longest time, but not even the darkness can keep out the burning light. I cannot interfere directly with your quest from now on, but I will be as they say, on the sidelines, cheering you on, and I offer my prayers.&#x201D;
+- P1636: Matthias explained the Trinity without asking Natalie to solve God as an equation. "The Father, Son, and Holy Spirit are not three rivals sharing power, nor one ruler wearing three masks. Communion is not division. The demon will offer you a parody in which persons exist to dominate, compete, and consume. Do not judge the true mystery by its counterfeit.
+- P1637: He spoke of the Incarnation as an event in a world whose history differed from hers. "The Word took flesh there. Your world was deprived of that history when darkness bent its course, but grace is not confined by the border of a universe. You have met the Teacher in dream because what was given in one history can become light for another without pretending the histories are identical.
+- P1638: Natalie pointed to his crown. "And sacrifice? Everyone keeps telling me something must be sacrificed.
+- P1639: Matthias removed the crown of martyrdom and held it in his hands. Without it he looked less like an icon and more like a tired man. "Martyrdom is not the search for death. It is fidelity when every escape offered requires betrayal. If someone arranges your death for his strategy and praises your sacrifice, examine him carefully. The Crown upon my head is not a payment earned by pain. It is the sign that violence failed to make the final meaning of my life.
+- P1640: "Will I die?
+- P1641: "Yes," Matthias said. "So will Christian. So will every person whose love you fear losing. I do not know whether the vision showed the hour, the manner, or a possibility. Anyone who uses mortality to rush your consent is speaking the language of the serpent.
+- P1642: Natalie looked at the broken Lothen. "Can you repair it?
+- P1643: "No. But its failure may teach you not to confuse concealment with faith. Find another lamp if wisdom permits. Repair this one if you can. Use every good tool. Merely remember that God is not the mechanism inside it.
+- P1644: He returned the crown to his head and moved toward the window. Natalie asked him to stay. "I will be near in prayer," he said, "which is less satisfying than presence and more honest than promising what I cannot give.
+
+## Source Chapter 21 Chapter Twenty: The Mad Quest for the Crown
+
+- P1651: In a monastery above the Adriatic, an abbot once asked why Bard-prophet pursued resurrection rather than protection. &#x201C;Because the Crown can end him,&#x201D; Bard-prophet answered. The abbot turned a cracked cup in his hands. &#x201C;And when you imagine the ending, where are you standing?&#x201D; Bard-prophet saw himself crowned by gratitude at the center of the vision and refused to answer. He left before morning, angry at a question that had found the hunger inside his duty.
+- P1653: At last the search returned him to London. He rented the attic room above a tavern where the floor listed toward the river and the mirror made every face look slightly drowned. Removing his shirt, he counted the histories written on his skin: a white line from the desert tomb, circles left by jungle vines, the purple shadow of the avalanche. Three centuries of evidence, and not one usable word about restoring the Crown. He lay on the bed fully dressed and admitted aloud, so that the room would make him hear it, &#x201C;I have found nothing.&#x201D; The admission did not kill him. That surprised him. Beneath the grief another duty remained. The amulet was still somewhere in the world, holding the spirit he had helped bind. If the Crown could not be restored, the prison must at least be found before greed, devotion, or accident opened it. Bard-prophet rose before dawn, washed the dust from his maps, and separated every rumor about the Crown from every rumor about the amulet. The first pile was the larger. He burned it. The second fit inside his coat. For the first time in years, he chose a task measured not by glory but by prevention.
+- P1654: Downstairs, the tavern keeper was sweeping yesterday's mud toward the door. Bard-prophet paid for the room and asked whether anyone had spoken recently of unusual jewelry, voices heard from metal, or an old woman buying ritual candles. The keeper gave him a suspicious look. &#x201C;In London? You will need a narrower category of madness.&#x201D;
+
+## Source Chapter 22 Chapter Twenty-One: The Prince Sings
+
+- P1659: Wayward Prince drove west through Oklahoma beneath a sky of enormous blue, still astonished that a road could run straight for so long without ending at a gate, ford, toll-house, or suspicious baron. The rented car obeyed him more readily than most horses he had owned, though it possessed an irritating bell that rebuked him whenever he set a bag upon the passenger seat. Country music played from the radio. He had learned enough of its recurring sorrows to sing the wrong words with confidence. Then, between one verse and the next, a voice spoke inside the car without coming through the speakers: &#x201C;Take up thy father's sword, Prodigal Prince, and put on the full armor of thy God.&#x201D;
+- P1662: His phone rang while he was studying the fuel pump. He answered with the caution once reserved for enchanted mirrors. Father Kobby asked where he was. &#x201C;Beside a metal horse that drinks from the ground,&#x201D; Wayward said. &#x201C;The machine is less temperamental than most horses, but the stable requires a secret number.&#x201D; Kobby explained the postal code. Wayward entered it, watched the total climb, and muttered that medieval highwaymen had at least possessed the courtesy to display weapons. The joke steadied him. A century capable of making him ridiculous was also a century he might learn to love.
+- P1663: Kobby did not laugh for long. Reports from Britain had worsened: missing persons near transport hubs, worship gatherings disguised as mutual-aid meetings, symbols painted beneath bridges and erased before police arrived. Wayward listened without interrupting. In the first war, kings had ignored the earliest disappearances because the victims were poor, foreign, criminal, or simply inconvenient to count. &#x201C;Begin with the people no one will miss until supper,&#x201D; he said. &#x201C;That is where he will begin.&#x201D; Kobby answered, &#x201C;He already has.&#x201D;
+- P1666: He spent the flight beside a nursing student named Lena who believed he was an actor traveling to a historical convention. She showed him how to place the phone in airplane mode and asked whether his costume was based on Scotland. &#x201C;Based upon it excessively,&#x201D; he said. When turbulence shook the cabin, Lena gripped the armrest. Wayward wanted to speak like a prince and promise safety; experience forbade the lie. He asked her to describe the patients she hoped to serve. By the time the aircraft steadied, she was explaining neonatal medicine and neither of them had needed a false assurance.
+- P1669: At a fuel station outside Elk City, he asked the cashier whether the machine would stop by itself when the tank was full. She assured him that it would. He watched the numbers climb as solemnly as if consulting an oracle. &#x201C;Your age?&#x201D; she asked when he tried to buy a bottle of beer. Wayward Prince considered the question. &#x201C;A little above the posted requirement.&#x201D; She stared until he produced the identification a patient clerk had helped him obtain. The birth date was a carefully negotiated fiction. Back in the car, he laughed for the first time that day, turned the music up, and permitted the strange command to recede behind drums and steel guitar.
+- P1670: The laughter ended when the western horizon folded inward. Blue became iron-black. Tornadoes descended in separate columns and tore red earth into the air. Above them, constellations burned through the remaining daylight in the same crimson pattern Wayward Prince had seen when Thomas ceased to be wholly Thomas. He pulled onto the shoulder. Other drivers lifted phones toward the sky; one woman knelt beside her car without knowing why. The Prince stepped into the hot wind and felt the old war recognize him. &#x201C;So be it,&#x201D; he said, though his voice nearly failed. Songs would not cease forever, but one song had ended. He would go to Scotland. He would take up his father's sword, not because the weapon guaranteed victory, but because innocent people were about to be told that resistance was impossible.
+- P1671: He returned to the car and opened the navigation application. It proposed a route to the nearest airport, calculated in hours rather than weeks. &#x201C;At least this age understands urgency,&#x201D; he said. The device immediately instructed him to make a U-turn. &#x201C;It also possesses the manners of a duke.&#x201D;
+- P1672: Before merging back onto the highway, he called Father Kobby. He did not describe the red constellations at first. He asked instead whether the priest knew anyone in Scotland who could open a sealed castle without placing his name on a dozen official forms. Kobby was silent for a moment. &#x201C;What have you seen?&#x201D; Wayward Prince watched another funnel cloud touch the earth. &#x201C;The past asking whether I learned anything.&#x201D;
+
+## Source Chapter 23 Chapter Twenty-Two: The Tragic End in the Dark
+
+- P1677: The door opened without a knock. Peter crossed the threshold wearing the black crown his followers had made for him. His face remained young, almost delicate, but his eyes held a patience no young man should possess. &#x201C;Grandmother,&#x201D; he said. For the first syllable the voice belonged to the child she remembered. Then another resonance entered it, vast and cold. &#x201C;I could not stay away.&#x201D;
+- P1678: She stood too quickly and struck the table. One untouched plate rang against the other. &#x201C;Peter?&#x201D; The hope in the name humiliated her. She lowered herself to her knees because the presence within him expected worship, yet her gaze kept returning to his hands. She remembered teaching those hands to tie shoes. &#x201C;My lord,&#x201D; she corrected. &#x201C;My grandson. Tell me how I may serve.&#x201D;
+- P1679: Peter examined the photographs. A muscle moved once in his cheek when he saw the treehouse, so small a motion she might have invented it. &#x201C;You have served with uncommon devotion,&#x201D; the deeper voice said. &#x201C;You listened when the amulet whispered. You opened what wiser people feared to touch. You gave me blood, a name, and a door. Only one act remains, and afterward you may rest.&#x201D;
+- P1680: She had imagined this reward during every murder and every lie. In those imaginings the voice called her chosen, perhaps mother. Now the word rest frightened her. She rose from her knees. &#x201C;What act?&#x201D; Peter's eyes shifted toward her, and for one instant they were wet with human terror. His lips formed a word without sound: run. The other presence tightened across his features, erasing the plea. The woman understood too late that her grandson had been present for all of it, not consenting, not sleeping, but watching from a locked room inside himself.
+- P1681: &#x201C;Your usefulness has ended,&#x201D; Paimon said through Peter's mouth. She reached for the boy rather than the door. His hand struck into her chest with impossible force. Pain arrived after astonishment. As she fell, her fingers caught his sleeve and Peter's human voice escaped in one broken syllable: &#x201C;Gran&#x2014;&#x201D; The demon silenced him. The candles went out together. When the room was still, Peter stood over the woman who had delivered him to darkness and who, at the last, had reached not for her god but for her grandchild. Paimon spoke a short Latin dismissal and left her between the two prepared places. One photograph had fallen facedown. Beneath the black crown, Peter's eyes turned toward it before the door closed.
+
+## Source Chapter 24 Chapter Twenty-Three: The Light of the Lothen
+
+- P1688: She opened her eyes upon the deck of Ship-wrecked Soul's vessel. The Storm reared on every side, yet a circle around him remained strangely calm. He did not approach at once. He stood at the wheel with his hood lowered and let her choose the distance between them. &#x201C;You look tired,&#x201D; he said. There was no triumph in his tone. &#x201C;Not weak. Tired. Those are not the same thing, though cruel people profit by confusing them.&#x201D;
+- P1689: Natalie hated how accurately the words found her. &#x201C;If you came to tell me to surrender, save your breath.&#x201D; &#x201C;I came to ask who benefits from your endurance.&#x201D; He nodded toward the black horizon. &#x201C;The Crown is broken. Your world consumes you by inches. The companions who praised your courage are absent. Yet every voice that claims holiness commands one more sacrifice from you. Have you considered that a god who loved you might permit you to stop?&#x201D;
+- P1690: &#x201C;I have a mission,&#x201D; she said, but the sentence sounded borrowed. &#x201C;I must find the Crown.&#x201D; Ship-wrecked Soul did not laugh. &#x201C;Then find it. But tell me honestly: do you seek the Crown because hope remains, or because admitting it is gone would force you to grieve? I will not command you, Natalie. Command is the language of your Magisterium. I offer rest.&#x201D; His restraint made the offer more dangerous than a threat.
+- P1691: He showed her no throne and demanded no oath. Instead the storm opened brief windows: her bed without pain, a breakfast eaten slowly, a city where no loudspeaker pronounced judgment. In one window she saw herself pass Christian in a crowded street without recognizing him. The sight wounded her, then relieved her, and she despised the relief. &#x201C;What would I have to give?&#x201D; she asked. &#x201C;Only the quest that is killing you,&#x201D; he replied. &#x201C;Only the memory that keeps reopening the wound.&#x201D;
+- P1692: &#x201C;And if forgetting him changes who I am?&#x201D; Natalie asked. &#x201C;Then you will become someone who can live.&#x201D; &#x201C;That is not the same answer.&#x201D; Ship-wrecked Soul's eyes cooled for less than a second. &#x201C;No,&#x201D; he said. &#x201C;It is the answer pain permits.&#x201D; The lapse was brief, but Natalie noticed it. A merciful guide would have mourned the cost. This one resented the question.
+- P1694: Natalie looked down at her hands. &#x201C;Then I will stop searching,&#x201D; she said. After a long silence she added the crueler words herself: &#x201C;I will forget Christian.&#x201D; Ship-wrecked Soul inclined his head as though accepting a decision he had not shaped. The calm water around the ship widened. Far below, something vast turned in the depths.
+
+## Source Chapter 25 Chapter Twenty-Four: A Sacred Homily
+
+- P1700: Father Kobby did not preach as if temptation were a strange appetite suffered by bad people. &#x201C;The tempter rarely offers what we hate,&#x201D; he said. &#x201C;He offers a wounded form of what we love. To the protector he offers power without patience. To the grieving he offers vengeance and calls it remembrance. To the exhausted he offers oblivion and calls it peace. Therefore do not ask only whether a promise is pleasant. Ask what the promise requires you to become.&#x201D; He gestured toward the icons. &#x201C;These are not decorations. They are our family, witnesses that holiness has passed through fear without pretending fear was absent.&#x201D;
+- P1702: Father Kobby's voice softened. &#x201C;Christ did not conquer temptation by becoming incapable of pain. He carried the wounds of love without allowing the adversary to define what love required. When your strength fails, do not hide inside your own heroism. Take refuge in His scars.&#x201D; Wayward Prince lowered his head. He had survived a thousand years by turning sorrow into a jest before it could speak first. In that sanctuary he allowed sorrow one unguarded minute.
+- P1703: After the dismissal, Father Kobby found him beside the candle stand. &#x201C;You have the expression of a man preparing to do something both necessary and foolish.&#x201D; &#x201C;You narrow the field very little, Father.&#x201D; The priest smiled. Wayward told him about the voice commanding him to recover his father's sword, withholding neither the comfort it gave nor his fear that it might be counterfeit. Kobby did not certify the vision. &#x201C;Test it by its fruit,&#x201D; he said. &#x201C;Does it make you the center of salvation?&#x201D; &#x201C;No. It makes me responsible for catching an international flight.&#x201D; &#x201C;Then begin with the responsibility and remain suspicious of the grandeur.&#x201D;
+- P1706: &#x201C;Father,&#x201D; she said, &#x201C;you have made waiting into a profession.&#x201D; &#x201C;It has kept me alive.&#x201D; &#x201C;So has laughter.&#x201D; She opened her arms. He crossed the distance then, kneeling so fiercely that the ground hurt his knees, and held her as though a thousand years could be gathered between his hands.
+- P1707: He asked whether she had suffered at the end. He asked whether she had forgiven him. He asked whether the Crown should ever have been placed near a child. Ruth answered only what love required. &#x201C;You did not kill me. You also cannot undo me. Stop making your grief a throne for the one who did.&#x201D; The words were gentler than absolution and harder to accept.
+- P1709: &#x201C;Your friends are not pieces on your board,&#x201D; Matthias told him. &#x201C;Pray for them. Seek them when a path is given. Do not call control love merely because fear makes control feel urgent.&#x201D; Wayward Prince glanced at Ruth. &#x201C;Everyone has become remarkably direct in heaven.&#x201D; &#x201C;There is no time to waste here,&#x201D; Matthias said, then looked around at eternity and laughed.
+- P1711: Matthias touched his shoulder. &#x201C;In the coming war, let joy be your anchor. Not amusement alone. Joy. Amusement can flee a battlefield. Joy remembers that evil cannot create the final meaning of anything.&#x201D;
+
+
+## Book Two The Dreadful King of Hell
+
+
+## Source Chapter 26 Chapter Twenty-Five: The King of Hell Rises
+
+- P1718: By the time Wayward Prince returned from work, he had mastered the apartment key, the light switches, and the television remote, though not the reason every service required a different password. He dropped his boots beside the door, reheated soup in a microwave he still regarded as domesticated lightning, and looked for a sport resembling jousting. Two armored teams collided over an oddly shaped ball. &#x201C;Promising,&#x201D; he told the screen. Then the broadcast cut to breaking news.
+- P1720: Kobby introduced him to Amira Shah, a transit dispatcher who had noticed late-night buses being diverted toward warehouses owned by shell charities. Amira did not believe in demons, and Wayward did not require her to. She believed in route logs, payroll records, and passengers who failed to come home. &#x201C;If I tell the police a medieval prince says sorcery is coming, we both lose useful hours,&#x201D; she said. &#x201C;Then tell them what your records prove,&#x201D; Wayward answered. &#x201C;A true fact need not wear my explanation in order to save someone.&#x201D;
+- P1722: A young volunteer named Jamal asked whether that meant the points themselves were evil. Wayward shook his head. &#x201C;A crossroads is an invitation, not a verdict. Pilgrims and armies use the same road. The moral difference arrives with the traveler.&#x201D; He saw Jamal write the sentence down and wished immediately that he had spoken less grandly. &#x201C;Also,&#x201D; he added, &#x201C;one should not park an ambulance in a crossroads.&#x201D; Jamal grinned and moved the hospital marker.
+- P1724: That night Kobby asked why the Dreadful King's servants repeated promises that had failed in earlier ages. Wayward looked across cots arranged for displaced families. &#x201C;Because the promise does not need to be new. The wound only needs to feel private. He tells each person that no one has suffered exactly as they have, then sells them the oldest chain in creation as a key cut for their hand.&#x201D; Kobby replied, &#x201C;Then our answer must be more than proving him a liar.&#x201D; &#x201C;Yes. We must notice the wound before he does.&#x201D;
+- P1727: One officer on camera attempted to negotiate. &#x201C;There are civilians behind you. Let them leave.&#x201D; A robed woman answered, &#x201C;They are free to leave when they understand freedom.&#x201D; The phrase carried the same polished contradiction Paimon had taught Thomas: obedience called liberation, terror called healing, possession called knowledge.
+- P1729: A cultist crossed the police line and drove a blade into the reporter's throat. The camera struck the pavement but continued transmitting at an angle. Shoes fled through the frame. A hand lifted the camera, and a young man smeared with someone else's blood smiled into the lens. &#x201C;We are back on air,&#x201D; he said, pleased by the accidental phrase.
+- P1731: The cultist addressed the hidden audience. &#x201C;You were warned. The fool Bard-prophet built a prison and called it victory. Our lord studied every seam for a thousand years. Now he reigns without end.&#x201D;
+- P1732: He leaned closer. &#x201C;Bard-prophet, if some world still lends you breath, know that your wisdom accomplished this. Lie down among your books and die.&#x201D;
+- P1734: The priest gave him three addresses and a warning not to travel alone. &#x201C;Alone is not my preference,&#x201D; Wayward said. &#x201C;It is merely where everyone keeps leaving me.&#x201D; The joke escaped before he could stop it. He heard Kobby breathe on the other end. &#x201C;Then let us begin by proving that sentence false.&#x201D;
+- P1737: &#x201C;Brother,&#x201D; Thomas whispered after the service, &#x201C;I have found signs of a power moving beneath the kingdom. If I can understand it before our enemies do, perhaps no one will have to suffer.&#x201D;
+- P1738: Wayward remembered wanting to admire the courage in that sentence. &#x201C;Understanding is not possession, Tom. Promise me you will leave the instant the knowledge begins to flatter you.&#x201D;
+- P1739: &#x201C;You think me vain.&#x201D; &#x201C;I think you human. It is a more dangerous category.&#x201D;
+- P1741: &#x201C;The priest said light should not be hidden,&#x201D; Ruth told him. &#x201C;Then I shall shine everywhere.&#x201D; Wayward set her down and adjusted the ribbon in her hair because his hands needed a task. &#x201C;Shine, certainly. But never believe you must burn yourself up to prove you are light.&#x201D;
+- P1747: &#x201C;I cannot ignore the omens,&#x201D; Thomas said. &#x201C;If evil is gathering, doing nothing would also be a choice.&#x201D;
+- P1748: &#x201C;Yes,&#x201D; Wayward answered. &#x201C;But there are forms of action designed by the enemy. Do not study a poison merely because you hate the poisoner. Do not answer helplessness by reaching for whatever promises control.&#x201D;
+- P1749: Thomas drew his cloak closer. &#x201C;My intention is to protect our people. Surely intention matters.&#x201D;
+- P1750: &#x201C;It matters at the beginning. It does not sanctify every road afterward.&#x201D; Wayward placed both hands on his friend's shoulders. &#x201C;If a voice offers you knowledge that removes the need for trust, flee it. If it tells you only you can save us, flee faster.&#x201D;
+- P1751: Thomas smiled with wounded affection. &#x201C;Godspeed, then?&#x201D; &#x201C;Godspeed, Tom. And God turn you around if speed carries you the wrong way.&#x201D; They embraced. Wayward felt Thomas's heart beating through the layers of winter cloth and did not know it was the last unpossessed rhythm he would hear from him.
+- P1752: Thomas crossed the courtyard alone. Wayward watched until snow and distance erased him. In the modern street, sirens moved toward London, repeating the rising and falling note of that old alarm. The Prince whispered the warning he had been unable to make Thomas obey: &#x201C;Turn around.&#x201D;
+
+## Source Chapter 27 Chapter Twenty-Six: The Prodigal Prince Rises
+
+- P1759: Inside the first building, smoke had lowered the ceiling to the height of a child's face. Wayward crawled behind a firefighter named Ellis, counting doors by touch. From one apartment came the sound of a woman singing. Ellis turned toward it because the voice belonged to his mother. Wayward seized the back of his coat. &#x201C;Is she living?&#x201D; &#x201C;No.&#x201D; &#x201C;Then honor her by refusing the thing that borrows her.&#x201D; Ellis shut off the radio clipped to his shoulder. Together they found the real singer, an eight-year-old girl keeping her younger brother awake beneath a wet blanket.
+- P1761: Outside, the girl demanded to know whether he was a knight. &#x201C;Once,&#x201D; Wayward said. &#x201C;What are you now?&#x201D; He looked at Ellis, who was already returning for another family. &#x201C;In the way.&#x201D; The girl considered this the correct answer. She gave him the toy fox she had carried from the building and ordered him to return it when the street was safe. Wayward tucked it beneath his armor with the gravity of accepting a royal seal.
+- P1762: At the intersection, cultists had chained civilians around an altar made from traffic barriers and a stolen church door. Their leader announced that the captives had freely volunteered to become witnesses. A woman with blood on her mouth shouted, &#x201C;We did not.&#x201D; Wayward heard the importance of the contradiction. He did not challenge the leader to single combat. He used a bus as cover while Amira cut power to the signal grid, Ellis's crew turned hoses on the painted circles, and Kobby's volunteers opened the rear chain with bolt cutters.
+- P1764: &#x201C;You could have sent it back,&#x201D; Amira said when they reached cover. &#x201C;I have done so before.&#x201D; &#x201C;Why not now?&#x201D; Wayward looked at the people huddled behind the bus, including two recruits young enough to have been carried into the cult by promises. &#x201C;Because a weapon that always gives a man what anger asks will eventually teach him to ask for nothing else.&#x201D; He sheathed the sword. Its hilt remained warm, as though his father had heard.
+- P1766: Near a church on Cheapside he heard screaming behind the doors. Flames had already eaten the bell rope. He wrapped his coat across his mouth, struck the swollen door twice with his shoulder, and entered. &#x201C;If anyone inside is capable of answering,&#x201D; he shouted, &#x201C;this would be an excellent moment.&#x201D; No human voice replied.
+- P1767: At the center of the burning nave stood Ship-wrecked Soul, untouched by heat. Broken pews formed a circle around him. The fire bent away from his cloak, revealing a face arranged in sorrow. &#x201C;You came,&#x201D; he said. &#x201C;I hoped compassion would succeed where argument failed.&#x201D;
+- P1769: Wayward held the iron bar ready. &#x201C;Were the screams yours?&#x201D; &#x201C;Memories of those you were too late to save. Cruel, perhaps, but I required your attention.&#x201D; Ship-wrecked Soul lowered his gaze. &#x201C;I owe you an apology. On my ship I mistook your grief for hostility. I wanted the same thing you wanted and tried to force agreement. That was wrong.&#x201D;
+- P1770: An enemy who confessed exactly the lesser wrong could conceal the greater one. Wayward knew the method and still felt its pull. &#x201C;You tried to put something inside me.&#x201D; &#x201C;I offered help badly.&#x201D; &#x201C;A murderer might call the knife an inconvenient shape.&#x201D; Ship-wrecked Soul accepted the rebuke without anger. His humility was almost perfect.
+- P1771: &#x201C;I have fought the Dreadful King across worlds,&#x201D; he said. &#x201C;I know the patterns of his hunger. You know the history of his war. Together we possess what the other lacks. I ask no worship and no obedience. Only cooperation.&#x201D; The burning icons behind him made his appeal resemble a prayer.
+- P1772: Wayward thought of London beyond the doors. Refusing every compromised ally could become vanity disguised as purity. &#x201C;State the plan,&#x201D; he said. &#x201C;No oaths. No gifts.&#x201D;
+- P1773: Ship-wrecked Soul extended an empty hand. &#x201C;Find the Crown. Restore what was broken. End the King before this city becomes the pattern of every world.&#x201D; Wayward accepted the hand only long enough to test whether contact carried enchantment. Warmth traveled up his arm: grief recognized, anger justified, loneliness answered. He released the hand, but not quickly enough to avoid wanting its comfort.
+- P1774: &#x201C;Had you listened to me before,&#x201D; Ship-wrecked Soul said gently, &#x201C;some of these fires might not exist.&#x201D; The sentence entered precisely where Wayward's guilt had prepared a place. The Prince's fingers tightened around the iron bar.
+- P1775: Then the apple appeared. Its skin held its own gold light, unmarred by the explosion that had seemed to destroy it upon the Storm. Ship-wrecked Soul balanced it on his palm. &#x201C;Not a command. A means of sharing what I know. Together?&#x201D;
+- P1776: Wayward imagined knowledge without uncertainty: every captive located, every false voice identified, every decision vindicated before he made it. He hated the apple because he wanted it. &#x201C;You said no gifts.&#x201D; &#x201C;Then call it a tool.&#x201D; &#x201C;Tools rarely ask to be eaten.&#x201D;
+- P1777: Ship-wrecked Soul's expression softened. &#x201C;Your friends understood. Natalie, Bard-prophet, the poet you protect in your thoughts&#x2014;they accepted my help. Must they carry what you are too proud to bear?&#x201D;
+- P1779: &#x201C;Tell me one thing they chose that had no use to you,&#x201D; Wayward said. Ship-wrecked Soul did not answer at once. &#x201C;Their survival.&#x201D; &#x201C;Useful. Their power.&#x201D; &#x201C;Useful. Their love?&#x201D; The beautiful face remained compassionate, but the fire leaned closer as if listening.
+- P1780: Wayward drew the plain sword at his side. &#x201C;You can imitate concern. You cannot imagine a good you do not own.&#x201D;
+- P1783: Wayward stared at the wet outline left on the stones. &#x201C;I suppose that concludes negotiations.&#x201D; His voice shook after the joke. He let it shake. Then he searched the side chapel and found the source of the earlier screams: two survivors sheltering beneath a collapsed door, real and badly burned. He carried them out one at a time.
+- P1784: At the shelter, a nurse asked his name while cutting the scorched sleeve from his arm. &#x201C;Wayward Prince.&#x201D; She waited for the ordinary name that never followed. &#x201C;Is that first or last?&#x201D; &#x201C;A question that has troubled genealogists.&#x201D; She wrote it down exactly, perhaps because the night had already made stranger claims credible.
+- P1786: &#x201C;Darkness has no substance of its own,&#x201D; he told her. &#x201C;It borrows shape from what it covers. That does not mean it cannot wound you. An empty pit breaks the body that falls into it.&#x201D; He opened his hand, and Natalie saw a sunlit field bordered by a scarred tree and a clear pond. &#x201C;Go there at noon. Do not go because I command you. Go if, when awake, you judge the invitation by its fruit.&#x201D;
+- P1789: &#x201C;It was only a dream,&#x201D; she said. The sentence was partly caution and partly fear. She dressed for work. Before leaving, she drew the field from memory on the back of a ration notice and hid the sketch beneath her mattress. She had refused the summons for that day, but she had not consented to forget it.
+
+## Source Chapter 28 Chapter Twenty-Seven: The Wisdom of the Bard-prophet
+
+- P1798: On the third evening they argued about a damaged translation. Ship-wrecked Soul maintained that the word meant vessel; Bard-prophet insisted it meant exile. They consulted four dictionaries, two commentaries, and a merchant's letter written in the same dialect. Bard-prophet proved his reading. The stranger smiled and crossed out his own note. &#x201C;You have rescued us from a beautiful mistake,&#x201D; he said. A flatterer would have praised the scholar's genius. This smaller admission felt more honest and therefore entered deeper.
+- P1801: &#x201C;You love them,&#x201D; Ship-wrecked Soul said. Bard-prophet closed the journal he had been annotating. &#x201C;Love is an imprecise category.&#x201D; &#x201C;Only when one fears its precision.&#x201D; The stranger did not press. That restraint did the work pressure could not. Bard-prophet admitted that he had spent centuries watching friendships become graves while his own task remained unfinished. &#x201C;Then let someone share the unfinished part,&#x201D; Ship-wrecked Soul said. He made the offer sound like humility rather than entrance.
+- P1802: A week later, Bard-prophet collapsed from exhaustion between two shelves. He woke on a cot in the conservators' room with his boots removed and a cup of broth cooling beside him. Ship-wrecked Soul sat near the door, reading the least interesting book in the library. &#x201C;You missed an opportunity to search my coat,&#x201D; Bard-prophet said. &#x201C;I considered it.&#x201D; &#x201C;And?&#x201D; &#x201C;I preferred that you wake with one reason less to suspect me.&#x201D; The answer acknowledged temptation without claiming purity. Bard-prophet found it convincing.
+- P1805: Ship-wrecked Soul disclosed a wound of his own, or something shaped like one. He described waking upon a sea without shore, unable to remember the kingdom from which he had been cast. &#x201C;The ship obeys me,&#x201D; he said, &#x201C;but obedience is poor company.&#x201D; He did not ask Bard-prophet to cure his exile. He asked only whether any archive mentioned a sailor with no origin. Bard-prophet searched and found nothing. The failure made him feel responsible for the stranger's loneliness.
+- P1806: When the golden apple first appeared in a footnote, Ship-wrecked Soul tried to turn the page. Bard-prophet stopped him. The text called the fruit a lens through which hidden correspondences became visible. &#x201C;Too convenient,&#x201D; the stranger said. &#x201C;Convenience is not disproof,&#x201D; Bard-prophet answered. Ship-wrecked Soul yielded reluctantly. The scholar did not see the structure of the victory: by resisting caution, he had made the dangerous idea his own.
+- P1808: Ship-wrecked Soul entered the aisle carrying no weapon and reading the title of each volume before replacing it. When he noticed Bard-prophet, he stopped with convincing embarrassment. &#x201C;This is unexpected. I was told the great Bard-prophet had become a legend, which is usually a courteous way of saying dead.&#x201D;
+- P1809: &#x201C;Legends suffer from poor sources,&#x201D; Bard-prophet said. &#x201C;And you are?&#x201D;
+- P1810: &#x201C;A man who survived a voyage badly enough to let the voyage name him.&#x201D; He introduced himself as Ship-wrecked Soul and did not ask the question Bard-prophet expected: whether immortality was blessing or curse. Instead he asked which catalogue system the library used. The practical question disarmed him.
+- P1812: &#x201C;You have studied,&#x201D; Bard-prophet said. &#x201C;I have been trying to learn why history keeps repeating the same cruelty under different banners.&#x201D; Ship-wrecked Soul closed the grammar. &#x201C;The voices of the past speak personally when no living person will answer us.&#x201D;
+- P1813: Only after trust had acquired small foundations did he mention the War of the Consuming Fire. &#x201C;I seek a history of its defenders,&#x201D; he said. &#x201C;Every catalogue denies the war occurred, which makes the denial more interesting.&#x201D;
+- P1814: Bard-prophet's hand stopped upon a book spine. No ordinary scholar knew the name. &#x201C;There is no history.&#x201D; He studied the man's face and saw curiosity disciplined by grief. &#x201C;The records were destroyed. I alone remember.&#x201D; The confession gave him relief before it gave him fear. For centuries he had carried the war without another witness willing to hear it.
+- P1815: Ship-wrecked Soul did not demand everything. &#x201C;Then tell me only what you can bear tonight.&#x201D; That sentence accomplished what praise could not. Bard-prophet sat with him at a reading table and spoke until the candles needed replacing.
+- P1816: On the second evening Bard-prophet asked how he had learned the war's name. Ship-wrecked Soul described nightmares of an amulet beneath black water and a king whose face changed whenever lightning struck. &#x201C;The Dreadful King vexes my sleep,&#x201D; he said. &#x201C;I thought the amulet might be the path to destroying him. If I am wrong, I would rather learn it from someone who survived him.&#x201D;
+- P1820: &#x201C;We do not fight because darkness makes us pure,&#x201D; Bard-prophet had told them. &#x201C;War can corrupt the defender as surely as the invader. We fight because the defenseless are not currency. Raise your swords if you will stand between them and the power that calls persons possessions. Let every blow be governed by that purpose, or put the weapon down.&#x201D;
+- P1823: &#x201C;You remember each face,&#x201D; the stranger said. &#x201C;Not each. That is the wound.&#x201D; &#x201C;No. The wound is that you believe forgetting one makes your remembrance of the others a lie.&#x201D; Bard-prophet looked up. The insight was compassionate, and because it was true he trusted the speaker of it.
+- P1827: &#x201C;The Wisdom of Solomon says wisdom pervades all things,&#x201D; he observed. &#x201C;Then no forbidden territory exists for a righteous mind.&#x201D;
+- P1828: &#x201C;A mind may enter many territories,&#x201D; Bard-prophet replied. &#x201C;It is not thereby entitled to rule them.&#x201D;
+- P1829: Ship-wrecked Soul smiled. &#x201C;Then knowledge must serve love.&#x201D; &#x201C;Yes.&#x201D; &#x201C;And if knowledge could end the demon's reign, refusing it would be a failure of love.&#x201D; The conclusion followed so smoothly that Bard-prophet did not examine the hidden word could.
+- P1831: &#x201C;Wisdom can be used for evil,&#x201D; Bard-prophet said. &#x201C;Then wisdom was not what was used,&#x201D; Ship-wrecked Soul answered. &#x201C;Only information.&#x201D; The distinction pleased the scholar in him.
+- P1834: &#x201C;Joined knowledge may succeed where solitary knowledge has failed,&#x201D; Ship-wrecked Soul said at last. He placed no hand upon Bard-prophet and made no magical sign. &#x201C;But if you prefer to continue alone, I will respect it.&#x201D;
+- P1835: The offered freedom completed the snare. &#x201C;No,&#x201D; Bard-prophet said. &#x201C;I have searched alone too long. We should join forces.&#x201D;
+
+## Source Chapter 29 Chapter Twenty-Eight: What Christian Saw &#x2013; Wide Awake in His Nightmare
+
+- P1842: &#x201C;Why are you weeping, my friend?&#x201D; the stranger asked. He sounded grieved by the execution rather than pleased. That resemblance to goodness was the most dangerous thing about him.
+- P1843: &#x201C;I cannot remember,&#x201D; Christian said. He hated the helpless pauses between the words. &#x201C;There was someone&#x2014;something I was meant to hold onto. Every time I reach for it, the thought moves farther away.&#x201D;
+- P1844: &#x201C;Perhaps forgetting is mercy,&#x201D; the man replied. &#x201C;The cruel world demands that you witness every wound and then accuses you of cowardice when you can bear no more. Come away. You need not solve the square, the child, or the sea tonight.&#x201D; Christian should have asked how the stranger knew about the sea. Instead the promise of not solving anything entered him like sleep.
+- P1848: &#x201C;Look at this world,&#x201D; she said. Children chased one another between cottages while evening warmed the stones. &#x201C;It feels impossible that anything can be this beautiful.&#x201D;
+- P1849: &#x201C;Perhaps we are dreaming,&#x201D; Christian answered. &#x201C;For once I do not want to wake merely to prove I am brave.&#x201D;
+- P1851: Natalie rested her head against his shoulder. &#x201C;Promise me we will not let this place be taken from us.&#x201D;
+- P1852: &#x201C;I would never choose to leave,&#x201D; Christian said. &#x201C;But the worst things happen without our permission. My heart belongs to you.&#x201D;
+- P1857: &#x201C;I misled you,&#x201D; he said. &#x201C;You will never find a history of the War of the Consuming Fire in this library or any other.&#x201D;
+- P1858: Ship-wrecked Soul closed the volume before him. &#x201C;Were the records lost?&#x201D; He asked the question without accusation, granting Bard-prophet room to confess voluntarily.
+- P1859: &#x201C;I destroyed them. The binding spell carried an addition I did not understand. It erased the war from common memory and consumed nearly every written account. I alone was protected enough to remember.&#x201D;
+- P1860: &#x201C;Then you are not merely a witness,&#x201D; Ship-wrecked Soul said. &#x201C;You are the archive.&#x201D;
+- P1861: Bard-prophet attempted a smile. &#x201C;A walking tome with damaged pages.&#x201D; &#x201C;A living one,&#x201D; the other corrected. &#x201C;Paper cannot answer questions or repent of what it records.&#x201D;
+
+## Source Chapter 30 Chapter Twenty-Nine: The Wayward Prince Sets Out
+
+- P1869: A young cultist in a red scarf noticed the old-fashioned cut of his coat. &#x201C;You look lost, grandfather.&#x201D; &#x201C;An occupational hazard at my age.&#x201D; Wayward fell into step beside him. &#x201C;Why follow a king who advertises Hell as his address?&#x201D;
+- P1870: The young man laughed, relieved to repeat an answer he had practiced. &#x201C;Because he tells the truth about power. Everyone else hides it behind laws and sermons. He offers knowledge, and knowledge makes us lords instead of cattle.&#x201D;
+- P1871: &#x201C;Does it?&#x201D; Wayward nodded toward two robed enforcers taking a woman's wedding ring at a checkpoint. &#x201C;Those lords appear to be collecting jewelry for someone above them.&#x201D;
+- P1872: &#x201C;Sacrifice comes before glory.&#x201D; &#x201C;Whose sacrifice?&#x201D; The cultist's smile faltered. Wayward saw exhaustion beneath the fervor and wondered what promise had found him first. &#x201C;What did he offer you?&#x201D; he asked, more gently.
+- P1873: The young man's eyes hardened because the question had come too close. &#x201C;A place in the better world.&#x201D; &#x201C;Then I pray the better world learns your name before asking you to die for it.&#x201D;
+- P1874: &#x201C;Judgment is coming for men like you,&#x201D; the cultist said. Wayward inclined his head. &#x201C;On that point, at least, we agree. It is the identity of the judge that remains disputed.&#x201D;
+
+
+## Source Chapter 31 Chapter Thirty: The Message of Father Kobby
+
+- P1894: Father Kobby faced a congregation thinned by curfew, arrests, and fear. Several pews contained photographs where people had sat the previous week. He did not ask the survivors to feel brave. &#x201C;The devil thrives in concealment,&#x201D; he said, &#x201C;but concealment is not always darkness. Sometimes it is a truth displayed so brightly that we cease to ask what has been omitted.&#x201D;
+- P1895: He held up an ordinary apple from the parish kitchen. &#x201C;Temptation is rarely an invitation to love evil as evil. It is an offer to seize some apparent good without the patience, relationship, or sacrifice by which that good remains good.&#x201D;
+- P1896: A child in the front asked whether the apple itself was wicked. Kobby smiled. &#x201C;No. If fruit were the enemy, fasting would be much easier. The danger is the lie attached to it: take, and you will owe no one; eat, and you will never need to trust; possess, and you will never again be helpless.&#x201D;
+- P1897: He placed the apple beside the Gospel. &#x201C;So when an offer promises knowledge, ask whether it also permits love, correction, and freedom after the answer is known. If it cannot bear those limits, it is not wisdom.&#x201D;
+- P1899: &#x201C;I found this in a collection confiscated from a conjurer,&#x201D; he said. &#x201C;The accompanying text claims it gives the mind access to hidden correspondences. I have not eaten it. I lack the discipline to judge what it might show me, and I feared destroying something that could reveal the amulet.&#x201D;
+- P1900: By naming himself unworthy, he invited Bard-prophet to feel worthy. The scholar circled the table. &#x201C;What language was the text?&#x201D; Ship-wrecked Soul produced a page in damaged Syriac. Its visible lines supported enough of the claim to make the invisible lines seem trustworthy.
+- P1903: &#x201C;What would make you stop?&#x201D; Ship-wrecked Soul asked. Bard-prophet listed hallucination, compulsion, loss of memory, inability to pray, and any desire to conceal the trial from his companions. He did not list an increase in confidence. Confidence resembled recovery after centuries of uncertainty. It did not occur to him that poison might enter as the felt end of doubt rather than as madness.
+- P1904: He examined the apple beneath ordinary glass, enchanted glass, water blessed in three traditions, and the shadow of the Magical Tree preserved on a silver plate. Each test returned ambiguity. The fruit carried neither the signature of a demon nor the harmony of an innocent created thing. &#x201C;Then we destroy it,&#x201D; Ship-wrecked Soul said. Bard-prophet heard disappointment in himself and mistook the stranger's hidden satisfaction for caution.
+- P1906: He reached toward the apple, withdrew, and asked Ship-wrecked Soul to eat first. &#x201C;If it harms you, what have we learned?&#x201D; the stranger replied. &#x201C;That it harms the less prepared mind. You would still face the choice, and I would be unable to assist you.&#x201D; The logic was impeccable only because it treated Bard-prophet's superiority as a premise.
+- P1909: No revelation came. &#x201C;I feel no wiser,&#x201D; Bard-prophet said. &#x201C;Wisdom may arrive as recognition rather than thunder,&#x201D; Ship-wrecked Soul answered. &#x201C;Continue the work. Let the gift disclose itself without force.&#x201D; Bard-prophet agreed. He did not notice that agreement now felt physically pleasant and doubt felt like an ache behind his eyes.
+- P1913: Ship-wrecked Soul suggested they seal the remaining fruit. Bard-prophet heard the words as an attempt to limit the only mind capable of understanding the crisis. &#x201C;You brought it because you trusted me.&#x201D; &#x201C;I brought it because I did not trust myself.&#x201D; &#x201C;Then do not make your limitation universal.&#x201D; The cruelty silenced the room. Bard-prophet recognized it, felt shame, and immediately used the shame as proof that his conscience remained free.
+- P1915: Ship-wrecked Soul stayed for another hour, gently redirecting every question toward more books. Before leaving, he touched Bard-prophet's shoulder. &#x201C;Do not exhaust yourself.&#x201D; The command sounded caring. As soon as the door closed, Bard-prophet began reading faster.
+- P1919: When full daylight entered the windows, his legs failed. He sat amid scattered volumes and understood what the promised knowledge had actually done. It had not given him facts. It had made uncertainty intolerable, flattery medicinal, and Ship-wrecked Soul's approval feel like truth. &#x201C;I invited him,&#x201D; Bard-prophet whispered. The confession broke through the enchantment more painfully than any spell.
+- P1922: When Ship-wrecked Soul finally returned, Bard-prophet experienced relief so intense that his knees weakened. The stranger stopped beyond the doorway. &#x201C;May I enter?&#x201D; he asked. Consent, offered after manipulation, became another instrument of it. Bard-prophet said no. The word hurt. Ship-wrecked Soul bowed, left a cup of water outside, and went away without protest. The apparent respect made refusal harder the next time.
+
+## Source Chapter 32 Chapter Thirty-One: The Blessing of the Sparrow
+
+- P1929: The Library of Barbelo remained half burned from the earlier attack. Rain entered through its broken roof and fell into the pool where Natalie had received her visions. On the surviving pedestal lay the book whose blank pages answered questions. Bard-prophet asked, &#x201C;Who speaks here?&#x201D; Letters rose like dark seeds and arranged themselves into a name he could scarcely bear to read: JESUS CHRIST.
+- P1930: He did not ask first how to restore his reputation or whether he would survive. &#x201C;How may the Dreadful King be defeated without making us resemble him?&#x201D; The letters dissolved. A new sentence formed: THERE IS ONE WAY, AND IT IS NOT POSSESSION.
+- P1932: The final instruction formed: WRITE WHAT YOU HAVE SEEN. SEAL IT. GIVE IT TO THE SPARROW. Bard-prophet copied the message exactly, including the passages he wished were different. He folded the pages without letting the narrative disclose their contents. The Sacred Sparrow returned to the pedestal. &#x201C;Not to the strongest,&#x201D; Bard-prophet told it. &#x201C;To the one appointed, in the time appointed.&#x201D; The bird took the sealed letter and vanished through the broken roof. For once, the scholar possessed saving knowledge and accepted that he would not control its arrival.
+- P1936: &#x201C;What do you want?&#x201D; Bard-prophet asked. His fear sharpened rather than weakened the question.
+- P1937: The central figure drew the hooked weapon. &#x201C;What you read cannot be permitted to travel.&#x201D;
+- P1938: &#x201C;It has already traveled.&#x201D; Bard-prophet allowed himself one tired smile. &#x201C;You arrived one bird too late.&#x201D;
+
+## Source Chapter 33 Chapter Thirty-Two: The Duel in the Library
+
+- P1949: &#x201C;You should have kept the apple,&#x201D; the watcher said in Ship-wrecked Soul's familiar voice. He lowered his hood. The expression beneath it was not triumphant. It was disappointed, as if Bard-prophet had betrayed a sincere friendship. &#x201C;All your wisdom, and still you cannot distinguish rescue from treachery.&#x201D;
+- P1950: &#x201C;Was any of it true?&#x201D; Bard-prophet asked. Their blades circled without touching. &#x201C;The exile? The shoreless sea? The nights you claimed to fear your own mind?&#x201D; Ship-wrecked Soul's disappointment sharpened. &#x201C;A lie need not invent its materials. I have known exile. I have known seas without shores. I told you truths selected to produce a door.&#x201D; &#x201C;Then you have never been my friend.&#x201D; &#x201C;On the contrary. I knew you more accurately than your friends did. I simply did not confuse knowledge with love.&#x201D;
+- P1951: That answer nearly broke Bard-prophet's defense. Ship-wrecked Soul entered the hesitation and cut through the scholar's outer robe. The blade stopped at a hidden plate over his heart. Bard-prophet answered with an elbow to the jaw, inelegant and effective. &#x201C;Accuracy without love is the knowledge of an executioner,&#x201D; he said. &#x201C;He measures the neck perfectly.&#x201D;
+- P1952: Ship-wrecked Soul touched the bruise forming beneath his lip and smiled for the first time without warmth. &#x201C;There you are. I wondered how much pain it would take to bring the preacher out of the archivist.&#x201D; He signaled. The servants abandoned all restraint and came together.
+- P1953: &#x201C;We had a fellowship,&#x201D; Bard-prophet said. &#x201C;No,&#x201D; Ship-wrecked Soul replied. &#x201C;You had loneliness. I entered it.&#x201D; The truth of the answer hurt more than mockery. Bard-prophet sent lightning down his blade. Ship-wrecked Soul met it with a black sword, and the collision shook rain from the broken roof. Shelves leaned. Loose pages rose into a storm around them.
+- P1957: &#x201C;Still protecting objects while persons die,&#x201D; the stranger said. Bard-prophet saw the trap. If he defended the books, he was vain; if he destroyed them, he proved that vanity governed him after all. &#x201C;I am protecting what is mine to protect,&#x201D; he answered, &#x201C;and refusing your authority to name every duty hypocrisy.&#x201D; He thrust his sword through the water. Light ran along the blade and opened a wound in Ship-wrecked Soul's shoulder.
+- P1958: Black blood reached the pool and moved against the current. Wherever it touched, the water showed Bard-prophet his failures: the abbot who died before receiving an apology, companions buried while he pursued the Crown, the apprentice driven to tears. These were not inventions. He could not dismiss them. He named each one aloud and said, &#x201C;True.&#x201D; Confessed guilt ceased to function as secret leverage. The visions flattened into ordinary dark water.
+- P1965: Bard-prophet gathered everything left into one final wave and released it through the floor. Stone buckled. Ship-wrecked Soul was thrown into the wreckage, and the last servants lost their footing. For a heartbeat Bard-prophet stood alone. Then his knees failed. Ship-wrecked Soul rose from beneath the books laughing softly, not because the blow had been weak, but because he had allowed the scholar to spend his last power. The servants bound Bard-prophet's hands and feet. As they dragged him through a portal, Ship-wrecked Soul bent close. &#x201C;You will never tell them what you read.&#x201D; Bard-prophet tasted blood and answered, &#x201C;I did not have to.&#x201D; He lost consciousness before the demon understood whether this was defiance or confession.
+
+## Source Chapter 34 Chapter Thirty-Three: The Courage of the Bard-Prophet
+
+- P1971: &#x201C;You are not Thomas,&#x201D; Bard-prophet said. &#x201C;But you wear the thing that wore him.&#x201D;
+- P1972: Peter smiled. The expression arrived a fraction before the muscles obeyed it. &#x201C;Thomas was a useful door. He mistook curiosity for courage. You made the same mistake with my apple.&#x201D;
+- P1973: &#x201C;And yet you had to take me alive.&#x201D; &#x201C;I could kill you now.&#x201D; &#x201C;You could. But the Sparrow has something you need.&#x201D; The smile vanished. Bard-prophet had guessed correctly.
+- P1975: Pain came in waves. Between them Peter asked where the Sparrow had gone. Bard-prophet recited the Creed, one clause at a time, not as a weapon that made him invulnerable but as a structure his mind could inhabit. When he reached &#x201C;and He shall come again with glory to judge the living and the dead,&#x201D; the force within Peter recoiled.
+- P1976: Inside the spoken clauses, Bard-prophet kept track of Peter. The young man's right eye followed Paimon's chosen movements; the left sometimes lagged, fastening upon a door, a dropped key, the edge of the blade. Tiny delays revealed a will forced to travel against itself. Bard-prophet altered the rhythm of the Creed, leaving pauses in which Peter might anticipate the next words. Once, the prisoner's lips formed &#x201C;light&#x201D; before the scholar spoke it.
+- P1977: Paimon noticed. He struck Peter's own face with Peter's own hand, punishing resistance in a body visible to everyone. &#x201C;Do not mistake muscular noise for a soul,&#x201D; he said. Bard-prophet answered, &#x201C;You would not punish noise.&#x201D; The instruments stopped for half a heartbeat. Even the lesser creatures understood that their king had been contradicted by his own violence.
+- P1978: The young man's face changed. For two breaths his eyes focused upon Bard-prophet with human recognition. &#x201C;Help&#x2014;&#x201D; Peter whispered. The demon seized the word and turned it into a roar. Lamps burst along the wall. Bard-prophet understood that the host was not absent. A prisoner remained inside the throne.
+- P1980: &#x201C;Peter,&#x201D; he said. The name produced greater violence than any title. Paimon preferred host, vessel, son, king&#x2014;every word that made the person an office. &#x201C;That name is finished.&#x201D; &#x201C;Then why answer to it?&#x201D; Bard-prophet asked. Peter's fingers trembled. Paimon closed them into a fist and drove it against the wall until the knuckles bled.
+- P1982: &#x201C;You fear judgment,&#x201D; Bard-prophet said when he could speak. &#x201C;Not because you doubt power. Because judgment names what you have made yourself.&#x201D;
+- P1983: Paimon answered through Peter with calm restored by effort. &#x201C;This is my domain. Nothing in it escapes my witness. Lucifer's will is done here.&#x201D; Bard-prophet laughed once, blood at the corner of his mouth. &#x201C;A servant boasting of another's will. Is that the freedom you offered us?&#x201D;
+- P1984: Peter's hand closed around his throat. &#x201C;Join me. Tell me where the bird carries the letter, and I will preserve all the knowledge in you.&#x201D; Bard-prophet forced the words through the grip: &#x201C;Knowledge preserved by becoming yours is not preserved.&#x201D;
+- P1985: The offer struck the apple's remaining wound. Preservation of knowledge had governed Bard-prophet for so long that Paimon could speak through the purpose without changing its vocabulary. He imagined libraries rebuilt from his memory, lost languages restored, the Crown's history made complete. All he had to surrender was the distinction between being remembered and being possessed. &#x201C;You promise an archive,&#x201D; he whispered, &#x201C;but every shelf would bear one name.&#x201D;
+- P1986: Paimon loosened the grip. &#x201C;All unity has a name.&#x201D; &#x201C;Communion is not a collection owned by its strongest member.&#x201D; &#x201C;A scholar inventing theology to avoid death.&#x201D; &#x201C;A king inventing friendship to avoid admitting he is alone.&#x201D; Peter's face convulsed. For an instant Bard-prophet could not tell whether the pain belonged to demon or host.
+- P1991: Paimon threw him against the wall. &#x201C;We shall discover how long conviction survives the body.&#x201D; Bard-prophet fell near enough to feel the small seal hidden inside his cuff. He had carried it for three hundred years and never trusted the destination it would choose.
+- P1994: Peter stared at the empty stones. &#x201C;No human survives that wound,&#x201D; Paimon said, more loudly than certainty required. &#x201C;Wherever the seal cast him, he has minutes.&#x201D;
+- P1996: Caiaphas entered only after the violence had ended. He saw the open cuff, the destroyed servant, and Peter's bleeding knuckles. &#x201C;Shall I send hunters?&#x201D; he asked. &#x201C;Send them everywhere,&#x201D; Paimon replied. The order concealed failure by making failure enormous. Messengers scattered toward coasts, ruins, forests, and hidden roads across the same Earth, each carrying a different description of the dying scholar.
+- P1997: Two lesser creatures whispered as they followed him from the chamber. &#x201C;Who is Lucifer?&#x201D; one asked. &#x201C;The name our king used.&#x201D; &#x201C;Then our king has a king?&#x201D; The second creature struck the first and told it never to ask again.
+- P1999: Peter ascended the Throne of Shadows. &#x201C;My work is not complete. The dreamers remain divided, but division is not death. The Wayward Prince continues beyond our immediate reach.&#x201D;
+- P2001: &#x201C;All have been sifted,&#x201D; Paimon declared, &#x201C;yet the Prince mistakes survival for resistance.&#x201D;
+- P2002: &#x201C;Can we reach him?&#x201D; Caiaphas asked. &#x201C;Not through the same door. Doors are not the only means of entering a man's choices.&#x201D;
+- P2005: &#x201C;We will be patient,&#x201D; he said. &#x201C;Every grief repeats itself if given enough time.&#x201D; Caiaphas bowed again, but the Pool reflected his unease after his face had become expressionless.
+
+## Source Chapter 35 Chapter Thirty-Four: The Sword of the Father
+
+- P2010: Wayward Prince boarded a flight to Scotland with one small bag, a borrowed coat, and a passport that reduced a thousand years of biography to two pages. Airport security objected to the empty scabbard strapped inside his luggage. &#x201C;Ceremonial,&#x201D; he explained. &#x201C;For what ceremony?&#x201D; &#x201C;I remain hopeful.&#x201D; It took three supervisors and Father Kobby on the telephone to resolve the matter.
+- P2011: The plane crossed a storm that made the cabin lights flicker. Wayward gripped the armrests while a child across the aisle explained that turbulence was only moving air. &#x201C;I have fought a demon upon an ocean between worlds,&#x201D; he whispered, &#x201C;and this remains unnatural.&#x201D; After landing he rented a car and drove north beneath low clouds. The castle rose beyond wet hills, reduced by centuries but unmistakable. He entered through a breach in the outer wall and descended to the chamber his father had ordered sealed in 1005.
+- P2012: The sword rested on a stone pedestal beneath Malcolm's weathered crest. No dust lay on the blade. Wayward touched the hilt and felt not raw power but recognition: the weapon answered the hand that had once been forbidden to inherit it. Along the guard were small nicks made while Malcolm taught him to parry. The sword carried their quarrels, exile, forgiveness, and the father's final command without resolving any of them. Wayward lifted it with both hands. &#x201C;I will not use you to pretend he never failed me,&#x201D; he said. &#x201C;Nor to pretend I never failed him.&#x201D;
+- P2015: Grief pressed him toward a conclusion&#x2014;that all his friends had fallen and he alone remained faithful. He recognized the flattery inside the sorrow. &#x201C;No,&#x201D; he said to the empty chamber. &#x201C;I do not know their endings.&#x201D;
+- P2019: &#x201C;Bright Prince,&#x201D; the presence said, &#x201C;put on the full armor of thy God.&#x201D;
+- P2022: &#x201C;Go forth,&#x201D; said the light. &#x201C;May God be a lamp upon the path, not a crown upon thy pride.&#x201D;
+- P2027: Natalie stood alone on the deck until he appeared at the rail. He made her wait long enough to feel that she had summoned him. &#x201C;What troubles you?&#x201D; he asked.
+- P2028: &#x201C;I saw Wayward Prince recover his father's sword.&#x201D; Natalie watched his face instead of the sea. A brief tightening passed around his eyes before concern replaced it.
+- P2029: &#x201C;And what did you conclude?&#x201D; he asked. The question invited her to make the accusation herself.
+- P2030: &#x201C;Only that he is preparing for a battle. I do not know whose voice guided him, whether the vision was present or future, or why I was allowed to see it.&#x201D;
+- P2031: Ship-wrecked Soul smiled. &#x201C;Your caution is wise. The Prince is consumed by grief. A grieving man with a powerful sword may call vengeance duty.&#x201D;
+- P2032: &#x201C;He also refused your apple,&#x201D; Natalie said. The wind changed. &#x201C;If he were as ruled by wrath as you claim, why did he refuse the easiest promise of power?&#x201D;
+- P2033: &#x201C;Because pride has many costumes.&#x201D; &#x201C;That answers everything and therefore nothing.&#x201D; Natalie heard her own firmness with surprise. The false peace he had given her no longer fit as smoothly around her thoughts.
+- P2034: Ship-wrecked Soul moved closer. &#x201C;We must save him before the sword turns upon those he loves.&#x201D; &#x201C;Perhaps,&#x201D; Natalie said. &#x201C;But I will not condemn him from a dream.&#x201D;
+
+
+## Source Chapter 36 Chapter Thirty-Five: A New Day for Natalie
+
+- P2044: At the edge of her awareness, the Teacher's remembered voice addressed Matthias: &#x201C;The one you seek will not be known by immediate obedience. Her heart will test the spirits and still choose truth when truth costs her.&#x201D; Natalie did not hear herself named.
+- P2047: In the remembered parable Matthias had asked, &#x201C;How will I know when to speak?&#x201D; The Teacher answered, &#x201C;When your counsel makes room for freedom rather than replacing it.&#x201D;
+- P2050: The bird landed beside the pond and became Matthias&#x2014;not in a burst of domination, but gradually, feather and light giving way to an elderly traveler with mud on his sandals. &#x201C;You came,&#x201D; he said. &#x201C;Eventually.&#x201D; &#x201C;I was told heaven had eternity.&#x201D; &#x201C;It does. You do not. That is why I worried.&#x201D;
+- P2053: &#x201C;He entered when I was exhausted,&#x201D; she said. &#x201C;He arranged the choices so that trust in anyone else looked like cruelty. But I wanted his promise to be true. I repeated his accusations because they excused me from risking love again.&#x201D; Matthias nodded. &#x201C;Exact confession protects the victim and the moral agent in the same person. You need not deny the wound in order to recover your will.&#x201D;
+- P2054: Natalie asked whether heaven had sent the earlier dreams. &#x201C;Some may have been memory, some grace, some interference, and some the mind making pictures from fear,&#x201D; Matthias said. &#x201C;Must I know which before I act?&#x201D; &#x201C;Not always. Judge the fruit. A message that forbids testing, isolates you from love, or demands evil as proof of faith has judged itself.&#x201D; She wished for a simpler rule and trusted him more because he did not offer one.
+- P2055: Natalie reached the conclusion before he supplied it. &#x201C;He never asked what goodness required. Only what pain could persuade me to abandon. He calls every bond a chain unless he holds the other end.&#x201D;
+- P2056: &#x201C;Then what do you believe he seeks?&#x201D; &#x201C;Access. To the Storm, to the Crown, to anyone who will carry him where he cannot go alone.&#x201D; She looked toward the pond. &#x201C;And I offered him my consent because I wanted rest.&#x201D;
+- P2058: Matthias asked, &#x201C;Have you met a stranger in the Storm?&#x201D; &#x201C;Yes.&#x201D; &#x201C;Do you trust him?&#x201D; Natalie wiped her face. &#x201C;No. Not anymore. But I am afraid that some part of me still wants to.&#x201D;
+- P2059: &#x201C;That is more honest than pretending temptation ended when you recognized it.&#x201D;
+- P2060: Natalie turned the Lothen in her hands. &#x201C;He told me the light would require endless suffering, while he required only surrender. But his peace made me less able to love, think, or choose. Whatever he is, he lied about the nature of mercy.&#x201D;
+- P2061: Matthias nodded. He did not congratulate her for arriving at a conclusion he had arranged. &#x201C;What do you choose now?&#x201D;
+- P2062: &#x201C;I renounce his guidance. I renounce the Dreadful King's claim upon me. I will not call forgetfulness healing or possession freedom.&#x201D; Her voice trembled without losing force.
+- P2064: &#x201C;Tell me what is happening.&#x201D; &#x201C;It wants me to take back the words.&#x201D; Natalie dragged breath into her lungs. &#x201C;I will not.&#x201D;
+- P2065: &#x201C;Renunciation is not a spell of self-salvation,&#x201D; Matthias said. &#x201C;You are not stronger than every spirit because you chose correctly once. Ask for mercy, and let grace do what willpower cannot.&#x201D;
+- P2067: She began, &#x201C;I believe in one God, the Father Almighty, maker of heaven and earth, and of all things visible and invisible.&#x201D; The words did not shrink the invisible into something harmless. They denied it the dignity of being ultimate. Storm, Lothen, Crown, demon, dream, and every hidden power belonged on the created side of the sentence.
+- P2068: At &#x201C;one Lord Jesus Christ,&#x201D; grief caught her voice. The human face she loved threatened to occupy the words, and she refused both idolatry and erasure. Matthias did not hurry her. Natalie distinguished the person absent from her sight from the God confessed in the Creed. Love for one need not be destroyed to make room for the other; neither could it be permitted to counterfeit the other.
+- P2070: The final Amen came quietly. No force seized her mouth. She could have stopped before it, and the freedom to stop made the completion hers. Matthias asked her to repeat the renunciation in her own words, not because ancient forms were insufficient but because the particular lie required a particular refusal. Natalie named Ship-wrecked Soul's promise that peace required abandonment and said, &#x201C;I do not consent.&#x201D;
+- P2073: Matthias touched none of the letters. &#x201C;A beginning is not immunity,&#x201D; he said. &#x201C;Ship-wrecked Soul may still speak. You may still want what he offers. Faith will give you more freedom to choose, which means your choices will matter more, not less.&#x201D;
+- P2074: Natalie looked toward the road where the guards had disappeared. &#x201C;Then I will begin with what I can do. I will warn Wayward. I will preserve the pages. I will look for the people I love without making them responsible for saving me.&#x201D;
+- P2075: A final spasm drove her to one knee. From the sigil rose a thread of black vapor that twisted toward the pond. Matthias raised no weapon. Natalie pressed the Lothen against the mark and said, &#x201C;You have no consent here.&#x201D; The vapor broke apart in the sunlight.
+- P2077: When evening approached, they stood beside the pond. &#x201C;There is another choice,&#x201D; Matthias said. &#x201C;Not a weapon against the demon. A death and birth into Christ. Do you seek baptism freely?&#x201D;
+- P2079: Her questions were not ceremonial. &#x201C;If I am baptized and later doubt, have I made the rite false?&#x201D; &#x201C;No. A covenant may be betrayed without having been imaginary.&#x201D; &#x201C;If I still fear him?&#x201D; &#x201C;Fear is not worship.&#x201D; &#x201C;If I want to find the person I love?&#x201D; &#x201C;Then seek without making another creature your salvation.&#x201D; &#x201C;If I fail?&#x201D; Matthias looked at the scarred tree. &#x201C;Then repentance remains a road, not an argument that the journey never began.&#x201D;
+- P2080: Natalie asked why baptism should involve water rather than light from the Lothen. Matthias picked up a stone and washed mud from it at the pond's edge. &#x201C;Because grace does not despise creation. Water is ordinary enough to deny our appetite for secret superiority and deep enough to drown in. It cleans, carries, destroys, and gives life. God has never lacked imagination; perhaps we lack reverence for what is near.&#x201D;
+- P2082: &#x201C;I will not tell you nothing can be lost,&#x201D; he said. &#x201C;The old life will not release every habit politely. But baptism does not erase the person God calls. It restores her to communion.&#x201D;
+- P2083: Natalie looked into the pond and saw her own exhausted face. &#x201C;Then I choose it. Not because the water is an escape. Because I no longer want escape to be my god.&#x201D;
+- P2085: Together they spoke the Creed in full. Natalie lingered over &#x201C;maker of heaven and earth, and of all things visible and invisible.&#x201D; The invisible world had governed her through terror for so long. The words placed even that world beneath a Creator who was not Ship-wrecked Soul.
+- P2088: The scars upon the tree remained. Natalie traced none of them. &#x201C;It will stand here after we leave,&#x201D; she said. &#x201C;If the Dominion cuts it down,&#x201D; Matthias replied, &#x201C;the rings will carry the words differently.&#x201D;
+- P2091: The first step sank ankle-deep in mud. The second found a stone sharp enough to make her curse under her breath. Matthias pretended not to hear until she said, &#x201C;Was that included in the renunciations?&#x201D; &#x201C;Only if you intend to make a liturgy of it.&#x201D; Natalie laughed, and the sound carried across the water without becoming a sign that needed interpretation.
+- P2092: At the center, the current pressed her wet clothes against her legs. Natalie could still leave. Dominion patrols might arrive; the water might conceal broken metal; Matthias might be wrong. Faith did not abolish these facts. She looked back at the bank, then forward. &#x201C;Ask me now,&#x201D; she said.
+- P2093: &#x201C;Do you renounce Satan and all his works?&#x201D; &#x201C;I renounce him.&#x201D; &#x201C;Do you unite yourself to Christ?&#x201D; Natalie answered, &#x201C;I unite myself to Christ,&#x201D; and did not confuse union with the loss of her will.
+- P2094: &#x201C;Are you ready?&#x201D; Matthias asked. Natalie met his eyes. &#x201C;I am.&#x201D;
+- P2095: He supported her shoulders as he immersed her the first time. &#x201C;The servant of God Natalie is baptized in the name of the Father.&#x201D; Water closed over the factory dust, the tears, and the mark upon her arm.
+- P2096: He raised her, gave her time to breathe, and immersed her again. &#x201C;And of the Son.&#x201D; Natalie thought of the Teacher not as an image in a dream but as one who had entered history and suffering rather than offering escape from them.
+- P2097: The third immersion came with the words &#x201C;And of the Holy Spirit.&#x201D; When she rose, the last sun lay across the water. No choir appeared in the sky. A Sparrow sang from the scarred tree, and the smallness of the sign made it trustworthy.
+- P2100: Matthias smiled. &#x201C;This is the real beginning of the adventure.&#x201D; Natalie shivered in her wet clothes. &#x201C;The real beginning could have selected warmer water.&#x201D; &#x201C;Grace perfects nature. It does not heat every pond.&#x201D;
+- P2104: Before sleep she felt the old invitation at the edge of thought: a ship, a calm voice, relief without obligation. Natalie acknowledged the desire rather than pretending sanctity had removed it. &#x201C;You are not welcome,&#x201D; she said into the dark. Nothing dramatic answered. The temptation receded by degrees. She slept badly and woke free enough to begin another day.
+
+## Source Chapter 37 Chapter Thirty-Six: What Night was like in London
+
+- P2112: Amira reached him by phone and guided him away from three blocked streets. Her map updated faster than his memory. &#x201C;Do not take Bishopsgate,&#x201D; she said. &#x201C;There are armed men on the roofs.&#x201D; &#x201C;In my day there were bishops.&#x201D; &#x201C;Tonight the armed men may be easier.&#x201D; The remark pulled a laugh from him before another explosion shook dust from the awning. They returned to work without apologizing for the laugh.
+- P2115: The reflected spell did not leave Wayward untouched. Numbness traveled from the sword's hilt to his elbow, and the old scar beneath his sleeve opened. He nearly dropped the weapon. The crowd saw only the cultist fall and mistook the outcome for effortless mastery. Wayward raised his empty hand. &#x201C;Do not gather around me. Use the eastern passage, keep below the windows, and help whoever is slower than you.&#x201D; Authority mattered only if it sent people toward life rather than admiration.
+- P2116: A police constable stared at the fallen cultist and asked whether the sword could protect the whole street. &#x201C;No,&#x201D; Wayward said. &#x201C;It can meet a blow I see and am strong enough to turn. That is less than we require and more than we had.&#x201D; The constable accepted the answer, divided the survivors into groups, and placed officers at the rear. Exact hope moved them more effectively than a miracle exaggerated into a promise.
+- P2118: From the pavement the cultist whispered, &#x201C;He sees through me.&#x201D; Wayward knelt beyond reach. &#x201C;Who?&#x201D; The man's eyes filled with a darkness that did not belong to the night. &#x201C;The king beneath every thought.&#x201D; Before Wayward could ask about Stonehenge, the presence withdrew. The cultist began screaming at the sight of what his own spell had done to the building. Wayward left a medic beside him and carried the incomplete warning forward.
+- P2123: A frightened man demanded that Wayward stand at the main door with the sword. &#x201C;If they see you, they will know we are protected.&#x201D; Wayward answered, &#x201C;If they see me, they will know where you are.&#x201D; He stationed himself one building away, where an attack would meet him before reaching the shelter. Protection sometimes looked like absence to the protected. He understood, with sudden pain, how easily a person might mistake it for abandonment.
+- P2132: Wayward Prince gazed up after writing the letter and noticed that there was seemingly a tear in reality itself, the room around him seemed to blur and warp, flickering in and out of different universes. He noticed he was suddenly standing on the deck of the Ship-wrecked Soul&#x2019;s magical ship amidst the tumultuous waves of the Storm of the Worlds. Ship-wrecked Soul stood in front of him a wild grin on his face. &#x201C;Welcome back, Prince. I would love to cross swords with you.&#x201D;
+- P2136: &#x201C;You have adapted well,&#x201D; Ship-wrecked Soul said. &#x201C;A carriage without horses, speech carried through air, laws administered by clerks. Do you imagine these novelties have made your kind less governable?&#x201D; Wayward parried and answered, &#x201C;No. But they have given us additional ways to annoy our governors.&#x201D; He drove the stranger backward through a conference table that became, midway through breaking, the ship's rail.
+- P2137: Ship-wrecked Soul opened three narrow portals at once. Through one, Wayward saw the shelter basement under attack. Through another, his father lay dying again. Through the third, Ruth stood with her back turned. He knew at least two were false and could not prove the third. &#x201C;Choose,&#x201D; the stranger said. Wayward closed his eyes for one sword stroke. &#x201C;No honest need requires me to obey its enemy before helping it.&#x201D; He cut the portals apart at their common edge.
+- P2139: As Ship-wrecked Soul raised his sword to kill him, Wayward Prince remained calm. He leaned backward and hurled his opponent over him into a newly opened portal to the Storm of the Worlds. The portal closed, the flitting between worlds stopped, and Wayward Prince was left alone in the ruined office. It seemed that an unseen force had sealed the bridge between the realms. &#x201C;Next time, watch your step,&#x201D; Wayward Prince said mockingly.
+- P2141: His mockery was followed by a cough that hurt his ribs. &#x201C;That sounded more impressive before the room began spinning,&#x201D; he told the empty office. He sat against the wall until the floor steadied, then called Amira. He reported his location, the damaged building, and the fact that an extremely unpleasant sailor might reappear through architecture. She paused. &#x201C;Which emergency service covers that?&#x201D; &#x201C;Whichever has the broadest imagination.&#x201D;
+
+## Source Chapter 38 Chapter Thirty-Seven: Put Not Your Trust in Earthly Armies
+
+- P2155: He ordered samples taken from the glassed sand, interviews recorded separately, and every surviving soldier examined before debriefing. &#x201C;They made us see targets that were not present,&#x201D; a lieutenant said. Harrison answered, &#x201C;Then next time no single instrument authorizes fire.&#x201D; He established overlapping confirmation between sight, heat, sound, and a human observer outside the threatened zone. An army could learn humility without ceasing to be an army.
+- P2159: &#x201C;Father, please forgive me,&#x201D; he said, his voice thick with emotion. He couldn&#x2019;t help but feel responsible for the disasters that had befallen the kingdom, somehow Wayward Prince thought to himself it had to be his fault.
+- P2160: Tears filled the King&#x2019;s eyes as well as he reached out with a trembling hand for his son&#x2019;s face. &#x201C;My son, it is I who must ask forgiveness,&#x201D; said King Malcolm II of Scotland, Wayward Prince&#x2019;s father. &#x201C;I was blinded by fear and distrust, and I allowed the Dreadful King to control this kingdom. I exiled you instead of trusting you, my beloved son.&#x201D;
+- P2161: Wayward Prince shook his head as more tears fell down his face. &#x201C;There is nothing to forgive father, all that matters is that you were there for me and I love you.&#x201D; He refused to let guilt take hold of his father&#x2019;s heart, especially now.
+- P2163: Malcolm II closed his eyes and said &#x201C;Promise me, my son, that you will fight this darkness and never lose the faith.&#x201D;
+- P2166: The father's sword lay several feet away amid broken stone. After the king died, Wayward had been unable to touch it until dawn. A servant asked whether it belonged to the new king. &#x201C;No,&#x201D; Wayward said. &#x201C;It belongs to what he tried to become at the end.&#x201D; Only much later did he lift it. The blade carried inheritance as a task, not a certificate of righteousness.
+- P2170: &#x201C;Father, come with me&#x201D; she called him with a spark of joy in her eyes.
+- P2172: She looked at him saying &#x201C;Father, I know your heart is heavy from all you&#x2019;ve experienced in this bitter world.&#x201D; Her voice was gentle and she continued saying &#x201C;But remember you are not alone in your fight against that devil. Look, your family is here with you, to guide your every movement and to light your path.&#x201D;
+- P2173: Wayward Prince wiped a tear from his eye and said &#x201C;I cannot imagine what you are experiencing now, but I hope you have found peace. All I can ever do is fight for us and our people.&#x201D;
+- P2176: He remembered the real Ruth once hiding his ceremonial boots because he had missed her birthday feast for a council meeting. &#x201C;A prince who cannot find his feet should not govern,&#x201D; she had declared. The line was too mischievous for the golden figure in the vision. Wayward smiled. Memory, less perfect than apparition, returned his daughter to him more fully.
+- P2178: One of the Cultists spoke up and addressed the crowd. &#x201C;From this day forth, your old order shall be no more. You shall now obey the commands of the Dreadful King of Hell, you shall comply with all his commands or meet merciless punishment.&#x201D;
+- P2180: The man continued saying &#x201C;Your previous government and religious institutions are no more. You will now follow our teachings and submit to our rule.&#x201D;
+- P2182: The Magistrate, a cruel man, stood up amongst the crowd and asked saying &#x201C;If there is anyone who refuses to serve the Eighth King of Hell please, I implore you, stand forward and make your presence known.&#x201D;
+- P2185: &#x201C;I am not afraid of you!&#x201D; the boy declared as his voice was steady and strong. The crowd watched as he approached, the Magistrate without fear despite the terrifying power he stood against.
+- P2192: &#x201C;How can you commit such an atrocity against an innocent child?!&#x201D; He shouted the words.
+- P2193: One of the Cultists raised his weapon to silence the priest but the Magistrate held his hand to him saying &#x201C;No! Let us hear what this mad fool has to say.&#x201D;
+- P2194: The priest was Father Michael Adeyemi. He did not hurl passages in rapid succession as though quantity could overpower flame. He spoke one sentence clearly: &#x201C;You may command our fear, but you cannot make fear into worship.&#x201D; Then he began the Creed at the clause concerning judgment. The Magistrate heard the words &#x201C;and He shall come again to judge the living and the dead,&#x201D; raised one hand, and cast a fireball. Flame engulfed Father Michael. The crowd watched in horror as the priest was reduced to ashes.
+- P2204: &#x201C;If we break the center, do we free London?&#x201D; Jamal asked over the phone. &#x201C;We may break this attempt to bind it,&#x201D; Wayward said. &#x201C;Do not turn may into shall when you tell the shelters.&#x201D; The Crown would remain, Peter would remain, and whatever will moved through him would seek another architecture. Yet a temporary opening could become thousands of lives if people were ready to use it.
+- P2206: The last train carried evacuees, railway staff, two off-duty soldiers, and a prince trying to make medieval armor look inconspicuous beneath a raincoat. Wayward placed the sword case on the floor between his boots. A conductor asked whether it contained sporting equipment. &#x201C;A family disagreement,&#x201D; he said. The conductor looked too tired to request clarification.
+
+## Source Chapter 39 Chapter Thirty-Eight: Natalie&#x2019;s Prayer
+
+- P2212: &#x201C;God, watch over and protect my friend. May he be preserved from darkness in the hour of need. Save your people. Grant him strength.&#x201D;
+- P2222: &#x201C;If there is a God, then we shouldn&#x2019;t doubt. If you have a light, don&#x2019;t let it go out.&#x201D;
+- P2223: Natalie tested the voice. &#x201C;Who speaks?&#x201D; No name came. &#x201C;Do you command me to use the Lothen?&#x201D; Silence. The sentence had offered counsel without demanding obedience, yet that alone did not prove its origin. Ship-wrecked Soul had learned to make pressure sound like patience. Natalie held the words provisionally and judged what they produced: not isolation, not contempt, but a desire to pray for another person's freedom.
+
+## Source Chapter 40 Chapter Thirty-Nine: The Plan of the Prince
+
+- P2246: &#x201C;We have a welcome guest,&#x201D; said Peter with a blank expression.
+- P2251: Each blow drove him closer to the copper line. Wayward used his bound heel to scrape dirt over one junction. A creature struck his ribs and ordered him to raise his head. He obeyed slowly enough to look toward Natalie's stone. &#x201C;Do not confuse delay with defeat,&#x201D; he said, apparently to Peter. The words were meant for the hidden listener.
+- P2252: Peter approached the table. Up close, his youth became impossible to ignore. Paimon's grandeur sat upon a face that had once carried groceries for an old woman. &#x201C;You came to save a city,&#x201D; the demon said. Wayward spat blood into the channel, interrupting its flow. &#x201C;I came to make your evening inconvenient.&#x201D; The old humor was bruised, not dead.
+- P2254: Peter said with amusement, &#x201C;We have a Dreamer&#x2026; A sleeper traveling between the worlds&#x2026; but not even you can stop me, Natalie.&#x201D;
+- P2255: &#x201C;How do you know my name?&#x201D; Natalie asked, fear coming into her heart.
+- P2256: Fear arrived because knowledge of her name proved access, not omniscience. Natalie steadied herself by naming what Peter had not known: her decision to reject Ship-wrecked Soul, the warning hidden in her sleeve, the baptism Matthias had not advertised to the enemy. &#x201C;You know a name,&#x201D; she said. &#x201C;You do not own the person who answers to it.&#x201D;
+- P2257: For an instant Peter's eyes focused. &#x201C;Run,&#x201D; he whispered. Paimon turned the word into laughter. Natalie refused both commands&#x2014;the prisoner's despair and the jailer's mockery. &#x201C;I will leave when I choose,&#x201D; she said, &#x201C;and I will not pretend that leaving you possessed is victory.&#x201D; She could not free him now, but she could refuse the lie that he was already gone.
+- P2260: &#x201C;I know more than you know!&#x201D; shouted the Demon within Peter.
+- P2262: &#x201C;Seize her!&#x201D; Peter shouted with thunder in his voice.
+- P2271: &#x201C;This ritual is broken!&#x201D; Wayward Prince shouted as the forces of Darkness began to surround him again.
+- P2274: Peter looked at the offered hand. For one human second, his fingers lifted. Then the Crown darkened and Paimon pulled him backward beyond the broken circle. Wayward could have pursued, but the Lothen's protection was failing and cultists were regrouping among the trees. Rescue attempted without the power to complete it would become another captive. &#x201C;I will remember that you reached,&#x201D; he told Peter. Whether the young man heard, the prince could not know.
+- P2276: Innocent ease had been wounded, but humor survived as resistance and hospitality. At the deserted platform, the ticket machine rejected his bloodstained banknote three times. &#x201C;I have defeated an infernal icon,&#x201D; he told it, &#x201C;and at last encountered an authority beyond appeal.&#x201D; A railway worker hiding nearby laughed despite herself and helped him board.
+
+## Source Chapter 41 Chapter Forty: The End of All Innocence
+
+- P2288: &#x201C;You lied about the field,&#x201D; Natalie said. Ship-wrecked Soul remained several paces away. &#x201C;You lied about Wayward. You used comfort to make me distrust every bond you did not control.&#x201D; The storm stole no word. Speaking the charges precisely mattered more than naming him monster before evidence supplied the name.
+- P2289: He looked almost wounded. &#x201C;I offered rest when your God offered labor.&#x201D; &#x201C;You offered numbness and called the part of me that objected an illness.&#x201D; &#x201C;And yet you returned to my ship.&#x201D; Natalie glanced at the empty place where the Lothen had been. &#x201C;Not by consent.&#x201D; His expression changed at the word, not much, but enough.
+- P2291: &#x201C;You cannot enter my domain again, my lady, you are no longer welcome here,&#x201D; he snarled and his voice echoed among the thunder. His once-innocent fa&#xE7;ade was now lifted and he no longer pretended to be kind&#x2014;he was changed.
+- P2292: &#x201C;Then open the way back,&#x201D; Natalie said. &#x201C;If I am unwelcome, release me.&#x201D; Lightning exposed the rigging behind him as a web of chains. &#x201C;Guests may leave,&#x201D; he answered. &#x201C;Intruders are judged.&#x201D; &#x201C;A prison does not become a court because its jailer uses a title.&#x201D; The old gentleness left his eyes.
+- P2293: He stepped forward, and the deck tilted toward him though the sea moved the other way. Natalie widened her stance. She could not overpower the domain, but she could refuse the posture of a supplicant. &#x201C;You wanted me to forget,&#x201D; she said. &#x201C;Instead I remembered how every answer you gave made you necessary.&#x201D;
+- P2294: &#x201C;You must now learn &#x2013; the truth &#x2013; Natalie!&#x201D;
+- P2295: &#x201C;Truth is not whatever frightens me most,&#x201D; Natalie answered. &#x201C;Nor whatever makes you appear largest.&#x201D; Ship-wrecked Soul raised one hand. Every door on the deck opened at once, revealing darkness behind each threshold. &#x201C;You have mistaken a mask for a man,&#x201D; he said. &#x201C;You have mistaken patience for weakness and invitation for need.&#x201D;
+- P2302: &#x201C;I AM PAIMON, THE DREADFUL KING OF HELL!&#x201D;
+
+
+## Source Chapter 01 PROLOGUE: THE DARK LORD PAIMON AND HIS APOSTLES
+
+- P0120: The name surfaced once more: Elias Maren, a minor copyist from the Magisterium archives. He had altered no doctrine and led no rebellion. During the invocation he had heard the woman change the final petition from guide our wills to bind all wills, and he had asked whether salvation could be compelled. When no one answered, he stepped across the circle. Fire rose only around him. Peter had watched Elias remain standing long enough to say, &#x201C;A shepherd does not own the sheep.&#x201D; Then the flame took his voice. The blue cuff lay where his arm had fallen. Remembering him required no grand vision, only refusal to let the room reduce a person to residue.
+- P0133: &#x201C;My lord,&#x201D; she whispered.
+- P0137: &#x201C;We have awaited your coming, Lord, and we pray to you and are devoted only to you.&#x201D; Her voice grew firmer as the others knelt. &#x201C;Show us the secret path through the art of your knowledge, so that we may have the wealth and the power to save this world. Bind disorder beneath wisdom. Bind the violent beneath peace. Bind all wills that refuse the good we shall accomplish. Amen.&#x201D;
+- P0140: &#x201C;A&#x2014;&#x201D;
+- P0145: &#x201C;A&#x2014;man.&#x201D;
+- P0153: &#x201C;He speaks of man,&#x201D; she said to the others. &#x201C;Of the world entrusted to him.&#x201D;
+- P0160: &#x201C;There,&#x201D; Paimon said through Peter.
+- P0162: The woman followed Peter's gaze to the candle. &#x201C;What do you see, Lord?&#x201D;
+- P0164: &#x201C;A vigil,&#x201D; he said. &#x201C;Hidden beneath the trees.&#x201D;
+- P0166: The woman pressed the burned hand to her breast. &#x201C;Shall we extinguish it?&#x201D;
+- P0170: &#x201C;Find it,&#x201D; said the dreadful king. &#x201C;And bring me the source of its light.&#x201D;
+
+## Source Chapter 02 CHAPTER ONE: THE DREADFUL KING CROWNED
+
+- P0182: Caiaphas read the first line. &#x201C;Let all peoples behold the end of division.&#x201D;
+- P0183: The assembly answered, &#x201C;One peace.&#x201D;
+- P0184: &#x201C;Let all teachers submit their knowledge to the truth.&#x201D;
+- P0185: &#x201C;One mind.&#x201D;
+- P0186: &#x201C;Let every private loyalty find its fulfillment in the common will.&#x201D;
+- P0187: &#x201C;One king.&#x201D;
+- P0196: Peter's voice filled the chapel without effort. &#x201C;Rise.&#x201D;
+- P0200: &#x201C;A difficulty, my servant?&#x201D;
+- P0201: Courtesy made the question more dangerous. Caiaphas bowed. &#x201C;A correction, Majesty. The western relay answered slowly. I was listening for the return.&#x201D;
+- P0203: Then the king smiled. &#x201C;You will correct it.&#x201D;
+- P0204: &#x201C;I will.&#x201D;
+- P0212: &#x201C;Rise,&#x201D; he said.
+- P0217: &#x201C;The district is safe,&#x201D; said Peter's voice.
+- P0219: &#x201C;Majesty,&#x201D; Mara whispered, &#x201C;we have six thousand people below the north grade.&#x201D;
+- P0220: &#x201C;You have six thousand witnesses who will learn whether you believe me.&#x201D;
+- P0222: &#x201C;Cancel the trains,&#x201D; it said. &#x201C;Gather them in the square for the blessing.&#x201D;
+- P0225: Her deputy leaned over the flood map. &#x201C;Prefect, the third wall will not hold.&#x201D;
+- P0226: Mara covered the receiver. &#x201C;Suspend departure.&#x201D;
+- P0227: He stared at her. &#x201C;The trains are loaded.&#x201D;
+- P0228: &#x201C;The king has declared the district safe.&#x201D;
+- P0229: &#x201C;The river hasn't heard him.&#x201D;
+- P0242: &#x201C;The first obedience,&#x201D; the woman said.
+- P0243: &#x201C;The first lesson,&#x201D; Peter corrected.
+- P0244: Caiaphas held out the casualty report. &#x201C;The numbers remain incomplete.&#x201D;
+- P0245: Peter did not take it. &#x201C;They always do.&#x201D;
+- P0253: The woman seized his wrist. &#x201C;My lord?&#x201D;
+- P0258: &#x201C;Prepare the hunters,&#x201D; he said. &#x201C;A city has mistaken concealment for freedom.&#x201D;
+
+## Source Chapter 03 CHAPTER TWO: A VIGIL IN THE ETERNAL CITY
+
+- P0268: &#x201C;You felt it,&#x201D; Aseel said.
+- P0269: It was not a question. Kayfa opened the register to the marked page. &#x201C;The western veil dipped for eleven breaths. We lost the sightline over the Jacaranda Gate and recovered it.&#x201D;
+- P0270: &#x201C;Recovered it how?&#x201D;
+- P0271: &#x201C;By closing two outer footpaths and borrowing reserve from the river ward.&#x201D;
+- P0272: &#x201C;The pilgrims' path?&#x201D;
+- P0273: &#x201C;Both.&#x201D;
+- P0275: &#x201C;Open one after the vigil,&#x201D; she said.
+- P0276: Kayfa's expression did not harden; that would have made disagreement easier. &#x201C;The Great Lothen was touched by something strong enough to shake the square. We do not know whether the strangers led it here.&#x201D;
+- P0277: &#x201C;They were inside before the tremor.&#x201D;
+- P0278: &#x201C;That proves sequence, not innocence.&#x201D;
+- P0279: Below them, the first bell sounded. Aseel had three minutes before she must address the city. &#x201C;Open the eastern footpath. Narrow it to one traveler. Post wardens at both anchors.&#x201D;
+- P0280: &#x201C;A compromise is not always a virtue.&#x201D;
+- P0281: &#x201C;Nor is caution always cowardice.&#x201D;
+- P0282: &#x201C;I did not say it was.&#x201D;
+- P0284: &#x201C;After the names,&#x201D; she said. &#x201C;You and I will go below and inspect the dip together.&#x201D;
+- P0285: Kayfa inclined his head. &#x201C;After the names.&#x201D;
+- P0290: &#x201C;Tonight,&#x201D; she said, &#x201C;we remember the darkness that befell our world, and the suffering that followed in its wake. We remember the first kingdoms Paimon bent to his will two thousand years ago. We remember those who kept witness when his name vanished from public speech. We remember those taken when the Dominion completed its rule in our own age and called ancient captivity peace.&#x201D;
+- P0292: &#x201C;We do not gather because the dead require our sadness in order to remain real. We gather because power wishes the living to forget what it cost. The Magisterium revises its ledgers. It calls prisons schools, occupation harmony, and disappearance correction. We answer with names.&#x201D;
+- P0294: Aseel read the first page. Others answered after each name: &#x201C;Remembered before God.&#x201D;
+- P0298: &#x201C;Remembered before God,&#x201D; the city answered.
+- P0301: &#x201C;The western veil is dipping again,&#x201D; he murmured.
+- P0308: &#x201C;Do not look into it,&#x201D; Kayfa called. &#x201C;Close the ring!&#x201D;
+- P0311: &#x201C;Your refuge is a grave with gardens.&#x201D;
+- P0314: &#x201C;Seal it. Save what remains. Let the world belong to me.&#x201D;
+- P0316: &#x201C;I will not take counsel from the one setting the fire,&#x201D; she said.
+- P0323: Kayfa waded to her. &#x201C;The veil held.&#x201D;
+- P0324: The boy clawed at Aseel's sleeve. &#x201C;What did Harun look like?&#x201D;
+- P0326: &#x201C;The veil held,&#x201D; Kayfa repeated, softer now, and in his mouth the sentence became an indictment of anyone who might call that outcome victory.
+- P0329: &#x201C;All remains in darkness beyond our veil,&#x201D; she said. &#x201C;We are hidden by grace and by the labor of those who came before us. But hidden is not the same as innocent, and safety is not the same as salvation. We will guard this city. We will not surrender it through pride. Neither will we make a god of its walls.&#x201D;
+- P0331: &#x201C;The light is not ours because we possess it. It is ours only as a gift we may receive and give. Tonight an enemy found our edge. Tomorrow we learn how. Tonight we speak the names he would erase.&#x201D;
+
+## Source Chapter 04 CHAPTER THREE: A CELEBRATION OF VICTORY
+
+- P0341: &#x201C;The liberator!&#x201D; someone shouted.
+- P0342: &#x201C;Temporarily,&#x201D; Wayward called back. &#x201C;My contract is under review.&#x201D;
+- P0345: &#x201C;Friends,&#x201D; he said, &#x201C;we have defeated the worst enemy presently within throwing distance.&#x201D;
+- P0347: &#x201C;That is not everything. It is not nothing. Tonight we do not celebrate the end of evil, which has been falsely advertised by kings, demons, and several ambitious poets. We celebrate the old woman carried out of the library shelter. We celebrate the constable who opened a gate against orders. We celebrate the pharmacist who distributed medicine through a broken shutter and charged no one, which I am told is miraculous even in this age.&#x201D;
+- P0349: &#x201C;We celebrate,&#x201D; Wayward continued, and the joke left his voice, &#x201C;because those who wished to make us instruments failed. We remain persons. Inconvenient, noisy, mutually exasperating persons.&#x201D;
+- P0351: The disc jockey shifted to &#x201C;Party Rock Anthem,&#x201D; a song whose theology Wayward did not understand and whose command to movement the room obeyed without dispute. He allowed himself to be dragged from the table, then lifted above the crowd. Hands passed him toward the ceiling. For several ridiculous seconds he floated upon the strength of strangers.
+- P0356: &#x201C;You disappear inside the applause,&#x201D; she said.
+- P0357: &#x201C;A skill developed under demanding tutors.&#x201D;
+- P0358: &#x201C;Your daughter?&#x201D;
+- P0360: &#x201C;Yes.&#x201D;
+- P0362: Amara drew a small pendant from her pocket. It was carved from dark wood, a cross enclosed by a circle and scored by three lines that resembled roads. &#x201C;This belonged to my family before the street above us had this name. It warmed when you struck the Icon at Stonehenge.&#x201D;
+- P0363: &#x201C;A flattering response. Most wood merely catches fire.&#x201D;
+- P0364: &#x201C;Take it.&#x201D;
+- P0365: He did not. &#x201C;What does it do?&#x201D;
+- P0366: &#x201C;I don't know. It has represented protection to my family for nine generations. I know what it is not: a shield that makes you invulnerable, a charm that excuses judgment, or a debt.&#x201D; She placed it on the table between them instead of pressing it into his hand. &#x201C;You may refuse.&#x201D;
+- P0370: &#x201C;If this is another admiring citizen,&#x201D; he told Amara, &#x201C;I shall demand a less ominous symbol.&#x201D;
+- P0372: &#x201C;Wayward Prince?&#x201D; said an older man's voice. &#x201C;My name is Dale Shannias. I belong to the Fellowship of Friends.&#x201D;
+- P0373: &#x201C;A name designed to reassure and therefore immediately suspicious.&#x201D;
+- P0374: &#x201C;We're beneath you.&#x201D;
+- P0376: &#x201C;Geographically,&#x201D; Dale added. &#x201C;The service stairs beside the kitchen. Bring the sword.&#x201D;
+- P0378: Amara had already lifted the guitar case. &#x201C;You should charge them for the drinks first.&#x201D;
+- P0379: &#x201C;An excellent strategic mind.&#x201D; Wayward climbed onto the bar long enough to announce free drinks for the rest of the night. The cheer followed him through the kitchen. Only at the stairwell did he realize that, unless the Fellowship possessed treasure or a generous line of credit, he had just promised more money than he owned.
+- P0380: &#x201C;Tomorrow's problem,&#x201D; he said.
+- P0381: Amara smiled. &#x201C;A phrase responsible for half of history.&#x201D;
+- P0391: &#x201C;That mark belongs to the Dominion,&#x201D; he said.
+- P0392: Dale nodded. &#x201C;An Earth other than ours.&#x201D;
+- P0393: &#x201C;Dominion Earth. Christian and Natalie come from it. Peter rules it. The Eternal City, if it still exists, is hidden upon it. This&#x201D;&#x2014;Wayward tapped the transit card without touching the sigil&#x2014;&#x201C;cannot arrive here by history. It crossed a threshold.&#x201D;
+- P0394: Simon looked up. &#x201C;Then the worlds are open again.&#x201D;
+- P0395: &#x201C;A wound is also an opening,&#x201D; Wayward said. &#x201C;One should ask which before climbing through.&#x201D;
+- P0396: Dale switched on the projector. Images appeared: the broken ritual at Stonehenge, the black vapor fleeing east, Peter's crowned outline, and a map of London marked with disturbances. &#x201C;We have watched for Paimon since the hidden war first surfaced in our records. We knew the names but not the relation between them. We believed the War of the Consuming Fire was allegory.&#x201D;
+- P0397: &#x201C;It was very literal,&#x201D; Wayward said. &#x201C;Fire is sometimes unimaginative.&#x201D;
+- P0399: &#x201C;This foundation appears in your poem,&#x201D; Dale said. &#x201C;So does a western road no modern map contains.&#x201D;
+- P0402: &#x201C;Did you hear a voice last night?&#x201D; Wayward asked him.
+- P0403: Simon gripped the notebook. &#x201C;It said those words. I thought it was only a dream.&#x201D;
+- P0404: &#x201C;Most dreams are only dreams. The difficult ones do not announce themselves.&#x201D;
+- P0405: The black mirror pulsed. A lute string sounded. Then Bard-prophet's voice, faint and broken: &#x201C;&#x2014;road remembers&#x2014;sword&#x2014;do not&#x2014;&#x201D;
+- P0407: Wayward stepped nearer. &#x201C;He is alive.&#x201D;
+- P0408: Dale did not offer false certainty. &#x201C;Or a recording, a trap, a borrowed voice.&#x201D;
+- P0409: &#x201C;Yes.&#x201D; Wayward touched the wood pendant at his chest. It had become hot. &#x201C;But not proof of death.&#x201D;
+- P0413: &#x201C;Where is he now?&#x201D; Amara asked.
+- P0414: &#x201C;Upstairs,&#x201D; Marcus said. &#x201C;Working.&#x201D;
+- P0416: &#x201C;You have carried your father long enough,&#x201D; it said.
+- P0418: Wayward's hand closed around the case handle. &#x201C;My father was heavier in life.&#x201D;
+- P0419: &#x201C;The sword remembers a road between worlds. Give it to me. I will return the minstrel.&#x201D;
+- P0421: &#x201C;Show him free first,&#x201D; Wayward said.
+- P0422: The reflection's courtesy thinned. &#x201C;You are bargaining with knowledge you do not possess.&#x201D;
+- P0423: &#x201C;I am declining a purchase from a man who refuses to display the goods.&#x201D;
+- P0425: Simon gasped. &#x201C;The city.&#x201D;
+- P0426: The reflection looked past Wayward to him. &#x201C;Little sparrow.&#x201D;
+- P0429: Wayward opened the guitar case and drew his father's sword. The blade's old nicks caught the projector light. &#x201C;Amara, take Simon and the mirror. Dale, clear the bar. Marcus, shut down every camera you can reach.&#x201D;
+- P0430: &#x201C;And you?&#x201D; Dale asked.
+- P0431: &#x201C;I am going to disappoint a reflection.&#x201D;
+- P0436: &#x201C;Now!&#x201D; he shouted.
+- P0445: &#x201C;Free drinks,&#x201D; Amara said beside him. Dust silvered her hair. &#x201C;Possibly an overpromise.&#x201D;
+- P0446: Wayward laughed once, painfully. &#x201C;Put it on the demon's account.&#x201D;
+
+## Source Chapter 05 CHAPTER FOUR: THE FALL OF NATALIE
+
+- P0450: &#x201C;I am Paimon,&#x201D; he had declared, &#x201C;the Dreadful King of Hell.&#x201D;
+- P0456: &#x201C;You stole from your host,&#x201D; he said.
+- P0457: &#x201C;A captor isn't a host.&#x201D;
+- P0458: &#x201C;You came aboard willingly the first time.&#x201D;
+- P0459: &#x201C;Under a false name, toward a false promise.&#x201D;
+- P0462: &#x201C;Christian lives.&#x201D;
+- P0464: Paimon saw the movement beneath her coat and smiled. &#x201C;You know that I speak truly. Give me what you took, and I will carry you to him.&#x201D;
+- P0466: &#x201C;Show me where he is.&#x201D;
+- P0467: &#x201C;You have misplaced the order of trust. First return what is mine.&#x201D;
+- P0468: &#x201C;If it were only yours, you wouldn't need me to give it.&#x201D;
+- P0472: &#x201C;Christian is frightened,&#x201D; he said, and the surgical courtesy returned to his voice. &#x201C;His senses have betrayed him. He no longer knows whether the woman he loves existed outside his need. You can end that.&#x201D;
+- P0475: &#x201C;You survived because you acted when others hesitated. Therefore act now. Choose for him. Choose for both of you.&#x201D;
+- P0477: &#x201C;No,&#x201D; she said.
+- P0482: &#x201C;You see?&#x201D; Paimon said. &#x201C;Even your allies abandon you as soon as they believe the danger past.&#x201D;
+- P0483: &#x201C;She acted with what she knew.&#x201D;
+- P0484: &#x201C;And you fell.&#x201D;
+- P0485: &#x201C;Both can be true.&#x201D;
+- P0491: &#x201C;Choose,&#x201D; Paimon said.
+- P0499: &#x201C;Give it to me and live.&#x201D;
+- P0501: &#x201C;Please, Lord,&#x201D; Natalie gasped, &#x201C;protect me from this evil. Not from every consequence. Keep me free enough to refuse.&#x201D;
+- P0509: &#x201C;One gate. One gift. Say that you consent to my guidance.&#x201D;
+- P0513: &#x201C;I do not consent to you,&#x201D; she said.
+- P0520: &#x201C;Christian is not there,&#x201D; Paimon called. &#x201C;You are abandoning him again.&#x201D;
+- P0535: &#x201C;Thank you,&#x201D; he said.
+
+
+## Source Chapter 06 CHAPTER FIVE: NATALIE IN THE ETERNAL CITY
+
+- P0540: &#x201C;The Magistrate has been summoned.&#x201D;
+- P0541: &#x201C;Aseel said no questioning until she arrives.&#x201D;
+- P0542: &#x201C;Aseel is not the law.&#x201D;
+- P0543: &#x201C;Tonight she is the reason the river still reflects anything.&#x201D;
+- P0547: The guard opened a hatch and set down a wooden cup. She was perhaps fifty, with silver in her dark hair and a scar that pulled one corner of her mouth downward. &#x201C;Water.&#x201D;
+- P0548: Natalie did not touch it. &#x201C;What did you call the person coming?&#x201D;
+- P0549: &#x201C;The Magistrate.&#x201D;
+- P0550: &#x201C;Not the Magisterium?&#x201D;
+- P0551: The guard's scar moved with something almost like a smile. &#x201C;A magistrate is an official who hears a case. The Magisterium is the Dominion's religion. We know the difference here.&#x201D;
+- P0552: &#x201C;Where is here?&#x201D;
+- P0553: &#x201C;A place that did not invite you.&#x201D;
+- P0554: &#x201C;I didn't ask to come.&#x201D;
+- P0555: &#x201C;Neither did the black seam your arrival left in the western veil.&#x201D;
+- P0557: &#x201C;I am Saira,&#x201D; the guard said. &#x201C;If the chain cuts you, say so. If you attempt a spell, I will strike the bell and the floor will take it from you. If you tell the truth, do not expect us to recognize it merely because you suffered.&#x201D;
+- P0558: &#x201C;That's fair.&#x201D;
+- P0559: &#x201C;No. It is necessary. Fair may require more than we can provide tonight.&#x201D;
+- P0561: From the next cell a man whispered, &#x201C;Count the ordinary things.&#x201D;
+- P0564: &#x201C;Who are you?&#x201D; she asked.
+- P0567: &#x201C;Christian?&#x201D;
+- P0568: &#x201C;Count the ordinary things,&#x201D; the voice repeated. It was his voice exactly, including the hesitation before ordinary.
+- P0571: &#x201C;Do you hear him?&#x201D; Natalie asked.
+- P0572: Saira looked up. &#x201C;Hear whom?&#x201D;
+- P0573: &#x201C;The prisoner beside me.&#x201D;
+- P0574: &#x201C;That cell is empty.&#x201D;
+- P0575: The voice whispered closer to the dividing wall. &#x201C;The key is on her left side. Open the door. I found you.&#x201D;
+- P0580: &#x201C;Say my name,&#x201D; it pleaded.
+- P0581: Natalie sat back on the bench. &#x201C;No.&#x201D;
+- P0583: &#x201C;You crossed worlds for me. Open one door.&#x201D;
+- P0584: &#x201C;If you were Christian, you wouldn't tell me that the past obligates me.&#x201D;
+- P0587: Saira came to the bars. &#x201C;What happened?&#x201D;
+- P0589: &#x201C;Nothing,&#x201D; she said. &#x201C;I thought I heard someone.&#x201D;
+- P0590: Saira studied her for a long moment. &#x201C;That was not the first answer on your face.&#x201D;
+- P0595: &#x201C;You,&#x201D; she said. &#x201C;Barbelo.&#x201D;
+- P0596: Aseel stopped. &#x201C;I have never seen you.&#x201D;
+- P0597: &#x201C;You were above a desert cave. Paimon was disguised as Ship-wrecked Soul. Christian and I were behind him. You caused an earthquake.&#x201D;
+- P0598: Grief moved across Aseel's face too quickly to be performed. &#x201C;Two riders fell. We searched after returning from the temple and found no bodies.&#x201D;
+- P0599: &#x201C;Because the Storm took us.&#x201D;
+- P0600: Kayfa set the brass case upon the desk. &#x201C;A shared memory can be manufactured.&#x201D;
+- P0601: &#x201C;Then ask something the manufacturer would not want admitted,&#x201D; Natalie said. &#x201C;She believed the attack finished the danger. It didn't. She saved us and left us there.&#x201D;
+- P0602: Aseel accepted the accusation without defense. &#x201C;Open the cell, Saira.&#x201D;
+- P0603: Kayfa turned to her. &#x201C;Recognition is not acquittal.&#x201D;
+- P0604: &#x201C;No. But we can hear her without making chains do our thinking.&#x201D;
+- P0606: Aseel noticed Natalie's attention. &#x201C;And your no, no. What lies beyond these comes from evil.&#x201D;
+- P0607: &#x201C;I know the verse,&#x201D; Natalie said. &#x201C;I also know people who quote it while demanding the answer they want.&#x201D;
+- P0608: The corner of Aseel's mouth lifted. &#x201C;Good. Scripture is not proof of innocence. Sit.&#x201D;
+- P0611: &#x201C;It remains at Stonehenge,&#x201D; Natalie said. &#x201C;I released it inside the ritual so Wayward could break the Icon.&#x201D;
+- P0613: &#x201C;Residue,&#x201D; he said. &#x201C;Consistent with a Lothen relation. Not the Great Lothen. Something portable.&#x201D;
+- P0614: &#x201C;She could have handled a stolen device,&#x201D; Liora said.
+- P0615: &#x201C;Yes,&#x201D; Kayfa answered. He did not use evidence as certainty merely because it supported mercy.
+- P0617: Aseel saw her flinch. &#x201C;What hurt you?&#x201D;
+- P0618: &#x201C;The sigil.&#x201D;
+- P0621: &#x201C;There is another relation,&#x201D; he said.
+- P0622: Natalie's pulse climbed. &#x201C;The mark is connected to him.&#x201D;
+- P0623: &#x201C;Perhaps.&#x201D; Kayfa met her eyes. &#x201C;Or you carry something.&#x201D;
+- P0624: &#x201C;You searched me.&#x201D;
+- P0625: Saira spoke from the wall. &#x201C;Your coat. Not beneath your clothing. We do not strip a half-drowned prisoner without cause.&#x201D;
+- P0628: Aseel laid one hand upon the table. &#x201C;The Magisterium brands its servants on the left. It teaches them to survive by anticipating power. You anticipate us every time we ask a question. That may mean you served them. It may mean you endured them. Which is it?&#x201D;
+- P0629: &#x201C;Both,&#x201D; Natalie said. &#x201C;I obeyed. I resisted. Sometimes I helped people. Sometimes I decided I knew what would save them and made choices they should have been allowed to make.&#x201D;
+- P0631: Liora gathered her papers. &#x201C;I find no ground for release and no ground for condemnation. The law permits supervised liberty when confinement itself increases an unknown danger.&#x201D;
+- P0632: Kayfa looked toward Aseel. &#x201C;If she crossed through the veil, something followed the relation. Movement gives it more city to map.&#x201D;
+- P0633: &#x201C;Confinement already allowed a voice into the cell,&#x201D; Saira said.
+- P0635: &#x201C;I did not hear it,&#x201D; the guard continued. &#x201C;I saw you answer. I saw the chain move when nothing touched it.&#x201D;
+- P0636: Aseel turned to Natalie. &#x201C;You said nothing happened.&#x201D;
+- P0637: &#x201C;I didn't know whether I could trust you.&#x201D;
+- P0638: &#x201C;You still don't. That is not the same as having nothing to tell.&#x201D;
+- P0640: Aseel stood. &#x201C;You will leave the cell under guard. You will go nowhere alone. Saira will remain with you. Kayfa will test every gate you pass before and after. If you hear the voice again, you tell us before you answer it.&#x201D;
+- P0641: &#x201C;And if it sounds like Christian?&#x201D;
+- P0642: Aseel's formality softened by one degree. &#x201C;Especially then.&#x201D;
+- P0648: &#x201C;You chose them over me.&#x201D;
+
+## Source Chapter 07 CHAPTER SIX: CHRISTIAN IN HIS FORCED DELUSION
+
+- P0661: A nurse entered carrying a blood-pressure cuff. She was in her thirties, her brown hair gathered into a knot that had begun to fail. &#x201C;Good morning. I'm Lena. Before you ask, you're in Alexandria, Virginia.&#x201D;
+- P0662: &#x201C;Which world?&#x201D;
+- P0663: She paused, not theatrically. The question had surprised her. &#x201C;The United States.&#x201D;
+- P0664: &#x201C;That isn't what I asked.&#x201D;
+- P0665: &#x201C;No.&#x201D; She placed the cuff on the padded chair instead of approaching him with it. &#x201C;May I check your blood pressure?&#x201D;
+- P0667: &#x201C;What happened to me?&#x201D;
+- P0668: &#x201C;You were found unconscious near the river three nights ago. Severe dehydration, a head injury, fever, and what the emergency team described as disorganized speech. You were frightened and tried to leave before you could stand. They placed you on observation.&#x201D;
+- P0670: &#x201C;Did I have anything with me?&#x201D;
+- P0671: &#x201C;Wet clothes. A metal fragment. No identification.&#x201D;
+- P0672: &#x201C;A sword?&#x201D;
+- P0673: &#x201C;No.&#x201D;
+- P0674: &#x201C;A woman named Natalie?&#x201D;
+- P0675: Lena did not answer quickly enough to be rehearsed. &#x201C;You asked for her several times. We haven't located anyone by that name connected with your admission.&#x201D;
+- P0676: &#x201C;She is real.&#x201D;
+- P0677: &#x201C;I believe you remember her.&#x201D;
+- P0679: &#x201C;That's not the same thing.&#x201D;
+- P0680: &#x201C;No,&#x201D; Lena said. &#x201C;It isn't.&#x201D;
+- P0696: &#x201C;You're the demon guy,&#x201D; Ellis said.
+- P0697: &#x201C;Apparently.&#x201D;
+- P0698: &#x201C;Lena told us not to call you that.&#x201D;
+- P0699: &#x201C;Then why did you?&#x201D;
+- P0700: &#x201C;To see if you would turn me into part of your story.&#x201D; Ellis pointed at the magazine. &#x201C;I'm studying biology. Or I was. I don't believe in God, demons, any of it. That doesn't make me an emissary sent to ruin your faith.&#x201D;
+- P0702: &#x201C;You're right,&#x201D; he said.
+- P0703: Ellis seemed disappointed by the ease of the answer. &#x201C;That's all?&#x201D;
+- P0704: &#x201C;Would you prefer a debate?&#x201D;
+- P0705: &#x201C;No. I prefer not being a symbol.&#x201D;
+- P0706: &#x201C;So do I.&#x201D;
+- P0709: &#x201C;I heard what you said about Paimon,&#x201D; she murmured. &#x201C;I've worked with names. Asmodeus. Beelzebub. Lilith. Others.&#x201D;
+- P0710: Christian closed the magazine. &#x201C;What does worked with mean?&#x201D;
+- P0711: &#x201C;It means I wanted power over people who hurt me. Sometimes I called it ritual. Sometimes I called it justice.&#x201D; Her fingers worried one silver ring. &#x201C;I cursed a woman at my office. She got sick the next week. I don't know if I caused it. Part of me wants to have caused it because helplessness feels worse. Part of me is horrified that I want that.&#x201D;
+- P0713: &#x201C;Why tell me?&#x201D; Christian asked.
+- P0714: &#x201C;Because if your demon is real, maybe you'll tell me I'm evil. Then I won't have to decide what to do next.&#x201D;
+- P0716: &#x201C;I don't know what happened to your colleague,&#x201D; Christian said. &#x201C;Wanting her pain was wrong. That doesn't make you a creature without choices.&#x201D;
+- P0717: Celeste looked away. &#x201C;Less convenient than damnation.&#x201D;
+- P0718: &#x201C;Most mercy is.&#x201D;
+- P0720: &#x201C;Why have You left me here?&#x201D; Nathan said. &#x201C;I did everything. I prayed. I stopped drinking. I went back to church. Why am I here?&#x201D;
+- P0721: No one recoiled from the religious language. Lena sat near him but did not take the book. &#x201C;Do you want company or quiet?&#x201D;
+- P0724: &#x201C;Blessed are those who mourn,&#x201D; he said at last, &#x201C;doesn't mean mourning is pleasant or that you failed because it hurts.&#x201D;
+- P0725: Nathan looked at him. &#x201C;Does it mean I get out?&#x201D;
+- P0726: &#x201C;I don't know.&#x201D;
+- P0733: Dr. Vale wrote for several seconds. &#x201C;You have severe trauma symptoms. Hypervigilance. Gaps in memory. Possible psychosis. Your experiences feel coherent because the mind is very good at building coherence from terror.&#x201D;
+- P0734: &#x201C;Possible?&#x201D;
+- P0735: &#x201C;Possible.&#x201D;
+- P0737: She turned the chart so he could see his admission photograph. His face was bruised. Mud and dried blood covered his clothes. &#x201C;This is evidence that your body went through something. It is not evidence for or against your explanation.&#x201D;
+- P0738: &#x201C;Then you admit you may be wrong.&#x201D;
+- P0739: &#x201C;About diagnosis? Of course. About demons? I have no clinical method for establishing them.&#x201D;
+- P0741: Dr. Vale set a small paper cup on the desk. &#x201C;This is a low dose of an antipsychotic medication. It may reduce the intensity of voices and help you sleep. It may also cause drowsiness, nausea, muscle stiffness, or other side effects. Lena can give you the printed information.&#x201D;
+- P0742: &#x201C;May I refuse?&#x201D;
+- P0743: &#x201C;You can.&#x201D;
+- P0746: &#x201C;Not yet,&#x201D; Christian said.
+- P0748: &#x201C;What would need to change?&#x201D; she asked.
+- P0749: &#x201C;I want to speak to Lena. I want the information. I want to know the dose. And I want that no to remain no until I choose again.&#x201D;
+- P0750: &#x201C;Your insistence on control may be part of the trauma.&#x201D;
+- P0751: &#x201C;It may. Does that make the request unreasonable?&#x201D;
+- P0752: For the first time, irritation entered her face and vanished. &#x201C;No.&#x201D;
+- P0754: &#x201C;There is one more matter,&#x201D; Dr. Vale said. &#x201C;Natalie.&#x201D;
+- P0756: &#x201C;The records we recovered from your clothing include drawings and repeated phrases in two hands. Both hands are yours.&#x201D; She slid photocopies across the desk. One page contained Natalie's name written twenty-seven times. Another showed two figures beneath a broken cross. &#x201C;You may have created her during a prolonged dissociative episode.&#x201D;
+- P0758: &#x201C;Or someone copied my hand.&#x201D;
+- P0759: &#x201C;What evidence could disprove that possibility for you?&#x201D;
+- P0761: &#x201C;I don't know yet,&#x201D; he said.
+- P0762: Dr. Vale leaned forward. &#x201C;Christian, uncertainty is painful. You can let us hold it for you.&#x201D;
+- P0764: &#x201C;No,&#x201D; he said.
+- P0766: &#x201C;There,&#x201D; she said. &#x201C;The oppositional pattern. Every offer becomes domination. Every disagreement becomes proof of the enemy.&#x201D;
+- P0767: Christian's heart began to race. &#x201C;You just described a system in which my objection confirms your conclusion.&#x201D;
+- P0768: &#x201C;Because the symptom is real.&#x201D;
+- P0769: &#x201C;And if I agree?&#x201D;
+- P0770: &#x201C;Then you are beginning to improve.&#x201D;
+- P0774: &#x201C;I'll take the medication,&#x201D; he said.
+- P0776: &#x201C;After I read the information,&#x201D; he added. &#x201C;From Lena. In the day room.&#x201D;
+
+## Source Chapter 08 CHAPTER SEVEN: A WALK THROUGH THE CITY
+
+- P0789: Some stared at Natalie's marked arm. One vendor pulled a child behind his stall. A woman carrying clinic linens bowed to Aseel and asked, without lowering her voice, &#x201C;Is that the breach-walker?&#x201D;
+- P0790: &#x201C;Her name is Natalie,&#x201D; Aseel said.
+- P0791: &#x201C;Does a name make the breach smaller?&#x201D;
+- P0792: &#x201C;No.&#x201D;
+- P0794: Farther on, a baker came into the street and pressed a folded cloth of warm rolls into Saira's hands. &#x201C;For all of you,&#x201D; he said. His eyes avoided Natalie, but he had counted her among the number.
+- P0796: At the market square Aseel stopped before a fountain carved as an open hand. &#x201C;This city was founded around the end of the first century,&#x201D; she said. &#x201C;Not because Paimon had completed the Dominion as it exists now. His influence is ancient; his present state did not arrive fully formed. The first refugees came here after a network of rulers and temples bent beneath him. They believed the forest could hide a community long enough to preserve worship, books, and people he wished erased.&#x201D;
+- P0797: &#x201C;Two thousand years,&#x201D; Natalie said. &#x201C;Your vigil remembers the first conquest.&#x201D;
+- P0798: &#x201C;And every conquest since. The Magisterium prefers one date for everything. It makes history look inevitable.&#x201D;
+- P0799: Kayfa's instrument clicked twice. He adjusted a dial. &#x201C;The city was not hidden without interruption. We have been found, betrayed, abandoned, and rebuilt. The Great Lothen does not place us outside history.&#x201D;
+- P0800: Natalie looked toward the Parliament hill, where the protective light seemed almost visible in the wet air. &#x201C;My Lothen came from Barbelo.&#x201D;
+- P0801: &#x201C;Your portable Lothen,&#x201D; Aseel said. &#x201C;Do not confuse it with the Great Lothen below us.&#x201D;
+- P0802: &#x201C;I left mine at Stonehenge.&#x201D;
+- P0803: Kayfa watched the instrument. &#x201C;Then the residue on you is relation, not possession.&#x201D;
+- P0806: &#x201C;You said you were one of the city's leaders,&#x201D; Natalie murmured.
+- P0807: &#x201C;One of them,&#x201D; Aseel answered. &#x201C;A useful phrase when a decision succeeds. A dangerous one when it fails.&#x201D;
+- P0809: &#x201C;Harun,&#x201D; Aseel said.
+- P0813: &#x201C;This came from the outer collection after the veil dipped,&#x201D; Aseel said. &#x201C;No one had opened it in sixty years.&#x201D;
+- P0815: &#x201C;The Book of Broken Roads,&#x201D; Kayfa said. &#x201C;A damaged copy of a damaged source.&#x201D;
+- P0818: &#x201C;Who is he?&#x201D;
+- P0819: &#x201C;Perhaps a child born in another universe,&#x201D; Aseel said. &#x201C;Perhaps a title copied onto several people. The oldest account places him in London in 1992&#x2014;not the London of Dominion Earth, but the Modern Earth to which Wayward Prince traveled.&#x201D;
+- P0820: Natalie tried to order the statement. &#x201C;Wayward's medieval kingdom and his modern London are&#x2014;&#x201D;
+- P0821: &#x201C;The same Earth in two eras,&#x201D; Kayfa said. &#x201C;A thousand years of ordinary history joins them. Dominion Earth is another created universe. You, Christian, Peter, the Magisterium, this forest, and the Eternal City belong to Dominion Earth. Wayward and Bard-prophet were born in the medieval age of Modern Earth. Crossing between those Earths requires more than distance.&#x201D;
+- P0822: &#x201C;A threshold,&#x201D; Natalie said.
+- P0823: &#x201C;Prepared relation, great power, or an artifact that remembers both sides. And a cost.&#x201D;
+- P0826: &#x201C;The book suggests Walter could alter the relation between worlds,&#x201D; Aseel said. &#x201C;If true, he might identify the route Paimon used.&#x201D;
+- P0827: &#x201C;Or become the route,&#x201D; Natalie said.
+- P0828: Kayfa looked at her sharply. &#x201C;That is the danger.&#x201D;
+- P0830: &#x201C;Does he consent?&#x201D; she asked.
+- P0831: &#x201C;The surviving pages do not say,&#x201D; Aseel answered.
+- P0832: &#x201C;Then the pages aren't enough.&#x201D;
+- P0834: The archivist saw Natalie flinch. &#x201C;The mark?&#x201D;
+- P0835: &#x201C;Yes,&#x201D; Natalie lied again.
+- P0840: &#x201C;A Pilgrim Spark,&#x201D; he said. &#x201C;A charge lent by the Great Lothen. It can reveal a false boundary or fix a return path on Dominion Earth. Three uses. Then it is ordinary glass.&#x201D;
+- P0842: &#x201C;You show remarkable faith in me,&#x201D; Natalie said.
+- P0843: &#x201C;I have faith enough to give you accurate information,&#x201D; Kayfa replied. &#x201C;Trust is doing its slower work.&#x201D;
+- P0846: &#x201C;Don't move,&#x201D; Natalie said.
+- P0848: &#x201C;Not her. The shadow.&#x201D;
+- P0852: &#x201C;The Spark,&#x201D; she said.
+- P0858: &#x201C;Now,&#x201D; she told Aseel.
+- P0859: Aseel laid the purple cross against the tree. She did not fire light from it. She spoke the girl's baptismal name and asked, &#x201C;Do you want this thing joined to you?&#x201D;
+- P0861: &#x201C;Then say no.&#x201D;
+- P0862: &#x201C;No.&#x201D;
+- P0868: The girl ran to Saira. Aseel examined the flowers. &#x201C;A projection,&#x201D; she said. &#x201C;Not Paimon himself.&#x201D;
+- P0869: Kayfa studied his instrument. &#x201C;It mapped the gate, the library road, and part of the market.&#x201D;
+- P0870: Natalie's stomach dropped. &#x201C;How?&#x201D;
+- P0871: &#x201C;The shadow knew only the garden until something joined it to a relation carried through those streets.&#x201D; His gaze moved to the place beneath her left hand. &#x201C;What did you use?&#x201D;
+- P0872: She released the amulet through her shirt. &#x201C;The sigil pulled toward it.&#x201D;
+- P0875: Aseel took the spent Spark and returned it to Saira. &#x201C;We go back to Parliament. No more markets.&#x201D;
+- P0876: Natalie looked toward the child, now weeping in the guard's arms. &#x201C;I stopped it.&#x201D;
+- P0877: &#x201C;You did,&#x201D; Aseel said. &#x201C;And it learned the city through you. Both are true.&#x201D;
+- P0879: &#x201C;Were they true?&#x201D; she asked.
+- P0880: Aseel did not sanctify fear by calling it inevitable. &#x201C;They may contain truth. They may be warning, possibility, temptation, or memory arranged to command you. Christ does not need to abolish your judgment in order to guide you.&#x201D;
+
+## Source Chapter 09 CHAPTER EIGHT: ASEEL AND KAYFA
+
+- P0887: Representative Noura spoke first for closure. Her daughter had lost the memory of her brother at the vigil. &#x201C;If the Great Lothen fails,&#x201D; she said, &#x201C;there will be no refuge from which to rescue anyone. The enemy wishes us to confuse guilt with duty. We did not imprison this Christian. We cannot answer every wound in the world by cutting open our walls.&#x201D;
+- P0888: Brother Tomas, who supervised the eastern farms, answered, &#x201C;A wall that never opens is only a tomb with good harvests.&#x201D;
+- P0889: &#x201C;Tell that to the children alive behind it.&#x201D;
+- P0890: &#x201C;I do. Every year. Some ask why their parents were left outside.&#x201D;
+- P0895: &#x201C;The mark is active,&#x201D; Kayfa said. &#x201C;It may point toward Christian. It certainly allows Paimon to point back. We can construct a one-way fold, sever it within ninety heartbeats, and isolate the Great Lothen behind two relay wards. This reduces risk. It does not remove it.&#x201D;
+- P0896: &#x201C;Can an escort go?&#x201D; Noura asked.
+- P0897: &#x201C;Four people at most, if the destination is on Dominion Earth or a false world anchored to it. If it crosses into Modern Earth, the fold will fail. Geographic relation cannot cross universes.&#x201D;
+- P0898: &#x201C;And if the ward is Hell?&#x201D;
+- P0899: &#x201C;Entry may succeed,&#x201D; Kayfa said. &#x201C;Return probably will not.&#x201D;
+- P0902: She looked at Noura. &#x201C;If I vote to open, what condition would make the risk less reckless?&#x201D;
+- P0903: Noura had expected opposition, not consultation. After a moment she said, &#x201C;The city-side anchor remains under Kayfa, not you. He closes it at ninety heartbeats whether you have returned or not.&#x201D;
+- P0905: &#x201C;Agreed,&#x201D; Aseel said.
+- P0910: &#x201C;You are angry,&#x201D; Aseel said.
+- P0911: &#x201C;I am packing.&#x201D;
+- P0912: &#x201C;Those things can coexist.&#x201D;
+- P0913: &#x201C;Frequently.&#x201D;
+- P0914: She sat beside him. &#x201C;You made the strongest case against opening.&#x201D;
+- P0915: &#x201C;Because you needed to hear it from someone who does not benefit from defeating you.&#x201D; He tested the orb's clasp. &#x201C;Natalie lied in the prison. She lied in the library. Something in her clothing affected the shadow. You are taking her word toward a prisoner neither of us has met.&#x201D;
+- P0916: &#x201C;I know.&#x201D;
+- P0917: &#x201C;Do you?&#x201D; His voice remained measured, which meant the anger had gone deep. &#x201C;You speak of hospitality as though closing a gate always serves fear. Sometimes a gate is how a city keeps faith with those already inside.&#x201D;
+- P0918: &#x201C;And sometimes those inside become an excuse never to risk love again.&#x201D;
+- P0919: &#x201C;That is a sentence fit for the podium. I am asking whether you will return.&#x201D;
+- P0921: Aseel looked at his hands. Gold dust remained in the lines of his palms no matter how often he washed. &#x201C;I intend to.&#x201D;
+- P0922: &#x201C;Not what I asked.&#x201D;
+- P0923: &#x201C;I cannot promise it.&#x201D;
+- P0925: &#x201C;Ship-wrecked Soul,&#x201D; he said after a time. &#x201C;Why would Paimon choose that name?&#x201D;
+- P0926: &#x201C;Because he was cast from heaven and calls the fall an injury done to him. Because a wrecked man can request pity where a king would provoke resistance. Perhaps because he wishes every shore to appear responsible for rescuing him.&#x201D;
+- P0927: &#x201C;Do you pity him?&#x201D;
+- P0928: &#x201C;No. I understand the claim he is making. That is not the same.&#x201D;
+- P0929: Kayfa nodded. &#x201C;He will say you betray the city by leaving.&#x201D;
+- P0930: &#x201C;He already has.&#x201D;
+- P0931: &#x201C;He will use my voice.&#x201D;
+- P0932: &#x201C;Then give me something your counterfeit will not say.&#x201D;
+- P0933: Kayfa considered. &#x201C;If returning requires you to command Natalie or Christian against conscience, do not return by that road.&#x201D;
+- P0935: &#x201C;I will remember.&#x201D;
+- P0936: &#x201C;No.&#x201D; Kayfa took her hand. &#x201C;Remembering can be altered. Decide now.&#x201D;
+- P0937: &#x201C;I decide now.&#x201D;
+- P0940: &#x201C;I still believe this may be wrong,&#x201D; he said.
+- P0941: &#x201C;So do I.&#x201D;
+- P0942: &#x201C;That is a terrible reassurance.&#x201D;
+- P0943: &#x201C;The only honest kind I possess.&#x201D;
+- P0951: &#x201C;You see it?&#x201D; Christian asked.
+- P0952: Ellis kept his eyes on the window. &#x201C;I see the ambulance.&#x201D;
+- P0953: &#x201C;Which time?&#x201D;
+- P0954: &#x201C;Third since I sat down. Fifth since you started staring.&#x201D;
+- P0956: &#x201C;What does it mean?&#x201D; he asked.
+- P0957: Ellis looked offended. &#x201C;I gave you an observation. Don't make me responsible for your conclusion.&#x201D;
+- P0958: &#x201C;Fair.&#x201D;
+- P0959: &#x201C;It could be a screen.&#x201D;
+- P0960: &#x201C;The glass is cold.&#x201D;
+- P0961: &#x201C;A screen behind glass. A looping recording. A shared hallucination, if you want to be interesting. Or your demon. I don't know.&#x201D; Ellis rubbed the cut on his forehead. &#x201C;But the woman in yellow never gets across.&#x201D;
+- P0963: &#x201C;She never chooses anything new,&#x201D; he said.
+- P0964: &#x201C;Most people in traffic don't.&#x201D;
+- P0965: &#x201C;No. I mean the room won't allow it.&#x201D;
+- P0966: Ellis folded his arms. &#x201C;If you find a door, don't tell me what it proves. Tell me whether opening it puts the rest of us in danger.&#x201D;
+- P0968: &#x201C;I will.&#x201D;
+- P0970: &#x201C;Good news,&#x201D; she said. &#x201C;Your symptoms have improved enough for transfer to a voluntary unit. Sign these, continue medication, and we can move you somewhere with open grounds.&#x201D;
+- P0972: &#x201C;Can I cross out this paragraph?&#x201D;
+- P0973: &#x201C;No. It records treatment understanding.&#x201D;
+- P0974: &#x201C;I understand that you believe it. I do not agree.&#x201D;
+- P0975: &#x201C;Then you are not ready for voluntary placement.&#x201D;
+- P0978: Christian set down the pen. &#x201C;No.&#x201D;
+- P0979: Her expression remained patient. &#x201C;You may need more time.&#x201D;
+- P0980: &#x201C;Time is the one thing this place cannot make.&#x201D;
+- P0985: Dr. Vale followed his gaze. &#x201C;What did you see?&#x201D;
+- P0987: &#x201C;Rain,&#x201D; he said.
+- P0993: &#x201C;The mark will find the captive,&#x201D; Kayfa told Natalie. &#x201C;The orb will test whether the destination can bear matter. The Great Lothen will keep the city-side relation from crossing. You will state what you want. Not whom you obey. What you want.&#x201D;
+- P0995: &#x201C;I want to reach Christian without making this city a road for Paimon,&#x201D; she said.
+- P1001: &#x201C;Christian.&#x201D;
+- P1007: &#x201C;Rescue him,&#x201D; he said. &#x201C;Lead me home.&#x201D;
+- P1009: Aseel raised the purple cross. &#x201C;You do not speak for my home.&#x201D;
+- P1010: &#x201C;A leader who risks thousands for two wanderers has already betrayed it.&#x201D;
+- P1012: Paimon turned Peter's eyes toward her. &#x201C;And you, Natalie. You have concealed the key from your new friends because you know hesitation kills. Give it to me. I will open the ward cleanly.&#x201D;
+- P1018: &#x201C;There,&#x201D; Natalie said. &#x201C;The lower corner. He showed us the flaw.&#x201D;
+- P1019: &#x201C;Who?&#x201D; Saira asked.
+- P1020: &#x201C;Peter.&#x201D;
+- P1024: &#x201C;Ninety heartbeats begins now!&#x201D;
+- P1027: &#x201C;Every door you open becomes mine,&#x201D; they said.
+- P1028: &#x201C;Only if a door is the same thing as consent,&#x201D; Natalie answered.
+- P1036: &#x201C;Close it!&#x201D; Aseel shouted instead.
+- P1042: &#x201C;Can he see us?&#x201D; she whispered.
+- P1044: &#x201C;Not yet.&#x201D;
+- P1051: His voice came from inside it. &#x201C;Aseel, the anchor held. Return through the glass.&#x201D;
+- P1052: Aseel's whole body leaned toward the sound before she caught herself against the shelf. &#x201C;He told me not to return by a road that required coercion.&#x201D;
+- P1053: The voice in the cup changed. &#x201C;I was afraid when I said it.&#x201D;
+- P1054: &#x201C;So was he.&#x201D; Aseel took the purple cross in her hand. &#x201C;Fear does not make the decision less his.&#x201D;
+- P1057: &#x201C;You have already led me home,&#x201D; said Paimon from every cup. &#x201C;Why continue pretending?&#x201D;
+- P1061: Aseel shut the supply-room door. &#x201C;What key did he say you concealed?&#x201D;
+- P1063: &#x201C;The sigil,&#x201D; she said. &#x201C;He has called it a key before.&#x201D;
+- P1064: Aseel looked at Natalie's arm, then at her face. &#x201C;In the fold, something beneath your clothing burned before the mark did.&#x201D;
+- P1065: &#x201C;The pain travels.&#x201D;
+- P1066: &#x201C;And in the garden?&#x201D;
+- P1067: &#x201C;The sigil pulled toward the shadow.&#x201D;
+- P1069: Aseel did not believe her. Anger entered the formal stillness of her face. &#x201C;If we survive the next hour, I will ask again. Do not mistake delay for trust.&#x201D;
+- P1072: &#x201C;A route?&#x201D; Natalie asked.
+- P1073: &#x201C;Or bait,&#x201D; Aseel said. &#x201C;We test it later.&#x201D;
+- P1076: &#x201C;We cannot tear the place apart to reach him,&#x201D; she said.
+- P1077: &#x201C;No.&#x201D; Aseel returned the orb to its wool. &#x201C;And seeing you will not prove reality to him. Paimon can reproduce your face.&#x201D;
+- P1078: &#x201C;Then how do I reach Christian?&#x201D;
+- P1079: Aseel looked through the narrow window. &#x201C;By permitting him to test you.&#x201D;
+- P1081: &#x201C;All right,&#x201D; she said.
+- P1085: &#x201C;Do not use them,&#x201D; Natalie said.
+- P1086: Aseel almost smiled. &#x201C;Trust is doing its slower work.&#x201D;
+- P1092: &#x201C;There you are,&#x201D; she said.
+- P1093: Dr. Vale did not call an alarm. &#x201C;He is dreaming,&#x201D; she said. &#x201C;Wake him by force and the ward will turn the force into evidence against you.&#x201D;
+- P1094: Aseel kept her sword low. &#x201C;Stand aside.&#x201D;
+- P1096: Natalie caught the beach-door before it shut. &#x201C;Hold the way.&#x201D;
+- P1097: &#x201C;I can hold the underlying road,&#x201D; Aseel said. &#x201C;Not the dream.&#x201D;
+- P1098: Natalie entered alone. The fold dragged Aseel toward the stone passage beneath the ward, leaving her voice behind: &#x201C;Let him test you.&#x201D;
+
+## Source Chapter 10 CHAPTER NINE: A DREAM OF OUR WORLD
+
+- P1104: "I warned you," she said. "That bird had been studying you for half an hour."
+- P1105: "It was studying the sandwich. I was incidental."
+- P1106: "That is what it wants you to think."
+- P1111: "We could stay," she said.
+- P1113: "Here?"
+- P1114: "Here, home, anywhere you like. It doesn't matter anymore." She took his hand and placed it over her heart. "No Dominion. No Magisterium. No one asking you to prove what you saw. You were ill, and now you're well. That's all."
+- P1117: Natalie leaned nearer. "Say you believe me."
+- P1118: "I want to."
+- P1119: "Then do it."
+- P1121: "Tell me something we fought about," he said.
+- P1122: She smiled. "Why would you want to remember that?"
+- P1123: "Because we did."
+- P1124: "We've suffered enough, Christian."
+- P1127: Natalie touched Christian's cheek. "You don't have to be afraid again."
+- P1129: "Promise?" he asked.
+- P1130: "I promise."
+- P1134: "I don't think this is our world," Christian said.
+- P1135: Natalie's fingers tightened around his wrist. "It can be."
+- P1139: "All you must do," she said, "is stop asking."
+- P1144: "Bad dream?"
+- P1145: "A pleasant one."
+- P1146: "Those can be bad too."
+- P1149: "Do you remember taking your medication?" she asked.
+- P1150: "Yes."
+- P1151: "Do you remember what we said it was for?"
+- P1152: "Sleep. Panic. To slow down thoughts that were hurting me."
+- P1153: "That is close enough for three in the morning." She released his wrist. "You don't have to settle your whole life tonight."
+- P1158: The nurse looked from one woman to the other with professional alarm. "Sir, who do you see?"
+- P1159: "Two people."
+- P1160: "There is no one in the corridor."
+- P1162: The Natalie in the dress came nearer first. "You see what fear does to you? Come with me. The doctor has prepared your discharge."
+- P1164: "Christian," she said.
+- P1166: "I can't prove myself to you," she continued. Pain crossed her face, followed by an effort not to turn pain into command. "He knows what we know. He has touched our memories. If you think you should stay, I will not drag you out."
+- P1167: The false Natalie laughed in disbelief. "Listen to her. She would leave you in a hospital because she is too proud to save you."
+- P1168: "No," the wet Natalie said. "I would rather lose the argument than make his choice for him."
+- P1170: "Christian, this is a severe perceptual episode," he said. "I need you to look at me. You are safe. We can reduce the stimulation and help you through it."
+- P1171: "Can I refuse?"
+- P1172: "You can tell me what you refuse and why. There are limits if you are at immediate risk."
+- P1176: "Sign," she said. "Choose us."
+- P1181: "Leave him," said the false Natalie. "He isn't real."
+- P1182: The psychiatrist seized Christian's arm. "Back in bed. Now."
+- P1184: Christian looked at the rain-wet Natalie. "If I go to the door, the fold may close."
+- P1185: "It may," she said.
+- P1186: "And you may not be Natalie."
+- P1187: Her mouth trembled. "I may not."
+- P1188: "Will you help me open it?"
+- P1189: "Yes."
+- P1196: "You have chosen obligations you cannot verify," he said. "That is not faith. It is merely another appetite for pain."
+- P1197: Christian held the broken band. "Maybe."
+- P1204: "Then let uncertainty be your country," Paimon whispered. "I will govern you there."
+
+
+## Source Chapter 11 CHAPTER TEN: CHRISTIAN&#x2019;S WEAKNESS
+
+- P1210: "May I come closer?"
+- P1212: "Please."
+- P1214: Natalie drew back only far enough to search his face. "May I kiss you?"
+- P1217: "I remember the beach," he said.
+- P1219: "What beach?"
+- P1220: "One we never visited. You made a sandwich. A seagull stole it. We had a bicycle. We had never truly hurt one another."
+- P1221: "That last part should have warned you first."
+- P1223: "I wanted it," he said. "Even after I knew."
+- P1224: "Of course you did."
+- P1225: "Don't say that as if it makes no difference."
+- P1227: "It makes a difference," she said. "Tell me what difference it makes."
+- P1228: Christian looked past her into the passages. Water ticked at three different distances. "I don't know if I can trust what I love."
+- P1229: "Then don't pretend you do."
+- P1233: "You found him," she said.
+- P1234: "He found the flaw," Natalie answered.
+- P1235: Aseel inclined her head to Christian. "Then I owe you an apology. I entered intending to pull you out."
+- P1236: "So did she."
+- P1237: "I changed my mind," Natalie said.
+- P1238: "Late," Christian replied.
+- P1240: Aseel studied the walls. "This was once a pilgrim road through Barbelo. The ward did not create the road. It fastened itself over it. If we follow the old marks east, we can reach a relay archive connected to the Eternal City's forbidden stacks."
+- P1242: "And if the marks are part of the ward?" Christian asked.
+- P1243: "Then I will be deceived with greater confidence than you," Aseel said. "It is not an attractive distinction."
+- P1247: "This way. I found the door."
+- P1251: The other voice said, "Natalie, hurry. Aseel's map is wrong."
+- P1253: "He can read the map now," Natalie said.
+- P1255: "What are you holding?" he asked.
+- P1256: "An anchor."
+- P1257: "Whose?"
+- P1258: The other Christian called again. "Please. I need you."
+- P1260: "Don't answer it," Christian said.
+- P1261: The echo laughed softly in his voice. "You don't know that I'm the echo. Look at him, Natalie. He still smells the medicine. He is the room wearing your Christian."
+- P1263: "Ask us something," the double said. "A memory. A word. Anything you like."
+- P1264: "No," Christian said.
+- P1266: "Why not?" Aseel asked.
+- P1267: "Because it wants a test it already knows how to pass." Christian forced air into his lungs. The passage seemed to narrow around him. "I can't give you certainty. I can tell you what I think. I think the map may be wrong. I think that voice may know everything I know. And I think you should choose without either of us commanding you."
+- P1268: The echo's tone hardened. "Come here now."
+- P1269: Natalie faced the side passage. "Christian has never sounded so certain in his life."
+- P1270: "A defect you once despised," the voice replied.
+- P1271: "Sometimes."
+- P1275: "Ah," he said. "The brave Christian and his fair maiden. Still making a sacrament of confusion."
+- P1277: "Your faith is weak," Paimon said. "You are lost. You do not know what is real. These are not insults. They are your diagnosis."
+- P1278: "They may be true," Christian said.
+- P1280: "But you want the next sentence," Christian continued. "You want me to say that because I don't know, I owe you my choice."
+- P1281: The knife lifted. "I require nothing from you. I could kill you both where you stand. I could let your lives enter this stone one red measure at a time."
+- P1283: Aseel set the tablet against the wall. "The map is not dividing," she said. "Something is making the same passage claim two destinations."
+- P1284: "Can you stop it?" Natalie asked.
+- P1285: "No. I can choose which lie costs less."
+- P1288: "Forward," Christian said.
+- P1293: "What did he say?"
+- P1294: "Nothing I can prove."
+- P1298: "The route," Natalie said.
+- P1299: "I memorized it," Aseel replied.
+- P1300: "All of it?"
+- P1301: "Enough to become lost with purpose."
+- P1303: "I am sorry," he said.
+- P1304: "For the cave?"
+- P1305: "For being weak when you need speed."
+- P1306: Aseel looked at him with something harder than reassurance. "Your weakness found the counterfeit voice. My confidence lost the map. Let us not make idols of either."
+
+## Source Chapter 12 CHAPTER ELEVEN: THE STALKER IN THE NIGHT
+
+- P1314: "This place belonged to pilgrims before my city learned to hide," she said. "Its hospitality was offered to any traveler who entered unarmed."
+- P1315: Christian glanced at the sword in her lap and then at his own. "Does the rule still apply?"
+- P1316: "No. The pilgrims are dead."
+- P1320: "What is it?" he asked.
+- P1321: "Rain. It came in when we did."
+- P1323: Christian looked at the barred door. "Our clothes are almost dry."
+- P1324: "Then it came before us."
+- P1340: "Christian."
+- P1344: "Stay behind me," she said.
+- P1345: Christian reached for his sword. "Natalie&#x2014;"
+- P1346: "For one moment, do what I say."
+- P1347: Paimon smiled. "The maiden protecting her knight. How quaint."
+- P1350: "Are you ready to die for him?" he asked.
+- P1351: Natalie widened her stance. "I am ready to fight for him."
+- P1353: "And for myself," she added. "They are not the same life."
+- P1357: "There you are," he said.
+- P1361: "This house admits no armed traveler," Paimon said.
+- P1362: "The rule is dead," Aseel answered.
+- P1363: "Rules do not die. Only those who imagine they own them."
+- P1365: Natalie saw the attack before it came. "Down."
+- P1372: "He cannot have entered by the door," Aseel said.
+- P1373: Christian kept his sword lowered. "Neither did the other one."
+- P1376: She stood. "We should leave."
+- P1379: "Return what belongs to the King," he said.
+- P1381: "What does he mean?"
+- P1386: "You kept it."
+- P1387: "Move away from the east wall," Natalie said.
+- P1388: "You kept it."
+- P1389: "Christian, please."
+- P1392: "Your King is there," she told the corpse.
+- P1396: "Now I know whose hand holds the line."
+- P1401: "Go," Aseel said.
+- P1406: "You told Aseel there was nothing else."
+- P1407: Rain ran into Natalie's eyes. "I told her what I thought she needed to know."
+- P1408: "That isn't an answer."
+- P1409: "It is the only one we have time for."
+
+## Source Chapter 13 CHAPTER TWELVE: NATALIE&#x2019;S RESISTANCE
+
+- P1417: "Give it to me," Aseel said.
+- P1418: "Not while we are moving."
+- P1419: "Particularly while we are moving."
+- P1420: "It led me to Christian."
+- P1421: "And it led the courier to you."
+- P1422: Natalie tightened her hold around Aseel's waist. "If Paimon separates us again, it may be the only way to follow."
+- P1423: "Tracking works by relation," Aseel said. Her voice remained formal, but pain shortened every third breath. "A chain is also a relation. A leash. A road. You used it to look toward him, and he looked back along the same line."
+- P1424: Christian stopped beneath an overhang. "How long have you had it?"
+- P1426: "Since the ship," she said. "Before the Eternal City. Before I found you."
+- P1427: "Did Ship-wrecked Soul give it to you?"
+- P1428: "He dropped it when the passage broke. I took it."
+- P1429: "Why didn't you tell us?"
+- P1430: "Because Aseel would have taken it."
+- P1431: Aseel's weight shifted away from her. "You are correct."
+- P1432: "And Christian would still be in the ward."
+- P1433: "You don't know that," Christian said.
+- P1434: "Neither do you."
+- P1436: "That is what he said," he replied. "He said uncertainty made every choice yours."
+- P1438: "Because it does."
+- P1444: "Leave the wounded woman."
+- P1446: "The instruction is tactically sound," she said.
+- P1447: "Be quiet," Natalie told her.
+- P1453: "You cannot carry both."
+- P1454: "Watch me," Natalie said.
+- P1459: "Are you ready, Natalie?" he asked. "Ready to die for him? For her? For every stranger whose need permits you to govern them?"
+- P1460: "I am ready to decide what I do," she said. "Not what they owe."
+- P1461: "A distinction without a difference when your hands hold all the power."
+- P1469: "The threshold," Aseel gasped. "Thirty paces. The split stone."
+- P1476: "Use the Spark," Aseel said.
+- P1477: Natalie seized the bronze capsule at her throat. "It has only three full workings."
+- P1478: "Then let this be one."
+- P1479: "We may need it to return home."
+- P1480: "If they cross, there will be no home to return to."
+- P1487: "Marked."
+- P1492: "This wing stood in Barbelo," Aseel said. "The Eternal City built its forbidden archive around the Dominion-Earth end of the same threshold. We are close to the city, but not inside it yet."
+- P1496: "Let Aseel see it," he said.
+- P1497: Natalie looked at the burn on her own hand. "Aseel can barely stand."
+- P1498: "Then tell me what to do, and I will do it."
+- P1500: "Wash the bite first," she said. "Not the burn. The black water may have entered it."
+- P1505: "Is it his?"
+- P1506: Aseel turned the cloth over. "It may be. It may also have been placed for us to find."
+- P1507: Christian's face tightened. "He was here."
+- P1508: "That is possible," Aseel said. "His death is not proven by a sleeve."
+- P1512: "Why would the flames spare one?" Christian asked.
+- P1513: "Perhaps they did not," Aseel said. "Perhaps the book spared the flames."
+
+## Source Chapter 14 CHAPTER THIRTEEN: THE RISE OF THE WORLD-BENDER
+
+- P1541: "I brought breakfast," she said. "My mum says if you don't eat it, she will find you and supervise."
+- P1542: "How?"
+- P1543: "Mothers know addresses. It's one of their dark arts."
+- P1547: "This says we received blankets," she told him.
+- P1548: "She was here three nights ago."
+- P1549: "Who told you?"
+- P1550: "The paper."
+- P1551: "The paper does not say that."
+- P1555: "She left that," the matron said more gently. "She would not give us a surname. She asked about a church near Whitechapel, one that helps with emergency placements."
+- P1556: "Placements for whom?"
+- P1558: "For families in difficulty."
+- P1559: "We're not a family in difficulty. She's missing."
+- P1562: "Where are you going?" Leila asked as he left.
+- P1563: "To ask a man I've never met a question he already knows."
+- P1565: "That sounded stranger aloud," Walter admitted.
+- P1566: "Good. I was worried it might only be me."
+- P1571: "That's a joke," Leila said.
+- P1572: "It isn't funny."
+- P1573: "Those are separate questions."
+- P1575: "Mr. Jenkins?"
+- P1576: "Which one?"
+- P1578: "The one who remains."
+- P1579: Mr. Jenkins's mouth tightened. "Who sent you?"
+- P1580: "You did. Not yet."
+- P1583: He put Nell's scarf on the counter. "My sister came here."
+- P1585: "A great many people come here."
+- P1586: "She asked which church helps families."
+- P1587: "Then she asked a practical question. This is still occasionally a practical shop."
+- P1588: "Which church?"
+- P1589: Jenkins removed his spectacles and polished them. "St. Jude's, off Commercial Road. Father Michael Harrow. Your sister wanted advice about a child who frightened her."
+- P1592: "What child?" he asked.
+- P1593: Jenkins put his spectacles on. "You know."
+- P1595: "I want to see the books," Walter said.
+- P1596: "No."
+- P1597: "You haven't asked why."
+- P1598: "Twelve-year-old boys generally want one of three things from those shelves: power, proof, or a revision of what has already happened. The books are bad at all three and excellent at convincing a reader otherwise."
+- P1599: "I want to find Nell."
+- P1600: "That is proof wearing the coat of love."
+- P1605: "Move away from the glass," Walter said.
+- P1606: "What?" Leila asked.
+- P1607: "Now."
+- P1618: "I tried to stop it," Walter said.
+- P1619: "You told it where to happen," Jenkins replied.
+- P1624: "You knew it would break," Leila said.
+- P1625: "I saw it."
+- P1626: "Then why did you make me move?"
+- P1627: "Because you were going to be cut."
+- P1629: "Worse," he said.
+- P1630: "How much worse?"
+- P1632: "I don't know."
+- P1634: "That's not what you sounded like before."
+- P1636: "Page ninety-three?" he asked.
+- P1638: "I didn't say that."
+- P1639: "No. Something else did."
+- P1642: "This came to me after my son died," he said. "For months it told me facts no one else could know. Every fact was accurate. Every conclusion invited me to make the next loss permanent."
+- P1644: "What does it want?" Walter asked.
+- P1645: "A reader who mistakes being told for choosing."
+- P1664: "You'll open the bite again," Natalie said.
+- P1665: "Probably."
+- P1666: "Then stop."
+- P1667: Christian lowered the sword. "Was that a request?"
+- P1669: "Yes."
+- P1671: Aseel examined the closed book without touching it. "It added a conclusion."
+- P1672: "It wants us to agree," Natalie said.
+- P1673: "Is the conclusion false?" Christian asked.
+- P1674: The bluntness angered her. "He's a child."
+- P1675: "He was a child in 1992 on Modern Earth. We don't know what he is now, or when now is for him."
+- P1676: "That does not answer me."
+- P1677: Christian rubbed the edge of the bandage on his forearm. "No. It doesn't."
+- P1679: "The Crown of King David is shattered," Natalie said. "The Dominion still stands. Peter is still possessed. Paimon found Christian inside a room built from his mind and found us on a road no living map remembers. Walter nearly overcame him once. If there is a way to ask for his help, we have to find it."
+- P1680: "Ask," Christian repeated.
+- P1681: "Yes."
+- P1682: "You said made useful before you closed the book."
+- P1683: "The book said that."
+- P1684: "And you closed it because it said aloud what we were thinking."
+- P1685: Natalie's burned hand throbbed inside the blue cloth. "What do you suggest? We leave him in whatever prison Paimon built because needing him makes us impure?"
+- P1686: "I suggest we stop calling the need permission."
+- P1687: Aseel looked between them. "You are both arguing against a worse version of what the other said. It is efficient, but not illuminating."
+- P1689: "We find him," Aseel continued. "We tell him what we know, including why we came. We do not call his captivity consent. We do not call our desperation authority."
+- P1690: "And if he refuses?" Natalie asked.
+- P1692: Christian answered first. "Then he refuses."
+- P1694: "I don't know if I can accept that," she said.
+- P1695: "Then don't lie about it," Christian replied.
+
+## Source Chapter 15 CHAPTER FOURTEEN: WALTER&#x2019;S MAD QUEST FOR KNOWLEDGE
+
+- P1706: "A page is not a promise," he said. "It is not a teacher. It is not a friend. You will read it while I watch, you will copy nothing, and when I close the book you will leave."
+- P1707: "Those are four conditions."
+- P1708: "Then you have begun by learning to count."
+- P1714: "What does yours say?" he asked.
+- P1715: Jenkins's face changed. "That page is blank."
+- P1716: "No, it isn't."
+- P1717: "To me it is."
+- P1721: "Enough," Jenkins said.
+- P1723: "Wait."
+- P1724: "That is what the book teaches first. That the next line will make the last one safe."
+- P1725: "My sister is missing."
+- P1726: "And you are beginning to prefer an answer that cannot love you to people who can disappoint you."
+- P1729: "St. Jude's," Jenkins said. "Father Michael did speak to Eleanor. That much I know without the page. Go by daylight. Ask. Do not command the world to answer faster than a person can."
+- P1730: "You make it sound as though the world is a person."
+- P1731: "No. I make it sound as though you are."
+- P1746: "My mum says you can stay with us tonight," she said.
+- P1747: Walter ran his finger down a column of Vales. "I won't need to."
+- P1748: "Did the book say?"
+- P1749: "I know where Nell is."
+- P1750: "That isn't what I asked."
+- P1751: He looked at the bandage. "Does it hurt?"
+- P1752: "Less when you don't change the subject."
+- P1753: "I didn't make the glass."
+- P1754: "I know."
+- P1755: "I tried to keep it from you."
+- P1756: "I know."
+- P1757: "Then why are you frightened?"
+- P1759: "Because you were more certain about the window than sorry about my hand."
+- P1761: "I am sorry."
+- P1762: "I know that now."
+- P1763: "Will you come to St. Jude's?"
+- P1764: "No."
+- P1766: Leila's eyes did not leave his. "I have to go home. And I want you to come. But I won't follow every time you decide danger makes you the only person who gets to decide."
+- P1769: "All right," he said.
+- P1770: Leila exhaled. "That was horrible, wasn't it?"
+- P1771: "Yes."
+- P1772: "Good. It was horrible for me too."
+- P1779: "Mr. Vale?" he asked.
+- P1780: Walter disliked being expected. "I'm twelve."
+- P1781: "Then Walter. Your sister said you might come."
+- P1782: "Where is she?"
+- P1783: Father Michael put the box down. "She is safe."
+- P1784: "That isn't a place."
+- P1785: "No. It isn't." The priest glanced toward a red-painted door beside the sanctuary. "Come into the office. We can telephone the woman helping her, and you can hear&#x2014;"
+- P1786: "She came because she was frightened of what followed me."
+- P1788: "Your sister came because several frightening things have happened and she is exhausted. She asked for help. Asking for help is not leaving you."
+- P1789: "Where did she go?"
+- P1790: "I cannot take you there alone. I have called someone from the council who can bring you safely."
+- P1791: "You said we could telephone."
+- P1792: "We can."
+- P1793: "But you won't tell me."
+- P1794: "Not until I know who will be waiting at the other end."
+- P1798: Father Michael stepped in front of the door. "Walter, wait."
+- P1799: "She's there."
+- P1800: "The room behind that door is empty."
+- P1806: "I love him," Nell said. "But I can't bring him back to the flat tonight. I don't know what he is hearing. Things happen when he gets afraid. I am afraid of him, and I hate myself for saying it."
+- P1809: Her face went white. "Walter?"
+- P1811: "Close it," he whispered.
+- P1813: Nell rose. "I wasn't leaving you. I was trying to find somewhere we could both sleep without the voice&#x2014;"
+- P1817: "What voice?" Walter asked Nell.
+- P1821: "Open it," Walter said.
+- P1822: The priest held him by both shoulders. His hands shook. "I am going to get help. Stay here. Do not touch the door."
+- P1823: "You heard her."
+- P1824: "I heard something. I do not understand it."
+- P1825: "Then believe me."
+- P1828: "I'm sorry," he said through the wood. "I cannot let you do that again."
+- P1835: "Distance is an agreement," he said.
+- P1850: "Fallen star," Walter said.
+- P1851: The stranger's smile held approval. "A phrase for frightened astronomers. I have had many names."
+- P1852: "Did you take the memory?"
+- P1853: "I can return every part of you."
+- P1855: "One bite," the stranger said, "and no door will close before you understand why. No person will leave before you have measured every intention. The worlds will stop moving beneath your feet."
+- P1859: "Will Nell be allowed to refuse me?" Walter asked.
+- P1861: "She will have no cause."
+- P1862: "That isn't what I asked."
+- P1863: "When you know her completely, refusal will be an error you can correct."
+- P1865: "Does anyone get to say no?"
+- P1867: "No one who wishes to be whole."
+- P1869: "Then you don't make things still," he said. "You make them dead and teach them to answer."
+- P1873: "You will ask me again."
+
+
+## Source Chapter 16 CHAPTER FIFTEEN: THE FLIGHT THROUGH THE LIBRARY
+
+- P1885: Christian knelt beside the book. "He refused the apple."
+- P1886: "Then," Aseel said. "We do not know what he has refused since."
+- P1887: Natalie wrapped the blue cloth more tightly around her burned palm. "The music box woke him."
+- P1888: "Or woke part of him," Christian replied.
+- P1891: Aseel raised her orb. "The city side is barred."
+- P1892: "Can they hear us?" Natalie asked.
+- P1893: "They can hear the orb. Whether they hear me depends on how frightened they are."
+- P1895: "Archivist Salome," Aseel said, "open the Barbelo relation."
+- P1896: A woman's voice answered through the orb. "The Great Lothen has fallen two degrees since you crossed the veil. The eastern wards report shadows without bodies. Parliament has ordered every old relation closed."
+- P1897: "Parliament did not know we were alive when it voted."
+- P1898: "Parliament knew the city was."
+- P1899: Pain sharpened Aseel's reply. "Three people stand outside the door. One carries an active pursuit anchor. One has been bitten by a servant of Paimon. The third is your steward, unless Parliament has corrected that inconvenience in my absence."
+- P1901: Another voice entered, male and closer to the orb. "The Walter folio is moving on shelf fourteen."
+- P1902: Salome said, "Brother Nicanor, step away from it."
+- P1903: "It has removed its own chain."
+- P1905: "We are already open," Nicanor said. "We are merely deciding whether to admit the people standing in the wound."
+- P1910: "Show me the anchor," she said.
+- P1916: "Quickly," she said. "And if that object speaks, no one answers."
+- P1922: "We stay in sight."
+- P1923: The chief archivist frowned. "You are bleeding into a restricted collection."
+- P1924: "Then bring the bandages here."
+- P1926: "There. No one touches a drawer."
+- P1929: "This is not our Walter folio," he said. "It is a Barbelo witness-copy. The original is in cage fourteen, aisle nine. When this one crossed the door, the original began rewriting its catalog."
+- P1930: Salome set a handbell on the desk. "If the aisles move, ring once. If a book speaks in the voice of someone you love, ring twice. If you see yourself already reading at the next table, close your eyes and ring until another person touches you."
+- P1931: "What happens after three?" Christian asked.
+- P1932: "There is no three. Counting beyond what we established is one of the ways the collection enlarges a rule."
+- P1936: "Do not look for the ceiling," Salome said.
+- P1937: "I wasn't."
+- P1938: "It noticed you anyway."
+- P1946: Ship-wrecked Soul whispered from them. "Christian. Natalie. You cannot hide from me among other people's words."
+- P1948: "Do you believe steel can protect you here?" the drawers asked. "Do you believe her light will burn a sentence?"
+- P1952: "It wants us to open it," he said.
+- P1953: "Then don't," Salome replied.
+- P1957: "The age of divided loyalties is finished," he told the crowd. "There will be one peace because there will be one will."
+- P1962: "Behold the cost of your delicacy," Paimon's voice said from every drawer. "While you debate whether a key possesses feelings, I close another door. Name what you seek."
+- P1965: "Do not read it aloud," Salome said.
+- P1967: "Name him," Paimon said. "Consent to usefulness. The shelf will open."
+- P1969: Natalie caught his wrist. "You cannot cut the crowd."
+- P1970: "I'm not aiming at the crowd."
+- P1973: Paimon laughed. "A sword against a sentence. How faithful you are to failure."
+- P1980: "Choose," said Ship-wrecked Soul. "A person is the worst thing they have done when the consequence cannot be repaired. You know this. It is why you want the boy before he can refuse you."
+- P1981: The Magisterium clerk looked at Natalie. "Tell us the name of the dissident, and the questioning stops."
+- P1986: "Natalie," Christian said.
+- P1989: Aseel faced the citizens in the vigil square. "I remember what my choice cost you," she told them. "I will not pretend remembering pays the debt."
+- P1991: Christian looked into the ward. The night nurse waited beside his empty bed. "I don't know whether you were real," he said. "I hope I behaved as though you were."
+- P1996: "We seek Walter," she said. "We have no right to the rest."
+- P1999: Salome rang the handbell twice. "It has entered the catalog. Back to the circle."
+- P2002: "It's a shelf mark," he said.
+- P2003: "There are five positions," Salome replied.
+- P2004: "No. Four relations around a room without north. The empty place is the held chamber."
+- P2007: "That is not a location," Aseel said.
+- P2008: "It is part of one," Nicanor answered. "The rest is in the original folio."
+- P2021: "The lock requires a classification," Salome said.
+- P2024: "It will accept only one," Nicanor said.
+- P2025: "Then person," Christian replied.
+- P2026: Salome did not move. "If the folio is an object, the classification may refer to it, not Walter."
+- P2027: Paimon's voice filled the smoke. "Precision at last. Choose incorrectly and burn what remains of him."
+- P2030: "The lock wants us to classify Walter," she said. "That is why it pretends the grammar is uncertain."
+- P2037: "The road has answered," Aseel said.
+- P2049: Salome looked at Aseel. "There will be no hiding this from Parliament."
+- P2050: "Good," Aseel said, though grief entered the word. "We have hidden enough truths for one night."
+
+## Source Chapter 17 CHAPTER SIXTEEN: THE MUSIC BOX
+
+- P2058: "A room without north," Christian said.
+- P2062: "The relation is incomplete," he said.
+- P2067: "The signal will last less than four minutes," she said.
+- P2068: Natalie touched the bronze capsule at her throat. "The Spark can anchor our return on Dominion Earth. It cannot take us between universes."
+- P2069: "It does not have to. The orb names Barbelo. The sword names Modern Earth. The Spark tells the threshold where we began."
+- P2070: "And the amulet tells Paimon," Christian said.
+- P2072: "Then leave it here," Salome told her.
+- P2073: "If it remains in the Eternal City, he keeps a line into the city."
+- P2074: "Break it."
+- P2075: "We don't know what breaking it opens."
+- P2076: Salome's expression hardened. "You have a reason for every act except surrendering control of the next one."
+- P2078: "We take it," Aseel decided. "And we assume every destination is exposed."
+- P2079: "Steward&#x2014;" Salome began.
+- P2080: "If we leave it, your archive remains the destination."
+- P2083: "Open the capsule," she told Natalie.
+- P2092: "Walter," Natalie whispered.
+- P2095: "Go," Aseel said.
+- P2119: "You forgot the conclusions," he said, though his mouth remained closed.
+- P2130: "What happened to the other answers?" Walter asked.
+- P2132: "People aren't answers."
+- P2135: "If I tell you no now," he asked, "will you leave?"
+- P2138: "That's no, then."
+- P2145: "Maybe."
+- P2147: "By making it so no one can refuse me."
+- P2155: "No," he said.
+- P2165: "We're not here to hurt you."
+- P2166: "People with swords say that because putting it down would make the sentence shorter."
+- P2168: The woman nearest the music box raised both hands. One was burned and wrapped in blue cloth. "My name is Natalie. This is Christian. The other woman is Aseel."
+- P2169: "Those are names."
+- P2170: "Yes."
+- P2171: "Why did you say them like credentials?"
+- P2173: "Because we entered your prison," she said, "and I wanted to begin with something you could use to address us."
+- P2174: "My prison."
+- P2179: "What year?" he asked.
+- P2181: "Excellent," Walter said. "A difficult opening question. Let us try where."
+- P2182: Aseel held a silver orb against her chest. Her leg was bandaged; pain whitened her lips. "A suspended chamber held between a Barbelo road and a relation to Modern Earth. We crossed from Dominion Earth through a prepared inter-universal threshold."
+- P2184: "You practiced that."
+- P2185: "I have had cause."
+- P2186: "Modern Earth?"
+- P2187: "Your London," Natalie said. "1992. A separate universe from ours."
+- P2188: "You know my London."
+- P2192: "You opened it," he said.
+- P2193: "The damaged folio showed us the tune," Natalie replied. "We did not know what it would do."
+- P2194: "But you did it to me anyway."
+- P2195: "Yes."
+- P2197: Christian swayed. Blood had seeped through his shoulder bandage. "Paimon is pursuing us."
+- P2199: "Who?"
+- P2200: "The fallen star," Natalie said.
+- P2202: "Don't name him for me."
+- P2203: "You're right."
+- P2204: "Stop agreeing as a method."
+- P2208: "Why did you come?" he asked.
+- P2209: Christian answered. "Because we read that you nearly defeated the presence hunting us. We thought your power might do what the shattered Crown cannot presently do."
+- P2210: "Christian," Natalie said.
+- P2211: "He asked."
+- P2212: Walter looked from the wounded man to the burned woman to Aseel with her orb and cross. "You came for a weapon."
+- P2213: "We came for you," Natalie said.
+- P2214: "You learned my name after learning what I could do. Try again."
+- P2215: Her face tightened. "We came because we wanted your power. The book made that desire plain. We came anyway."
+- P2216: "Better."
+- P2217: "It isn't the whole truth."
+- P2218: "Whose fault is that?"
+- P2225: "Not the third use. The anchor is gone on this side. You would spend it against a severed road."
+- P2226: "Then how do we leave?"
+- P2229: "There it is."
+- P2235: "Take it off," Walter shouted.
+- P2236: Natalie looked at him through smoke. "What?"
+- P2237: "The red thing. It has a line through everyone."
+- P2242: "Be useful, Walter. It is the only prayer they have offered honestly."
+- P2247: "Can you open a way?" Christian called.
+- P2248: "I don't remember!"
+- P2249: "Then don't!" Christian parried the lance and nearly fell when his wounded shoulder failed. "Not because we ask."
+- P2251: Natalie dragged Christian clear of the burning cockpit. "We need to move. Walter, if you know a path&#x2014;"
+- P2252: "Stop saying my name like it belongs in your plan."
+- P2253: "Then tell me what to call you."
+- P2254: "Nothing! Stop telling me I am a World-Bender. Stop telling me I fought him. Stop giving me a life because you need the end of it."
+- P2261: "I didn't mean&#x2014;"
+- P2263: "Intent is a lullaby consequence sings to frightened children."
+- P2267: "There is no return road," she said. "If you do nothing, we remain. If you act, the destination is not guaranteed. That is what I know."
+- P2268: "You want me to act."
+- P2269: "Yes."
+- P2270: "And if I say no?"
+- P2271: Aseel looked at the advancing machines and then at him. "I fight here until I cannot."
+- P2277: "I am not taking you where you want," he said.
+- P2278: Natalie winced as the chain burned deeper. "Where, then?"
+- P2279: "Away from me."
+- P2286: "No," Walter said.
+
+## Source Chapter 18 CHAPTER SEVENTEEN: THE HOUSE OF HORRORS
+
+- P2311: &#x201C;Natalie.&#x201D;
+- P2313: &#x201C;Say something only you would say.&#x201D;
+- P2315: &#x201C;I don't know what only I would say.&#x201D;
+- P2316: &#x201C;Good.&#x201D; She released him and sat up. &#x201C;He likes certainty.&#x201D;
+- P2318: &#x201C;Aseel?&#x201D; she asked.
+- P2319: &#x201C;Not here.&#x201D;
+- P2320: &#x201C;Walter?&#x201D;
+- P2321: &#x201C;Not here.&#x201D;
+- P2324: &#x201C;Later,&#x201D; she said.
+- P2325: &#x201C;That word has become expensive.&#x201D;
+- P2326: &#x201C;So has standing in a room we haven't tested.&#x201D;
+- P2332: &#x201C;Not a geographic fold,&#x201D; Natalie said. She had seen enough over his shoulder. &#x201C;No second anchor. No residue.&#x201D;
+- P2333: &#x201C;False world.&#x201D;
+- P2339: &#x201C;Look at me,&#x201D; she said.
+- P2341: &#x201C;The woman there.&#x201D; Natalie tapped the glass. &#x201C;What is she doing?&#x201D;
+- P2342: &#x201C;Looking at you.&#x201D;
+- P2343: &#x201C;No. Looking where he wants her to look.&#x201D;
+- P2346: &#x201C;There was no disagreement before any of these,&#x201D; he said.
+- P2347: &#x201C;There was no choice before any of them.&#x201D;
+- P2350: Christian moved away from it. &#x201C;He has learned legal language.&#x201D;
+- P2351: &#x201C;Tyrants always do.&#x201D;
+- P2357: &#x201C;I remember her,&#x201D; he said.
+- P2358: Natalie closed her eyes. &#x201C;So do I.&#x201D;
+- P2360: &#x201C;We cannot leave her,&#x201D; Christian said.
+- P2363: &#x201C;Tell me one choice she made.&#x201D;
+- P2365: &#x201C;None,&#x201D; he said.
+- P2366: From behind the door came a sleepy voice. &#x201C;Papa?&#x201D;
+- P2368: Natalie caught it, not hard. &#x201C;If you open it, I will go in with you. But I think that is what he is asking us to promise.&#x201D;
+- P2371: &#x201C;Then I don't open it.&#x201D;
+- P2376: &#x201C;That remains at Stonehenge,&#x201D; she said. &#x201C;On Dominion Earth. I felt it leave my hands. I did not retrieve it.&#x201D;
+- P2377: &#x201C;The house gave us what we would like to remember.&#x201D;
+- P2378: &#x201C;No.&#x201D; She took the picture down. &#x201C;What he would like us to accept.&#x201D;
+- P2384: &#x201C;You have run long enough,&#x201D; he said.
+- P2386: Natalie raised her sword. &#x201C;Where are Aseel and Walter?&#x201D;
+- P2387: &#x201C;Safe, if they are wise. Safety need not be a crime.&#x201D;
+- P2388: &#x201C;Consent obtained by a locked room is not safety.&#x201D;
+- P2389: The older Christian looked only at Christian. &#x201C;Your senses were violated. You know that now. The camp altered what you saw. The ward altered what you remembered. Dreams made you love a woman before you knew her. Must you submit to uncertainty forever?&#x201D;
+- P2391: &#x201C;No,&#x201D; the older man said gently. &#x201C;You may choose the life whose goodness you can see.&#x201D;
+- P2396: The older man's smile sharpened. &#x201C;Sign it.&#x201D;
+- P2400: &#x201C;What are you doing?&#x201D; the child cried from the stairs.
+- P2401: &#x201C;Burning the agreement,&#x201D; Christian said. &#x201C;Not the house.&#x201D;
+- P2406: &#x201C;I know you're here,&#x201D; it said. &#x201C;I can smell your fear.&#x201D;
+- P2407: &#x201C;Original,&#x201D; Natalie murmured.
+- P2422: &#x201C;They run like frightened animals,&#x201D; Paimon said.
+- P2423: Caiaphas chose his answer with care. &#x201C;Frightened animals choose paths hunters do not expect.&#x201D;
+- P2425: &#x201C;Do you warn me?&#x201D;
+- P2426: &#x201C;I observe for you.&#x201D;
+- P2428: Paimon touched the surface. &#x201C;They have taken their loss with them. That is almost as useful as consent.&#x201D;
+
+## Source Chapter 19 CHAPTER EIGHTEEN: SHIP-WRECKED SOUL CONFRONTS THE WORLD-BENDER
+
+- P2437: &#x201C;Aseel?&#x201D; he called.
+- P2439: &#x201C;Christian? Natalie?&#x201D;
+- P2442: &#x201C;Charming,&#x201D; he said. &#x201C;Minimalism as kidnapping.&#x201D;
+- P2447: &#x201C;You are frightened,&#x201D; he said.
+- P2448: &#x201C;That's your opening?&#x201D; Walter shifted the dagger to his uninjured hand. &#x201C;I expected thunder. Or a r&#xE9;sum&#xE9;.&#x201D;
+- P2449: &#x201C;You dislike those who tell you not to be frightened. It means they prefer their comfort to your evidence.&#x201D;
+- P2452: &#x201C;You have seen relations other minds cannot endure,&#x201D; he continued. &#x201C;Places lie beside one another for you when everyone else insists they are distant. You have suffered because lesser people require the world to remain small.&#x201D;
+- P2453: &#x201C;True premise,&#x201D; Walter said. &#x201C;Waiting for the hook.&#x201D;
+- P2454: &#x201C;There need be no hook. I offer order.&#x201D;
+- P2457: &#x201C;This will help you control your power,&#x201D; Ship-wrecked Soul said.
+- P2459: &#x201C;Control means what?&#x201D;
+- P2460: &#x201C;No more surprise. No involuntary openings. No memory torn from its proper year. Every world in its place.&#x201D;
+- P2461: &#x201C;Whose place?&#x201D;
+- P2462: Ship-wrecked Soul smiled. &#x201C;You ask excellent questions because you are tired of receiving inadequate answers.&#x201D;
+- P2463: &#x201C;That was not an answer.&#x201D;
+- P2464: &#x201C;It can be yours.&#x201D;
+- P2469: &#x201C;If I put every world in its place,&#x201D; Walter said, &#x201C;who gets to move?&#x201D;
+- P2470: &#x201C;Everyone will possess the freedom proper to them.&#x201D;
+- P2471: &#x201C;Proper according to whom?&#x201D;
+- P2472: &#x201C;According to what they are.&#x201D;
+- P2473: &#x201C;And who gets to refuse?&#x201D;
+- P2475: Ship-wrecked Soul leaned forward. &#x201C;Refusal is precious only while error is possible. You would remove error.&#x201D;
+- P2476: &#x201C;There.&#x201D; Walter withdrew his finger. &#x201C;You took a true thing, dressed it nicely, and murdered it at the end.&#x201D;
+- P2478: &#x201C;Your knowledge has hurt you,&#x201D; he said. &#x201C;Therefore knowledge without limit is the cure.&#x201D;
+- P2479: Walter shook his head. &#x201C;No. Therefore I need someone who can say stop and remain someone.&#x201D;
+- P2480: &#x201C;The people who abandoned you said stop.&#x201D;
+- P2483: &#x201C;Take the apple,&#x201D; Ship-wrecked Soul said. &#x201C;You need trust no one but yourself.&#x201D;
+- P2484: Walter laughed once, without pleasure. &#x201C;That is the most suspicious sentence anyone has ever spoken.&#x201D;
+- P2489: &#x201C;You do not know where that leads.&#x201D;
+- P2490: &#x201C;At last,&#x201D; Walter said through his teeth, &#x201C;a useful fact.&#x201D;
+- P2493: &#x201C;You will come back,&#x201D; Paimon said. &#x201C;Every path in this house is made from what you want.&#x201D;
+- P2499: &#x201C;Not a place,&#x201D; he said. &#x201C;A room wearing one.&#x201D;
+- P2501: &#x201C;All places wear relations,&#x201D; he said. &#x201C;You alone have suffered enough to see them.&#x201D;
+- P2507: &#x201C;You see?&#x201D; he said. &#x201C;Without one will, even direction becomes violence.&#x201D;
+- P2508: &#x201C;Direction became violence when the room waited for my fear.&#x201D;
+- P2509: &#x201C;Your fear chose.&#x201D;
+- P2510: &#x201C;Under terms you arranged.&#x201D;
+- P2511: &#x201C;All terms are arranged by someone.&#x201D;
+- P2514: &#x201C;Walter,&#x201D; she said. &#x201C;Please let us help.&#x201D;
+- P2516: &#x201C;Just set the knife down,&#x201D; the nurse said. &#x201C;No one is asking you to believe anything.&#x201D;
+- P2519: &#x201C;Can I leave after you bandage me?&#x201D; he asked.
+- P2520: The nurse's expression remained compassionate. &#x201C;We can discuss that when you're safe.&#x201D;
+- P2521: &#x201C;Can I refuse the bed?&#x201D;
+- P2522: &#x201C;Refusal is part of your distress.&#x201D;
+- P2525: &#x201C;Real care can survive a question,&#x201D; he said.
+- P2535: &#x201C;No,&#x201D; he whispered.
+
+## Source Chapter 20 CHAPTER NINETEEN: THE FELLOWSHIP OF FRIENDS DELIBERATES
+
+- P2543: &#x201C;If anyone asks me to speak about truth, beauty, or the darkness that besets us,&#x201D; Wayward said, &#x201C;I shall climb into the chimney.&#x201D;
+- P2544: Simon did not look up from his clocks. &#x201C;The chimney was sealed in 1954.&#x201D;
+- P2545: &#x201C;At last, a practical obstacle.&#x201D;
+- P2547: &#x201C;Again,&#x201D; she said.
+- P2549: &#x201C;&#x2014;not the world&#x2014;same root&#x2014;old road remembers&#x2014;boy bends&#x2014;do not make&#x2014;&#x201D;
+- P2551: Wayward stared into the shard. &#x201C;He is alive.&#x201D;
+- P2552: &#x201C;The signal is current,&#x201D; Simon said. &#x201C;That is all we know.&#x201D;
+- P2553: &#x201C;He is alive.&#x201D;
+- P2556: &#x201C;The pulses occur at intervals of eight, thirteen, eight, twenty-one,&#x201D; Dale said. &#x201C;Not random. I compared them with the meter of your poem.&#x201D;
+- P2557: &#x201C;Which poem? I have been regrettably prolific.&#x201D;
+- P2558: &#x201C;The one about Paimon.&#x201D;
+- P2562: &#x201C;He approaches in the desert night,&#x201D; Wayward recited, &#x201C;with the roaring rhythm of his might.&#x201D;
+- P2564: &#x201C;With the sound of a discordant instrument,&#x201D; Amara continued from memory, &#x201C;he promises he was heaven-sent.&#x201D;
+- P2567: &#x201C;Every waking dream leads to ruin,&#x201D; he said more softly, &#x201C;if you ever let him in.&#x201D;
+- P2569: Dale breathed out. &#x201C;The same Earth.&#x201D;
+- P2570: &#x201C;The same one that held my father's road,&#x201D; Wayward said. &#x201C;Our medieval country did not vanish into another universe when it learned plumbing. It became this.&#x201D;
+- P2571: &#x201C;Walter's London is this London,&#x201D; Simon said. &#x201C;1992 and now are different years, not different worlds. If the blade remembers the old route, we can prepare a Modern-Earth end.&#x201D;
+- P2572: Amara set the mirror beside the maps. &#x201C;But Christian, Natalie, and Aseel came from Dominion Earth. Reaching them needs more than an old road.&#x201D;
+- P2573: &#x201C;A threshold,&#x201D; Dale said. &#x201C;Prepared at both ends.&#x201D;
+- P2574: &#x201C;Or a world-bender,&#x201D; Simon added.
+- P2577: &#x201C;The unstable boy who cannot control his own gift,&#x201D; Wayward said. &#x201C;Splendid. Let us harness him. Nothing announces moral seriousness like the word harness.&#x201D;
+- P2578: Dale flushed. &#x201C;I did not mean&#x2014;&#x201D;
+- P2579: &#x201C;You did. So did I, the instant I understood.&#x201D; Wayward planted both hands on the pommel. &#x201C;That is why we must say it plainly.&#x201D;
+- P2580: Simon closed one clock case. &#x201C;Without him, the route may not cross universes.&#x201D;
+- P2581: &#x201C;Without him,&#x201D; Amara said, &#x201C;we may fail. That does not make him an instrument.&#x201D;
+- P2582: &#x201C;It makes his refusal strategically disastrous,&#x201D; Dale said. &#x201C;Pretending otherwise would be another kind of lie.&#x201D;
+- P2583: &#x201C;Then if we find him,&#x201D; Wayward said, &#x201C;we tell him that too.&#x201D;
+- P2588: Wayward picked up the receiver. &#x201C;If this is a survey regarding our recent stay, the fireplace was disappointing.&#x201D;
+- P2590: &#x201C;Your friend is alive,&#x201D; it said.
+- P2593: &#x201C;Bard-prophet is being moved through the House. The fugitives are divided. Walter bleeds. I can give you the exact place where the old road touches them.&#x201D;
+- P2594: &#x201C;And your modest fee?&#x201D;
+- P2595: &#x201C;The sword.&#x201D;
+- P2597: &#x201C;My father's sword cannot do what you want,&#x201D; Wayward said.
+- P2598: &#x201C;It can remember consent given before your age of forgetting. That is enough.&#x201D;
+- P2599: &#x201C;You speak as if memory belongs to whoever steals it.&#x201D;
+- P2600: &#x201C;Your father placed a world in the blade. You carry him as a tool whenever grief requires direction. Give it to me, and I will use it honestly.&#x201D;
+- P2605: &#x201C;No,&#x201D; he said into the phone.
+- P2606: &#x201C;Then your refuge is concluded.&#x201D;
+- P2610: &#x201C;He hasn't found the route,&#x201D; Simon said. &#x201C;He's making us lose the room in which we could finish it.&#x201D;
+- P2613: &#x201C;Rear passage,&#x201D; she said. &#x201C;Meet under Saint Aldwyn's, where the old crypt touches the rail tunnel.&#x201D;
+- P2614: &#x201C;That church was demolished,&#x201D; Dale said.
+- P2615: &#x201C;Its foundation wasn't.&#x201D;
+- P2616: Wayward drew his father's sword. &#x201C;I begin to admire modern cities. They conceal their dead almost as efficiently as kingdoms.&#x201D;
+- P2619: &#x201C;Do not kill them,&#x201D; he said.
+- P2620: &#x201C;That limits our options,&#x201D; Simon replied.
+- P2621: &#x201C;Moral principles are notorious for it.&#x201D;
+- P2624: &#x201C;Saint Aldwyn's!&#x201D; she shouted.
+- P2627: &#x201C;Amara!&#x201D; Simon ran forward.
+- P2631: Wayward turned toward the underground station. &#x201C;We go to the foundation.&#x201D;
+- P2632: &#x201C;We are leaving her,&#x201D; Dale said.
+- P2633: &#x201C;No.&#x201D; Wayward set the flat of his sword against the folded air. For an instant it pointed along a road laid seven hundred years earlier. &#x201C;We are choosing the place where she can find us.&#x201D;
+
+
+## Source Chapter 21 CHAPTER TWENTY: THE VOICE IN THE DARK
+
+- P2640: &#x201C;Walter,&#x201D; she called.
+- P2642: &#x201C;Seal the city.&#x201D;
+- P2645: &#x201C;Kayfa?&#x201D;
+- P2646: &#x201C;You brought the mark through the veil. You permitted the prisoner to walk our streets. You opened a fold for strangers and lost your own escort. Seal the city before mercy becomes its grave.&#x201D;
+- P2648: Aseel did not touch the handle. &#x201C;Kayfa would not call Natalie the prisoner after speaking with her.&#x201D;
+- P2649: &#x201C;Because you taught her to soften. You have made weakness fashionable.&#x201D;
+- P2653: &#x201C;I paid that price,&#x201D; the voice said through the mouths of the crowd. &#x201C;Not the strangers. Not Natalie. Not Christian. You selected us.&#x201D;
+- P2656: &#x201C;I did,&#x201D; she said.
+- P2658: &#x201C;A leader admits error,&#x201D; Kayfa's voice said. &#x201C;A traitor repeats it.&#x201D;
+- P2661: &#x201C;Close the return gate,&#x201D; said the crowd. &#x201C;Choose the living.&#x201D;
+- P2667: &#x201C;You condemn thousands for four fugitives.&#x201D;
+- P2668: &#x201C;I have condemned people through choices I made,&#x201D; Aseel said. Her formal voice sounded small in the vast square, yet it was hers. &#x201C;I will answer for them by name. I will not pretend that closing my eyes converts strangers into stones.&#x201D;
+- P2669: &#x201C;You cannot save everyone.&#x201D;
+- P2670: &#x201C;No.&#x201D;
+- P2672: &#x201C;Then choose.&#x201D;
+- P2673: &#x201C;I am choosing to keep faith with persons, not calculations that call themselves persons.&#x201D;
+- P2680: Kayfa looked up. &#x201C;You remember the secondary release?&#x201D;
+- P2688: &#x201C;You see?&#x201D; the voice whispered. It was Paimon's own now, courteous and close. &#x201C;Even guilt has strategic value.&#x201D;
+- P2693: &#x201C;Walter.&#x201D;
+- P2696: &#x201C;Not that one. The forest has a ceiling. The hospital doesn't. Kitchens should not contain constellations. Pick a rule, you appalling place.&#x201D;
+- P2698: &#x201C;Walter,&#x201D; she said. &#x201C;Step away from the wall.&#x201D;
+- P2699: &#x201C;That is exactly what walls say before becoming teeth.&#x201D;
+- P2700: &#x201C;I am Aseel. My leg is cut below the knee. I carry a sword, an orb, and a purple cross. You told me in the chamber that my plan had the elegance of a falling cupboard.&#x201D;
+- P2702: &#x201C;I said collapsing wardrobe.&#x201D;
+- P2703: &#x201C;Then my memory is imperfect in an unflattering direction. Step away.&#x201D;
+- P2706: &#x201C;Ask,&#x201D; he snapped.
+- P2709: &#x201C;May I bind the wound?&#x201D; she asked.
+- P2710: His eyes searched her face for the hidden command. &#x201C;You may bind it. You may not take the knife, declare me unfit, or turn the bandage into a recruitment speech.&#x201D;
+- P2711: &#x201C;Agreed.&#x201D;
+- P2713: &#x201C;Where are the others?&#x201D; he asked.
+- P2714: &#x201C;The House divided us.&#x201D;
+- P2715: &#x201C;No, I had gathered that from the dividing.&#x201D; His sarcasm frayed. &#x201C;Are they alive?&#x201D;
+- P2716: &#x201C;I do not know.&#x201D;
+- P2719: Walter saw it happen. &#x201C;Did you give it that?&#x201D;
+- P2720: &#x201C;It took the memory while accusing me.&#x201D;
+- P2721: &#x201C;Good. Horrible, but good to know. It can read while it hurts.&#x201D;
+
+## Source Chapter 22 CHAPTER TWENTY-ONE: DREAMS AND MEMORY
+
+- P2724: Aseel retrieved her sword. &#x201C;Can you move?&#x201D;
+- P2725: &#x201C;In more senses than are currently advisable.&#x201D; They ran, following the blood that had already betrayed them.
+- P2729: &#x201C;This isn't mine,&#x201D; he said.
+- P2736: &#x201C;Who are you?&#x201D; the boy shouted.
+- P2739: &#x201C;I am a fallen star that has yet to regain his glory.&#x201D;
+- P2741: &#x201C;Did he say that?&#x201D; she asked.
+- P2742: &#x201C;Yes.&#x201D;
+- P2743: &#x201C;Are you certain?&#x201D;
+- P2744: &#x201C;No. Thank you for improving the nightmare.&#x201D;
+- P2748: &#x201C;I did this,&#x201D; Walter said. &#x201C;I kept opening them.&#x201D;
+- P2749: &#x201C;Why?&#x201D; Aseel asked.
+- P2750: &#x201C;Because one of them might contain the answer that made the earlier answers harmless.&#x201D;
+- P2755: &#x201C;This part is true,&#x201D; he said.
+- P2756: &#x201C;How do you know?&#x201D;
+- P2757: &#x201C;It hurts in an old way.&#x201D;
+- P2758: &#x201C;Pain can be forged.&#x201D;
+- P2759: He glanced at her. &#x201C;You are very good at this.&#x201D;
+- P2760: &#x201C;At what?&#x201D;
+- P2761: &#x201C;Removing the floor while trying to help me stand.&#x201D;
+- P2762: &#x201C;Then I will stop making claims.&#x201D;
+- P2766: &#x201C;There,&#x201D; Paimon's voice said from every rain gutter. &#x201C;The one who stayed until you changed the world around her.&#x201D;
+- P2770: &#x201C;I killed her.&#x201D;
+- P2771: Aseel caught his shoulders. &#x201C;We do not know that.&#x201D;
+- P2772: &#x201C;I remember it.&#x201D;
+- P2773: &#x201C;You also remember no color in her scarf.&#x201D;
+- P2774: &#x201C;That proves damage, not innocence.&#x201D;
+- P2776: &#x201C;Every abandonment began with you,&#x201D; he said. &#x201C;Every person fled the wound you made in the world. They called it fear because mercy forbade the accurate name.&#x201D;
+- P2777: Walter rounded on Aseel. &#x201C;Say it is false.&#x201D;
+- P2779: &#x201C;I cannot prove it is false.&#x201D;
+- P2780: &#x201C;Then why are you holding me?&#x201D;
+- P2781: &#x201C;Because whether it is false or true, you are here.&#x201D;
+- P2784: &#x201C;If I did that,&#x201D; he said, &#x201C;if I tore her out&#x2014;&#x201D;
+- P2785: &#x201C;Then grief and responsibility remain. Paimon's conclusion does not follow.&#x201D;
+- P2786: &#x201C;Which conclusion?&#x201D;
+- P2787: &#x201C;That because your power harmed someone, your will should belong to him.&#x201D;
+- P2789: Paimon appeared in the bookshop window holding the golden apple. He wore Ship-wrecked Soul's courteous face. &#x201C;She cannot absolve you, Walter. She admits it. Give me the arrangement of that day and I will show you exactly what occurred.&#x201D;
+- P2791: &#x201C;And after you show me?&#x201D;
+- P2792: &#x201C;You will never be surprised by your own guilt again.&#x201D;
+- P2803: &#x201C;You omitted what did not serve the conclusion,&#x201D; he said.
+- P2804: The reflected counselor's face hardened. &#x201C;A kindness does not erase what followed.&#x201D;
+- P2805: &#x201C;No. It proves she had a will before you made her evidence.&#x201D;
+- P2810: &#x201C;Close it,&#x201D; Aseel said.
+- P2813: &#x201C;It has the sequence now,&#x201D; he said.
+- P2817: Aseel took back the orb. &#x201C;Someone is trying to establish a route.&#x201D;
+- P2818: &#x201C;Someone competent?&#x201D;
+- P2819: &#x201C;No route is competent until it has carried you.&#x201D;
+- P2820: &#x201C;That was almost a joke.&#x201D;
+- P2821: &#x201C;The corridor is lowering my standards.&#x201D;
+- P2826: Natalie slept beside him. In the dream he asked what she remembered, and she answered with words she had never used: &#x201C;Nothing that disagrees with you.&#x201D;
+- P2828: &#x201C;Do you remember?&#x201D; he asked.
+- P2829: Natalie opened her eyes. &#x201C;Enough to distrust how much I want to.&#x201D;
+
+## Source Chapter 23 CHAPTER TWENTY-TWO: THE RESOLVE OF THE FELLOWSHIP
+
+- P2840: &#x201C;Convenient,&#x201D; Simon said.
+- P2841: &#x201C;My father did not survive court by trusting convenience.&#x201D;
+- P2842: &#x201C;Then what is it?&#x201D;
+- P2843: &#x201C;An obligation with better masonry.&#x201D;
+- P2844: Dale spread the map and placed the four pulse intervals along the old roads. &#x201C;We can rebuild the Modern-Earth anchor here. The sword holds the medieval relation. The clocks hold Bard's signal. The mirror shard would give us a witness from inside.&#x201D;
+- P2845: &#x201C;Which Amara has,&#x201D; Simon said.
+- P2849: &#x201C;That came from the northern tunnel.&#x201D;
+- P2850: Simon checked the dead maintenance light. &#x201C;There is no northern tunnel.&#x201D;
+- P2851: &#x201C;My favorite kind.&#x201D;
+- P2855: &#x201C;You took your time,&#x201D; she said.
+- P2856: &#x201C;I composed apologies in three meters.&#x201D;
+- P2857: &#x201C;Save the worst one for later.&#x201D;
+- P2859: Amara gripped his wrist. &#x201C;Do not pull them until we break the signal. They're pointing.&#x201D;
+- P2862: &#x201C;&#x2014;old road holds only one Earth&#x2014;blade remembers&#x2014;another threshold must be chosen&#x2014;do not make the boy a door&#x2014;&#x201D;
+- P2864: Dale sat back on his heels. &#x201C;He knows about Walter.&#x201D;
+- P2865: &#x201C;Or Paimon knows we are listening,&#x201D; Amara said.
+- P2866: &#x201C;Both may be true,&#x201D; Simon replied.
+- P2869: &#x201C;What will you risk?&#x201D; he asked.
+- P2870: Dale answered first. &#x201C;My memory. The map Paimon transmitted is compromised. I will study the surviving route, then we burn it. If I forget a line, we lose it.&#x201D;
+- P2871: Simon set his clocks around the foundation. &#x201C;I will remain at the Modern-Earth anchor when it opens. Someone has to keep the intervals from drifting. If the servants find this crypt, I may not be able to follow.&#x201D;
+- P2872: Amara touched the black fragments in her leg. &#x201C;I will keep the mirror witness and take the corruption it carries. But no one names Walter as a weapon in the invocation.&#x201D;
+- P2875: &#x201C;I will accept that this road is mine to choose,&#x201D; he said. &#x201C;Not my father's command. Not providence's alibi. Mine. If Walter refuses us, I bring him out before I preserve the route.&#x201D;
+- P2876: &#x201C;That may strand everyone,&#x201D; Dale said.
+- P2877: &#x201C;Yes.&#x201D;
+- P2882: &#x201C;Careful,&#x201D; Simon said.
+- P2887: &#x201C;You have lost enough,&#x201D; it said in Paimon's voice. &#x201C;Must every attachment become another duty?&#x201D;
+- P2896: &#x201C;On three,&#x201D; Simon said.
+- P2897: &#x201C;No. It expects force.&#x201D; Wayward knelt until Amara could see him. &#x201C;May I cut the relation?&#x201D;
+- P2898: Her face had gone gray. &#x201C;Do it.&#x201D;
+- P2904: &#x201C;We have less than we brought,&#x201D; Dale said.
+- P2905: &#x201C;And more people.&#x201D; Wayward handed him the fragment. &#x201C;Begin.&#x201D;
+- P2907: &#x201C;Every waking dream leads to ruin,
+- P2910: Because in every corner as a spider he roams.&#x201D;
+- P2917: &#x201C;It knows the foundation,&#x201D; Simon said.
+- P2918: &#x201C;Then our resolve has achieved the traditional result,&#x201D; Wayward replied. &#x201C;It has made matters considerably worse.&#x201D;
+
+## Source Chapter 24 CHAPTER TWENTY-THREE: THE BATTLE IN THE FOREST
+
+- P2924: &#x201C;Stop,&#x201D; Natalie said.
+- P2927: &#x201C;The path changes when we decide where it should go,&#x201D; she said.
+- P2928: &#x201C;Then we walk without deciding.&#x201D;
+- P2929: &#x201C;We tried that.&#x201D;
+- P2930: &#x201C;I was hoping it had forgotten.&#x201D;
+- P2933: &#x201C;It knows where we are,&#x201D; he said.
+- P2934: &#x201C;It has known since the chamber broke.&#x201D;
+- P2935: &#x201C;That is not everything.&#x201D;
+- P2936: &#x201C;No.&#x201D;
+- P2939: It was Aseel's voice, formal even in pain. &#x201C;Down!&#x201D;
+- P2944: &#x201C;That was the least stable thing I have done today,&#x201D; Walter said.
+- P2946: Natalie touched Aseel's shoulder. &#x201C;The city?&#x201D;
+- P2947: &#x201C;Still protected when I last knew it.&#x201D; Aseel looked at the black heat beneath Natalie's coat. &#x201C;He copied a memory of the Great Lothen's maintenance chamber.&#x201D;
+- P2949: &#x201C;Through the amulet?&#x201D; Christian asked.
+- P2950: &#x201C;Through a relation wearing its shape.&#x201D; Aseel's voice cooled. &#x201C;We will discuss what you carried when we are not surrounded.&#x201D;
+- P2951: Walter wiped the dagger on his trouser leg. &#x201C;I object to the implication that the surrounding will end.&#x201D;
+- P2956: &#x201C;As before?&#x201D; he asked.
+- P2957: &#x201C;With fewer promises to die together.&#x201D;
+- P2958: &#x201C;I was younger.&#x201D;
+- P2959: &#x201C;It was yesterday.&#x201D;
+- P2962: &#x201C;Servants,&#x201D; Aseel said. &#x201C;Not bodies. Strike the bindings.&#x201D;
+- P2963: &#x201C;Where?&#x201D; Christian parried again.
+- P2964: &#x201C;Where the light fails.&#x201D;
+- P2965: Walter barked a laugh. &#x201C;Excellent battlefield instruction.&#x201D;
+- P2970: &#x201C;Christian!&#x201D;
+- P2973: &#x201C;Stop,&#x201D; Christian said.
+- P2974: &#x201C;It should answer.&#x201D;
+- P2975: &#x201C;This place turns gifts into demands. Stop before it charges someone else.&#x201D;
+- P2979: &#x201C;Left!&#x201D; Walter shouted.
+- P2982: &#x201C;I can burn a passage,&#x201D; she said.
+- P2983: Christian knew the caution beneath the statement. &#x201C;Can you control it?&#x201D;
+- P2984: &#x201C;No.&#x201D;
+- P2985: &#x201C;Then say what you can do.&#x201D;
+- P2986: &#x201C;I can make them choose between us and fire.&#x201D;
+- P2988: &#x201C;Do it,&#x201D; he gasped.
+- P2994: &#x201C;Move!&#x201D; Aseel shouted.
+- P2998: &#x201C;Wayward,&#x201D; Natalie said.
+- P3007: &#x201C;Kill me,&#x201D; Peter said.
+- P3009: &#x201C;The host is the gate,&#x201D; Peter continued. &#x201C;Destroy the gate and the King cannot follow.&#x201D;
+- P3010: Natalie came beside Christian. &#x201C;Is that Peter asking?&#x201D;
+- P3011: &#x201C;It knows enough to be him.&#x201D;
+- P3012: &#x201C;That is not the same thing.&#x201D;
+- P3014: &#x201C;You know what possession makes of a person,&#x201D; Peter said. &#x201C;Do not preserve the throne from sentiment.&#x201D;
+- P3020: &#x201C;Now,&#x201D; Peter said.
+- P3025: &#x201C;Still hoping to save the furniture after the house has become a prison?&#x201D; he asked.
+- P3030: &#x201C;You have no idea what you're against,&#x201D; he said.
+- P3031: &#x201C;We know you repeat yourself,&#x201D; Walter replied. &#x201C;It's becoming useful.&#x201D;
+- P3032: Paimon's gaze moved to him. &#x201C;You cut one room and lost a memory. How many rooms before nothing remains to call Walter?&#x201D;
+- P3038: &#x201C;Let it go!&#x201D;
+- P3039: &#x201C;It is the only&#x2014;&#x201D;
+- P3040: &#x201C;Let it go!&#x201D;
+- P3043: Ship-wrecked Soul laughed. &#x201C;So brave. So noble. So utterly furnished with whatever scraps I leave you.&#x201D;
+- P3044: &#x201C;You mistake using a stick for worshiping it,&#x201D; said an old man behind him.
+- P3047: Ship-wrecked Soul turned. &#x201C;And who might you be? The cavalry?&#x201D;
+- P3048: &#x201C;At my age, cavalry is murder on the knees.&#x201D;
+- P3051: Natalie stared. &#x201C;The light reveals absence.&#x201D;
+- P3052: &#x201C;It reveals what has been spending someone else's presence,&#x201D; the old man said. &#x201C;If you want it to kill for you, you have mistaken a lamp for an army.&#x201D;
+- P3055: &#x201C;I am as unrelenting as a rock,&#x201D; he said.
+- P3056: Paimon smiled. &#x201C;I am a rock-shatterer.&#x201D;
+- P3057: &#x201C;Then shatter me if you can.&#x201D;
+- P3065: &#x201C;He'll be back,&#x201D; the old man said, picking up the lamp. &#x201C;Though technically he did not go anywhere. Accuracy spoils a great many satisfying conclusions.&#x201D;
+- P3066: &#x201C;Who are you?&#x201D; Natalie asked.
+- P3067: The old man considered. &#x201C;A Stone.&#x201D;
+- P3068: Walter looked him up and down. &#x201C;Metaphorically?&#x201D;
+- P3069: &#x201C;Inconveniently.&#x201D;
+- P3071: Stone tucked the lamp beneath his coat. &#x201C;You have announced yourselves.&#x201D;
+- P3073: &#x201C;My home is this way,&#x201D; Stone said, pointing opposite. &#x201C;Your sword is that way. Paimon's army is presently both ways. Choose quickly and regret with dignity.&#x201D;
+- P3075: &#x201C;The sword can wait until retrieving it is a choice and not a leash.&#x201D;
+- P3076: Stone's eyes brightened. &#x201C;Good. You may yet become irritating in an interesting fashion.&#x201D;
+
+## Source Chapter 25 CHAPTER TWENTY-FOUR: THE PATH OF THE STONE
+
+- P3084: &#x201C;Step where it is dull,&#x201D; he said.
+- P3085: Walter peered over the edge. &#x201C;That rule seems designed for your personality.&#x201D;
+- P3086: &#x201C;My personality is lustrous.&#x201D;
+- P3092: Walter sat down in the road. &#x201C;I refuse to participate in symbolic walking.&#x201D;
+- P3093: &#x201C;You have been participating splendidly,&#x201D; Stone said.
+- P3094: Christian examined the gravel. His blood marked it at regular intervals, but the marks ahead of them were fresh. &#x201C;We are not circling. The road is bringing the bridge back.&#x201D;
+- P3098: &#x201C;The more you run without a destination,&#x201D; Stone said, &#x201C;the more thoroughly the road chooses one for you.&#x201D;
+- P3099: &#x201C;Your home,&#x201D; Natalie said. &#x201C;Choose it.&#x201D;
+- P3100: &#x201C;I have. The House has noticed that the rest of you have not.&#x201D;
+- P3103: &#x201C;What does it want?&#x201D; Aseel asked.
+- P3104: The empty landscape answered in Paimon's voice. &#x201C;Nothing you do not already desire.&#x201D;
+- P3110: &#x201C;Do not take the offered road,&#x201D; Stone said.
+- P3111: &#x201C;You might have led with that,&#x201D; Christian replied.
+- P3112: &#x201C;You would have obeyed for the wrong reason.&#x201D;
+- P3114: Stone placed the lamp in the center of the road. &#x201C;Name where you are going.&#x201D;
+- P3115: &#x201C;Your home,&#x201D; Natalie said again.
+- P3116: &#x201C;That is a location.&#x201D;
+- P3117: &#x201C;Locations are generally useful when traveling.&#x201D;
+- P3118: &#x201C;In ordinary geography. This place is built from desire that refuses to name itself.&#x201D; He pointed at the false Eternal City. &#x201C;If you say only away from Paimon, every place that is not Paimon becomes equal. He then supplies the place.&#x201D;
+- P3119: Walter folded his arms. &#x201C;And if we announce our deepest moral longings, the demon reading the road receives a convenient summary.&#x201D;
+- P3120: &#x201C;He already knows the wounds. He is gambling that you do not know the direction.&#x201D;
+- P3123: &#x201C;I am going toward Kayfa and the Eternal City,&#x201D; she said. &#x201C;Not toward an image in which they are safe because I abandoned everyone beyond the veil. I am going toward an accounting. I will tell the council what my rescue cost, including what I do not yet know.&#x201D;
+- P3126: &#x201C;I am going toward Peter,&#x201D; he said.
+- P3128: &#x201C;Not to kill him. Not because I know how to free him. I am going toward a choice that still treats him as a person. And toward a life where Natalie may refuse what I want without becoming evidence against love.&#x201D;
+- P3132: &#x201C;I don't have a noble destination,&#x201D; he said.
+- P3133: &#x201C;Those are often the safest kind,&#x201D; Stone replied.
+- P3134: Walter stood and entered the light. &#x201C;I am going toward the next room where no means no and yes still costs something. I would also prefer a sandwich, but I assume that lacks metaphysical weight.&#x201D;
+- P3140: &#x201C;I am going toward the people from whom I have hidden the cost of my choices,&#x201D; she said. &#x201C;I am going to tell them before I decide again for them. I am going toward Christian, if he chooses the same road, and toward the freedom to survive even if he cannot.&#x201D;
+- P3143: Stone lifted his lamp. &#x201C;I am going toward tea.&#x201D;
+- P3145: &#x201C;Tea brewed by no demon,&#x201D; Stone amended. &#x201C;There are standards.&#x201D;
+- P3151: Stone put the lamp over the gap. &#x201C;There is no path here to reveal.&#x201D;
+- P3152: &#x201C;Can Walter bend it?&#x201D; Natalie asked.
+- P3153: Walter crouched, studying the edges. &#x201C;Yes. If you'd like the wound to take whatever childhood I have left.&#x201D;
+- P3154: &#x201C;No,&#x201D; Aseel said.
+- P3158: &#x201C;This is the last,&#x201D; Natalie said.
+- P3159: Aseel looked at the hill, then at the absence consuming the road. &#x201C;It cannot return us to Dominion Earth.&#x201D;
+- P3160: &#x201C;No. It cannot cross an inter-universal boundary by itself. It can anchor one relation that already exists.&#x201D;
+- P3161: &#x201C;The road and Stone's home,&#x201D; Walter said.
+- P3171: &#x201C;It knows your home now,&#x201D; Christian said.
+- P3172: Stone regarded the army of windows. &#x201C;Homes are always known eventually.&#x201D;
+- P3174: &#x201C;There are five of us,&#x201D; Walter said.
+- P3175: &#x201C;One of you may stand.&#x201D;
+
+
+## Source Chapter 26 CHAPTER TWENTY-FIVE: TALES TOLD BY A STONE
+
+- P3181: &#x201C;You said one of us would stand.&#x201D;
+- P3182: &#x201C;I wanted to learn whether anyone would complain before noticing the extra chair.&#x201D;
+- P3185: &#x201C;That one isn't here,&#x201D; he said.
+- P3186: &#x201C;Very good.&#x201D; Stone took the chair by its absent back and dragged it toward the hearth. His hand closed on apparent wood, yet the lamp showed blue emptiness between his fingers. &#x201C;The House knows people prefer a prepared place. Especially when they are tired.&#x201D;
+- P3188: &#x201C;Do not sit in furniture that arrives before you,&#x201D; Stone said.
+- P3189: Walter glanced at Aseel. &#x201C;At last, practical theology.&#x201D;
+- P3193: &#x201C;Will that hold them?&#x201D; Christian asked.
+- P3194: &#x201C;No.&#x201D;
+- P3195: &#x201C;Then why lock it?&#x201D;
+- P3196: &#x201C;I dislike drafts.&#x201D;
+- P3197: Christian looked at Natalie. &#x201C;The Stone is a fool.&#x201D;
+- P3198: &#x201C;A fool with bandages,&#x201D; Natalie said. &#x201C;Sit down.&#x201D;
+- P3200: &#x201C;My sword is still in the forest,&#x201D; he said.
+- P3201: &#x201C;Yes.&#x201D;
+- P3202: &#x201C;I will retrieve it.&#x201D;
+- P3203: &#x201C;Later.&#x201D;
+- P3205: &#x201C;When we choose the return,&#x201D; he said instead. &#x201C;Not when he pulls.&#x201D;
+- P3206: Natalie tied the bandage. &#x201C;Agreed.&#x201D;
+- P3209: &#x201C;You may place water, cloth, and whatever medicinal atrocity you propose on the table,&#x201D; he said. &#x201C;I will decide what enters my wound.&#x201D;
+- P3214: &#x201C;More tea?&#x201D; he asked Christian.
+- P3217: &#x201C;Tea?&#x201D; he said. &#x201C;At a time like this?&#x201D;
+- P3218: &#x201C;At what time do you usually drink it? During peace, when even water is relaxed?&#x201D; Stone poured. &#x201C;One must keep priorities straight in adversity. Otherwise adversity chooses them.&#x201D;
+- P3220: &#x201C;We need a way out,&#x201D; Aseel said.
+- P3221: &#x201C;You need a story.&#x201D;
+- P3222: Christian pushed back his chair. Pain stopped him halfway. &#x201C;There is an army outside.&#x201D;
+- P3223: &#x201C;The army will do what armies do whether you are ignorant or informed. This story will not wait.&#x201D;
+- P3224: &#x201C;Stories are famously patient.&#x201D;
+- P3225: &#x201C;Not when someone else is editing them.&#x201D;
+- P3229: &#x201C;Listen closely,&#x201D; he said. &#x201C;Interrupt whenever you believe you know the ending.&#x201D;
+- P3230: &#x201C;That is an irresponsible instruction around Christian,&#x201D; Natalie said.
+- P3233: &#x201C;There was once a fisherman of Betharada who owed more silver than any fish in the sea could provide. He fled his nation, his name, and every creditor with the patience to learn geography. In the new city he met Nethenya, whose eyes made him grateful and therefore afraid.&#x201D;
+- P3235: &#x201C;Did he speak to her?&#x201D; Walter asked.
+- P3236: &#x201C;Rarely. He preferred the perfection of words not risked.&#x201D;
+- P3238: Stone continued. &#x201C;Nethenya approached him at last with a gift: she knew a country where his creditors held no law. One night, she said, might become eternal. No separation. No tears. They need only take hands at the water and agree to cross.&#x201D;
+- P3240: &#x201C;It was a trap,&#x201D; Christian said.
+- P3245: &#x201C;You interrupted,&#x201D; he said.
+- P3246: &#x201C;I guessed the trap.&#x201D;
+- P3247: &#x201C;And the House rewarded you with the happy ending you preferred.&#x201D;
+- P3249: &#x201C;Sign the deed,&#x201D; he said. &#x201C;The gift has already chosen you.&#x201D;
+- P3253: &#x201C;That's him,&#x201D; Walter said.
+- P3254: The fisherman's smile widened. &#x201C;You cannot know that. You have lost the original.&#x201D;
+- P3255: &#x201C;I've lost a color. Not the shape of coercion.&#x201D; Walter pointed at the reflected Nethenya. She stood smiling while the fisherman held both her wrists. &#x201C;She offered a gift. Your ending removed her ability to withdraw it.&#x201D;
+- P3258: &#x201C;The creditors arrived before the crossing. They seized Nethenya because they could not reach the fisherman. The ritual took him alone. He entered the country of eternal night, where no creditor followed and no morning required him to act.&#x201D;
+- P3259: &#x201C;He got what he asked for,&#x201D; Aseel said.
+- P3260: &#x201C;Not what she gave. A gift has two wills in its history. Remove either and you have theft wearing ribbon.&#x201D;
+- P3262: &#x201C;How does he leave?&#x201D; Natalie asked.
+- P3264: &#x201C;He stops asking which Nethenya is real and asks which door permits her to remain other than him.&#x201D;
+- P3265: &#x201C;And then?&#x201D; Christian said.
+- P3266: &#x201C;I have not reached that part of his life.&#x201D;
+- P3267: &#x201C;You said this was a tale.&#x201D;
+- P3268: &#x201C;Lives are inconsiderate about conclusions.&#x201D;
+- P3272: &#x201C;One rule,&#x201D; Walter said. &#x201C;He adds an ending whenever we close the uncertainty too quickly.&#x201D;
+- P3273: Stone nodded. &#x201C;Test it.&#x201D;
+- P3274: Aseel lifted her cup. &#x201C;The story proves hospitality is dangerous.&#x201D;
+- P3277: Tea ran across the table, breaking the image. &#x201C;That is not what I said it proved.&#x201D;
+- P3278: &#x201C;It is what he wants your sentence to conclude,&#x201D; Stone replied.
+- P3284: &#x201C;Take it out.&#x201D;
+- P3288: &#x201C;You said the hostile sigil came through the fold,&#x201D; Aseel said.
+- P3289: &#x201C;It did.&#x201D;
+- P3290: &#x201C;You did not say you carried its anchor.&#x201D;
+- P3291: &#x201C;No.&#x201D;
+- P3294: &#x201C;I took it after Stonehenge,&#x201D; she said. &#x201C;I thought I could use its relation to Peter&#x2014;to Paimon&#x2014;to find Christian. I did find him. It showed me pressure where the ordinary routes were blind.&#x201D;
+- P3296: &#x201C;You told me it helped you follow a projection,&#x201D; he said. &#x201C;You did not tell me it chose the route.&#x201D;
+- P3297: &#x201C;I chose the route.&#x201D;
+- P3300: &#x201C;No,&#x201D; she corrected. &#x201C;I chose to follow what it showed. I did not know whether it showed the only way. I kept it after I knew the tracking worked in both directions. I used it in the city to catch the servant-shadow. I let you believe the Pilgrim Spark had done all of it.&#x201D;
+- P3301: Aseel's formal composure broke at the edges. &#x201C;The street map.&#x201D;
+- P3302: &#x201C;Yes.&#x201D;
+- P3303: &#x201C;The library fire.&#x201D;
+- P3304: &#x201C;It marked us there.&#x201D;
+- P3305: &#x201C;The chamber scattering.&#x201D; Walter's voice was very quiet. &#x201C;Every destination.&#x201D;
+- P3306: Natalie looked at him. &#x201C;Yes.&#x201D;
+- P3307: &#x201C;And you didn't think the person who bends destinations needed that detail?&#x201D;
+- P3308: &#x201C;I thought if I told everyone, you would take it from me before I could use it to keep Christian alive.&#x201D;
+- P3309: &#x201C;There it is,&#x201D; Paimon said from the amulet.
+- P3311: &#x201C;You survived because you acted while councils debated. You found him because you kept your own counsel. Therefore only you may choose.&#x201D;
+- P3315: &#x201C;No,&#x201D; she said. &#x201C;Therefore I learned a strength that can become domination when I refuse to answer anyone.&#x201D;
+- P3316: Paimon's voice hardened. &#x201C;Had you confessed, they would have stopped you.&#x201D;
+- P3317: &#x201C;They might have. That possibility did not make the choice mine alone.&#x201D;
+- P3320: &#x201C;My light reveals,&#x201D; he said. &#x201C;It does not perform your next act.&#x201D;
+- P3322: &#x201C;I want to tell you I understand why,&#x201D; he said.
+- P3323: &#x201C;Do you?&#x201D;
+- P3324: &#x201C;Yes. That does not make it harmless.&#x201D;
+- P3325: &#x201C;I know.&#x201D;
+- P3326: &#x201C;I also want to take it from you now.&#x201D;
+- P3327: &#x201C;I know.&#x201D;
+- P3328: &#x201C;If I do without your consent, I repeat it.&#x201D;
+- P3329: Natalie removed the chain from her neck. &#x201C;Then I will carry it where everyone can see it. No pocket. No hidden chain. If it speaks, we all hear. If we use it, we decide the use together.&#x201D;
+- P3330: Aseel did not soften. &#x201C;Trust is not restored by a better storage method.&#x201D;
+- P3331: &#x201C;No.&#x201D;
+- P3332: &#x201C;I do not forgive this because an army has made anger inconvenient.&#x201D;
+- P3333: &#x201C;I am not asking you to.&#x201D;
+- P3334: Walter stared at the open amulet. &#x201C;Break it.&#x201D;
+- P3336: &#x201C;Why not?&#x201D;
+- P3337: &#x201C;Because this House has nested its present path through the anchor. Break it without another route and you may close every door except the one leading down.&#x201D;
+- P3338: &#x201C;Convenient advice from the man whose house it led an army to.&#x201D;
+- P3339: &#x201C;Very. That does not make it false.&#x201D;
+- P3340: Aseel considered the threads under the lamp. &#x201C;We retain it temporarily, openly, until we establish a route not dependent upon it.&#x201D;
+- P3341: Walter looked from her to Natalie. &#x201C;And if she changes her mind?&#x201D;
+- P3343: He recoiled. &#x201C;I did not volunteer to hold the demon's jewelry.&#x201D;
+- P3344: &#x201C;You asked what prevents me.&#x201D;
+- P3345: &#x201C;A structure, ideally. Not making the angriest person custodian.&#x201D;
+- P3347: &#x201C;Temporary,&#x201D; Aseel said.
+- P3348: &#x201C;Visible,&#x201D; Natalie replied.
+- P3351: Christian stared at him. &#x201C;Surely that was the story.&#x201D;
+- P3352: &#x201C;That was the interruption.&#x201D;
+- P3357: &#x201C;There was once a bell,&#x201D; he began, &#x201C;cast for a city that believed sound could keep enemies beyond its gates.&#x201D;
+- P3358: Walter groaned. &#x201C;We are going to die educated.&#x201D;
+- P3359: &#x201C;An uncommon privilege.&#x201D;
+- P3361: Stone pointed at them. &#x201C;The bell broke when the city fell. Its conqueror melted one fragment into a coin, set one in his crown, buried one beneath a prison, and threw the rest into different rivers. Could any fragment ring?&#x201D;
+- P3362: &#x201C;No,&#x201D; Christian said.
+- P3363: &#x201C;Did they cease to have belonged to one bell?&#x201D;
+- P3364: Natalie looked at the shards. &#x201C;No.&#x201D;
+- P3365: &#x201C;Then gather them and ring it,&#x201D; Paimon's voice suggested from the chimney.
+- P3368: &#x201C;Altered ending,&#x201D; he said. &#x201C;Shattered things retain relation. That does not mean they retain use.&#x201D;
+- P3369: Stone smiled. &#x201C;The boy listens.&#x201D;
+- P3371: &#x201C;The Crown of King David,&#x201D; he said.
+- P3372: &#x201C;Shattered,&#x201D; Stone replied.
+- P3373: &#x201C;Not annihilated.&#x201D; Natalie leaned closer. &#x201C;Its pieces may still answer a relation.&#x201D;
+- P3374: &#x201C;But cannot function as the Crown,&#x201D; Aseel said. &#x201C;Walter is not a replacement. Neither is the father's sword.&#x201D;
+- P3375: &#x201C;Precisely.&#x201D; Stone began gathering the clay. &#x201C;A broken cup is not improved by filling a young man with tea and declaring him crockery.&#x201D;
+- P3376: Walter narrowed his eyes. &#x201C;That metaphor became personal with suspicious speed.&#x201D;
+- P3379: &#x201C;Why one?&#x201D; Natalie asked.
+- P3380: &#x201C;To remember the relation without pretending I possess the whole.&#x201D;
+- P3383: Christian rose with the broken axe haft. &#x201C;Your sanctuary has a hole.&#x201D;
+- P3384: &#x201C;Most sanctuaries do. The honest ones tell you before rain.&#x201D;
+- P3389: Walter drew his dagger. &#x201C;Back exit?&#x201D;
+- P3390: &#x201C;Cellar.&#x201D;
+- P3391: &#x201C;Finally.&#x201D;
+- P3392: &#x201C;It no longer leads outside.&#x201D;
+- P3393: &#x201C;Of course not.&#x201D;
+- P3398: He gripped the broken haft until blood entered his new bandage. &#x201C;Not yet.&#x201D;
+- P3399: Stone heard. &#x201C;Good.&#x201D;
+- P3402: &#x201C;Leave the kettle!&#x201D; Christian shouted.
+- P3403: Stone put it in his pack. &#x201C;Civilization has suffered enough.&#x201D;
+- P3405: &#x201C;Those books?&#x201D; Natalie asked.
+- P3406: &#x201C;Some homes must be left before the best contents agree.&#x201D;
+- P3408: &#x201C;Come back,&#x201D; she said to Christian and Natalie. &#x201C;This time the story can end well.&#x201D;
+- P3412: &#x201C;Don't answer the ending,&#x201D; he said.
+- P3414: Christian looked at the child. &#x201C;I will not call you nothing,&#x201D; he said. &#x201C;What we felt was real in us. But you are not free to become yourself here.&#x201D;
+- P3415: The child smiled with Paimon's patience. &#x201C;Open the door and I will be.&#x201D;
+- P3416: &#x201C;That is the altered refrain,&#x201D; Walter said. &#x201C;The gift that requires the recipient to call compulsion freedom.&#x201D;
+- P3420: He brushed ash from a perfect sleeve. &#x201C;You flee every home that asks you to believe in it. How long before flight becomes the only truth you share?&#x201D;
+- P3424: &#x201C;Down,&#x201D; Aseel ordered.
+- P3427: &#x201C;You need me,&#x201D; Paimon said. &#x201C;You need the light I taught you to name.&#x201D;
+- P3429: &#x201C;I need light,&#x201D; Stone said. &#x201C;You are the part that objects to being seen.&#x201D;
+- P3433: &#x201C;Which is real?&#x201D; Natalie asked.
+- P3436: &#x201C;This is the last tale,&#x201D; Stone said.
+- P3438: &#x201C;A traveler came to a bridge whose keeper offered three gifts: a map, a sword, and permission to cross. The traveler took the map because he feared being lost. It redrew itself around his fear. He took the sword because he feared attack. It named everyone an enemy. What happened when he took permission?&#x201D;
+- P3439: &#x201C;It became meaningless,&#x201D; Aseel said. &#x201C;Permission taken is not permission given.&#x201D;
+- P3441: &#x201C;He refused all three,&#x201D; Christian said.
+- P3443: &#x201C;That is the happy ending offered too soon,&#x201D; Walter said. &#x201C;Refusal alone becomes another prison. He has to be able to accept a gift freely.&#x201D;
+- P3445: Stone took out the iron key. &#x201C;I offer you the road beyond my house. It may be dangerous. It may not lead where you hope. You may refuse and choose another means, though I have none ready.&#x201D;
+- P3446: &#x201C;Do you come?&#x201D; Natalie asked.
+- P3448: &#x201C;If you permit an old Stone to travel badly.&#x201D;
+- P3449: &#x201C;Yes,&#x201D; Aseel said.
+- P3454: &#x201C;Broken relation,&#x201D; he said. &#x201C;Still related. Not usable as it is.&#x201D;
+- P3456: &#x201C;Wrong object,&#x201D; Walter said.
+- P3457: &#x201C;Yes. Therefore it cannot mechanically repair anything. Place it where the break teaches you to look.&#x201D;
+- P3459: &#x201C;If I cut this, I share the rupture,&#x201D; he said.
+- P3460: &#x201C;Do not,&#x201D; Natalie said.
+- P3462: &#x201C;Not until we choose together,&#x201D; she added. &#x201C;And not because we have already decided you are the person who pays.&#x201D;
+- P3465: Walter's quick thoughts collided. &#x201C;Options: remain and be disassembled; cut and possibly lose another memory; attempt a committee meeting until disassembly renders the question administrative.&#x201D;
+- P3466: Aseel put her orb against the doorframe. &#x201C;I can hold its destination steady for the first breath.&#x201D;
+- P3467: Christian braced the broken haft across the stair. &#x201C;I can buy a second.&#x201D;
+- P3468: Natalie drew the visible amulet line away from the door and wrapped it once around her sword guard. &#x201C;I can make him follow the wrong relation.&#x201D;
+- P3469: Stone held the lamp. &#x201C;I can show you the cut.&#x201D;
+- P3471: &#x201C;Then yes,&#x201D; he said. &#x201C;I choose the cut.&#x201D;
+- P3481: &#x201C;I'm sorry,&#x201D; Christian said.
+- P3482: &#x201C;So am I.&#x201D; Stone shifted the kettle in his pack. &#x201C;A home is not proved unreal because one must leave it. Remember that when the next one lies.&#x201D;
+
+## Source Chapter 27 CHAPTER TWENTY-SIX: WHISPERING OF AN ETERNAL CITY
+
+- P3491: &#x201C;You&#x2019;ll be wanting this where you&#x2019;re going.&#x201D;
+- P3492: Christian held it by the iron loop. No flame occupied the glass, yet the color left his knuckles as though a pale light lay upon them. &#x201C;You said it doesn&#x2019;t show us the way.&#x201D;
+- P3493: &#x201C;It shows you where a way is pretending.&#x201D;
+- P3494: &#x201C;That is not the same thing.&#x201D;
+- P3495: &#x201C;Few useful things are.&#x201D; Stone bent to tighten the cord around his bedroll. The exposure of his refuge had made him smaller without making him frail. Soot remained in the seam of one cheek from the fire that had eaten the eastern room. &#x201C;Mind you don&#x2019;t ask it which road is right. Lamps are dreadful confessors and worse bishops.&#x201D;
+- P3496: Walter stood apart from them, turning the stone dagger in his bandaged hand. After every revolution its wet edge caught a color the sky did not possess. &#x201C;You&#x2019;re leaving us.&#x201D;
+- P3497: &#x201C;I&#x2019;m walking somewhere else.&#x201D;
+- P3498: &#x201C;That&#x2019;s leaving with a country accent.&#x201D;
+- P3499: Stone considered this and nodded. &#x201C;Maybe so.&#x201D;
+- P3502: &#x201C;Can you return to your house?&#x201D; Aseel asked.
+- P3503: &#x201C;Not while the visitor remembers the door.&#x201D;
+- P3504: &#x201C;Where will you go?&#x201D;
+- P3505: &#x201C;Toward whoever needs a story and is least likely to enjoy it.&#x201D;
+- P3506: Aseel&#x2019;s mouth almost softened. &#x201C;Then you will never lack for shelter.&#x201D;
+- P3508: Christian looked down at the lamp. &#x201C;He could have taught us how to use it.&#x201D;
+- P3509: &#x201C;He did,&#x201D; Walter said. &#x201C;He told four stories, made us lose a night, burned his own breakfast, and gave us the sentence again at the door. That is how old men teach when they&#x2019;ve discovered instructions can be ignored.&#x201D;
+- P3510: &#x201C;Did you understand the stories?&#x201D;
+- P3511: &#x201C;I understood the breakfast.&#x201D;
+- P3513: &#x201C;We cannot run joined at the hip,&#x201D; Aseel said. &#x201C;But concealment has ended.&#x201D;
+- P3514: &#x201C;It has.&#x201D; Natalie placed the amulet beneath her shirt without pretending that covered meant secret.
+- P3517: &#x201C;We need to get home,&#x201D; Christian said.
+- P3519: Christian flexed the forearm Stone had bandaged after the axe-creature&#x2019;s blow, then rolled the bitten shoulder where the winged servant&#x2019;s teeth had closed through his coat. &#x201C;But is it even worth going back to? What if they&#x2019;ve already found it?&#x201D;
+- P3521: &#x201C;Then the city needs warning.&#x201D;
+- P3522: &#x201C;And if we are the warning?&#x201D; he asked.
+- P3524: Natalie did not tell him there was always hope. Hope had become too easy a word, a coin smoothed blank by frightened hands. &#x201C;Then they need the right to decide whether to receive us. We don&#x2019;t decide for them by staying lost.&#x201D;
+- P3525: Aseel&#x2019;s attention shifted from Natalie to Christian. &#x201C;The city is real. Its people are not a promise made for your comfort. Some will want the gates sealed when they see what follows us. Some will call me traitor for bringing you near them. Kayfa may be among those who believe I chose wrongly.&#x201D;
+- P3526: &#x201C;Do you think he will?&#x201D; Christian asked.
+- P3527: &#x201C;I think he will ask what it cost before he asks whether I was brave.&#x201D;
+- P3532: &#x201C;Aseel. Close the road.&#x201D;
+- P3534: &#x201C;Don&#x2019;t,&#x201D; the bound Christian said. &#x201C;If you come back, they will take everyone. Stay where you are. Please, Natalie. For once, do what keeps me safe.&#x201D;
+- P3536: Walter backed toward the marker. &#x201C;Those aren&#x2019;t windows.&#x201D;
+- P3537: &#x201C;A glorious contribution,&#x201D; Aseel said, but her voice had lost its iron.
+- P3538: Kayfa raised both hands to the glass. &#x201C;The Lothen is failing. Parliament has sealed the lower wards. Do not return. Do not choose. Obey me this once.&#x201D;
+- P3539: Aseel moved close enough that her breath clouded a surface with no substance. &#x201C;What did you promise me at the western stair?&#x201D;
+- P3540: The image&#x2019;s eyes filled with pain. &#x201C;There is no time for games.&#x201D;
+- P3541: &#x201C;What did you promise?&#x201D;
+- P3542: &#x201C;That I would keep the city alive.&#x201D;
+- P3543: Aseel&#x2019;s face changed. The pain did not leave it; privacy did. &#x201C;No. You promised to keep the lamp in the eastern window until I came home, even if Parliament ordered the tower dark.&#x201D;
+- P3544: The false Kayfa lowered his hands. &#x201C;A leader does not gamble thousands upon a lover&#x2019;s phrase.&#x201D;
+- P3545: &#x201C;Kayfa would say precisely that.&#x201D; Aseel&#x2019;s fingers closed around the purple cross beneath her tunic. &#x201C;But he would say it after answering me.&#x201D;
+- P3548: &#x201C;You make affection into a password,&#x201D; he said. &#x201C;How touching. How small.&#x201D;
+- P3550: &#x201C;Absence,&#x201D; Christian whispered.
+- P3553: &#x201C;The marker!&#x201D; Walter said. &#x201C;It thinks the marker is an edge.&#x201D;
+- P3558: &#x201C;There,&#x201D; Aseel said.
+- P3559: Walter knelt beside the diagram. His bandaged fingers hovered over the connecting wound. &#x201C;It&#x2019;s closing.&#x201D;
+- P3560: &#x201C;Can you hold it?&#x201D; Christian asked.
+- P3561: &#x201C;Can you hold a cut open without bleeding?&#x201D;
+- P3567: &#x201C;No,&#x201D; she said.
+- P3569: &#x201C;The road home is closing. The castle has another.&#x201D;
+- P3571: &#x201C;Do you imagine I need you to believe me?&#x201D; Paimon asked. &#x201C;Run anywhere. Every refuge has a door, and every door has heard my name.&#x201D;
+- P3580: &#x201C;Can you reopen it?&#x201D; she asked.
+- P3581: Walter lay on his back, staring at the sky. Fresh blood had passed through the bandage around his hand. &#x201C;Of course.&#x201D;
+- P3583: He turned his head toward them. &#x201C;That was a joke. You&#x2019;re meant to recognize those by their structural impossibility.&#x201D;
+- P3584: Christian helped him sit. &#x201C;We recognized it.&#x201D;
+- P3585: &#x201C;Your faces are lying.&#x201D;
+- P3588: &#x201C;We are not going there,&#x201D; Natalie said.
+- P3595: &#x201C;It cannot force us to enter,&#x201D; Natalie said.
+- P3598: &#x201C;I&#x2019;m not doing that,&#x201D; he said through his teeth.
+- P3606: &#x201C;We enter the next room,&#x201D; she said. &#x201C;Nothing more.&#x201D;
+- P3607: Aseel understood first. She joined her weight to Natalie&#x2019;s. &#x201C;We consent to one threshold. No oath. No destination beyond it.&#x201D;
+- P3608: Walter limped past them. &#x201C;I consent to getting out of the weather.&#x201D;
+- P3610: &#x201C;It may still count,&#x201D; he said.
+- P3617: The captain of the wardens waited at the door. &#x201C;The lower council asks whether the lamp should be extinguished. It may provide an anchor.&#x201D;
+- P3618: &#x201C;It does provide an anchor.&#x201D;
+- P3619: &#x201C;Then their concern is justified.&#x201D;
+- P3620: Kayfa turned the wick higher. &#x201C;So is mine.&#x201D;
+- P3621: The captain looked toward the Great Lothen as another dark filament appeared. &#x201C;If she returns, she may bring him.&#x201D;
+- P3622: &#x201C;If she returns, she will bring whatever the truth has cost her.&#x201D;
+- P3623: &#x201C;Is that a reason to endanger the city?&#x201D;
+- P3624: &#x201C;No.&#x201D; Kayfa set the lamp in the center of the sill. &#x201C;It is a reason not to pretend safety has made the decision for us.&#x201D;
+
+## Source Chapter 28 CHAPTER TWENTY-SEVEN: THE CASTLE OF HORRORS
+
+- P3632: &#x201C;One room,&#x201D; Natalie said. &#x201C;We agreed to one room.&#x201D;
+- P3633: &#x201C;The room may not agree that it has ended,&#x201D; Walter replied.
+- P3642: Aseel tested the orb. The amber point within it&#x2014;the eastern lamp&#x2014;still burned, but a first white crack now ran across the glass. &#x201C;Kayfa is holding the anchor. I cannot tell whether he can see us.&#x201D;
+- P3643: Walter placed his ear to the door marked KNOWLEDGE. &#x201C;There&#x2019;s a party.&#x201D;
+- P3645: &#x201C;People talking?&#x201D; Natalie asked.
+- P3646: &#x201C;Pages.&#x201D;
+- P3647: Walter stepped back before anyone could stop him. &#x201C;They&#x2019;re saying my name badly.&#x201D;
+- P3651: &#x201C;Not that one,&#x201D; he said.
+- P3653: &#x201C;You left before we could discharge you safely,&#x201D; she said. &#x201C;Your arm is infected. I can help if you want me to.&#x201D;
+- P3656: &#x201C;What do you need me to agree to?&#x201D; he asked.
+- P3657: &#x201C;Treatment.&#x201D;
+- P3658: &#x201C;Only treatment?&#x201D;
+- P3659: &#x201C;I cannot promise what happens after.&#x201D;
+- P3661: Natalie raised the lamp. The lightless glass revealed no absence in the nurse, the cart, or the corridor. &#x201C;She may be real.&#x201D;
+- P3662: &#x201C;Or Paimon learned the lesson,&#x201D; Christian said.
+- P3663: The nurse&#x2019;s gaze moved to the lamp. &#x201C;If you wait, the infection may enter the blood.&#x201D;
+- P3666: Aseel drew her sword. &#x201C;We cannot remain.&#x201D;
+- P3667: Christian stood before MERCY, breathing through the desire to have one suffering named and treated. &#x201C;If I come through, will you let the others come with me?&#x201D;
+- P3668: &#x201C;The young man is carrying a weapon,&#x201D; the nurse said. &#x201C;The woman in armor is bleeding. The four of you require different care.&#x201D;
+- P3669: &#x201C;Together or not at all.&#x201D;
+- P3670: &#x201C;That is not how a hospital works.&#x201D;
+- P3671: The true part of the answer hurt. Christian nodded once, not in agreement but gratitude. &#x201C;Then not at all.&#x201D;
+- P3674: &#x201C;Was she part of him?&#x201D; Natalie asked.
+- P3675: &#x201C;I don&#x2019;t know.&#x201D; Christian pulled his sleeve over the infection. &#x201C;That has to be an answer I can survive giving.&#x201D;
+- P3679: Christian&#x2019;s hand went to the empty sheath. &#x201C;That isn&#x2019;t mine.&#x201D;
+- P3680: &#x201C;It is what yours wished to become,&#x201D; said the masked servant.
+- P3682: &#x201C;No borrowed fire,&#x201D; Aseel said.
+- P3683: &#x201C;I don&#x2019;t have any left.&#x201D;
+- P3684: &#x201C;Then use what is yours.&#x201D;
+- P3686: &#x201C;The masks!&#x201D; Christian shouted. &#x201C;There&#x2019;s nothing in some of them.&#x201D;
+- P3687: &#x201C;Some?&#x201D; Walter ducked beneath a swinging key. &#x201C;A quantity I would prefer defined!&#x201D;
+- P3692: Natalie wrenched the chain off her arm and shoved him away from the opening. &#x201C;Close it.&#x201D;
+- P3693: &#x201C;That is what I am attempting not to bleed to death doing.&#x201D;
+- P3701: &#x201C;It wants the words,&#x201D; Christian said.
+- P3702: &#x201C;It can want,&#x201D; Natalie replied.
+- P3705: &#x201C;Guests,&#x201D; it rasped, although its voice came from every kneeling mask. &#x201C;Consent is the first courtesy of a civilized house.&#x201D;
+- P3706: Walter laughed breathlessly. &#x201C;Civilization does adore forms.&#x201D;
+- P3707: &#x201C;Say the words,&#x201D; the wraith told him. &#x201C;Enter freely, and no force shall be used against you within.&#x201D;
+- P3708: &#x201C;A very reassuring sentence from the people holding chains.&#x201D;
+- P3711: &#x201C;It needs some consent,&#x201D; he said. &#x201C;Not all the consent it claims.&#x201D;
+- P3712: Natalie remembered the castle door and the narrowness of their promise. &#x201C;I choose to cross this threshold,&#x201D; she said. &#x201C;I do not consent to your rule, your destination, your account of why I came, or any act beyond the next step.&#x201D;
+- P3715: Aseel repeated the limitation in the formal language of the Eternal City, defining witness, boundary, and duration. Christian spoke more simply. Walter said, &#x201C;I am going in because the other rooms are worse, which is not the same as liking you.&#x201D;
+- P3723: &#x201C;The orb,&#x201D; Natalie said.
+- P3724: &#x201C;Later.&#x201D;
+- P3728: &#x201C;Not shelter,&#x201D; Aseel said. &#x201C;A room.&#x201D;
+- P3729: &#x201C;I accept one room for the length of one breath,&#x201D; Christian answered.
+- P3734: &#x201C;Welcome, travelers. You have come a long way to discover the dignity of obedience.&#x201D;
+- P3737: &#x201C;What have we agreed to?&#x201D; she asked.
+- P3738: The wraith&#x2019;s head turned. &#x201C;You entered.&#x201D;
+- P3739: &#x201C;One threshold. One step. One room for one breath.&#x201D;
+- P3743: Walter stared at his freed hands. &#x201C;I am beginning to like legalism.&#x201D;
+- P3744: &#x201C;Do not,&#x201D; Aseel said. She caught a falling length of chain and wrapped it around her sword hand. &#x201C;It will notice.&#x201D;
+- P3749: &#x201C;Do not make a symbol of me,&#x201D; she said.
+- P3750: &#x201C;I&#x2019;m preventing your head from meeting architecture.&#x201D;
+- P3753: &#x201C;You were expected,&#x201D; the wraith hissed. &#x201C;The king has prepared a welcome.&#x201D;
+- P3754: &#x201C;Tell him his hospitality lacks precision.&#x201D;
+- P3760: &#x201C;Christian.&#x201D; Natalie caught the axe handle. &#x201C;Stop.&#x201D;
+- P3763: &#x201C;I don&#x2019;t know when it was over,&#x201D; he said.
+- P3764: &#x201C;Neither do I.&#x201D; Natalie held his gaze instead of promising absolution. &#x201C;But it is over now.&#x201D;
+- P3769: &#x201C;Well,&#x201D; he said, surveying the fallen masks. &#x201C;My servants, slain by people who cannot agree when a battle ends.&#x201D;
+- P3771: Ship-wrecked Soul smiled at the movement. &#x201C;There you are.&#x201D;
+- P3773: &#x201C;Do not flatter yourself,&#x201D; he told her. &#x201C;I was speaking to the part of him that understands me.&#x201D;
+- P3781: &#x201C;Run,&#x201D; Peter whispered from inside the orb.
+- P3782: Paimon answered through Ship-wrecked Soul. &#x201C;Yes.&#x201D; His courtesy returned, colder for having failed. &#x201C;Run. I built the rooms ahead of you from everything you desire.&#x201D;
+
+## Source Chapter 29 CHAPTER TWENTY-EIGHT: THE LAMENT OF THE HEROES
+
+- P3794: Walter stopped at the causeway. &#x201C;That is a title written by a liar or a fool.&#x201D;
+- P3795: &#x201C;Why?&#x201D; Christian asked.
+- P3796: &#x201C;Beginnings don&#x2019;t know they are beginnings. They only know what came before them.&#x201D;
+- P3801: &#x201C;He wants you to use that,&#x201D; Natalie said.
+- P3802: &#x201C;He also wants me not to know where it is.&#x201D;
+- P3803: &#x201C;Both can be true.&#x201D;
+- P3806: &#x201C;There is no other door,&#x201D; she said.
+- P3807: &#x201C;There will be when the book wants us to leave,&#x201D; Walter replied. &#x201C;Books like that always have opinions about exits.&#x201D;
+- P3813: &#x201C;That is not Scripture,&#x201D; Aseel said.
+- P3814: &#x201C;It may be a testimony,&#x201D; Natalie answered.
+- P3815: &#x201C;Whose?&#x201D;
+- P3817: Walter leaned over the water without setting foot on the causeway. &#x201C;It knows which language each of us reads.&#x201D;
+- P3818: &#x201C;That can be useful,&#x201D; Christian said.
+- P3819: &#x201C;So can a thief knowing where you keep the key.&#x201D;
+- P3824: &#x201C;Some of this may be true,&#x201D; he said.
+- P3826: &#x201C;The strongest lie would need it,&#x201D; Natalie said before Aseel could rebuke him. &#x201C;Let him finish.&#x201D;
+- P3833: &#x201C;Ah,&#x201D; he said. &#x201C;You have reached the flattering chapter.&#x201D;
+- P3835: &#x201C;You wrote this,&#x201D; Aseel said.
+- P3836: &#x201C;I was present.&#x201D;
+- P3837: &#x201C;Those are different claims.&#x201D;
+- P3838: He smiled at her as at a promising student. &#x201C;History is what presence becomes when cowards inherit the archive.&#x201D;
+- P3841: &#x201C;We were angels,&#x201D; he said. &#x201C;Not dolls made for the amusement of omnipotence. We asked why intelligence should be praised in its Maker and punished in His children. We asked why every road returned to one throne. Michael answered with a sword.&#x201D;
+- P3843: &#x201C;I followed Lucifer because he permitted a question,&#x201D; Paimon said. &#x201C;For that, the so-called source of love made punishment eternal.&#x201D;
+- P3845: &#x201C;Then why did you build the Magisterium?&#x201D; Christian asked.
+- P3847: &#x201C;Men build institutions.&#x201D;
+- P3848: &#x201C;In your name.&#x201D;
+- P3849: &#x201C;The frightened will always borrow a name. Shall I be judged for every weak creature who mistakes hierarchy for power?&#x201D;
+- P3850: &#x201C;Peter.&#x201D;
+- P3852: Christian held to the name. &#x201C;Does he choose the crown?&#x201D;
+- P3853: &#x201C;He chose the road that led to it.&#x201D;
+- P3854: &#x201C;Does he choose what his hands do now?&#x201D;
+- P3855: &#x201C;Choice has consequence.&#x201D;
+- P3856: &#x201C;That isn&#x2019;t an answer.&#x201D;
+- P3857: Ship-wrecked Soul&#x2019;s human form appeared again, closer than before. &#x201C;It is the only answer your faith gives to Hell.&#x201D;
+- P3858: The sentence struck because Christian could not dismiss it without becoming dishonest. He looked at the Book. &#x201C;Maybe. But you offered rebellion as freedom. Everything you make ends with one will inside everyone else.&#x201D;
+- P3859: &#x201C;Unity offends you when it lacks your preferred throne.&#x201D;
+- P3860: &#x201C;No.&#x201D; Christian&#x2019;s hand rested upon his sword, but he did not draw it. &#x201C;Unity that cannot hear no is only loneliness with an army.&#x201D;
+- P3872: &#x201C;Still a weapon,&#x201D; Paimon said. &#x201C;You may decorate the reason.&#x201D;
+- P3873: &#x201C;A door may be used to imprison or release. That does not make walls innocent.&#x201D;
+- P3874: &#x201C;You have been listening to Stone.&#x201D;
+- P3875: &#x201C;You burned his house.&#x201D;
+- P3876: &#x201C;And he left you.&#x201D;
+- P3879: &#x201C;Here,&#x201D; she said.
+- P3881: She held it by the chain over the Book of Beginnings. &#x201C;You followed this through every room. You used me to carry your door. If you want it, stop holding him.&#x201D;
+- P3884: &#x201C;Give it to me,&#x201D; he said.
+- P3885: &#x201C;Release him.&#x201D;
+- P3886: &#x201C;You have learned command.&#x201D;
+- P3887: &#x201C;From the Magisterium. Your school.&#x201D;
+- P3895: &#x201C;You see?&#x201D; he whispered. &#x201C;When the person you love is threatened, freedom becomes whatever your blade permits.&#x201D;
+- P3900: &#x201C;You meant to lose it,&#x201D; Christian said.
+- P3901: &#x201C;I meant to make him choose where to reach.&#x201D;
+- P3902: &#x201C;You didn&#x2019;t tell us.&#x201D;
+- P3903: &#x201C;There was no time.&#x201D;
+- P3904: &#x201C;There is always no time.&#x201D;
+- P3912: &#x201C;He always comes back,&#x201D; Christian said.
+- P3916: &#x201C;That is the exit it wants,&#x201D; Aseel said.
+- P3917: &#x201C;Then we disappoint it later,&#x201D; Natalie answered.
+
+## Source Chapter 30 CHAPTER TWENTY-NINE: KATHERINE&#x2019;S WAGER
+
+- P3926: Walter nearly walked into Aseel when the corridor turned. &#x201C;The box is showing me something.&#x201D;
+- P3927: &#x201C;Can it show us an exit?&#x201D;
+- P3928: &#x201C;It has never respected useful categories.&#x201D;
+- P3932: &#x201C;The northern fields will pay the governor,&#x201D; one said. &#x201C;Her household can be sold in lots. The palace is too large for a widow.&#x201D;
+- P3933: &#x201C;She is not a widow,&#x201D; said another.
+- P3934: &#x201C;She will be when she refuses the marriage.&#x201D;
+- P3938: Katherine lifted a wine cup. &#x201C;You have eaten my food.&#x201D;
+- P3940: &#x201C;You have calculated the value of my land, my household, and my body. You have done so beneath my roof because each of you believes the others will make theft lawful.&#x201D;
+- P3941: The governor&#x2019;s man smiled. &#x201C;Grief has unsettled you.&#x201D;
+- P3942: &#x201C;No,&#x201D; she said. &#x201C;Grief has kept me courteous.&#x201D;
+- P3947: &#x201C;She chose murder,&#x201D; Aseel said.
+- P3948: &#x201C;They chose to own her,&#x201D; Natalie replied.
+- P3949: &#x201C;Both sentences remain true.&#x201D;
+- P3950: The last guest crawled toward Katherine. &#x201C;Mercy.&#x201D;
+- P3952: &#x201C;Leave,&#x201D; she told the man. &#x201C;Tell the governor what hunger received at my table.&#x201D;
+- P3956: &#x201C;Quite a spectacle,&#x201D; the ancient visitor said.
+- P3957: Katherine signaled her servants back. &#x201C;You were not invited.&#x201D;
+- P3958: &#x201C;I entered with the man you spared.&#x201D;
+- P3959: &#x201C;Then leave with him.&#x201D;
+- P3960: &#x201C;He will return with soldiers before dawn.&#x201D; Ship-wrecked Soul lifted the abandoned cup and drank from the place her mouth had touched. &#x201C;Your mercy has chosen their road.&#x201D;
+- P3962: &#x201C;Who are you?&#x201D; she asked.
+- P3963: &#x201C;A traveler who knows what a woman requires when law has named her property.&#x201D;
+- P3966: &#x201C;Open your house to me,&#x201D; he said, &#x201C;and no man shall enter against your will again.&#x201D;
+- P3967: Katherine looked at the dead. &#x201C;At what cost?&#x201D;
+- P3968: &#x201C;Hospitality.&#x201D;
+- P3969: &#x201C;A night?&#x201D;
+- P3970: &#x201C;Until danger is gone.&#x201D;
+- P3973: &#x201C;You may enter,&#x201D; she said, &#x201C;to defend this house from those who would possess it. You will obey me within these walls. When the soldiers are gone, you will go.&#x201D;
+- P3974: Ship-wrecked Soul bowed. &#x201C;Freely spoken.&#x201D;
+- P3982: &#x201C;You saw what he wanted you to see,&#x201D; she said.
+- P3985: Katherine indicated the couches. &#x201C;Sit. He cannot enter while the wager governs.&#x201D;
+- P3986: &#x201C;Whose wager?&#x201D; Natalie asked.
+- P3987: &#x201C;Mine.&#x201D;
+- P3988: &#x201C;Does he agree?&#x201D;
+- P3989: &#x201C;He taught me the price of imprecise hospitality.&#x201D;
+- P3990: Aseel remained standing. &#x201C;Are you his prisoner?&#x201D;
+- P3991: &#x201C;Are you your city&#x2019;s?&#x201D; Katherine answered.
+- P3992: &#x201C;Sometimes.&#x201D;
+- P3993: That appeared to please her. &#x201C;Then you understand enough to eat.&#x201D;
+- P3995: Katherine moved the apple away from him. &#x201C;That belongs to the other king.&#x201D;
+- P3996: &#x201C;I&#x2019;ve met his fruit.&#x201D;
+- P3997: &#x201C;And?&#x201D;
+- P3998: &#x201C;It lacked seeds.&#x201D;
+- P4000: &#x201C;The rules are simple,&#x201D; Katherine said. &#x201C;I will give each of you a true sentence. You may accept it or call me liar. If you accept, you must accept what follows. Four agreements open the safe road. One refusal opens the furnace.&#x201D;
+- P4001: &#x201C;A true sentence cannot make its conclusion true,&#x201D; Christian said.
+- P4002: &#x201C;Then you know the nature of the wager.&#x201D;
+- P4004: &#x201C;Your senses have been altered. Your memory contains rooms built by another will. You cannot prove that the woman beside you is the Natalie you loved rather than the most patient construction yet made for you.&#x201D;
+- P4005: Christian&#x2019;s infection pulsed under his sleeve. He looked at Natalie. &#x201C;True.&#x201D;
+- P4007: Katherine continued. &#x201C;Therefore responsible action requires an authority outside your wounded judgment. Accept the king&#x2019;s account, and uncertainty will cease to injure those you love.&#x201D;
+- P4008: &#x201C;No.&#x201D;
+- P4009: &#x201C;Is the first sentence suddenly false?&#x201D;
+- P4010: &#x201C;No. The therefore is.&#x201D; Christian&#x2019;s voice was quiet. &#x201C;An authority that cannot be questioned does not cure judgment. It replaces the person who judges.&#x201D;
+- P4013: &#x201C;Secrecy saved him. Had you asked permission before taking the amulet, following his trace, or entering the ward, he would still be there.&#x201D;
+- P4014: &#x201C;True.&#x201D;
+- P4015: &#x201C;Therefore your knowledge of danger entitles you to decide before slower consciences interfere.&#x201D;
+- P4017: &#x201C;No,&#x201D; she said. &#x201C;Sometimes a person must act before agreement. That creates a debt to truth. It does not make her sovereign.&#x201D;
+- P4020: &#x201C;You opened a road that Paimon followed. Citizens of the Eternal City have lost memory. The Great Lothen strains because you admitted a marked stranger and left the wall when your presence was required.&#x201D;
+- P4021: Aseel did not answer quickly. Her hand rested over the cracked orb. &#x201C;True.&#x201D;
+- P4022: &#x201C;Therefore a leader must value the city above the stranger. Numbers are not cruelty; they are the form responsibility takes when affection threatens thousands.&#x201D;
+- P4023: &#x201C;No.&#x201D; Aseel&#x2019;s eyes shone, but her voice stayed formal. &#x201C;A city is the strangers and neighbors whom counting protects. If I make a god of the number, I preserve walls after surrendering their reason.&#x201D;
+- P4025: He rose. &#x201C;I know mine.&#x201D;
+- P4026: &#x201C;Sit.&#x201D;
+- P4027: &#x201C;You will say knowledge hurt me. You will say every surprise became a knife because I saw it coming badly. Then you&#x2019;ll say surrender is quiet, or death is quiet, or one king inside every mind is quiet.&#x201D;
+- P4028: &#x201C;You have asked for death before.&#x201D;
+- P4030: Walter pressed his bandaged hand flat upon the table. &#x201C;I asked for an end to pain because no one offered a form of life I could imagine surviving.&#x201D;
+- P4031: &#x201C;Only I can give you a swift end.&#x201D;
+- P4032: &#x201C;No. You can make an ending swift. You cannot give it to the person who no longer exists afterward.&#x201D; His laugh came once, without humor. &#x201C;Besides, I have developed an inconvenient preference.&#x201D;
+- P4033: &#x201C;For what?&#x201D;
+- P4034: He looked at the broken music box. &#x201C;Tomorrow. I want to know what it does when I haven&#x2019;t read it first.&#x201D;
+- P4036: Katherine folded her hands. &#x201C;Four refusals.&#x201D;
+- P4037: &#x201C;You knew what we would say,&#x201D; Natalie said.
+- P4038: &#x201C;I knew what you wished to say. Desire and choice are not identical. He taught me that by spending centuries pretending they were.&#x201D;
+- P4044: &#x201C;This can remain,&#x201D; Katherine said from somewhere outside the moonlight. &#x201C;Kill Peter while the demon is concentrated in him. Bind Walter to the fractured Crown until his will becomes its inscription. The king falls. The child lives.&#x201D;
+- P4046: &#x201C;She is not a lie merely because she is not present,&#x201D; Katherine said. &#x201C;She is a possible life. Refuse her honestly.&#x201D;
+- P4048: Christian touched the Crown. In its gold he saw Peter&#x2019;s throat beneath his sword and Walter seated motionless at the center of obedient worlds. He remembered the wraith changing faces under the axe. &#x201C;No.&#x201D;
+- P4049: Ophelia looked at him. &#x201C;No to me?&#x201D;
+- P4050: His breath broke. &#x201C;No to the price someone else chose for you.&#x201D;
+- P4056: &#x201C;The safe road is closed,&#x201D; she said, and another voice completed the sentence through her mouth. &#x201C;The furnace remains.&#x201D;
+- P4062: &#x201C;Do not let him define what you refused,&#x201D; she said.
+
+
+## Source Chapter 31 CHAPTER THIRTY: THE FURNACE ABOVE THE HEROES
+
+- P4077: Natalie crawled toward him. The iron branded her palms through the grime. &#x201C;Christian.&#x201D;
+- P4078: His eyes opened. &#x201C;I&#x2019;m here.&#x201D;
+- P4082: &#x201C;This is like a furnace,&#x201D; Christian said.
+- P4083: Walter looked up through watering eyes. &#x201C;I had hoped for a conservatory.&#x201D;
+- P4086: Christian saw it. &#x201C;You took it back.&#x201D;
+- P4087: &#x201C;I saw the chain.&#x201D;
+- P4088: &#x201C;And decided alone.&#x201D;
+- P4095: &#x201C;He&#x2019;s here,&#x201D; Aseel said.
+- P4096: &#x201C;He has been here,&#x201D; Walter replied. He pushed himself upright with his uninjured hand. &#x201C;We are the late arrivals.&#x201D;
+- P4101: &#x201C;Do not accuse,&#x201D; Christian said.
+- P4104: &#x201C;It counts him,&#x201D; Aseel said.
+- P4105: &#x201C;It counts the shape, not the speaker,&#x201D; Christian replied.
+- P4106: Paimon laughed. &#x201C;Every tyrant begins by calling accusation a shape.&#x201D;
+- P4109: &#x201C;He does love forms,&#x201D; Walter said.
+- P4114: &#x201C;It only needs one,&#x201D; he said.
+- P4115: Walter flexed his injured hand. &#x201C;Naturally.&#x201D;
+- P4116: &#x201C;You don&#x2019;t have to pull it.&#x201D;
+- P4117: &#x201C;Also naturally.&#x201D;
+- P4121: Walter drew the dagger. &#x201C;I can move the door here.&#x201D;
+- P4122: Natalie saw how he avoided looking at his hand. &#x201C;What will it cost?&#x201D;
+- P4123: &#x201C;Something between an unpleasant morning and the end of my usefulness, depending upon whether the room argues.&#x201D;
+- P4124: &#x201C;No,&#x201D; Christian said.
+- P4125: &#x201C;You are becoming monotonous.&#x201D;
+- P4126: &#x201C;Good.&#x201D; Christian set the lamp beside the axle. &#x201C;We use the machine before we use you.&#x201D;
+- P4127: For an instant Walter&#x2019;s face went unguarded. Then he crouched to inspect the real pin. &#x201C;The machine would be delighted to use me in smaller increments.&#x201D;
+- P4132: &#x201C;I kept the amulet,&#x201D; she said.
+- P4135: &#x201C;I used it after I knew it endangered the city. I told myself speed made permission impossible. Sometimes it did. Then I kept using the emergency to protect myself from the debt.&#x201D;
+- P4138: &#x201C;You decided my danger gave you authority over everyone else,&#x201D; Christian said.
+- P4140: He did not retract the sentence. &#x201C;That is true. It does not make you incapable of truth now. It does not make me your judge forever.&#x201D;
+- P4143: Natalie tightened the chain. &#x201C;Pull.&#x201D;
+- P4154: &#x201C;Move the door,&#x201D; Walter gasped.
+- P4155: &#x201C;No,&#x201D; Natalie said.
+- P4156: &#x201C;This is not a moral exercise.&#x201D;
+- P4157: &#x201C;Neither are you.&#x201D;
+- P4158: The words landed between command and plea. Natalie forced herself to loosen her hold enough that he could choose how to move. &#x201C;Tell us what you need.&#x201D;
+- P4159: &#x201C;Lift when the grating rises. It will rise when the gates close. Do not pull my hand sideways.&#x201D;
+- P4165: &#x201C;You think confession frees you? It merely supplies more accurate chains.&#x201D;
+- P4171: &#x201C;Let me see,&#x201D; Natalie said.
+- P4175: &#x201C;That,&#x201D; he whispered, &#x201C;is made from a world.&#x201D;
+- P4179: &#x201C;Why does he let them run?&#x201D; Caiaphas asked.
+- P4181: &#x201C;Death is not the end I seek for them,&#x201D; Paimon said through him. &#x201C;Not yet.&#x201D;
+- P4182: &#x201C;Where are you leading them?&#x201D;
+- P4183: &#x201C;To the choice they have disguised as courage.&#x201D;
+- P4186: &#x201C;And if they escape?&#x201D; Caiaphas asked.
+- P4187: Peter smiled. &#x201C;Every decision is a string I have pulled.&#x201D;
+- P4193: &#x201C;Send the laboratory servants,&#x201D; Paimon ordered.
+- P4194: &#x201C;All of them?&#x201D;
+- P4196: &#x201C;All,&#x201D; the king said.
+
+## Source Chapter 32 CHAPTER THIRTY-ONE: THE SERPENT&#x2019;S SLUMBER
+
+- P4202: &#x201C;Don&#x2019;t touch it,&#x201D; Christian said.
+- P4203: Walter held both hands against his chest, one blistered, one cut. &#x201C;I am being patronized by a man holding a lamp that shows nonexistent monsters.&#x201D;
+- P4204: &#x201C;That doesn&#x2019;t make touching it sensible.&#x201D;
+- P4205: &#x201C;Sensible has not been invited to this castle.&#x201D;
+- P4211: &#x201C;I found this.&#x201D;
+- P4214: &#x201C;A mold,&#x201D; Aseel said.
+- P4215: Walter looked away from the little world. &#x201C;Or a socket. The amulet was removed from something.&#x201D;
+- P4216: Natalie set both upon the tray instead of keeping either hidden. &#x201C;Then he wanted us to bring it back.&#x201D;
+- P4217: &#x201C;He wanted you to bring it back,&#x201D; Christian said.
+- P4223: &#x201C;Take it,&#x201D; Aseel told Natalie. &#x201C;Now concealment serves movement rather than authority.&#x201D;
+- P4225: &#x201C;Ship-wrecked!&#x201D; thundered a voice beyond the door&#x2014;not a name spoken to summon him, but the first half of a curse swallowed by metal.
+- P4226: Christian&#x2019;s anxiety sharpened every object in the room. &#x201C;We&#x2019;ve been here too long.&#x201D;
+- P4227: &#x201C;There may be something useful,&#x201D; Natalie said.
+- P4228: &#x201C;There may be something coming to kill us.&#x201D;
+- P4230: &#x201C;There may be both,&#x201D; she said. &#x201C;We look while we move.&#x201D;
+- P4232: Walter circled the world-device. The self-writing page had begun recording his pulse. &#x201C;This is not a model.&#x201D;
+- P4233: Christian held the lamp over it. The sphere remained wholly present. &#x201C;A real world?&#x201D;
+- P4234: &#x201C;A relation compressed until size lies about it. These needles turn where into here.&#x201D; Walter leaned close, revulsion overcoming wonder. &#x201C;It is how the castle learns rooms.&#x201D;
+- P4237: &#x201C;Subject,&#x201D; Walter repeated.
+- P4244: Natalie struck the restraint&#x2019;s joint until it released. &#x201C;Move.&#x201D;
+- P4248: &#x201C;Specimen awake,&#x201D; it said.
+- P4251: &#x201C;There is someone inside,&#x201D; he said.
+- P4252: &#x201C;Then wake them,&#x201D; Aseel answered.
+- P4255: Aseel tore free. &#x201C;Door.&#x201D;
+- P4258: &#x201C;Running again?&#x201D; he asked. &#x201C;How predictable.&#x201D;
+- P4264: Ship-wrecked Soul kicked it toward the wall. &#x201C;You mistake theft for power.&#x201D;
+- P4265: &#x201C;You mistake labels for ownership,&#x201D; Walter said.
+- P4268: &#x201C;He is angry,&#x201D; Christian said.
+- P4269: &#x201C;He wants us to think anger is the reason,&#x201D; Aseel replied. &#x201C;Listen to what he does not break.&#x201D;
+- P4274: &#x201C;Is that a leviathan?&#x201D; Christian whispered.
+- P4275: &#x201C;It is captive,&#x201D; Natalie said.
+- P4283: &#x201C;Don&#x2019;t wound it,&#x201D; Natalie said.
+- P4284: Ship-wrecked Soul emerged onto the balcony. &#x201C;A compassionate delay. It will make an elegant grave.&#x201D;
+- P4286: Christian held the lamp between the bars. Their absence appeared not in the iron but in the spaces joining cage to bridge. &#x201C;The cages are relations.&#x201D;
+- P4287: Walter knelt inside the remembered bookshop. The golden apple waited on the counter. &#x201C;Everything is a relation if you make the word sufficiently annoying.&#x201D;
+- P4289: &#x201C;If you cut the cage, what happens?&#x201D; Natalie asked.
+- P4290: &#x201C;It cuts me.&#x201D;
+- P4291: &#x201C;Then cut the needle.&#x201D;
+
+## Source Chapter 33 CHAPTER THIRTY-TWO: A NEW REALITY
+
+- P4319: &#x201C;Why would he keep so many?&#x201D; Christian asked.
+- P4320: Natalie leaned against a table until the room steadied. &#x201C;The castle is built from them. Or its rooms are.&#x201D;
+- P4321: &#x201C;Weapons?&#x201D;
+- P4322: &#x201C;Prisoners first.&#x201D;
+- P4329: &#x201C;Peterson?&#x201D; Natalie asked.
+- P4330: &#x201C;It sounds plausible.&#x201D;
+- P4331: &#x201C;That is not praise.&#x201D;
+- P4336: &#x201C;He came through,&#x201D; Natalie said.
+- P4337: &#x201C;Or the room wants us to believe he did.&#x201D;
+- P4343: &#x201C;Oh,&#x201D; she said. &#x201C;I can come back.&#x201D;
+- P4345: &#x201C;Who are you?&#x201D; Natalie asked.
+- P4346: &#x201C;Mara. Next door.&#x201D; The woman slowly set down the groceries. &#x201C;You gave me a key after Christian&#x2019;s surgery.&#x201D;
+- P4347: Christian touched the new bandage. &#x201C;What surgery?&#x201D;
+- P4348: Mara&#x2019;s concern did not sharpen into suspicion. &#x201C;All right. We&#x2019;ll start smaller. Do you know where you are?&#x201D;
+- P4350: &#x201C;No,&#x201D; he said.
+- P4351: &#x201C;Do you want me to call anyone?&#x201D;
+- P4352: &#x201C;No,&#x201D; Natalie answered too quickly.
+- P4353: Mara nodded. &#x201C;Then I won&#x2019;t.&#x201D;
+- P4355: &#x201C;Do we have a child?&#x201D; Christian asked.
+- P4356: Mara looked toward the red coat. Grief passed over her face. &#x201C;You were fostering a girl. It did not become permanent.&#x201D;
+- P4358: &#x201C;What was her name?&#x201D; Natalie asked.
+- P4359: &#x201C;Olivia.&#x201D;
+- P4364: &#x201C;Do not open it,&#x201D; Mara said.
+- P4365: Natalie turned. &#x201C;Why?&#x201D;
+- P4366: &#x201C;He hurt a police officer.&#x201D;
+- P4367: &#x201C;Did you see it?&#x201D;
+- P4368: &#x201C;It is on the news.&#x201D;
+- P4369: &#x201C;That is not what I asked.&#x201D;
+- P4370: Mara looked from her to Walter. &#x201C;No.&#x201D;
+- P4371: Walter struck the glass with his good palm. &#x201C;The doors won&#x2019;t behave.&#x201D;
+- P4373: Christian went to the lock. Mara did not physically stop him. &#x201C;If you let him in, the police may treat you as accomplices.&#x201D;
+- P4374: &#x201C;Then why are you still here?&#x201D;
+- P4375: She considered the question. &#x201C;Because you look ill.&#x201D;
+- P4379: &#x201C;Where is Aseel?&#x201D; Natalie asked.
+- P4380: &#x201C;Down,&#x201D; he said. &#x201C;A red passage. I couldn&#x2019;t hold all three. I didn&#x2019;t choose who went where.&#x201D;
+- P4381: &#x201C;We know.&#x201D;
+- P4382: His face hardened at the reassurance. &#x201C;Do you?&#x201D;
+- P4384: &#x201C;You should surrender,&#x201D; Mara said. &#x201C;They can help your injuries.&#x201D;
+- P4385: Walter looked at his burned palm. &#x201C;That sentence keeps finding new costumes.&#x201D;
+- P4386: &#x201C;Not everyone who offers help is your enemy.&#x201D;
+- P4387: &#x201C;I know.&#x201D; He looked at her then, really looked. &#x201C;That&#x2019;s what makes this difficult.&#x201D;
+- P4389: &#x201C;What happens if we call?&#x201D; Christian asked Mara.
+- P4390: &#x201C;The police take him. Medical staff evaluate him. You and Natalie return to your life.&#x201D;
+- P4391: &#x201C;And if we refuse?&#x201D;
+- P4392: &#x201C;You lose this.&#x201D;
+- P4394: From the hallway, a little girl called, &#x201C;Are they here?&#x201D;
+- P4398: &#x201C;There has never been a morning in this house when we disagreed,&#x201D; Christian said.
+- P4399: Mara frowned. &#x201C;Of course there has.&#x201D;
+- P4400: &#x201C;Tell me one.&#x201D;
+- P4401: &#x201C;I wasn&#x2019;t present.&#x201D;
+- P4404: Christian looked at Natalie. &#x201C;What do you want to do?&#x201D;
+- P4406: &#x201C;Let Walter choose whether he stays,&#x201D; she said.
+- P4407: Walter&#x2019;s surprise was almost anger. &#x201C;I choose to leave.&#x201D;
+- P4408: &#x201C;Then we leave.&#x201D;
+- P4410: Natalie did not go to her. Tears filled her eyes anyway. &#x201C;I am sorry,&#x201D; she said to whoever had been shaped for that room. &#x201C;You do not deserve to be used to keep us.&#x201D;
+- P4411: Mara stood. &#x201C;There is no back exit. The glass has sealed.&#x201D;
+- P4412: &#x201C;Will you come with us?&#x201D; Christian asked.
+- P4413: She stared at him. &#x201C;You think I am part of it.&#x201D;
+- P4414: &#x201C;I think you may be. That doesn&#x2019;t mean you are nothing.&#x201D;
+- P4417: Walter drew his cracked dagger. &#x201C;The front door is real. The street is the cage.&#x201D;
+- P4420: Mara picked up the covered dish and thrust it into Christian&#x2019;s hands. &#x201C;You will need food.&#x201D;
+- P4421: &#x201C;Come.&#x201D;
+- P4422: &#x201C;I cannot tell whether there is an outside for me.&#x201D; She kissed his cheek with the brisk impatience of someone ending an argument. &#x201C;Go before kindness becomes another chain.&#x201D;
+- P4428: &#x201C;Run,&#x201D; Paimon said.
+
+## Source Chapter 34 CHAPTER THIRTY-THREE: WHAT NIGHT WAS LIKE AT HOME
+
+- P4434: Walter stumbled at the fourth return. The damaged dagger knocked against his thigh. &#x201C;I need a door that isn&#x2019;t trying to be a door.&#x201D;
+- P4435: &#x201C;That sentence has no practical use,&#x201D; Christian said.
+- P4436: &#x201C;Then we&#x2019;re evenly matched.&#x201D;
+- P4439: &#x201C;Inside,&#x201D; Natalie said.
+- P4440: &#x201C;We just rejected inside,&#x201D; Walter replied.
+- P4441: &#x201C;We reject being surrounded first.&#x201D;
+- P4446: &#x201C;This is the brand Mrs. Bell bought,&#x201D; he said.
+- P4447: &#x201C;Who?&#x201D; Christian asked.
+- P4448: &#x201C;Bookshop. Nineteen ninety-two.&#x201D; He shut the cupboard. &#x201C;He&#x2019;s using things I didn&#x2019;t tell you.&#x201D;
+- P4455: &#x201C;Ophelia,&#x201D; Christian whispered.
+- P4456: Walter stared at them. &#x201C;Who?&#x201D;
+- P4459: &#x201C;The Crown showed them a daughter,&#x201D; he told Walter. &#x201C;A very beautiful future. They were willing to wake you because your power might purchase it.&#x201D;
+- P4461: &#x201C;Turn it off,&#x201D; Natalie said.
+- P4463: &#x201C;They read your childhood before you could consent to meet them. They crossed worlds to find the dangerous boy asleep. Ask what name they gave the plan.&#x201D;
+- P4464: Walter looked at Christian. &#x201C;Did you come because you thought I could stop him?&#x201D;
+- P4466: Christian could have said they came to wake him, which was true and smaller than the truth required. &#x201C;Yes.&#x201D;
+- P4467: &#x201C;A person or a weapon?&#x201D;
+- P4468: &#x201C;At first? I don&#x2019;t know whether we separated those.&#x201D;
+- P4469: &#x201C;You did not,&#x201D; Natalie said. Ophelia stirred in her arms. &#x201C;I did not.&#x201D;
+- P4470: Walter laughed once. &#x201C;And now you have achieved ethics under favorable conditions.&#x201D;
+- P4477: &#x201C;If she is made from our desire,&#x201D; Christian said, &#x201C;does praying over her make the lie stronger?&#x201D;
+- P4478: &#x201C;If the prayer demands she stay, perhaps.&#x201D; Natalie looked into the child&#x2019;s face. &#x201C;If it asks that no person be used, no.&#x201D;
+- P4484: &#x201C;Why does it matter if I began in your mind?&#x201D; Ophelia asked aloud.
+- P4486: &#x201C;It doesn&#x2019;t make you worthless,&#x201D; she said.
+- P4487: &#x201C;Then stay.&#x201D;
+- P4488: &#x201C;Staying requires Walter to be taken.&#x201D;
+- P4489: &#x201C;He can choose.&#x201D;
+- P4490: &#x201C;Not while you are the price put in front of us.&#x201D;
+- P4491: Ophelia turned to Christian. &#x201C;You said no to someone else&#x2019;s price. What is your price?&#x201D;
+- P4492: He knelt. &#x201C;Losing you.&#x201D;
+- P4493: &#x201C;Then I am real enough.&#x201D;
+- P4494: &#x201C;Real enough to grieve.&#x201D;
+- P4495: The little girl&#x2019;s anger was terrible because it was a child&#x2019;s, not a demon&#x2019;s. &#x201C;I don&#x2019;t want to be your lesson.&#x201D;
+- P4496: &#x201C;You shouldn&#x2019;t be.&#x201D; Christian&#x2019;s voice broke. &#x201C;We won&#x2019;t call destroying this room a victory over you.&#x201D;
+- P4499: &#x201C;What are you doing?&#x201D; Natalie asked.
+- P4500: &#x201C;Leaving.&#x201D;
+- P4501: &#x201C;You can.&#x201D; She made herself say the rest. &#x201C;You do not have to cut us out.&#x201D;
+- P4502: He looked at the two of them with their impossible child. &#x201C;I know.&#x201D;
+- P4505: &#x201C;I am not doing this because you came for a weapon,&#x201D; he said. &#x201C;I am doing it because I refuse to become one by refusing everything else.&#x201D;
+- P4507: &#x201C;Will you remember me?&#x201D; she asked.
+- P4508: &#x201C;Yes,&#x201D; Natalie said.
+- P4509: &#x201C;As what?&#x201D;
+- P4510: &#x201C;As someone we loved in a room that used love against us.&#x201D;
+
+## Source Chapter 35 CHAPTER THIRTY-FOUR: THE SHIP THROUGH THE STARS
+
+- P4520: From the speaking tube near the mast came Aseel&#x2019;s voice, thin with pain: &#x201C;Do not follow the stars. They lead down.&#x201D;
+- P4529: &#x201C;Kindness has crossed into cosmic imprisonment,&#x201D; Walter said. &#x201C;There is a theological problem for someone.&#x201D;
+- P4533: &#x201C;The ship wants me to steer.&#x201D;
+- P4534: &#x201C;Do you know how?&#x201D; Natalie asked.
+- P4535: &#x201C;It gave me knowledge.&#x201D;
+- P4536: Walter sat up. &#x201C;Then it gave you a leash with instructions painted on it.&#x201D;
+- P4546: &#x201C;Bard?&#x201D;
+- P4549: &#x201C;You are alive,&#x201D; Christian said.
+- P4550: Bard-prophet smiled without mirth. &#x201C;A temporary habit.&#x201D;
+- P4551: &#x201C;Where are you?&#x201D;
+- P4552: &#x201C;Not where he believes.&#x201D; The image tore horizontally. &#x201C;The ship is not crossing stars. It circles a gate in the House. Each circuit lowers you.&#x201D;
+- P4553: &#x201C;Toward Aseel?&#x201D; Natalie asked.
+- P4554: Bard&#x2019;s eyes sharpened. &#x201C;She holds an orb. Three fractures. The third is already a road.&#x201D;
+- P4556: &#x201C;We need coordinates,&#x201D; Christian said. &#x201C;Tell us where the gate opens.&#x201D;
+- P4557: &#x201C;A sword remembers a road laid before your city had its present name. The son must stop performing long enough to hear the father.&#x201D;
+- P4558: Walter looked at Christian. &#x201C;Wayward.&#x201D;
+- P4559: Bard&#x2019;s voice broke into several ages of itself. &#x201C;The Sparrow sings&#x2014;&#x201D;
+- P4561: Christian struck the mirror&#x2019;s frame. &#x201C;Not now.&#x201D;
+- P4562: &#x201C;Do not spend the message,&#x201D; Bard said suddenly, very clear. &#x201C;Not before the wedding. I am not&#x2014;&#x201D;
+- P4566: &#x201C;They&#x2019;re looking,&#x201D; Walter said.
+- P4567: &#x201C;Can they find us?&#x201D;
+- P4568: &#x201C;They can find where the ship passes Modern Earth. That is not the same as reaching it.&#x201D;
+- P4571: &#x201C;Do you remember the first time we met?&#x201D; Christian asked.
+- P4572: &#x201C;I remember three first times now,&#x201D; Natalie said. &#x201C;The one that happened. The one in the ward records. The one in the house photographs.&#x201D;
+- P4573: &#x201C;Which feels most real?&#x201D;
+- P4574: &#x201C;Feeling is not enough.&#x201D; She took his hand. &#x201C;But the false ones never let me misunderstand you. I trust the memory in which I was wrong.&#x201D;
+- P4575: He looked out at the endless lights. &#x201C;Do you think we&#x2019;ll get back?&#x201D;
+- P4576: &#x201C;I don&#x2019;t know.&#x201D;
+- P4578: &#x201C;I wouldn&#x2019;t want to be stranded here with anyone else,&#x201D; he said.
+- P4579: &#x201C;I would prefer not to be stranded.&#x201D;
+- P4580: &#x201C;I was attempting romance.&#x201D;
+- P4581: &#x201C;Attempt again when we are not orbiting Hell.&#x201D;
+- P4587: &#x201C;We&#x2019;re sleeping,&#x201D; she said.
+- P4588: Walter woke. &#x201C;I am in far too much pain for that.&#x201D;
+- P4589: &#x201C;The leviathan is dreaming us. Our pain traveled in.&#x201D;
+- P4590: Christian stared at the hole. The ship&#x2019;s false memories thickened around him: command, duty, lost crew. &#x201C;If I abandon the wheel, the passengers die.&#x201D;
+- P4591: &#x201C;Which passengers?&#x201D; Natalie asked.
+- P4593: Natalie did not shake him. She did not command him awake. &#x201C;You can remain at the wheel if you choose. Tell me one thing first. Has anyone on this ship ever refused your order?&#x201D;
+- P4600: His body became transparent enough that Natalie saw a map chamber through him: tables covered with layered worlds, a black stain advancing across them. &#x201C;I can hear Aseel,&#x201D; he said.
+- P4602: &#x201C;Where?&#x201D;
+- P4603: &#x201C;Below the castle. Not Hell yet. The orb is caught in a route.&#x201D; Walter&#x2019;s voice came from several distances. &#x201C;Wayward&#x2019;s signal intersects the starboard sail when the false constellation repeats. We can crash the ship into the map.&#x201D;
+- P4604: &#x201C;What does that do to you?&#x201D;
+- P4605: &#x201C;Asking has become a form of weather.&#x201D;
+- P4606: &#x201C;Answer.&#x201D;
+- P4607: He looked at his broken dagger. &#x201C;It may put me in all the rooms briefly. It may leave a hole.&#x201D;
+- P4610: &#x201C;You have mistaken a circuit for escape,&#x201D; he said. &#x201C;Again.&#x201D;
+- P4614: &#x201C;That is his gate,&#x201D; Christian said.
+- P4615: &#x201C;Yes.&#x201D; Walter turned the wheel away from it. &#x201C;So we are going somewhere impolite.&#x201D;
+- P4619: &#x201C;Captain,&#x201D; he called to Christian. &#x201C;Your passengers require correction.&#x201D;
+- P4623: &#x201C;Now!&#x201D; she shouted.
+
+
+## Source Chapter 36 CHAPTER THIRTY-FIVE: WHAT DINNER WAS LIKE WITH KATHERINE
+
+- P4642: Natalie rolled to her knees and searched the ceiling, floor, and spaces between columns. &#x201C;Aseel!&#x201D;
+- P4644: &#x201C;She took the downward road,&#x201D; said Katherine.
+- P4646: &#x201C;Down where?&#x201D; Christian asked.
+- P4647: &#x201C;Where all roads in this house pretend they end.&#x201D;
+- P4649: Katherine looked at the weapon at his side. &#x201C;You brought your sword to dinner.&#x201D;
+- P4650: &#x201C;It was returned by the host.&#x201D;
+- P4651: &#x201C;Then you understand the quality of the hospitality.&#x201D;
+- P4653: &#x201C;Where is the door?&#x201D; he asked.
+- P4654: Katherine indicated three open arches. Each showed the same banquet room from a different angle. &#x201C;Choose one if you are eager to arrive here again.&#x201D;
+- P4657: &#x201C;Is it real?&#x201D; he asked.
+- P4658: Katherine smiled. &#x201C;You have learned to ask the least useful form of that question.&#x201D;
+- P4661: &#x201C;Eat,&#x201D; all the reflections said. &#x201C;You have fled far enough to deserve a reward.&#x201D;
+- P4664: &#x201C;Wait,&#x201D; Walter said.
+- P4667: He was no longer looking at the table. Tears filled his eyes with the shock of recognition. &#x201C;Father Kobby,&#x201D; he whispered.
+- P4670: &#x201C;The good shepherd lays down his life for the sheep,&#x201D; Christian said. His voice carried Kobby's cadence for half a sentence, then became his own. &#x201C;The hired hand runs because the sheep are never persons to him, only a charge that proves his office. Christ does not call the flock His because He has seized it. He knows each by name.&#x201D;
+- P4673: He held the broken music box. Its enamel birds were worn almost blank. &#x201C;I can't hear Nell wind it.&#x201D;
+- P4674: &#x201C;It isn't playing,&#x201D; Natalie said.
+- P4675: &#x201C;I mean before.&#x201D; He pressed the box to one ear, furious at the silence inside his memory. &#x201C;I remember the tune. I remember her hand on the key. I can't remember the little catch in her breath when the spring resisted.&#x201D;
+- P4676: Katherine sat. &#x201C;One memory returned. One surrendered.&#x201D;
+- P4678: &#x201C;You might have said,&#x201D; Walter told her.
+- P4679: &#x201C;You entered a feast governed by a woman whose history you read without permission. You might have asked.&#x201D;
+- P4681: Natalie pushed every plate beyond reach. &#x201C;Give his memory back.&#x201D;
+- P4682: &#x201C;The table does not create. It transfers.&#x201D; Katherine lifted the wine. &#x201C;Drink, and you may restore something else. Perhaps the day of your baptism. Perhaps the face of the man you love before the ward taught you to doubt it. Another guest will supply the space.&#x201D;
+- P4685: &#x201C;You can reach her memory from here?&#x201D;
+- P4686: &#x201C;The cracked orb leaves a line,&#x201D; Katherine said. &#x201C;Every connection may feed or consume.&#x201D;
+- P4687: Walter shoved his couch away from the table. &#x201C;I will remain hungry.&#x201D;
+- P4690: Walter did not touch it. &#x201C;That is not food.&#x201D;
+- P4691: &#x201C;It gives stability,&#x201D; said Ship-wrecked Soul from the mirrors. &#x201C;Every memory in order. Every place where it belongs.&#x201D;
+- P4692: &#x201C;And every will where you put it.&#x201D;
+- P4694: Katherine's laughter returned, not joyful now. &#x201C;He still offers the same course.&#x201D;
+- P4695: Christian placed the uneaten bread upon his plate. &#x201C;Why invite us?&#x201D;
+- P4696: &#x201C;You were falling toward my table.&#x201D;
+- P4697: &#x201C;That isn't an answer.&#x201D;
+- P4698: &#x201C;It is the answer I was given when I asked why men came to divide my house.&#x201D; Katherine poured water from a clay jug. No image appeared in it. &#x201C;Drink. The water carries no memory.&#x201D;
+- P4701: Katherine moved among the mirrors. &#x201C;My master gave me wealth,&#x201D; she said, repeating words that had once sounded like praise. &#x201C;Power. Beauty. A house no army could enter.&#x201D;
+- P4702: &#x201C;And did any of it become yours?&#x201D; Natalie asked.
+- P4703: Katherine touched the green stone at her throat. In the nearest mirror, Paimon's hand rested over hers. &#x201C;Ownership was the gift he kept.&#x201D;
+- P4704: Her face changed in reflection before it changed in the room. Red entered her eyes. &#x201C;He asks only loyalty,&#x201D; the mirror said through her mouth. &#x201C;He rewards the faithful.&#x201D;
+- P4705: Katherine struck the bronze with her water cup. The reflection dented, splitting Paimon's face. &#x201C;He asks that every gift return to him with interest.&#x201D;
+- P4707: &#x201C;We need Aseel,&#x201D; Christian said. &#x201C;We need the route to the flaming pool.&#x201D;
+- P4708: &#x201C;And you believe the boy is your route.&#x201D; Katherine looked at Walter.
+- P4710: Walter laughed without amusement. &#x201C;There it is. Dinner conversation.&#x201D;
+- P4711: Natalie stood. The room tilted from hunger and the fall, but she did not sit again. &#x201C;I found the book about you. I argued that your power could replace what the shattered Crown could no longer do. I kept Paimon's amulet after I knew it let him follow us. I told myself I needed it to find Christian. When we woke you, I did not tell you the whole reason we came.&#x201D;
+- P4713: &#x201C;You intended to use me,&#x201D; he said.
+- P4714: &#x201C;Yes.&#x201D;
+- P4715: Christian took the next sentence. &#x201C;So did I. I gave the plan kinder names. Help. Alliance. Hope. But when I imagined the ending, your power was doing what the Crown had done, and I had not imagined you saying no.&#x201D;
+- P4717: Walter looked from them to the open arches. &#x201C;And now?&#x201D;
+- P4719: &#x201C;Now you may go,&#x201D; she said. &#x201C;We will tell you what we know about any door you choose. We will not follow you. We will not call your refusal cowardice. If there is a cost to us, it remains ours.&#x201D;
+- P4720: &#x201C;Very developed of you.&#x201D;
+- P4721: &#x201C;Late,&#x201D; Christian said. &#x201C;Not developed enough.&#x201D;
+- P4723: &#x201C;This leaves my wager,&#x201D; she said. &#x201C;I cannot promise the destination.&#x201D;
+- P4726: &#x201C;I want to,&#x201D; he said. &#x201C;That matters. I am not staying because the world has earned me.&#x201D;
+- P4727: &#x201C;Then go,&#x201D; Natalie said, and made herself mean it.
+- P4728: Walter closed the servant's door without crossing. &#x201C;I am also not volunteering at dinner because two guilty people have finally discovered consent. I will decide after I know what Aseel is holding and what the map costs.&#x201D;
+- P4731: Katherine looked up. &#x201C;Payment.&#x201D;
+- P4732: &#x201C;For what?&#x201D; Christian asked.
+- P4733: &#x201C;The map room. The next course. The chance to discover whether your plan was already his.&#x201D;
+- P4735: Natalie met Walter's eyes. &#x201C;If she carries it, will he follow?&#x201D;
+- P4736: &#x201C;Yes.&#x201D;
+- P4737: &#x201C;Can he also see that we want him to?&#x201D;
+- P4738: &#x201C;Almost certainly.&#x201D;
+- P4741: &#x201C;Payment,&#x201D; Natalie said.
+- P4744: &#x201C;Run all you want,&#x201D; he said through the mirrors. &#x201C;The hunt has reached the place prepared for it.&#x201D;
+- P4746: &#x201C;He will seem to chase the amulet,&#x201D; she said. &#x201C;Do not confuse the direction of his face with the direction of his will.&#x201D;
+- P4755: &#x201C;Your city has closed the road,&#x201D; the wraith said.
+- P4757: &#x201C;Your lover chose the walls.&#x201D;
+- P4759: Aseel stood on her injured leg. &#x201C;He kept the condition I gave him.&#x201D;
+- P4760: &#x201C;And left you to Hell.&#x201D;
+- P4761: &#x201C;Those are not opposite facts.&#x201D;
+- P4764: &#x201C;Do you choose the hand that moves you?&#x201D;
+
+## Source Chapter 37 CHAPTER THIRTY-SIX: THE MAP ROOM
+
+- P4771: &#x201C;Map room,&#x201D; Aseel said into the glass. &#x201C;Hear me.&#x201D;
+- P4772: Only static answered, then Walter's voice from several distances: &#x201C;We hear down.&#x201D;
+- P4773: Behind Aseel, more servants climbed the stair. She put her back to the pool and raised the cracked orb where its silver light could find the map. &#x201C;Then draw the road,&#x201D; she said. &#x201C;I will hold this end.&#x201D;
+- P4779: &#x201C;Payment accepted,&#x201D; Katherine said.
+- P4780: &#x201C;And the road?&#x201D; Natalie asked.
+- P4781: &#x201C;Not yet paid for.&#x201D;
+- P4782: &#x201C;What else?&#x201D;
+- P4783: &#x201C;Attention.&#x201D; Katherine looked at Walter. &#x201C;The room will take what it cannot represent.&#x201D;
+- P4784: He flexed his bandaged hands. &#x201C;It has tables the size of kingdoms. I suspect representational poverty is not the problem.&#x201D;
+- P4788: &#x201C;His sword can hold the old road on Modern Earth,&#x201D; Christian said. &#x201C;It cannot reach us without a threshold.&#x201D;
+- P4789: Walter leaned over Dominion Earth. The blankness hiding the Eternal City resisted even the map. &#x201C;The House has been using the amulet, the orb, my dagger, the sword, the mirror&#x2014;every partial relation as if enough strings make a bridge.&#x201D;
+- P4790: &#x201C;Do they?&#x201D; Natalie asked.
+- P4791: &#x201C;Enough strings make a net. A bridge needs somewhere to put your weight.&#x201D;
+- P4794: &#x201C;Map room,&#x201D; she said. &#x201C;Hear me.&#x201D;
+- P4795: Walter placed his injured hand above the red channel without touching it. &#x201C;We hear down.&#x201D;
+- P4796: &#x201C;Then draw the road. I will hold this end.&#x201D;
+- P4797: Natalie bent close. &#x201C;Aseel, the amulet is there. Katherine has it.&#x201D;
+- P4798: Aseel's image broke around static. &#x201C;Good. Let him choose where to follow.&#x201D;
+- P4804: &#x201C;He is following it,&#x201D; Christian said.
+- P4805: Katherine watched the tiny figure. &#x201C;His face is.&#x201D;
+- P4807: Walter saw it. &#x201C;No. He is already at the pool. The amulet is not leading him. It is leading our attention.&#x201D;
+- P4811: Walter watched the threads. &#x201C;There is a limit.&#x201D;
+- P4812: &#x201C;To what?&#x201D; Natalie asked.
+- P4813: &#x201C;Attention is relation. He can pursue us everywhere weakly or become one thing strongly. Look.&#x201D;
+- P4815: &#x201C;Competing anchors,&#x201D; Christian said.
+- P4816: &#x201C;If he concentrates at the flaming pool,&#x201D; Walter replied, &#x201C;the false rooms thin. If he keeps the House closed around us, his pool-form remains incomplete.&#x201D;
+- P4819: &#x201C;Where are you taking it?&#x201D; Natalie asked.
+- P4820: &#x201C;To the wager's conclusion.&#x201D;
+- P4821: &#x201C;Do you choose that?&#x201D;
+- P4822: Katherine's red reflection answered before the woman did. &#x201C;Her choices ended two thousand years ago.&#x201D;
+- P4823: Katherine looked into the bronze surface and spat upon Paimon's face. &#x201C;Then he has been needlessly anxious ever since.&#x201D;
+- P4827: &#x201C;We need a threshold,&#x201D; Christian said.
+- P4829: &#x201C;I need a road that held one sequence before the House touched it,&#x201D; Walter said. &#x201C;Something I traveled without bending.&#x201D;
+- P4835: &#x201C;Stop,&#x201D; Natalie said.
+- P4836: Walter pressed both ruined hands to the map. &#x201C;If I stop between stops, that may become the only thing I remember.&#x201D;
+- P4839: Walter opened his eyes. &#x201C;I took a bus once.&#x201D;
+- P4841: &#x201C;I no longer know where.&#x201D;
+- P4844: &#x201C;Hours,&#x201D; Walter said. &#x201C;The route will intersect the pool in hours, not days. If the sword arrives late, the Hell end closes.&#x201D;
+- P4847: &#x201C;This is the map's route,&#x201D; Christian said. &#x201C;Not the ward.&#x201D;
+- P4849: Natalie did not tell him the place was unreal. &#x201C;Tell me what you observe.&#x201D;
+- P4850: &#x201C;The exit sign flickers irregularly. The rain isn't repeating. That nurse refused the administrator and he accepted it.&#x201D; Christian gripped the lamp. &#x201C;This may copy a real hospital. The route is wearing it.&#x201D;
+- P4852: &#x201C;Where are you going?&#x201D; Christian called.
+- P4853: Walter looked back from three places at once. &#x201C;Same place you are, unfortunately.&#x201D;
+- P4858: &#x201C;There,&#x201D; she said.
+- P4860: &#x201C;Dominion Earth,&#x201D; she said. &#x201C;The Eternal City.&#x201D;
+- P4861: Christian set Stone's lamp against the wall. &#x201C;Hell. The flaming pool.&#x201D;
+- P4862: Walter's voice came from inside the plaster. &#x201C;Modern Earth. Saint Aldwyn's.&#x201D;
+- P4867: &#x201C;Come,&#x201D; Natalie called to her.
+- P4868: Katherine smiled. &#x201C;This is my house.&#x201D;
+- P4873: &#x201C;Walter!&#x201D;
+- P4876: Walter tore the dagger free. &#x201C;Wayward has hours,&#x201D; he said. &#x201C;Aseel has less.&#x201D;
+
+## Source Chapter 38 CHAPTER THIRTY-SEVEN: THE FELLOWSHIP AND THEIR DECISION
+
+- P4882: The journey north had not been useless. In an abbey archive outside Edinburgh he had found his father's route-poem copied into a later pilgrim book. A marginal note placed its &#x201C;road beneath the moon&#x201D; not in Scotland, as one damaged map implied, but under Saint Aldwyn's in London. The discovery confirmed what the Fellowship had already built and proved that three days of travel had followed an error.
+- P4884: He watched news on his phone. Peter's face appeared between reports of weather and markets, crowned and calm. The Dominion belonged to another Earth, yet its messages had begun entering Modern Earth's broadcasts in bursts no station admitted transmitting. Cult gatherings formed in several cities. The Magisterium called them &#x201C;communities of restored order.&#x201D; The phrase translated easily across worlds.
+- P4889: A uniformed employee waited at the door. &#x201C;Mr. Prince?&#x201D;
+- P4890: &#x201C;An ambitious simplification.&#x201D;
+- P4891: &#x201C;There is a call from Saint Aldwyn's Hospital. They said your sister Amara is in surgery.&#x201D;
+- P4897: &#x201C;The signal crossed,&#x201D; Simon said. &#x201C;Walter aligned it from inside. Then the mirror went red.&#x201D;
+- P4898: &#x201C;Can we open?&#x201D;
+- P4899: &#x201C;When the three intervals meet. Two hours, perhaps less. We need Amara's shard.&#x201D;
+- P4900: &#x201C;Which is inside her leg,&#x201D; Dale said.
+- P4902: &#x201C;Can she be moved?&#x201D; Wayward asked.
+- P4903: &#x201C;Not safely.&#x201D;
+- P4904: &#x201C;Can we bring a clay tile and three clocks into her room?&#x201D;
+- P4905: Dr. Shah looked at him for a long moment. &#x201C;If they are clean, quiet, and not part of a weapon.&#x201D;
+- P4906: The answer was sensible. Wayward bowed. &#x201C;Doctor, I could kiss you for the rarity of your conditions.&#x201D;
+- P4907: &#x201C;Please don't.&#x201D;
+- P4908: &#x201C;A fourth sensible condition.&#x201D;
+- P4911: &#x201C;National security,&#x201D; Vey said. &#x201C;The disturbance beneath the railway has been classified.&#x201D;
+- P4912: Dale read the order. &#x201C;This judge retired last year.&#x201D;
+- P4913: &#x201C;Emergency recall.&#x201D;
+- P4914: &#x201C;This court number belongs to a housing tribunal.&#x201D;
+- P4915: Vey's smile did not change. &#x201C;You are not qualified to interpret it.&#x201D;
+- P4918: &#x201C;May I speak with Amara before transfer?&#x201D; Wayward asked.
+- P4919: &#x201C;She lacks capacity.&#x201D;
+- P4920: From inside the room Amara called, &#x201C;I have enough capacity to hear him lying.&#x201D;
+- P4921: Vey did not turn. &#x201C;Agitation confirms the assessment.&#x201D;
+- P4923: Wayward placed the sword case on the floor and raised his empty hands. &#x201C;Then let us make the matter public.&#x201D;
+- P4924: He gave Simon his phone. &#x201C;Broadcast.&#x201D;
+- P4925: &#x201C;What?&#x201D;
+- P4926: &#x201C;Everything.&#x201D;
+- P4928: Dale stared at him. &#x201C;You have told Paimon where the anchor is.&#x201D;
+- P4929: &#x201C;He sent the order. He knows. Now other people know what he wanted private.&#x201D;
+- P4932: &#x201C;You have lost enough,&#x201D; Paimon said through him. &#x201C;Must every attachment become another duty?&#x201D;
+- P4934: &#x201C;No,&#x201D; he answered. &#x201C;That is why duty must not own the person.&#x201D;
+- P4944: Simon looked at the word and shook his head. &#x201C;If this means we wait for a ray from heaven, I resign.&#x201D;
+- P4945: &#x201C;It means the opposite.&#x201D; Wayward took the Bible from his coat and set it beside the clay, not as a device. &#x201C;Providence is not an alibi by which we rename our preference God's plan. We ask for guidance, then take responsibility for the road we choose.&#x201D;
+- P4946: Dale touched the burned edge of the map in his memory. &#x201C;If the route opens, one person can cross. The others must hold the intervals.&#x201D;
+- P4947: &#x201C;I go,&#x201D; Wayward said.
+- P4948: &#x201C;Because you are the leader?&#x201D; Simon asked.
+- P4949: &#x201C;Because the sword must go and I am the one who has accepted it. If Walter refuses rescue, I bring him back before preserving the plan.&#x201D;
+- P4950: Amara's face was white with pain. &#x201C;And if that strands Christian and Natalie?&#x201D;
+- P4951: &#x201C;Then I will not pretend their danger turns Walter into property.&#x201D;
+- P4959: &#x201C;They know the site,&#x201D; Dale said.
+- P4960: &#x201C;Hold as long as you freely can,&#x201D; Wayward answered.
+- P4961: &#x201C;Do not make that sentence handsome,&#x201D; Amara told him.
+- P4962: He looked at her. &#x201C;I am afraid.&#x201D;
+- P4963: &#x201C;Better.&#x201D;
+
+## Source Chapter 39 CHAPTER THIRTY-EIGHT: WALTER AND THE PRIEST
+
+- P4971: &#x201C;It wants consent,&#x201D; Natalie said from the bridge.
+- P4972: &#x201C;Everything wants consent after arranging the alternatives.&#x201D;
+- P4975: Walter said, &#x201C;I choose the next step. Not the king. Not the bridge.&#x201D;
+- P4979: &#x201C;Walter?&#x201D; the priest asked.
+- P4980: &#x201C;You knew I was coming.&#x201D;
+- P4981: &#x201C;Your sister said you might.&#x201D;
+- P4984: &#x201C;I am going to get help,&#x201D; he said. &#x201C;Stay here. Do not touch the door.&#x201D;
+- P4990: &#x201C;A familiar failure,&#x201D; Paimon said.
+- P4991: Father Michael entered. The memory altered around him. His kindly face tightened into contempt. &#x201C;I listened to your nonsense,&#x201D; he told the child behind the locked door. &#x201C;Worlds bending. Voices. Your sister is right to fear you. You need a psychiatrist, Walter. I cannot help a boy who prefers fantasy to obedience.&#x201D;
+- P4993: &#x201C;Get out,&#x201D; the false priest shouted. &#x201C;Get out and take your madness with you.&#x201D;
+- P4995: &#x201C;Well done, my good and faithful servant,&#x201D; he whispered with poisonous tenderness.
+- P4998: Walter looked at the body. &#x201C;That didn't happen.&#x201D;
+- P4999: &#x201C;You left. How would you know?&#x201D;
+- P5001: Paimon rolled the apple across the desk. &#x201C;Take it, and you may choose what did.&#x201D;
+- P5004: &#x201C;This is not merely comfort,&#x201D; Paimon said. &#x201C;It is correction. The priest should have saved you. Your sister should have trusted you. Your friend should have followed. Say yes to what ought to have been.&#x201D;
+- P5011: &#x201C;I refused this in the window,&#x201D; Walter said. &#x201C;I refused it in the white room. You keep returning it as if repetition will become consent.&#x201D;
+- P5012: &#x201C;You held it. You tasted its order.&#x201D;
+- P5013: &#x201C;And asked whether Nell could refuse me.&#x201D;
+- P5014: &#x201C;She feared you.&#x201D;
+- P5015: &#x201C;Yes.&#x201D; Walter's throat tightened. &#x201C;She was allowed.&#x201D;
+- P5016: The child beside him cried out, not in agreement but betrayal. &#x201C;Then she leaves us.&#x201D;
+- P5017: Walter knelt despite the agony in his hands. &#x201C;Maybe. We live after.&#x201D;
+- P5018: &#x201C;How?&#x201D;
+- P5019: &#x201C;Badly at first.&#x201D;
+- P5025: &#x201C;Walter,&#x201D; he said into absence. &#x201C;I was afraid. I made you bear my fear as if it were judgment. Locking you alone was wrong. I am sorry. I am opening the door.&#x201D;
+- P5028: Paimon struck the desk. &#x201C;A late apology is another demand upon the wounded&#x2014;to forgive the one who slept while the door burned.&#x201D;
+- P5029: &#x201C;Perhaps.&#x201D; Walter held the apple between both ruined hands. &#x201C;But you killed him in your version because repentance ruins your categories.&#x201D;
+- P5030: The false priest's corpse lifted its head. Ship-wrecked Soul spoke through its mouth. &#x201C;Take the apple. No one will be late again.&#x201D;
+- P5032: &#x201C;I want to live,&#x201D; he said.
+- P5034: Walter said it again because Paimon had made death and surrender appear like the only stable alternatives. &#x201C;I want to live even if it remains unfinished. I want tomorrow before I know what it does. I want Nell to be able to leave and Father Michael to be late and myself to be angry without any of us becoming your property.&#x201D;
+- P5037: &#x201C;No.&#x201D;
+- P5045: Aseel's cracked orb rang from the far ledge. &#x201C;You called him whole.&#x201D;
+- P5046: Walter drew the fractured dagger. &#x201C;No. I called his offer by its name. He chose to answer with size.&#x201D;
+
+## Source Chapter 40 CHAPTER THIRTY-NINE: THE CHOICE OF WALTER WORLD-BENDER
+
+- P5056: &#x201C;You are late,&#x201D; Aseel called.
+- P5057: &#x201C;I went to Scotland.&#x201D;
+- P5058: &#x201C;Why?&#x201D;
+- P5059: &#x201C;To improve the quality of my regret.&#x201D;
+- P5066: &#x201C;You wished to lead me to Walter,&#x201D; Paimon said through him. &#x201C;Here he is. Complete your plan.&#x201D;
+- P5067: &#x201C;It is not our plan now,&#x201D; Christian answered.
+- P5068: &#x201C;Then you have fled through worlds to discover hesitation.&#x201D;
+- P5073: Wayward moved toward the bridge, but Aseel caught his sleeve. &#x201C;The route.&#x201D;
+- P5075: &#x201C;I did not come to remain near an entrance,&#x201D; he said.
+- P5076: &#x201C;You came carrying one.&#x201D;
+- P5085: &#x201C;He made his choice,&#x201D; the demon said. &#x201C;So did I. So did you when you came armed.&#x201D;
+- P5091: &#x201C;I see you,&#x201D; he said.
+- P5092: Paimon smiled through Peter's face. &#x201C;Then see what mercy preserves.&#x201D;
+- P5099: &#x201C;You spared the throne,&#x201D; he told Christian. &#x201C;Now defend the weapon.&#x201D;
+- P5101: Natalie moved between them. &#x201C;He is not a weapon.&#x201D;
+- P5102: &#x201C;How recently you learned his name.&#x201D;
+- P5106: &#x201C;Every rescue has scorched someone below your sight,&#x201D; he told her.
+- P5111: Ship-wrecked Soul smiled. &#x201C;Returned to its faithful keeper.&#x201D;
+- P5121: &#x201C;Run,&#x201D; Ship-wrecked Soul said pleasantly.
+- P5128: Dr. Vale spoke from an empty medicine cart rolling over the bridge. &#x201C;Christian, refusing care is the symptom that proves you require it.&#x201D;
+- P5129: Ophelia walked among the soldiers in her red raincoat. &#x201C;Why is Walter's freedom worth more than my life?&#x201D;
+- P5130: Katherine's banquet mirrors floated above the fire. &#x201C;Every dish may restore what you lost. Someone else need only pay.&#x201D;
+- P5134: &#x201C;Treatment only,&#x201D; she said. &#x201C;You may refuse.&#x201D;
+- P5135: Dr. Vale's voice contradicted her through the drawers. &#x201C;Refusal will be recorded as incapacity.&#x201D;
+- P5136: Christian could not know whether Lena was copied from a real person. He accepted the bandage without entering the cart's open door. &#x201C;Help does not own the helped.&#x201D;
+- P5139: The child reached for the amulet. &#x201C;Give me the door. You promised to remember me.&#x201D;
+- P5140: &#x201C;I remember.&#x201D;
+- P5141: &#x201C;Then choose me.&#x201D;
+- P5142: Natalie knelt despite servants closing around them. &#x201C;I cannot prove what part of you is possible and what part is his. I will not call you nothing. I will not make Walter pay for you.&#x201D;
+- P5145: &#x201C;Come home,&#x201D; the counterfeit said. &#x201C;Seal the Great Lothen. Let the strangers fall.&#x201D;
+- P5146: She held the purple cross against the orb. &#x201C;Kayfa gave me permission not to return by a road that required command.&#x201D;
+- P5147: The voice became Paimon's. &#x201C;He will die waiting.&#x201D;
+- P5148: &#x201C;Then he will have lived without owning me.&#x201D;
+- P5153: &#x201C;Be useful, Walter. It is the only prayer they offered honestly.&#x201D;
+- P5156: &#x201C;That is not Nell,&#x201D; he said.
+- P5157: &#x201C;No,&#x201D; Paimon answered through the tune. &#x201C;It is what your memory becomes when truth removes comfort.&#x201D;
+- P5160: &#x201C;Neither throne nor grave,&#x201D; he said.
+- P5164: Simon shouted through the blade from Modern Earth. &#x201C;If you lift it from the groove, we lose the interval!&#x201D;
+- P5170: &#x201C;I promised,&#x201D; Wayward said.
+- P5171: &#x201C;You have made a habit of expensive sentences.&#x201D;
+- P5172: &#x201C;It is hereditary.&#x201D;
+- P5177: &#x201C;Go,&#x201D; Natalie told Walter.
+- P5179: &#x201C;This is not a test. You may take the route. Wayward will go with you. We will not call you back.&#x201D;
+- P5180: Wayward nodded. &#x201C;I can hold it for two people.&#x201D;
+- P5182: &#x201C;I want that,&#x201D; he said.
+- P5183: &#x201C;Then choose it,&#x201D; Christian answered, one hand pressed to the bite in his shoulder.
+- P5188: &#x201C;Mine.&#x201D;
+- P5191: &#x201C;If I leave now,&#x201D; he said, &#x201C;the Hell route closes around them.&#x201D;
+- P5193: &#x201C;If I stay, I may die.&#x201D;
+- P5194: &#x201C;Yes,&#x201D; Wayward said.
+- P5195: &#x201C;I still want to live.&#x201D;
+- P5196: &#x201C;Then do not offer death as the useful part of you,&#x201D; Christian said.
+- P5197: Walter drew the fractured dagger. &#x201C;I can bend the threshold so the exit crosses us instead of requiring us to cross it. I can try to place everyone on a living road. I cannot guarantee destination. I cannot guarantee myself.&#x201D;
+- P5198: &#x201C;Then don't,&#x201D; Natalie said. &#x201C;You have the route.&#x201D;
+- P5199: Walter looked at the open Modern world. &#x201C;This is not because I owe you. It is not because dying would prove I was good. I choose it because I want you alive, I want Aseel alive, and I want myself alive with you afterward, however unlikely the last part is.&#x201D;
+- P5200: He smiled, quick and defensive. &#x201C;I also object to the architecture.&#x201D;
+- P5201: Wayward held out his hand. &#x201C;What do you need?&#x201D;
+- P5202: &#x201C;The sword in the old road. The orb on the Hell end. The lamp at the boundary. The amulet released when I say. No one improvises a sacrifice.&#x201D;
+- P5203: Aseel crossed to the final ledge stone and pressed her orb into a natural hollow. &#x201C;If I leave this point, the Hell end falls.&#x201D;
+- P5204: &#x201C;Then you remain until the cut passes,&#x201D; Walter said. &#x201C;Not forever.&#x201D;
+- P5210: &#x201C;When I cut,&#x201D; he said, &#x201C;run because you choose the road&#x2014;not because I have made you move.&#x201D;
+
+## Source Chapter 41 CHAPTER FORTY: THE TRUE FACE OF THE DEMON
+
+- P5220: &#x201C;Hold,&#x201D; Wayward said.
+- P5221: Walter spat blood onto the bridge. &#x201C;I had planned to juggle it.&#x201D;
+- P5227: &#x201C;I AM PAIMON, THE DREADFUL KING OF HELL!&#x201D;
+- P5231: &#x201C;Very good,&#x201D; he gasped. &#x201C;We had been confused.&#x201D;
+- P5236: &#x201C;The chest,&#x201D; Christian called. &#x201C;The host is the anchor.&#x201D;
+- P5243: &#x201C;Your senses were violated,&#x201D; Dr. Vale's voice said from within it. &#x201C;Therefore love cannot be trusted.&#x201D;
+- P5250: &#x201C;You do not get to make him disposable through me,&#x201D; he said.
+- P5253: Wayward shouted from below, &#x201C;Is this how you treat your guests, Paimon?&#x201D;
+- P5256: &#x201C;Prince,&#x201D; Paimon said. &#x201C;Still making grief perform.&#x201D;
+- P5257: &#x201C;Not today.&#x201D;
+- P5263: &#x201C;Run,&#x201D; he whispered.
+- P5270: &#x201C;Move!&#x201D; Aseel called.
+- P5279: &#x201C;The amulet is pulling,&#x201D; she told Walter.
+- P5280: He could not lift his head. &#x201C;Do not let it steer.&#x201D;
+- P5281: &#x201C;If I release it, we lose the city anchor.&#x201D;
+- P5282: &#x201C;No. We lose your control of the city anchor.&#x201D;
+- P5287: &#x201C;I relinquish the route,&#x201D; she said. Not to Paimon. Not to chance. &#x201C;I will not choose another person's place for them.&#x201D;
+- P5292: &#x201C;Now!&#x201D; Walter shouted.
+- P5295: Aseel took the purple cross in both hands and chose to hold the Hell-side orb though escape receded from her. &#x201C;This is my act,&#x201D; she said. &#x201C;No king, no city, no lover compels it.&#x201D;
+- P5305: &#x201C;You cannot win,&#x201D; Paimon said.
+- P5306: &#x201C;A suspiciously frequent announcement.&#x201D;
+- P5307: &#x201C;Every world ends.&#x201D;
+- P5308: &#x201C;Not by becoming yours.&#x201D;
+- P5314: &#x201C;I want to live,&#x201D; he repeated.
+- P5315: The Scourge heard and laughed. &#x201C;Then release them.&#x201D;
+- P5316: Walter's arms shook. &#x201C;You misunderstand the sentence.&#x201D;
+- P5317: Christian moved beside him, barely upright. &#x201C;Tell me what to do.&#x201D;
+- P5318: &#x201C;When the gold road opens, take it. Do not pull me. I am attached to the cut.&#x201D;
+- P5319: &#x201C;We are not leaving you.&#x201D;
+- P5320: &#x201C;That is a feeling. I require an action.&#x201D; Walter coughed blood. &#x201C;Keep the host clear of the sword. Let me choose my own attempt.&#x201D;
+- P5321: Christian looked at the cage within Paimon's ribs. &#x201C;I will.&#x201D;
+- P5322: Natalie knelt on Walter's other side. &#x201C;Can your attempt include coming with us?&#x201D;
+- P5323: &#x201C;That is why it is difficult.&#x201D;
+- P5327: &#x201C;Together?&#x201D; he asked.
+- P5328: &#x201C;By choice,&#x201D; she answered.
+- P5338: Aseel spoke through the cracked orb. &#x201C;Walter. The Hell end is yours to release.&#x201D;
+- P5339: He heard permission in the command-shaped words. &#x201C;Not yet.&#x201D;
+- P5349: &#x201C;Help us remain what You made,&#x201D; he said.
+- P5367: &#x201C;Somewhere living,&#x201D; he said.
+- P5377: &#x201C;Wayward,&#x201D; Bard said. The signal broke around the name. &#x201C;I am alive. Do not&#x2014;&#x201D;
+- P5381: &#x201C;Did we win?&#x201D; Simon asked.
+- P5382: Wayward tested his dislocated shoulder and looked at Bard's endangered face in the shard. &#x201C;We interrupted something.&#x201D;
+- P5388: &#x201C;Is he dead?&#x201D; the woman asked.
+- P5392: &#x201C;No,&#x201D; Caiaphas said. &#x201C;The king lives.&#x201D;
+- P5404: &#x201C;Where is Aseel?&#x201D;
+- P5405: Natalie could not soften the truth. &#x201C;Alive when the road closed. In Hell, near the flaming pool. She held the orb so we could cross.&#x201D;
+- P5407: &#x201C;Then she is alive until I know otherwise,&#x201D; he said.
+- P5417: &#x201C;Seal every path,&#x201D; she said. &#x201C;Now. We were visible.&#x201D;
+- P5418: &#x201C;For one breath.&#x201D;
+- P5419: &#x201C;Long enough for an aircraft to see towers.&#x201D;
+- P5421: Kayfa examined the black scar. It followed the maintenance relation stolen from Aseel's memory. &#x201C;Closing the paths will not erase what he knows.&#x201D;
+- P5422: &#x201C;Opening them will give him more.&#x201D;
+- P5423: &#x201C;Yes.&#x201D;
+- P5424: Noura looked at him, almost angry that he had not made disagreement easier. &#x201C;Then what do you propose?&#x201D;
+- P5425: &#x201C;Close the damaged western approaches until we rebuild them. Keep the eastern pilgrim path under guard. Prepare a Hell-retrieval study for Aseel. Continue searching for Walter. Move the children from the visible towers. Tell the city why.&#x201D;
+- P5426: &#x201C;Parliament may call Aseel lost.&#x201D;
+- P5427: &#x201C;Parliament may use whatever word permits it to file grief. I will not extinguish the eastern lamp.&#x201D;
+- P5428: &#x201C;Because you love her?&#x201D;
+- P5429: &#x201C;Yes. Also because the orb relation remains. Affection does not disqualify evidence any more than fear qualifies it.&#x201D;
+- P5430: Noura walked to the nearest mirror. In its cracked backing she could see the river where Christian and Natalie had arrived. &#x201C;If Aseel returns with Paimon behind her?&#x201D;
+- P5431: &#x201C;We let the city decide with the facts then available. We do not let a future danger make her disposable now.&#x201D;
+- P5444: &#x201C;I am still here,&#x201D; she said.
+- P5448: &#x201C;They reached your city. You did not.&#x201D;
+- P5449: Aseel tore a strip from her sleeve and reinforced the binding below her right knee. &#x201C;An observation at last.&#x201D;
+- P5450: &#x201C;Kayfa will close every path. He will call caution wisdom and grief duty. You have purchased strangers with the trust of your own people.&#x201D;
+- P5453: &#x201C;If he closes the road,&#x201D; Aseel said, &#x201C;he will answer for that choice. If I opened it wrongly, I will answer for mine. You do not become sovereign merely because responsibility hurts.&#x201D;
+- P5458: The leading Orc laughed. &#x201C;Still guarding a piece of glass?&#x201D;
+- P5459: &#x201C;No,&#x201D; Aseel said. &#x201C;A freely kept promise.&#x201D;
+- P5466: &#x201C;Kayfa has not slept,&#x201D; she said.
+- P5467: &#x201C;Neither have you.&#x201D;
+- P5468: &#x201C;I have made several excellent attempts.&#x201D;
+- P5470: Christian looked at the city. &#x201C;In the false house, we had a whole life. Papers. Neighbors. A child. Every argument already solved.&#x201D;
+- P5471: &#x201C;It was unbearable.&#x201D;
+- P5472: &#x201C;Some of it was lovely.&#x201D;
+- P5473: &#x201C;That was why it worked.&#x201D;
+- P5474: He touched the bandage over his shoulder. &#x201C;I cannot promise I will know what is real every time.&#x201D;
+- P5475: &#x201C;I cannot promise I will stop wanting to decide before anyone can stop me.&#x201D;
+- P5476: &#x201C;That is not a proposal.&#x201D;
+- P5477: Natalie turned toward him. &#x201C;Were you proposing?&#x201D;
+- P5479: &#x201C;I am asking whether you will marry me,&#x201D; he said. &#x201C;Not today. Not because the struggle is over. Not because a wedding will make either of us safe or whole. I want to make a promise in public and spend whatever life we have learning how to keep it without owning you.&#x201D;
+- P5480: Natalie's eyes filled. &#x201C;That is an inconveniently specific proposal.&#x201D;
+- P5481: &#x201C;Wayward has influenced me.&#x201D;
+- P5482: &#x201C;A grave condition.&#x201D;
+- P5484: &#x201C;Yes,&#x201D; she said. &#x201C;No completed future. No promise that pain becomes meaningful because we endure it. We choose the next faithful thing, and then the next.&#x201D;
+- P5486: &#x201C;I thought home was the place nothing could reach,&#x201D; he said.
+- P5487: Natalie shook her head. &#x201C;A prison can promise that.&#x201D;
+- P5488: &#x201C;Then what is home?&#x201D;
+- P5490: &#x201C;You are my home.&#x201D;
+
+

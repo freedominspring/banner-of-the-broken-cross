@@ -1,0 +1,212 @@
+#mobile-controls {
+  position: fixed; inset: 0; z-index: 90; pointer-events: none; user-select: none; -webkit-user-select: none;
+  --touch-scale: 1; --touch-opacity: .72; --edge: 12px; --gap: 8px;
+  --safe-top: max(env(safe-area-inset-top), var(--mobile-safe-top, 0px));
+  --safe-bottom: max(env(safe-area-inset-bottom), var(--mobile-safe-bottom, 0px));
+  --safe-left: max(env(safe-area-inset-left), var(--mobile-safe-left, 0px));
+  --safe-right: max(env(safe-area-inset-right), var(--mobile-safe-right, 0px));
+  /* Physical hit rectangles, no visual scale. Reserve three combat rows and Menu/Map. */
+  --unit: clamp(44px, min(calc(48px * var(--touch-scale)), calc((100dvh - var(--safe-top) - var(--safe-bottom) - 48px) / 4)), 70px);
+  --stick-size: clamp(80px, min(calc(124px * var(--touch-scale)), calc(100dvh - var(--safe-top) - var(--safe-bottom) - 2 * var(--unit) - 4 * var(--gap) - 2 * var(--edge))), 180px);
+  --thumb-size: clamp(30px, calc(46px * var(--touch-scale)), 62px);
+}
+#mobile-controls, #mobile-controls * { box-sizing: border-box; }
+#mobile-controls[hidden] { display: none !important; }
+#mobile-controls.minimized > :not(.mobile-touch-toggle) { display: none !important; }
+.mobile-touch-toggle {
+  position: absolute; top: calc(var(--edge) + var(--safe-top)); left: 50%; transform: translateX(-50%);
+  min-width: 44px; min-height: 44px; max-width: calc(100dvw - var(--safe-left) - var(--safe-right) - 2 * var(--edge));
+  padding: 6px 10px; pointer-events: auto; touch-action: none; border: 1px solid #d8ba75; border-radius: 8px;
+  font: 600 12px Georgia,serif; color: #fff2cf; background: #15100ce8;
+}
+.mobile-touch-toggle[hidden] { display: none !important; }
+.mobile-button {
+  --column: 0; --row: 0; position: absolute; pointer-events: auto; touch-action: none;
+  width: var(--unit); height: var(--unit); min-width: 44px; min-height: 44px;
+  right: calc(var(--edge) + var(--safe-right) + var(--column) * (var(--unit) + var(--gap)));
+  bottom: calc(var(--edge) + var(--safe-bottom) + var(--row) * (var(--unit) + var(--gap)));
+  border: 1px solid #d8ba75; border-radius: 50%; color: #fff2cf; background: rgba(21,16,12,.55);
+  font: 600 12px Georgia,serif; opacity: var(--touch-opacity); text-shadow: 0 1px 2px #000;
+  padding: 4px; box-shadow: 0 1px 5px #0008;
+}
+.mobile-button.held { background: rgba(151,101,28,.8); opacity: 1; }
+.mobile-button.attack { --column: 1; --row: 1; border-width: 2px; }
+.mobile-button.heavy { --column: 2; --row: 1; }
+.mobile-button.dodge { --column: 0; --row: 1; }
+.mobile-button.jump { --column: 0; --row: 2; }
+.mobile-button.block { --column: 3; --row: 2; }
+.mobile-button.interact { --column: 1; --row: 2; width: calc(2 * var(--unit) + var(--gap)); border-radius: 12px; }
+.mobile-button.ability1 { --column: 3; }.mobile-button.ability2 { --column: 2; }
+.mobile-button.ultimate { --column: 1; }.mobile-button.lock, .mobile-button.reload { --column: 3; --row: 1; }
+.mobile-button[hidden] { display: none; }
+.mobile-button.use { --column: 0; }
+.mobile-button.weapon, .mobile-button.more, .mobile-button.sprint {
+  right: auto; left: calc(var(--edge) + var(--safe-left)); border-radius: 10px;
+}
+.mobile-button.more { left: calc(var(--edge) + var(--safe-left) + var(--unit) + var(--gap)); }
+.mobile-button.sprint { bottom: calc(var(--edge) + var(--safe-bottom) + var(--unit) + 2 * var(--gap) + var(--stick-size)); }
+.mobile-button.pause, .mobile-button.map { top: calc(var(--edge) + var(--safe-top)); bottom: auto; border-radius: 8px; }
+.mobile-button.map { --column: 1; }
+.mobile-stick {
+  position: absolute; left: calc(var(--edge) + var(--safe-left));
+  bottom: calc(var(--edge) + var(--safe-bottom) + var(--unit) + var(--gap));
+  width: var(--stick-size); height: var(--stick-size); border: 2px solid #dcc59070; border-radius: 50%;
+  background: #0003; opacity: var(--touch-opacity); pointer-events: none;
+}
+.mobile-thumb {
+  position: absolute; left: calc(50% - var(--thumb-size) / 2); top: calc(50% - var(--thumb-size) / 2);
+  width: var(--thumb-size); height: var(--thumb-size); border: 1px solid #e9d6a7; border-radius: 50%; background: #ccb27465;
+}
+/* Mirror positions only. Floating origins and thumb motion remain in screen coordinates. */
+#mobile-controls.left-handed > .mobile-button {
+  right: auto; left: calc(var(--edge) + var(--safe-left) + var(--column) * (var(--unit) + var(--gap)));
+}
+#mobile-controls.left-handed > .mobile-button.weapon,
+#mobile-controls.left-handed > .mobile-button.more,
+#mobile-controls.left-handed > .mobile-button.sprint { left: auto; right: calc(var(--edge) + var(--safe-right)); }
+#mobile-controls.left-handed > .mobile-button.more { right: calc(var(--edge) + var(--safe-right) + var(--unit) + var(--gap)); }
+#mobile-controls.left-handed .mobile-stick { left: auto; right: calc(var(--edge) + var(--safe-right)); }
+.mobile-extras {
+  --extra-unit: max(44px, min(var(--unit), calc((100dvh - var(--safe-top) - var(--safe-bottom) - var(--unit) - 4 * var(--edge) - 2 * var(--gap) - 18px) / 3)));
+  position: absolute; left: 50%; top: calc(var(--safe-top) + 2 * var(--edge) + var(--unit)); transform: translateX(-50%);
+  display: grid; grid-template-columns: repeat(3, minmax(68px, var(--unit))); gap: var(--gap); padding: 8px;
+  max-height: calc(100dvh - var(--safe-top) - var(--safe-bottom) - var(--unit) - 4 * var(--edge)); overflow-y: auto;
+  background: #090705ed; border: 1px solid #9e8143; border-radius: 12px; pointer-events: auto; touch-action: pan-y;
+}
+.mobile-extras[hidden] { display: none; }
+.mobile-button.extra { position: relative; inset: auto; width: 100%; height: var(--extra-unit); border-radius: 8px; }
+#mobile-controls.expanded > .mobile-button:not(.pause):not(.map):not(.more),
+#mobile-controls.expanded .mobile-stick { display: none; }
+#mobile-controls[data-context=archive] > .mobile-button:not(.interact):not(.pause):not(.sprint) { display: none; }
+
+/* Android places the two sticks in opposite corners and groups actions around each thumb. */
+#mobile-controls.android-dual-stick {
+  --edge: clamp(8px, 2.6dvh, 14px);
+  --gap: clamp(5px, 1.8dvh, 9px);
+  --left-edge: calc(var(--safe-left) + var(--edge));
+  --right-edge: calc(var(--safe-right) + var(--edge));
+  --top-edge: calc(var(--safe-top) + var(--edge));
+  --bottom-edge: calc(var(--safe-bottom) + var(--edge));
+  --usable-w: calc(100dvw - var(--left-edge) - var(--right-edge));
+  --usable-h: calc(100dvh - var(--safe-top) - var(--safe-bottom));
+  --unit: clamp(44px, min(calc(51px * var(--touch-scale)), calc((var(--usable-h) - 80px) / 4)), 64px);
+  --stick-size: clamp(76px, min(calc(116px * var(--touch-scale)), calc(var(--usable-h) * .36), calc((var(--usable-w) - 4 * var(--unit) - 5 * var(--gap)) / 2)), 148px);
+  --thumb-size: calc(var(--stick-size) * .41);
+  --step: calc(var(--unit) + var(--gap));
+  --primary: calc(var(--unit) + 12px);
+  --inside-stick: calc(var(--stick-size) + var(--gap));
+  --above-stick: calc(max(var(--stick-size), 2 * var(--unit) + var(--gap)) + var(--gap));
+}
+#mobile-controls.android-dual-stick .mobile-button {
+  padding: 3px;
+  border: 1px solid #bba787;
+  background: linear-gradient(#382e24, #1d1713);
+  color: #fff1d9;
+  font: 650 clamp(10px, calc(var(--unit) * .23), 14px)/1.05 system-ui, sans-serif;
+  text-shadow: 0 1px 2px #120900;
+  box-shadow: inset 0 1px 0 #fff2, 0 2px 6px #0009;
+}
+#mobile-controls.android-dual-stick > .mobile-button {
+  --tx: 0px; --ty: 0px;
+  inset: auto calc(var(--right-edge) + var(--tx)) calc(var(--bottom-edge) + var(--ty)) auto;
+}
+#mobile-controls.android-dual-stick.left-handed > .mobile-button {
+  right: auto; left: calc(var(--left-edge) + var(--tx));
+}
+#mobile-controls.android-dual-stick > :is(.sprint, .weapon, .more, .ability1, .ability2, .ultimate, .use) {
+  right: auto; left: calc(var(--left-edge) + var(--tx));
+}
+#mobile-controls.android-dual-stick.left-handed > :is(.sprint, .weapon, .more, .ability1, .ability2, .ultimate, .use) {
+  left: auto; right: calc(var(--right-edge) + var(--tx));
+}
+#mobile-controls.android-dual-stick .mobile-button.held {
+  border-color: #ffe2a1; background: #835321; opacity: 1;
+  box-shadow: inset 0 1px 5px #2a150c, 0 0 0 2px #ffe2a155;
+}
+#mobile-controls.android-dual-stick .mobile-button:focus-visible,
+#mobile-controls.android-dual-stick .mobile-touch-toggle:focus-visible { outline: 2px solid #ffe2a1; outline-offset: 2px; }
+
+/* Attack and aim sit above Look; jump, dodge and defensive actions flank it. */
+#mobile-controls.android-dual-stick > .mobile-button.attack {
+  --ty: var(--above-stick);
+  width: var(--primary); height: var(--primary);
+  border: 2px solid #e6c386;
+  background: linear-gradient(#704623, #3b2419);
+  font-size: clamp(12px, calc(var(--unit) * .26), 16px);
+}
+#mobile-controls.android-dual-stick > .mobile-button.attack.held { background: #a56b2b; }
+#mobile-controls.android-dual-stick > .mobile-button.heavy {
+  --tx: calc(var(--primary) + var(--gap)); --ty: var(--above-stick);
+}
+#mobile-controls.android-dual-stick > .mobile-button.interact {
+  --tx: calc(var(--primary) + var(--step) + var(--gap)); --ty: var(--above-stick);
+  width: max(64px, calc(var(--unit) * 1.38)); border-radius: 14px;
+}
+#mobile-controls.android-dual-stick > .mobile-button.dodge { --tx: var(--inside-stick); }
+#mobile-controls.android-dual-stick > .mobile-button.jump { --tx: calc(var(--inside-stick) + var(--step)); }
+#mobile-controls.android-dual-stick > :is(.mobile-button.lock, .mobile-button.reload) { --tx: var(--inside-stick); --ty: var(--step); }
+#mobile-controls.android-dual-stick > .mobile-button.block { --tx: calc(var(--inside-stick) + var(--step)); --ty: var(--step); }
+#mobile-controls.android-dual-stick > :is(.mobile-button.dodge, .mobile-button.jump, .mobile-button.block, .mobile-button.lock) { border-color: #b6b7a5; }
+#mobile-controls.android-dual-stick > .mobile-button.reload { border-color: #dfb773; }
+#mobile-controls.android-dual-stick[data-context=archive] > .mobile-button.interact { --tx: 0px; }
+
+/* Movement-side actions leave the central viewport clear. */
+#mobile-controls.android-dual-stick > :is(.mobile-button.more, .mobile-button.sprint, .mobile-button.weapon) { --ty: var(--above-stick); }
+#mobile-controls.android-dual-stick > .mobile-button.sprint { --tx: var(--step); }
+#mobile-controls.android-dual-stick[data-context=archive] > .mobile-button.sprint { --tx: 0px; }
+#mobile-controls.android-dual-stick > .mobile-button.weapon { --tx: calc(2 * var(--step)); }
+#mobile-controls.android-dual-stick > :is(.mobile-button.ability1, .mobile-button.ultimate) { --tx: var(--inside-stick); }
+#mobile-controls.android-dual-stick > :is(.mobile-button.ability2, .mobile-button.use) { --tx: calc(var(--inside-stick) + var(--step)); }
+#mobile-controls.android-dual-stick > :is(.mobile-button.ultimate, .mobile-button.use) { --ty: var(--step); }
+#mobile-controls.android-dual-stick > :is(.mobile-button.ability1, .mobile-button.ability2, .mobile-button.ultimate) { border-color: #b2a1c0; }
+#mobile-controls.android-dual-stick > .mobile-button.ultimate { font-size: clamp(9px, calc(var(--unit) * .205), 13px); }
+#mobile-controls.android-dual-stick > :is(.mobile-button.pause, .mobile-button.map) { top: var(--top-edge); bottom: auto; }
+#mobile-controls.android-dual-stick > .mobile-button.map { --tx: var(--step); }
+#mobile-controls.android-dual-stick .mobile-touch-toggle {
+  font-family: system-ui, sans-serif; color: #fff1d9; border-color: #bba787; background: #251c15ef;
+}
+#mobile-controls.android-dual-stick .mobile-extras {
+  grid-template-columns: repeat(3, minmax(65px, var(--unit)));
+  background: #17120ff5; border-color: #ae9470; box-shadow: 0 4px 16px #0008;
+}
+#mobile-controls.android-dual-stick .mobile-extras .mobile-button { opacity: 1; }
+
+#mobile-controls.android-dual-stick > :is(.mobile-stick, .mobile-look-stick) {
+  position: absolute; bottom: var(--bottom-edge); pointer-events: none;
+  width: var(--stick-size); height: var(--stick-size);
+  border: 2px solid #cbb58f; border-radius: 50%;
+  background: radial-gradient(circle, #241a1166 8%, #15100ae0 96%);
+  opacity: var(--touch-opacity);
+  box-shadow: inset 0 0 0 4px #1a110b88, 0 2px 8px #0009;
+}
+#mobile-controls.android-dual-stick > .mobile-stick,
+#mobile-controls.android-dual-stick.left-handed > .mobile-look-stick { left: var(--left-edge); right: auto; }
+#mobile-controls.android-dual-stick > .mobile-look-stick,
+#mobile-controls.android-dual-stick.left-handed > .mobile-stick { left: auto; right: var(--right-edge); }
+#mobile-controls.android-dual-stick > .mobile-look-stick { border-color: #b8bec1; }
+#mobile-controls.android-dual-stick > :is(.mobile-stick, .mobile-look-stick)::after {
+  content: 'Move'; position: absolute; left: 0; right: 0; bottom: 7%; text-align: center;
+  color: #fff1d9; text-shadow: 0 1px 2px #000;
+  font: 700 clamp(9px, calc(var(--stick-size) * .095), 12px)/1 system-ui, sans-serif;
+}
+#mobile-controls.android-dual-stick > .mobile-look-stick::after { content: 'Look'; color: #e0e9ef; }
+#mobile-controls.android-dual-stick :is(.mobile-thumb, .mobile-look-thumb) {
+  position: absolute; left: calc(50% - var(--thumb-size) / 2); top: calc(50% - var(--thumb-size) / 2);
+  width: var(--thumb-size); height: var(--thumb-size); border: 1px solid #ecce95; border-radius: 50%;
+  background: radial-gradient(circle, #c9a264d9, #7a542ed9);
+  box-shadow: inset 0 0 0 4px #35201070, 0 2px 5px #0008;
+}
+#mobile-controls.android-dual-stick .mobile-look-thumb {
+  border-color: #dce5e9; background: radial-gradient(circle, #a9bac3d9, #4a5963db);
+  box-shadow: inset 0 0 0 4px #202d3970, 0 2px 5px #0008;
+}
+#mobile-controls.android-dual-stick > :is(.mobile-stick, .mobile-look-stick).engaged { opacity: min(1, calc(var(--touch-opacity) + .18)); }
+#mobile-controls.android-dual-stick.expanded > .mobile-look-stick { display: none; }
+
+.barbelo-android body { overscroll-behavior: none; }
+.barbelo-android .bh-panel { max-height: calc(100dvh - 12px); padding: 10px !important; }
+.barbelo-android .bh-body { touch-action: pan-y; }.barbelo-android .bh-row { min-height: 44px; }
+.barbelo-android .bh-tabs { overflow-x: auto; flex-wrap: nowrap; touch-action: pan-x; }
+.barbelo-android .bh-tab { min-width: 44px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.mobile-menu-back { font: 600 16px Georgia,serif; color: #ecd8ab; background: #291b10; border: 1px solid #a88849; border-radius: 8px; padding: 10px 22px; min-height: 44px; cursor: pointer; margin-left: 12px; }
+@media(max-height:450px) { .barbelo-android .bh-title { font-size: 22px; }.barbelo-android .bc-content { max-height: 82dvh; overflow-y: auto; }.barbelo-android .bc-footer { font-size: 12px; } }

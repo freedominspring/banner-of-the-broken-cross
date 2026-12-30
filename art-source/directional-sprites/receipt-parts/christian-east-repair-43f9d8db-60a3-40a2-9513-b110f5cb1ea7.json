@@ -1,0 +1,16 @@
+{
+  "receipt": {
+    "id": "christian-east-repair",
+    "character": "christian",
+    "source": "generated-images/exec-43f9d8db-60a3-40a2-9513-b110f5cb1ea7.png",
+    "asset": "art-source/directional-sprites/generated/christian-east-repair-43f9d8db-60a3-40a2-9513-b110f5cb1ea7.png",
+    "selected": false,
+    "reviewStatus": "pending",
+    "prompt": "Use case: identity-preserve. Correct a missing/wrong DIRECTION in a production sprite atlas. Input1 is the exact painted character atlas: Brown-haired bearded muscular laborer in rough brown open work coat with rolled sleeves, gray shirt, charcoal trousers and dark heavy boots, orange trim. Sword sheathed. Keep that exact face, age, clothing, colors, body proportions and painterly early-2000s console fantasy style. Input2 is ONLY a grey neutral mannequin pose/direction layout guide, never the final body/design. Paint a BRAND NEW single horizontal animation strip with EXACTLY TEN full-body sprites, ONE row, transparent RGBA background. Wide landscape format. Same 120-pixel-tall body scale (excluding transparent padding) as Input1 subjects. All ten cells have generous transparent gutters, no text/labels/grid/background/floor/shadows. This strip is exclusively E/right profile: EVERY sprite must face this same direction. Show the RIGHT profile, nose points RIGHT, right-facing one-eye side view. Never left-facing. Columns1-2 relaxed idle breathing; columns3-8 SIX different consecutive natural in-place WALK poses: first-footcontact, weightsettle, passingstep, opposite-footcontact, weightsettle, passingstep, bent knees and opposing natural arm swing. Columns9-10 peaceful talking gestures, handbeginningopen then gentlyexplaining. Hands stay unarmed, no combat. All ten separate full-body characters at same scale/feet baseline, no clipping, no duplicate poses, no anatomy/clothing changes. Preserve painted detail, use actual rotated new artwork, not mirrored old views."
+  },
+  "repair": {
+    "direction": "E/right profile",
+    "rows": 1,
+    "columns": 10
+  }
+}
