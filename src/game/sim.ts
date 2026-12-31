@@ -2,6 +2,7 @@
 import { newSetPiece, stepSetPiece, setPieceRoundStart, setPieceRoundEnd, type SetPieceId } from './setpieces';
 import { onPlayerKill } from './talents';
 import { isRecruitKit, recruitDamageMod } from './recruits';
+import { BattleTally } from './battle-tally';
 import { hordeEnemyId, noteHordeKill, type HordeEnemyId, type HordeKillBreakdown, type HordeKillCredit } from './horde-kills';
 import type { HordeRunReceipt } from './horde-run-receipt';
 import { giveConsumable } from './belt';
@@ -129,6 +130,8 @@ export class Sim {
   /** Last direct hit; active burns retain their separate Actor.burnOwner. */
   damageOwners = new Map<Entity, RewardOwner>();
   silverEarned: Partial<Record<HeroId, number>> = {};
+  readonly battleTally = new BattleTally();
+  practiceForms = false;
   readonly hordeKills: HordeKillBreakdown = {};
   hordeReceipt?: Pick<HordeRunReceipt, 'startWave' | 'finishWave' | 'earnValor'>;
   extractionBonusPreview?: () => { xp: number; silver: number };
@@ -993,6 +996,7 @@ export class Sim {
     }
     let hordeKill: Extract<SimEvent, { t: 'enemyDeath' }>['hordeKill'];
     if (eligible) {
+      this.battleTally.record(owner, source, hit?.playerTrap);
       if (!this.arena.campaignCell) {
         const id = hordeEnemyId(en);
         // Explicit player traps share an environmental damage source with ambient kills.

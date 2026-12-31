@@ -102,3 +102,10 @@ actual audio checks. No non-commercial audiobook voice samples are reused.
 - Freesound sources were taken from the public HQ preview of each CC0 sound (the same recording, 128 kbps MP3). The license of each was verified on its sound page at download time (2026-10-03).
 - OpenGameArt and Kenney licenses were verified on each asset page and, where present, in the bundled License/README file. One OpenGameArt pack whose page said CC0 but whose bundled file said CC BY 3.0 (Tabasco "gunshot-sounds") was **not** used.
 - Full per-file provenance (source file, author, license URL, loudness) is in `audio-manifest.json`. Rebuild with `tools/audio/build_audio.py`.
+
+## v0.33.15 interface effects
+
+The files under `ui/bbc_*` are original effects generated with OpenAI Sound for this game.
+The coin, gear, page, strike, learning, tally and seal sounds use edited, gain-matched
+foley. Each cue ships in Ogg Vorbis and MP3. The three tally ticks are pitch variants
+of the same mechanical click. Asset license classification is OWN.

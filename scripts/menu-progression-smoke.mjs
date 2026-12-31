@@ -9,7 +9,7 @@ const browser = await chromium.launch({ headless: true, channel: process.platfor
   args: ['--use-angle=swiftshader', '--enable-webgl', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 let checks = 0; const errors = []; const pass = name => { checks++; console.log('PASS ' + name); };
 try {
-  const page = await browser.newPage({ viewport: { width: 1280, height: 720 } }); page.setDefaultTimeout(60000);
+  const page = await browser.newPage({ viewport: { width: 1280, height: 720 }, reducedMotion: 'reduce' }); page.setDefaultTimeout(60000);
   page.on('pageerror', e => { errors.push(e.message); console.error('BROWSER ERROR', e.message); });
   await page.addInitScript(() => {
     const pad = { id: 'Xbox Wireless Controller', connected: true, index: 0, axes: [0, 0, 0, 0],
@@ -20,15 +20,32 @@ try {
   const count = () => page.locator('.menu, #map-overlay, .coop-picker').count();
   const one = async id => { await page.waitForSelector(id); assert.equal(await count(), 1); };
   const none = async () => { await page.waitForFunction(() => !document.querySelector('.menu, #map-overlay, .coop-picker')); };
+  const equip = async name => {
+    await page.locator('.inventory-tile').filter({ hasText: name }).click();
+    await page.locator(`[data-label="Equip ${name}"]`).click();
+    assert.equal(await page.locator('.inventory-tile[aria-pressed="true"] strong').textContent(), name);
+  };
+  const closeAfterEquip = async () => {
+    // Back leaves the item actions first, then dismisses the inventory.
+    await page.keyboard.press('Backspace'); await one('#character-inventory');
+    assert.equal(await page.locator('.inventory-tile:focus').getAttribute('aria-pressed'), 'true');
+    await page.keyboard.press('Backspace'); await none();
+  };
   const ready = async key => {
     await page.waitForFunction(key => !!window[key], key);
-    if (key === '__hub') await page.evaluate(() => {
-      // Software GL can monopolize CPU while the full roster is decoding.
-      // Render the unchanged real world once sprites are ready; no game logic,
-      // input, art, load requests or post-load rendering is replaced.
-      const g = window.__hub, render = g.renderer.render.bind(g.renderer);
-      g.renderer.render = (...args) => { if (g.sprites.ready) return render(...args); };
-    });
+    await page.evaluate(key => {
+      // Software GL can monopolize the CPU. Draw the actual world once the
+      // sprites are ready and reuse that frame behind a paused DOM menu.
+      // Keep input, simulation, sprite loading and the UI frame loop live.
+      const g = window[key], render = g.renderer.render.bind(g.renderer);
+      let drawn = false;
+      g.renderer.render = (...args) => {
+        if (!g.sprites.ready || (drawn && (g.menuOpen || g.paused))) return;
+        const result = render(...args);
+        drawn = true;
+        return result;
+      };
+    }, key);
     await page.waitForFunction(key => window[key]?.sprites.ready && window[key].sprites.draws.length > 0, key, { timeout: 240000 });
   };
   const tapPad = async (index, observed) => {
@@ -54,9 +71,9 @@ try {
   for (let i = 0; i < 6; i++) { await page.keyboard.press('KeyP'); await one('#hub-menu'); await page.keyboard.press('KeyP'); await none(); }
   pass('Hub pause repeated open/close never stacks');
   await page.keyboard.press('KeyO'); await one('#character-inventory'); assert.equal(await page.locator('.bh-tab.on').textContent(), 'Spellbook');
-  assert.ok((await page.locator('.character-summary').textContent()).includes('37 Silver'));
+  assert.ok((await page.locator('.character-summary').textContent()).includes('37 Horde Silver'));
   await page.screenshot({ path: `${out}/spellbook.png`, animations: 'disabled' }); await page.keyboard.press('Backspace'); await none();
-  await page.keyboard.press('KeyL'); await one('#profile-menu'); assert.ok((await page.locator('.profile-summary').textContent()).includes('1500 Gold'));
+  await page.keyboard.press('KeyL'); await one('#profile-menu'); assert.ok((await page.locator('.profile-summary').textContent()).includes('1,500 Gold'));
   await page.locator('[data-tab="Shared Inventory"]').click(); const shared = await page.locator('#profile-menu .bh-body').textContent();
   assert.ok(shared.includes('Shared Test Gloves')); assert.ok(!shared.includes('Christian Test Gloves') && !shared.includes('Natalie Test Gloves'));
   assert.ok(shared.includes('Owner: Player Profile'));
@@ -79,7 +96,7 @@ try {
   assert.ok(ledger.includes('unlimited Archive bank') && ledger.includes('Owner: Christian Ehrlichman') && !ledger.includes('Natalie Test Gloves') && ledger.includes('Owner: Player Profile'));
   await page.locator('[data-id="withdraw-c-item"]').click(); await page.locator('[data-id="withdraw-shared-item"]').click();
   await page.locator('[data-tab="Horde carry"]').click();
-  assert.ok((await page.locator('#station-kit .bh-body').textContent()).includes('2 / 8 carried items'));
+  assert.ok((await page.locator('#station-kit .bh-body').textContent()).includes('2 / 1070 carried items'));
   assert.deepEqual(await page.evaluate(() => ({ bank: window.__barbelo.profile.stash.map(i => i.uid), carry: window.__barbelo.profile.inventory.horde.christian.items.map(i => ({ uid: i.uid, owner: i.owner })) })),
     { bank: ['n-item'], carry: [{ uid: 'c-item', owner: 'christian' }, { uid: 'shared-item', owner: 'christian' }] });
   await page.keyboard.press('Backspace'); await none();
@@ -104,9 +121,9 @@ try {
   pass('Fresh controller Start closes pause without an immediate reopen');
   await page.keyboard.press('KeyI'); await one('#character-inventory'); const body = await page.locator('#character-inventory .bh-body').textContent();
   assert.ok(body.includes('Christian Test Gloves') && body.includes('Shared Test Gloves') && !body.includes('Natalie Test Gloves'));
-  assert.ok(body.includes('Owner: Christian Ehrlichman') && body.includes('2 / 8 carried items'));
+  assert.ok(body.includes('Owner: Christian Ehrlichman') && body.includes('2 / 1,070 carried items'));
   const time = await page.evaluate(() => window.__game.sim.time); await page.waitForTimeout(300); assert.equal(await page.evaluate(() => window.__game.sim.time), time);
-  await page.locator('[data-label="Equip Christian Test Gloves"]').click();
+  await equip('Christian Test Gloves');
   assert.equal(await page.evaluate(() => window.__barbelo.profile.equipped.christian.hands), 'c-item');
   pass('Gameplay inventory pauses simulation and respects character ownership');
   await page.locator('[data-tab="Spellbook"]').click(); await page.locator('[data-id="spell-main-christian:alternate"]').click();
@@ -143,25 +160,25 @@ try {
   await page.keyboard.press('KeyI'); await one('#character-inventory'); await page.locator('[data-tab="Purse / Shop"]').click();
   await page.locator('[data-label="Buy Reinforced Work Wraps · 20 Silver"]').click();
   assert.equal(await page.evaluate(() => window.__barbelo.profile.heroes.christian.silver), 7);
-  await page.locator('[data-tab="Inventory"]').click(); await page.locator('[data-label="Equip Reinforced Work Wraps"]').click();
+  await page.locator('[data-tab="Inventory"]').click(); await equip('Reinforced Work Wraps');
   const purchased = await page.evaluate(() => window.__game.sim.pack.find(i => i.name === 'Reinforced Work Wraps').uid);
   assert.equal(await page.evaluate(() => window.__game.sim.pack.length), 3);
   assert.equal(await page.evaluate(() => window.__barbelo.profile.equipped.christian.hands), purchased);
   pass('Real Horde quartermaster pays the earning hero and equipped purchases remain counted in carry');
-  await page.keyboard.press('Backspace'); await none();
+  await closeAfterEquip();
   await page.evaluate(() => { const s = window.__game.sim; window.__barbelo.profile.heroes.christian.silver = 100; for (let i = s.pack.length; i < s.packMax; i++) s.bankLoot({ uid: `smoke-found-${i}`, name: `Found ${i}`, owner: 'christian', slot: 'body', rarity: 'common', ilvl: 1, affixes: [], level: 0, rerolls: 0 }); s.bankLoot({ uid: 'smoke-overflow', name: 'Full carry drop', owner: 'christian', slot: 'body', rarity: 'common', ilvl: 1, affixes: [], level: 0, rerolls: 0 }); });
   await page.keyboard.press('KeyI'); await one('#character-inventory'); await page.locator('[data-tab="Purse / Shop"]').click();
   assert.ok((await page.locator('[data-label="Buy Reinforced Work Wraps · 20 Silver"]').getAttribute('class')).includes('disabled'));
   assert.equal(await page.evaluate(() => window.__barbelo.profile.heroes.christian.silver), 100);
   const bounded = await page.evaluate(() => { const s = window.__game.sim; return { count: s.pack.length, salvage: s.salvaged, ground: s.world.query('pickup').filter(e => s.world.get(e, 'pickup').item?.uid === 'smoke-overflow').length }; });
-  assert.deepEqual(bounded, { count: 8, salvage: 0, ground: 1 });
+  assert.deepEqual(bounded, { count: 1070, salvage: 0, ground: 1 });
   await page.keyboard.press('Backspace'); await none();
   await page.evaluate(() => window.__game.sim.finish('dead')); await one('#results');
   const banked = await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('barbelo.profile')); return { bank: p.stash.map(i => i.uid).sort(), carry: p.inventory.horde, receipts: p.inventory.receipts, equipped: p.equipped.christian.hands }; });
-  assert.equal(banked.bank.length, 9); assert.equal(new Set(banked.bank).size, 9); assert.deepEqual(banked.carry, {}); assert.equal(banked.equipped, purchased);
+  assert.equal(banked.bank.length, 1071); assert.equal(new Set(banked.bank).size, 1071); assert.deepEqual(banked.carry, {}); assert.equal(banked.equipped, purchased);
   await page.evaluate(() => window.__game.sim.finish('dead'));
   assert.deepEqual(await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('barbelo.profile')); return { bank: p.stash.map(i => i.uid).sort(), carry: p.inventory.horde, receipts: p.inventory.receipts, equipped: p.equipped.christian.hands }; }), banked);
-  pass('Full carry leaves its owner’s drop in the world; death banks all eight items and equipped gear exactly once');
+  pass('Full carry leaves its owner’s drop in the world; death banks the full rank-eight carry and equipped gear exactly once');
   // Reload via real access menus; this script owns an isolated Playwright
   // context and its disposable slot zero, never the desktop user's saves.
   async function loadCampaign(start) {
@@ -174,10 +191,11 @@ try {
   const unrelated = await page.evaluate(() => ({ gold: window.__barbelo.profile.silver, horde: window.__barbelo.profile.heroes.bard.silver, bank: window.__barbelo.profile.stash.map(i => i.uid).sort() }));
   await page.keyboard.press('KeyI'); await one('#character-inventory'); await page.locator('[data-tab="Purse / Shop"]').click();
   assert.equal(await page.locator('[data-id="silver-exchange-10"]').count(), 0);
-  await page.locator('[data-label="Buy Reinforced Work Wraps · 20 Silver"]').click(); await page.locator('[data-tab="Inventory"]').click(); await page.locator('[data-label="Equip Reinforced Work Wraps"]').click();
-  assert.equal(await page.locator('[data-label="Equip Christian Test Gloves"]').count(), 0);
+  await page.locator('[data-label="Buy Reinforced Work Wraps · 20 Silver"]').click(); await page.locator('[data-tab="Inventory"]').click();
+  await equip('Reinforced Work Wraps');
+  assert.equal(await page.locator('.inventory-tile').filter({ hasText: 'Christian Test Gloves' }).count(), 0);
   assert.deepEqual(await page.evaluate(() => ({ gold: window.__barbelo.profile.silver, horde: window.__barbelo.profile.heroes.bard.silver, bank: window.__barbelo.profile.stash.map(i => i.uid).sort() })), unrelated);
-  await page.keyboard.press('Backspace'); await none();
+  await closeAfterEquip();
   const checkpoint = await page.evaluate(() => { const s = window.__game.sim; s.advanceStory(); s.saveCheckpoint(); const p = s.rewards.profile; return { scene: s.storySceneIndex, beat: s.storyBeatIndex, equipped: p.inventory.campaign.bard.equipped.hands, silver: p.inventory.campaign.bard.silver }; });
   await loadCampaign('continue');
   assert.deepEqual(await page.evaluate(() => { const s = window.__game.sim, p = s.rewards.profile; return { scene: s.storySceneIndex, beat: s.storyBeatIndex, equipped: p.inventory.campaign.bard.equipped.hands, silver: p.inventory.campaign.bard.silver }; }), checkpoint);

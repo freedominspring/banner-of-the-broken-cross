@@ -102,11 +102,13 @@ export class AudioDirector {
         break; }
       case 'roundStart': this.p(ev.special ? 'round.special' : 'round.start'); this.a.duck('music', 8, 2.5); this.setMusic(ev.special === 'masked_eight' ? 'boss' : 'combat'); break;
       case 'roundEnd': this.p('round.end'); this.setMusic('calm'); break;
+      case 'silver': if (ev.amount > 0) this.p('ui.silver'); break;
+      case 'loot': this.p('ui.loot'); break;
       case 'valor': if (ev.amount >= 50) this.p('valor.gain'); break;
       case 'purchase': this.p('buy.purchase'); if (/Temper|Tempered|Lothen-Lit|Storm/.test(ev.what)) this.p('font.temper'); if (sim.arena.doors.some(d => d.name === ev.what)) this.p('door.unlock'); break;
       case 'denied': this.p('buy.denied'); break;
       case 'door': this.p(ev.open ? 'door.open.' + ev.material : 'door.slam'); break;
-      case 'message': this.p(ev.kind === 'big' ? 'ui.notify.big' : 'ui.notify'); break;
+      case 'message': this.p(ev.cue ?? (ev.kind === 'big' ? 'ui.notify.big' : 'ui.notify')); break;
       case 'tier': this.p(ev.tier > 0 ? 'combat.tier.up' : 'combat.tier.reset'); break;
       case 'explosion': this.p('combat.explosion', { x: ev.x, y: 0.5, z: ev.z }); break;
       case 'finisher': if (!ev.riposte) this.p('melee.finisher'); break;

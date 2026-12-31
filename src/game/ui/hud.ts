@@ -103,7 +103,7 @@ export class Hud {
       case 'valor': {
         if (ev.amount <= 0 || this.campaign) break;
         const payoff = ev.reason === 'parry' ? 'Parry' : ev.reason === 'guard' ? 'Guard break' : ev.reason === 'weak' ? 'Weak point' : '';
-        this.floats.push({ x: ev.x, y: 2.4, z: ev.z, text: `${payoff ? `${payoff} ` : ''}+${ev.amount}`, color: payoff ? '#ffe08a' : '#e8b45a', t: 0, size: 18, vy: .9 });
+        this.floats.push({ x: ev.x, y: 2.4, z: ev.z, text: `${payoff ? `${payoff} ` : ''}+${ev.amount} Valor`, color: payoff ? '#c5f7ff' : '#90dded', t: 0, size: 18, vy: .9 });
         break;
       }
       case 'hurt': {

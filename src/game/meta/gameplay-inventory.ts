@@ -361,6 +361,21 @@ export class GameplayInventory {
       if (mode === 'magic' || mode === 'gun' && gunSurvives || mode === 'melee' && (meleeSlot < 0 || meleeSurvives)) player.mode = mode;
     }
   }
+  /** A write can fail after changing the held slots of more than one weapon.
+   * Preserve live selections for every hero sharing the profile. */
+  private snapshotWeaponSelection(profile: Profile) {
+    const equipmentBefore = HERO_IDS.map(h => ({ equipment: profile.equipped[h], slots: { ...profile.equipped[h] } }));
+    const weaponsBefore = allOwnedItems(profile).filter(it => it.weapon).map(item => ({ item, owner: item.owner, weapon: { ...item.weapon! } }));
+    const playersBefore = [...this.weaponPlayers].filter(([, p]) => p.profile === profile).map(([player]) => ({ player, state: { spoils: player.spoils, mode: player.mode, lastRanged: player.lastRanged, gunSlot: player.gunSlot, meleeSlot: player.meleeSlot } }));
+    return () => {
+      for (const { equipment, slots } of equipmentBefore) { for (const slot of Object.keys(equipment) as (keyof typeof equipment)[]) delete equipment[slot]; Object.assign(equipment, slots); }
+      for (const { item, weapon, owner } of weaponsBefore) {
+        item.weapon = weapon;
+        if (owner === undefined) delete item.owner; else item.owner = owner;
+      }
+      for (const saved of playersBefore) Object.assign(saved.player, saved.state);
+    };
+  }
   /** Validate before snapshotting: a rejected transfer must not mutate gear or
    * attach a stale menu to a replacement run/profile. */
   transferBankItem(profile: Profile, hero: HeroId, uid: string, direction: 'withdraw' | 'deposit', runId: string | undefined): TransferResult {
@@ -376,9 +391,7 @@ export class GameplayInventory {
     if (item.owner && item.owner !== hero || direction === 'withdraw' && item.hero && item.hero !== hero) return { ok: false, reason: 'wrong-owner' };
     if (direction === 'withdraw' && carry.items.length >= carryCapacity(profile)) return { ok: false, reason: 'full' };
     const bankBefore = [...profile.stash], carryBefore = [...carry.items], ownerBefore = item.owner;
-    const equipmentBefore = HERO_IDS.map(h => ({ equipment: profile.equipped[h], slots: { ...profile.equipped[h] } }));
-    const weaponsBefore = Object.values(profile.inventory.horde).flatMap(c => c?.items ?? []).map(it => ({ item: it, weapon: it.weapon && structuredClone(it.weapon) }));
-    const playersBefore = [...this.weaponPlayers].filter(([, p]) => p.profile === profile).map(([player]) => ({ player, state: { spoils: player.spoils, mode: player.mode, lastRanged: player.lastRanged, gunSlot: player.gunSlot, meleeSlot: player.meleeSlot } }));
+    const restoreWeapons = this.snapshotWeaponSelection(profile);
     this.weaponTransactions.add(participant!);
     try {
       this.syncWeapons(profile);
@@ -391,30 +404,39 @@ export class GameplayInventory {
     } catch (error) {
       profile.stash.splice(0, profile.stash.length, ...bankBefore); carry.items.splice(0, carry.items.length, ...carryBefore);
       if (ownerBefore === undefined) delete item.owner; else item.owner = ownerBefore;
-      for (const { equipment, slots } of equipmentBefore) { for (const slot of Object.keys(equipment) as (keyof typeof equipment)[]) delete equipment[slot]; Object.assign(equipment, slots); }
-      for (const saved of weaponsBefore) { if (saved.weapon) saved.item.weapon = saved.weapon; else delete saved.item.weapon; }
-      for (const saved of playersBefore) Object.assign(saved.player, saved.state);
+      restoreWeapons();
       throw error;
     } finally { this.weaponTransactions.delete(participant!); }
   }
-  equipWeapon(profile: Profile, hero: HeroId, uid: string, slot: 0 | 1) {
+  private changeWeapon(profile: Profile, hero: HeroId, uid: string, slot?: 0 | 1) {
     if (this.campaign || this.training || this.finished) return false;
     const participant = this.participants.get(this.key(profile, hero));
-    if (!participant || participant.profile !== profile || !this.activeCarry(participant)) return false;
-    this.syncWeapons(profile);
-    if (!equipCharacterWeapon(profile, hero, uid, slot, this.context(profile, hero))) return false;
-    this.refreshWeaponSelection(profile, hero); this.save(profile); return true;
+    if (!participant || participant.profile !== profile || this.weaponTransactions.has(participant)) return false;
+    const item = this.activeCarry(participant)?.items.find(it => it.uid === uid);
+    if (!item?.weapon) return false;
+    const restore = this.snapshotWeaponSelection(profile);
+    this.weaponTransactions.add(participant);
+    try {
+      this.syncWeapons(profile);
+      if (slot === undefined) {
+        delete item.weapon.heldSlot;
+        if (profile.equipped[hero].attunement === uid) delete profile.equipped[hero].attunement;
+      } else if (!equipCharacterWeapon(profile, hero, uid, slot, this.context(profile, hero))) {
+        restore(); return false;
+      }
+      this.refreshWeaponSelection(profile, slot === undefined ? undefined : hero);
+      this.save(profile);
+      return true;
+    } catch (error) {
+      restore();
+      throw error;
+    } finally { this.weaponTransactions.delete(participant); }
+  }
+  equipWeapon(profile: Profile, hero: HeroId, uid: string, slot: 0 | 1) {
+    return this.changeWeapon(profile, hero, uid, slot);
   }
   unequipWeapon(profile: Profile, hero: HeroId, uid: string) {
-    if (this.campaign || this.training || this.finished) return false;
-    const participant = this.participants.get(this.key(profile, hero));
-    if (!participant || participant.profile !== profile || !this.activeCarry(participant)) return false;
-    this.syncWeapons(profile);
-    const item = this.participants.get(this.key(profile, hero))?.session?.items.find(it => it.uid === uid);
-    if (!item?.weapon) return false;
-    delete item.weapon.heldSlot;
-    if (profile.equipped[hero].attunement === uid) delete profile.equipped[hero].attunement;
-    this.refreshWeaponSelection(profile); this.save(profile); return true;
+    return this.changeWeapon(profile, hero, uid);
   }
   receiveWeapon = (request: WeaponPickupRequest): InventoryPickupResult => {
     // Authored Campaign and training weapons are temporary runtime props.

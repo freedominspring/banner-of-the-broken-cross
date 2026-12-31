@@ -1,15 +1,25 @@
 {
   "product": "Banner of the Broken Cross",
-  "version": "0.33.14",
-  "sourceTag": "v0.33.14",
-  "sourceCommit": "655b5461a0f2364a0204443c357aac54f5ddece5",
-  "tagObject": "ecf9b8d3e1ea0c8d6b895f7e23ce8d269138fe10",
+  "version": "0.33.15",
+  "sourceTag": "v0.33.15",
   "platforms": [
-    "Windows",
+    "Browser",
     "Android"
   ],
-  "excludedTrackedFiles": [
-    "AGENTS.md"
-  ],
-  "publicSnapshot": "Export of the game revision listed above. This source has the same runtime and build version, with portable build defaults and private records removed. The public Git tree uses Git LFS for the Blender project. Both Windows downloads include the full Blender file."
+  "publicSnapshot": "Use the annotated Git tag to resolve this revision. GitHub source archives may contain a Git LFS pointer for the editable Blender project. The previous private export is recorded below for provenance.",
+  "baseExport": {
+    "product": "Banner of the Broken Cross",
+    "version": "0.33.14",
+    "sourceTag": "v0.33.14",
+    "sourceCommit": "655b5461a0f2364a0204443c357aac54f5ddece5",
+    "tagObject": "ecf9b8d3e1ea0c8d6b895f7e23ce8d269138fe10",
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "excludedTrackedFiles": [
+      "AGENTS.md"
+    ],
+    "publicSnapshot": "Export of the game revision listed above. This source has the same runtime and build version, with portable build defaults and private records removed. The public Git tree uses Git LFS for the Blender project. Both Windows downloads include the full Blender file."
+  }
 }

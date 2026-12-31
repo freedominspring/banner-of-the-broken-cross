@@ -5,10 +5,31 @@ import { newProfile } from '../src/game/meta/save';
 import { rollItem, RARITY_ORDER } from '../src/game/meta/loot';
 import { sellItem, sellPrice, price, vendorStock, buyItem, listItem, marketTick, hubTime, DAILY_CAP, vendorMaxRarity, canSell } from '../src/game/meta/market';
 import { bankRun } from '../src/game/meta/rewards';
+import { auctionQuote } from '../src/game/meta/market';
+import { sellCharacterItem, characterSaleValue, exchangeSilver } from '../src/game/meta/character-inventory';
 import { grantCharacterXp } from '../src/game/meta/progression';
 import { recolorPixels, SKINS, skinUnlocked } from '../src/game/meta/skins';
 const prof = (rank = 5) => { const p = newProfile(); p.rank = rank; return p; };
 describe('Copy Hall Exchange', () => {
+  it('protects Mythic equipment from both vendors and sells it at a positive auction price', () => {
+    const p = prof(40), item = rollItem(new Rng(44), 50, { rank: 40, exactRarity: 'mythic' });
+    p.silver = 100000; item.owner = 'christian'; p.stash.push(item);
+    expect(sellPrice(p, item)).toBe(0); expect(sellItem(p, item.uid)).toBe(0);
+    expect(characterSaleValue(p, 'christian', item)).toBe(0);
+    expect(sellCharacterItem(p, 'christian', item.uid, true)).toBe(false);
+    for (const ask of [0, 0.1, NaN, Infinity, Number.MAX_SAFE_INTEGER + 1]) expect(listItem(p, item.uid, ask)).toBe(false);
+    expect(p.stash).toEqual([item]); expect(p.silver).toBe(100000);
+    const { ask, fee, payout } = auctionQuote(p, item);
+    expect(ask).toBeGreaterThan(1); expect(listItem(p, item.uid, ask)).toBe(true);
+    expect(p.silver).toBe(100000 - fee);
+    for (let i = 0; i < 500 && p.market.listings.length; ++i) if (marketTick(p).sold.length) break;
+    expect(p.silver).toBe(100000 - fee + payout);
+  });
+  it('rejects an exchange that would round away Gold', () => {
+    const p = prof(); p.heroes.christian.silver = 45; p.silver = Number.MAX_SAFE_INTEGER;
+    expect(exchangeSilver(p, 'christian', 10)).toBe(false);
+    expect(p.heroes.christian.silver).toBe(45); expect(p.silver).toBe(Number.MAX_SAFE_INTEGER);
+  });
   it('vendors buy at price and pay 25% (35% at Rank 30); selling gluts demand, ticks recover it', () => {
     const p = prof(5); const it = rollItem(new Rng(1), 20, { min: 'rare', slot: 'body' }); p.stash.push(it);
     const full = price(p, it); expect(sellPrice(p, it)).toBe(Math.round(full * 0.25)); const p30 = prof(30); expect(sellPrice(p30, it)).toBe(Math.round(price(p30, it) * 0.35));

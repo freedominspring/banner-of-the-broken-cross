@@ -1,5 +1,7 @@
 import type { AudioEngine } from '../../engine/audio';
 import { PAD } from '../../engine/input/actions';
+import { bindingLabel } from '../../engine/input/glyphs';
+import { padTypeOf } from './theme';
 import { HEROES, HERO_IDS, STARTER_IDS, type HeroId } from '../data/heroes';
 import { chooseHordeFirearms, createProfileInSlot, hordeFirearmRule, loadSaveSlots, type HordeFirearmsRule, type Profile } from '../meta/save';
 import { HORDE_COOP_STANDARD_GUEST, HORDE_RULE_OPTIONS, HORDE_RULE_SCOPE, hordeCoopDenial } from './horde-firearms-choice';
@@ -116,10 +118,13 @@ class PadPicker {
     this.options.forEach((o, i) => { const row = document.createElement('div'); Object.assign(row.style, { padding: '13px 16px', margin: '7px 0', border: i === this.selected ? '1px solid #e1b86a' : '1px solid rgba(168,134,88,.28)', background: i === this.selected ? 'rgba(168,134,88,.22)' : 'rgba(0,0,0,.2)', opacity: o.enabled ? '1' : '.42' });
       const label = document.createElement('div'); label.textContent = `${i === this.selected ? '▶ ' : ''}${o.label}`; label.style.fontSize = '18px'; label.style.color = i === this.selected ? '#ffe3a4' : '#efe4ca';
       const detail = document.createElement('div'); detail.textContent = o.detail; detail.style.marginTop = '4px'; detail.style.fontSize = '13px'; detail.style.color = '#a9a092'; row.append(label, detail); this.list.append(row); });
-    this.footer.textContent = 'D-pad / left stick: navigate   A: confirm   B / P / Backspace: back';
+    const padType = padTypeOf(this.pad()?.id ?? '');
+    const button = (index: number) => bindingLabel({ type: 'padButton', index }, padType);
+    this.footer.textContent = `D-pad / left stick to navigate · ${button(PAD.A)} to confirm · ${button(PAD.B)} / P / Backspace to go back`;
     const back = document.createElement('button'); back.type = 'button'; back.textContent = 'Back';
     Object.assign(back.style, { marginLeft: '12px', minWidth: '72px', minHeight: '44px', cursor: 'pointer' });
     back.onclick = event => { event.stopPropagation(); this.back(); }; this.footer.append(back);
+    this.list.children[this.selected]?.scrollIntoView({ block: 'nearest' });
   }
   close() { if (this.closed) return; this.closed = true; this.finish(null); window.removeEventListener('keydown', this.onBack, true); this.root.remove(); }
 }

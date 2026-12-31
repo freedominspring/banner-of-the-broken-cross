@@ -183,7 +183,7 @@ export type SimEvent =
   | { t: 'purchase'; what: string; cost: number }
   | { t: 'denied'; reason: string; companionSlot?: number }
   | { t: 'door'; id: string; name: string; material: 'wood' | 'stone' | 'gate'; open: boolean }
-  | { t: 'message'; text: string; kind?: 'info' | 'warn' | 'big' }
+  | { t: 'message'; text: string; cue?: 'ui.form'; kind?: 'info' | 'warn' | 'big' }
   | { t: 'tier'; tier: number }
   | { t: 'explosion'; x: number; z: number; r: number; color: [number, number, number] }
   | { t: 'finisher'; x: number; z: number; riposte?: boolean; companionSlot?: number }

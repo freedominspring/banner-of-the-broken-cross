@@ -1,8 +1,8 @@
 # Banner of the Broken Cross
 
-**v0.33.14 · Windows and Android alpha**
+**v0.33.15 · Browser and Android alpha**
 
-[Get the game](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.14) · [Patch notes](CHANGELOG.md) · [Developer guide](docs/development.md) · [Coding agents](docs/agent-guide.md) · [Contributing](CONTRIBUTING.md) · [Sharing terms](COPYRIGHT-AND-SHARING.txt)
+[Get the game](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.15) · [Patch notes](CHANGELOG.md) · [Developer guide](docs/development.md) · [Coding agents](docs/agent-guide.md) · [Contributing](CONTRIBUTING.md) · [Sharing terms](COPYRIGHT-AND-SHARING.txt)
 
 Play through three story missions or defend the Library of Barbelo in endless Horde mode. The game shares a TypeScript and WebGL2 engine across Windows and Android.
 
@@ -12,11 +12,13 @@ Play through three story missions or defend the Library of Barbelo in endless Ho
 
 ## Downloads
 
-Choose the Android APK, the Windows Setup ZIP for a managed installation, or the portable Windows ZIP for itch.io. Each Windows ZIP has two parts. Follow the instructions on the release page to join the matching parts and verify the file before extracting it. Both ZIPs include the complete developer source. The automatically generated GitHub source archives are for developers and may contain an LFS pointer in place of the Blender library.
+Export your profile before updating. Choose the signed Android APK or extract the browser ZIP and follow `START-HERE.txt`. Windows users can launch the browser edition with `start-browser.cmd`. Browser saves belong to that browser profile and local address. Use profile export and import to move saves between editions.
+
+The [v0.33.14 Windows release](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.14) has the previous native Setup and itch.io packages. The automatically generated GitHub source archives are for developers and may contain an LFS pointer in place of the Blender library.
 
 ## Work on the game
 
-Start with the [v0.33.14 developer and AI handoff](HANDOFF.md) for project setup, test commands, release provenance and the remaining frame timing investigation.
+Start with the [developer handoff](HANDOFF.md) for project setup, test commands, release provenance and the remaining frame timing investigation.
 
 Start with [Contributing](CONTRIBUTING.md) for the first local run and [the code map](docs/development.md) for gameplay, saves, performance and debugging. [Coding agents](docs/agent-guide.md) have a short checklist with tests by change. See [Windows development](docs/windows-development.md) or [Android development](docs/android-development.md) for the native targets.
 

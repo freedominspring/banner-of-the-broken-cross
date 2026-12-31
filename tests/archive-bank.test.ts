@@ -3,6 +3,7 @@ import { openStation, type StationCtx } from '../src/game/hub/stations';
 import { newProfile } from '../src/game/meta/save';
 import { beginHordeRun, campaignInventory, hordeCarryItems, grantCampaignItem } from '../src/game/meta/character-inventory';
 import { carryCapacity } from '../src/game/meta/carry-capacity';
+import { createWeaponItem } from '../src/game/meta/carried-weapons';
 import type { Item as Gear } from '../src/game/meta/loot';
 import type { Item, MenuOpts } from '../src/game/ui/menu';
 
@@ -21,6 +22,23 @@ function station(profile = newProfile()) {
 }
 const action = (items: Item[], id: string) => items.find(it => it.kind === 'button' && it.id === id) as Extract<Item, { kind: 'button' }>;
 describe('Archive Kit Chest bank and carry controls', () => {
+  it('offers both held slots for a melee weapon and keeps firearms banked until the match', () => {
+    const p = newProfile(), staff = createWeaponItem('pilgrim_staff', 'christian', { uid: 'staff' })!;
+    p.stash.push(staff, createWeaponItem('service_pistol', 'christian', { uid: 'pistol' })!,
+      gear('token', { slot: 'attunement', owner: 'christian' }));
+    const { tab } = station(p);
+    const gun = action(tab('Stash'), 'withdraw-pistol');
+    expect(gun.disabled).toBe(true); gun.action();
+    for (const id of ['token', 'staff']) action(tab('Stash'), 'withdraw-' + id).action();
+    expect(hordeCarryItems(p, 'christian').map(it => it.uid)).toEqual(['token', 'staff']);
+    action(tab('Horde carry'), 'carry-equip-token').action();
+    expect(action(tab('Horde carry'), 'carry-equip-staff')).toBeUndefined();
+    for (const slot of [0, 1]) {
+      action(tab('Horde carry'), 'carry-hold-staff-' + slot).action();
+      expect(staff.weapon!.heldSlot).toBe(slot);
+      expect(p.equipped.christian.attunement).toBe('token');
+    }
+  });
   it('withdraws, equips and deposits owned items with a real capacity guard, even from stale buttons', () => {
     const p = newProfile(), capacity = carryCapacity(p);
     const carry = beginHordeRun(p, 'christian', { withdraw: [] });

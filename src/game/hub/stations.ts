@@ -4,6 +4,7 @@ import { canCommission, orderCommission, commissionSlots, COMMISSION_FEES, COMMI
 import { MenuPanel, type Item, type Tab } from '../ui/menu';
 import type { AudioEngine } from '../../engine/audio';
 import { HEROES, HERO_IDS, STARTER_IDS, type HeroId } from '../data/heroes';
+import { isFirearm } from '../data/weapons';
 import type { Profile } from '../meta/save';
 import { openProfileExport } from '../ui/profile-export';
 import { hordeFirearmRule } from '../meta/save';
@@ -11,7 +12,8 @@ import { openProfileImport } from '../ui/profile-import';
 import { hordeRulePrompt, hordeRuleStatus } from '../ui/horde-firearms-choice';
 import { RECRUITS, UNLOCKS, wardenXpToNext, masteryXpToNext, masteryCap, masterySkillTiers, forgeMaxLevel, isUnlocked, hordeRewardMultiplier, hordeDifficultyGold } from '../meta/progression';
 import { RARITIES, EQUIP_SLOTS, slotOf, affixText, nextGearUpgrade, upgradeMul, upgradeCost, rerollCost, rerollAffix, salvageYield, UNIQUES, type Item as Gear, type EquipSlot } from '../meta/loot';
-import { VENDORS, BELT_GOODS, vendorStock, buyItem, sellItem, sellPrice, price, listItem, cancelListing, canSell, canAuction, buyBelt, unequip, demandOf } from '../meta/market';
+import { VENDORS, BELT_GOODS, vendorStock, buyItem, sellItem, sellPrice, price, auctionQuote, listItem, cancelListing, canSell, canAuction, buyBelt, unequip, demandOf } from '../meta/market';
+import { artIcon, gearIcon, skillIcon, supplyIcon } from '../ui/ability-icons';
 import { nodesFor, branchNames, canBuy, ARTS, canBuyArt, respecCost, nodeById } from '../meta/skills';
 import { ATTRIBUTE_CHOICES, retrainAttributes } from '../meta/end-level-progression';
 import { skinsFor, skinUnlocked } from '../meta/skins';
@@ -25,8 +27,9 @@ import { careerHordeKills, LB_BOARDS, view as lbView } from '../meta/leaderboard
 import { hordeKillRows } from '../horde-kills';
 import { companionSlots, DUO_STRIKES } from '../companions';
 import { OMENS, omenTiers, sanitizeOmens, omenMul } from '../meta/omens';
-import { campaignSaleWarning, HORDE_SILVER_RESERVE, surplusHordeSilver, hordeGoods, buyHordeItem, archiveWeaponServices, serviceArchiveWeapon, planHordeCarry, characterItems, modeInventories, archiveBankItems, hordeCarryItems, hordeCarryCapacity, beginHordeRun, withdrawArchiveItem, depositHordeItem, equipCharacterItem } from '../meta/character-inventory';
-import { itemOwner, ownershipGuide, saveSilverExchange } from '../ui/ownership';
+import { campaignSaleWarning, hordeGoods, buyHordeItem, archiveWeaponServices, serviceArchiveWeapon, planHordeCarry, characterItems, modeInventories, archiveBankItems, hordeCarryItems, hordeCarryCapacity, beginHordeRun, withdrawArchiveItem, depositHordeItem, equipCharacterItem, equipCharacterWeapon } from '../meta/character-inventory';
+import { itemOwner, ownershipGuide, saveSilverExchange, allSilverButtons, surplusButton } from '../ui/ownership';
+import { saveMarketAction } from '../ui/character-transactions';
 import { commitMenuTransaction, type MenuSave } from '../ui/menu-save';
 import { artShopPreview, gearShopPreview, gearUpgradePreview, archiveWeaponTemperPreview } from '../shop-previews';
 export interface StationCtx {
@@ -36,7 +39,7 @@ export interface StationCtx {
   setMenu?(panel: MenuPanel): void;
   replace(p: Profile, slot: number): void;
 }
-const gearLabel = (it: Gear) => `${it.name}${it.level ? ` +${it.level}` : ''} · ${RARITIES[it.rarity].name} · ${itemOwner(it)}`;
+const gearLabel = (it: Gear) => `${it.name}${it.level ? ` +${it.level}` : ''} · ${RARITIES[it.rarity].name} · ${itemOwner(it)}${it.weapon?.heldSlot !== undefined ? ` · Held ${it.weapon.heldSlot + 1}` : ''}`;
 const gearHint = (it: Gear) => [`${it.slot} · ilvl ${it.ilvl}`, ...it.affixes.map(a => affixText(a, it.level)), ...(it.unique ? [UNIQUES.find(u => u.id === it.unique)?.text ?? ''] : [])].join(' · ');
 const carryPreview = (items: readonly Gear[]) => {
   const held = items.filter(item => item.weapon?.heldSlot !== undefined);
@@ -53,22 +56,54 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
   const p = c.profile; let m: MenuPanel | null = null; const self = () => m; recruitsSeen = p.recruits;
   modeInventories(p);
   if (!STARTER_IDS.includes(heroSel) && !p.recruits.includes(heroSel)) heroSel = 'christian';
-  let pendingRemoval: { item: Gear; perform: () => boolean | void } | null = null;
-  const guardRemoval = (item: Gear, perform: () => boolean | void) => { if (!campaignSaleWarning(item)) { perform(); return; } pendingRemoval = { item, perform }; };
+  let pendingRemoval: Gear | undefined;
+  // Keep Cancel under the original selection. A held controller button must
+  // never confirm the sale or destruction of a Mythic on refresh.
+  const guardRemoval = (item: Gear, button: Extract<Item, { kind: 'button' }>): Item[] => {
+    const warning = campaignSaleWarning(item) ?? (item.rarity === 'mythic' ? 'Mythic equipment · check before giving up this item.' : '');
+    if (!warning) return [button];
+    if (pendingRemoval !== item) return [{ ...button, action: () => {
+      if (!button.disabled && p.stash.includes(item)) { pendingRemoval = item; m?.refresh(); }
+    } }];
+    return [
+      { kind: 'button', label: `Keep ${item.name}`, hint: warning, action: () => { pendingRemoval = undefined; m?.refresh(); } },
+      { ...button, label: `Confirm · ${button.label}`, action: () => {
+        if (pendingRemoval !== item || !p.stash.includes(item) || button.disabled) return;
+        pendingRemoval = undefined; button.action();
+      } },
+    ];
+  };
+  const costPreview = (amount: number, currency: 'profile Gold' | 'Horde Silver' = 'profile Gold') => {
+    const balance = currency === 'profile Gold' ? p.silver : p.heroes[heroSel].silver;
+    return balance < amount ? `Need ${amount - balance} more ${currency}` : `${currency} · ${balance} → ${balance - amount}`;
+  };
+  let marketNotice = '';
+  const trade = (apply: () => boolean, sound = 'ui.purchase') => () => {
+    const result = saveMarketAction(p, heroSel, c.save, apply);
+    marketNotice = result === 'failed' ? 'Could not save this trade. Items and balances were restored. Please try again.'
+      : result === 'unavailable' ? 'Trade unavailable. Check your balance and the current price.' : '';
+    c.audio.play(marketNotice ? 'ui.error' : sound); m?.refresh();
+  };
   const act = (fn: () => boolean | void, ok = 'ui.confirm') => () => { const r = fn(); c.audio.play(r === false ? 'ui.back' : ok); c.save(); m?.refresh(); };
   const wallet = () => `Profile Gold ${p.silver.toLocaleString('en-US')} · shared Battle-Dust ${p.dust} · shared Storm Glass ${p.glass}`;
-  let exchangeFailed = false;
+  let exchangeNotice = '';
   const convert = (hero: HeroId, amount: number) => {
     const result = saveSilverExchange(p, hero, amount, c.save);
-    exchangeFailed = result === 'failed';
-    c.audio.play(result === 'saved' ? 'ui.confirm' : 'ui.error');
+    exchangeNotice = result === 'saved' ? `${HEROES[hero].name} paid ${amount} Horde Silver. Profile Gold increased to ${p.silver}.`
+      : result === 'failed' ? 'Could not save the exchange. Both balances were restored. Please try again.' : 'Exchange unavailable. Nothing was transferred.';
+    c.audio.play(result === 'saved' ? 'ui.gold' : 'ui.error');
     m?.refresh();
   };
-  const open = (title: string, tabs: Tab[], wide = true, navigateBack?: () => boolean) => { m = new MenuPanel(c.ui, { title, id: `station-${id}`, tabs: tabs.map(tab => ({ ...tab, items: () => pendingRemoval ? [
-    { kind: 'text', label: 'Campaign item warning', body: campaignSaleWarning(pendingRemoval.item)! },
-    { kind: 'button', label: 'Keep the item', action: act(() => { pendingRemoval = null; }) },
-    { kind: 'button', label: 'Remove anyway', action: act(() => { pendingRemoval!.perform(); pendingRemoval = null; }) },
-  ] : tab.items() })), wide, sound: s => c.audio.play(s), onBack: () => { if (!navigateBack?.()) { m?.close(); c.onClose(); } } }); return m; };
+  const allSilver = allSilverButtons(p, convert, () => m?.refresh());
+  const open = (title: string, tabs: Tab[], wide = true, navigateBack?: () => boolean) => {
+    m = new MenuPanel(c.ui, { title, id: `station-${id}`, wide, browseRows: id === 'exchange' || id === 'vault' || id === 'kit', sound: s => c.audio.play(s),
+      tabs: tabs.map(tab => ({ ...tab, items: () => marketNotice ? [{ kind: 'text', label: 'Trade', body: marketNotice }, ...tab.items()] : tab.items() })),
+      onBack: () => {
+        if (pendingRemoval) { pendingRemoval = undefined; m?.refresh(); return; }
+        if (!navigateBack?.()) { m?.close(); c.onClose(); }
+      } });
+    return m;
+  };
   switch (id) {
     case 'doors': {
       let diff: 'pilgrim' | 'warden' | 'vigil' | 'legend' = 'warden';
@@ -118,20 +153,38 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
         return { kind: 'button', label: `${s}: ${it ? gearLabel(it) : '(empty)'}`, hint: it ? gearHint(it) : 'Press to cycle what fits', action: act(() => cycleEquip(p, heroSel, s)) }; }),
         { kind: 'text', label: 'Run bonuses', body: modSummary(p, heroSel) }] },
       { name: 'Stash', items: () => [heroChoice(self), { kind: 'text', label: `${archiveBankItems(p, heroSel).length} stored items · unlimited Archive bank`, body: `${wallet()}. This character’s bank plus unclaimed legacy storage. Withdrawing claims one item for this character. Campaign equipment stays in Campaign. Firearms return to the bank when a new Horde run starts.` },
-        ...archiveBankItems(p, heroSel).map((it): Item => ({ kind: 'button', id: `withdraw-${it.uid}`, label: `Withdraw · ${gearLabel(it)}`, hint: `${gearHint(it)} · Horde carry ${hordeCarryItems(p, heroSel).length}/${hordeCarryCapacity(p, heroSel)}`, disabled: !!it.hero && it.hero !== heroSel || hordeCarryItems(p, heroSel).length >= hordeCarryCapacity(p, heroSel), action: act(() => { if (!modeInventories(p).horde[heroSel]) beginHordeRun(p, heroSel, { withdraw: [] }); return withdrawArchiveItem(p, heroSel, it.uid).ok; }) })),
+        ...archiveBankItems(p, heroSel).map((it): Item => {
+          const reason = it.weapon && isFirearm(it.weapon.id)
+            ? hordeFirearmRule(p) === 'disabled' ? 'Firearms are disabled for this profile.' : 'Withdraw during a Standard Horde run. Firearms stay banked at spawn.'
+            : it.hero && it.hero !== heroSel ? `Attuned to ${HEROES[it.hero]?.name ?? it.hero}.`
+            : hordeCarryItems(p, heroSel).length >= hordeCarryCapacity(p, heroSel) ? 'Carry full. Deposit an item first.' : undefined;
+          return { kind: 'button', id: `withdraw-${it.uid}`, icon: gearIcon(it), label: `Withdraw · ${gearLabel(it)}`, hint: reason ?? `${gearHint(it)} · Horde carry ${hordeCarryItems(p, heroSel).length}/${hordeCarryCapacity(p, heroSel)}`, disabled: !!reason,
+            action: act(() => {
+              if (reason) return false;
+              if (!modeInventories(p).horde[heroSel]) beginHordeRun(p, heroSel, { withdraw: [] });
+              return withdrawArchiveItem(p, heroSel, it.uid).ok;
+            }) };
+        }),
         ...(!archiveBankItems(p, heroSel).length ? [{ kind: 'text' as const, label: 'The bank is empty', body: 'All carried equipment comes home on death, extraction or exit. No carry overflow is destroyed.' }] : []),
       ] },
       { name: 'Horde carry', items: () => [heroChoice(self), { kind: 'text', label: `${hordeCarryItems(p, heroSel).length} / ${hordeCarryCapacity(p, heroSel)} carried items`, body: 'Equipped items count toward capacity. Deposit items to make space. These items leave the bank while carried and all return exactly once when the run ends.' },
         ...hordeCarryItems(p, heroSel).flatMap((it): Item[] => [
-          { kind: 'button', id: `carry-equip-${it.uid}`, label: `Equip · ${gearLabel(it)}`, hint: gearHint(it), disabled: !!it.hero && it.hero !== heroSel, action: act(() => equipCharacterItem(p, heroSel, it, undefined, { mode: 'horde' })) },
+          ...(it.weapon ? ([0, 1] as const).map((slot): Item => {
+            const reason = isFirearm(it.weapon!.id) ? 'Firearms stay banked until a Standard Horde run begins.'
+              : it.weapon!.durability <= 0 ? 'Deposit and repair this weapon first.'
+              : it.hero && it.hero !== heroSel ? `Attuned to ${HEROES[it.hero]?.name ?? it.hero}.` : undefined;
+            return { kind: 'button', id: `carry-hold-${it.uid}-${slot}`, label: `Hold in slot ${slot + 1} · ${gearLabel(it)}`,
+              hint: reason, disabled: !!reason || it.weapon!.heldSlot === slot,
+              action: act(() => !reason && equipCharacterWeapon(p, heroSel, it.uid, slot, { mode: 'horde' })) };
+          }) : [{ kind: 'button' as const, id: `carry-equip-${it.uid}`, label: `Equip · ${gearLabel(it)}`, hint: gearHint(it), disabled: !!it.hero && it.hero !== heroSel, action: act(() => equipCharacterItem(p, heroSel, it, undefined, { mode: 'horde' })) }]),
           { kind: 'button', id: `deposit-${it.uid}`, label: `Deposit · ${gearLabel(it)}`, hint: 'Return this item to its Archive bank; equipped items are unequipped', action: act(() => depositHordeItem(p, heroSel, it.uid).ok) },
         ]),
       ] },
       { name: 'Character purses', items: () => [
         { kind: 'text', label: wallet(), body: 'One-way exchange: 1 Horde Silver = 1 profile Gold, no fee. Campaign Silver is separate and cannot be exchanged or funded from Gold. Each button spends only the named character’s Horde / Archive purse.' },
-        ...(exchangeFailed ? [{ kind: 'text' as const, label: 'Could not save the exchange', body: 'Both balances were restored. Please try again.' }] : []),
-        ...HERO_IDS.map((h): Item => ({ kind: 'button', label: `${HEROES[h].name} · ${surplusHordeSilver(p, h)} Silver → Gold`, detail: `Keep ${HORDE_SILVER_RESERVE} Silver for this hero’s gear and upkeep.`, disabled: !surplusHordeSilver(p, h), action: () => convert(h, surplusHordeSilver(p, h)) })),
-        ...HERO_IDS.map((h): Item => ({ kind: 'button', label: `${HEROES[h].name} · ${p.heroes[h].silver} Horde Silver → ${p.heroes[h].silver} profile Gold`, disabled: p.heroes[h].silver <= 0, action: () => convert(h, p.heroes[h].silver) })),
+        ...(exchangeNotice ? [{ kind: 'text' as const, label: 'Exchange receipt', body: exchangeNotice }] : []),
+        ...HERO_IDS.map(h => surplusButton(p, h, convert, true)),
+        ...HERO_IDS.flatMap(h => allSilver(h, true)),
         ...ownershipGuide(),
       ] },
       { name: 'Belt', items: () => [{ kind: 'text', label: 'Carried into the next run', body: BELT_GOODS.map(g => `${g.name}: ${p.belt[g.id] ?? 0}`).join('\n') + "\nBuy more at the Farmers' Stalls in the Copy Hall." }] },
@@ -195,15 +248,29 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
       { name: 'Vendors', items: () => [heroChoice(self), { kind: 'text', label: wallet(), body: `Purchases go to ${HEROES[heroSel].name}’s Archive bank.` }, ...VENDORS.filter(v => v.slots.length).map((v): Item => ({ kind: 'text', label: v.name, body: v.blurb })),
         ...vendorStock(p).map((it): Item => {
           const preview = !it.hero || it.hero === heroSel ? gearShopPreview(p, heroSel, it) : '';
-          return { kind: 'button', label: `${gearLabel(it)} — ${price(p, it)} Gold`, hint: gearHint(it), detail: preview ? 'When equipped · ' + preview : undefined, disabled: p.silver < price(p, it), action: act(() => buyItem(p, it.uid, heroSel)) };
+          const amount = price(p, it);
+          return { kind: 'button', label: `${it.name} · ${RARITIES[it.rarity].name} — ${amount} Gold`,
+            hint: gearHint(it), detail: `${costPreview(amount)} · ${HEROES[heroSel].name} · ${preview || gearHint(it)}`,
+            disabled: p.silver < amount, action: trade(() => buyItem(p, it.uid, heroSel)) };
         })] },
       { name: 'Character Supplies', items: () => [heroChoice(self), { kind: 'text', label: `${HEROES[heroSel].name} · ${p.heroes[heroSel].silver} Horde Silver`, body: 'Personal equipment goes into this hero’s Archive bank. See Kayfa for weapon upkeep.' },
-        ...hordeGoods(heroSel).map((good): Item => ({ kind: 'button', id: `horde-supply-${good.id}`, label: `${good.name} — ${good.price} Silver`, detail: gearShopPreview(p, heroSel, good) || good.affixes.map(a => affixText(a)).join(' · '), disabled: p.heroes[heroSel].silver < good.price, action: act(() => buyHordeItem(p, heroSel, good.id, { mode: 'archive' }), 'ui.purchase') }))] },
+        ...hordeGoods(heroSel).map((good): Item => ({ kind: 'button', id: `horde-supply-${good.id}`, label: `${good.name} — ${good.price} Silver`, detail: `${costPreview(good.price, 'Horde Silver')} · ${gearShopPreview(p, heroSel, good) || good.affixes.map(a => affixText(a)).join(' · ')}`, disabled: p.heroes[heroSel].silver < good.price, action: trade(() => buyHordeItem(p, heroSel, good.id, { mode: 'archive' })) }))] },
       { name: 'Sell', items: () => !canSell(p) ? [{ kind: 'text', label: 'Vendors buy only, for now', body: 'Selling opens at Warden Rank 5 (Marketplace Tier 1).' }] : [{ kind: 'text', label: wallet(), body: 'Archive sales pay this Player Profile in Gold, even when the item belongs to a character. The named owner loses the item; no character Silver is awarded. Vendors pay 25% of price (35% at Rank 30). Each sale lowers demand for that slot; it recovers with every market tick.' },
-        ...p.stash.map((it): Item => ({ kind: 'button', label: `${gearLabel(it)} — ${sellPrice(p, it)} Gold`, hint: `${gearHint(it)} · demand ×${demandOf(p, it.slot).toFixed(2)}`, action: act(() => guardRemoval(it, () => sellItem(p, it.uid, Date.now(), true) > 0)) }))] },
+        ...p.stash.map((it): Item => it.rarity === 'mythic'
+          ? { kind: 'button', icon: gearIcon(it), label: `${gearLabel(it)} — Mythic · auction only`, disabled: true, hint: 'List at the Drift-Market from Rank 10.', action: () => {} }
+          : { kind: 'button', icon: gearIcon(it), label: `${gearLabel(it)} — ${sellPrice(p, it)} Gold`, hint: `${gearHint(it)} · demand ×${demandOf(p, it.slot).toFixed(2)}`, action: trade(() => sellItem(p, it.uid, Date.now(), true) > 0, 'ui.gold') })] },
       { name: 'Drift-Market', items: () => !canAuction(p) ? [{ kind: 'text', label: 'The Drift-Market board', body: 'Auctions open at Warden Rank 10. Listing fee 5%, sale tax 10%; NPC traders bid after a run with a cleared wave or at least five kills, or every ten minutes in the Archive.' }] : [
-        ...p.market.listings.map((l): Item => ({ kind: 'button', label: `${l.sold !== undefined ? 'SOLD ' : ''}${gearLabel(l.item)} — ask ${l.ask}`, hint: l.bids.length ? `bids: ${l.bids.join(', ')}` : 'no bids yet', disabled: l.sold !== undefined, action: act(() => cancelListing(p, l.item.uid)) })),
-        ...p.stash.map((it): Item => ({ kind: 'button', label: `List ${gearLabel(it)} at ${Math.round(price(p, it) * 1.1)}`, hint: `fee ${Math.ceil(price(p, it) * 1.1 * 0.05)} Gold · ${gearHint(it)}`, action: act(() => guardRemoval(it, () => listItem(p, it.uid, Math.round(price(p, it) * 1.1), true))) }))] },
+        { kind: 'text', label: wallet(), body: 'Pay 5% now to list. A 10% tax applies when the item sells. Cancelling returns the item and forfeits the fee.' },
+        ...p.market.listings.map((l): Item => ({ kind: 'button', label: `${l.sold !== undefined ? 'SOLD' : 'Cancel listing'} · ${gearLabel(l.item)} — ${l.ask} Gold`, hint: l.bids.length ? `Bids · ${l.bids.join(', ')}` : 'No bids yet', disabled: l.sold !== undefined, action: trade(() => cancelListing(p, l.item.uid), 'ui.confirm') })),
+        ...p.stash.flatMap(it => {
+          const { ask, fee, payout } = auctionQuote(p, it);
+          return guardRemoval(it, {
+            kind: 'button', icon: gearIcon(it), label: `List ${gearLabel(it)} at ${ask} Gold`,
+            detail: `${p.silver < fee ? 'Need ' + (fee - p.silver) + ' more Gold. ' : ''}Fee now · ${fee} Gold. Receive ${payout} Gold if sold after tax.`,
+            hint: gearHint(it), disabled: p.silver < fee,
+            action: trade(() => listItem(p, it.uid, ask, true)),
+          });
+        })] },
       { name: 'Commissions', items: () => {
         const orders = p.commissions ?? [];
         const out: Item[] = [heroChoice(self), { kind: 'text', label: wallet(), body: `Rare orders open at Rank ${COMMISSION_RANK.rare}. Clear at least two waves or fulfill a Tower contract in ${COMMISSION_RUNS} runs with the chosen hero. Up to ${COMMISSION_MAX} orders at a time.` },
@@ -211,12 +278,12 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
         for (const rarity of Object.keys(COMMISSION_FEES) as CommissionRarity[]) for (const slot of commissionSlots(rarity)) {
           const fee = COMMISSION_FEES[rarity], unlocked = canCommission(p, rarity);
           out.push({ kind: 'button', id: `comm-${rarity}-${slot}`, label: `Commission ${rarity} ${slot} — ${fee} Gold`,
-            detail: unlocked ? `Delivered to ${HEROES[heroSel].name}’s Archive` : `Opens at Warden Rank ${COMMISSION_RANK[rarity]}`,
-            disabled: !unlocked || p.silver < fee || orders.length >= COMMISSION_MAX, action: act(() => orderCommission(p, slot, rarity, heroSel), 'ui.purchase') });
+            detail: !unlocked ? `Opens at Warden Rank ${COMMISSION_RANK[rarity]}` : orders.length >= COMMISSION_MAX ? 'Finish a commission first.' : `${costPreview(fee)} · Delivered to ${HEROES[heroSel].name}’s Archive`,
+            disabled: !unlocked || p.silver < fee || orders.length >= COMMISSION_MAX, action: trade(() => orderCommission(p, slot, rarity, heroSel)) });
         }
         return out;
       } },
-      { name: "Farmers' Stalls", items: () => [{ kind: 'text', label: wallet() }, ...BELT_GOODS.map((g): Item => ({ kind: 'button', label: `${g.name} — ${g.silver} Gold`, hint: `carried: ${p.belt[g.id] ?? 0}`, disabled: p.silver < g.silver, action: act(() => buyBelt(p, g.id, p.belt)) }))] },
+      { name: "Farmers' Stalls", items: () => [{ kind: 'text', label: wallet() }, ...BELT_GOODS.map((g): Item => ({ kind: 'button', icon: supplyIcon(g.id), label: `${g.name} — ${g.silver} Gold`, detail: `${costPreview(g.silver)} · ${p.belt[g.id] ?? 0} in reserve`, disabled: p.silver < g.silver, action: trade(() => buyBelt(p, g.id, p.belt)) }))] },
     ]);
     case 'vault': return open("Kayfa's Lamp Vault", [{ name: 'Forge', items: () => {
       const max = forgeMaxLevel(p.rank);
@@ -230,7 +297,7 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
           const wearer = HERO_IDS.find(hero => (!it.owner || it.owner === hero) && (!it.hero || it.hero === hero) && Object.values(p.equipped[hero]).includes(it.uid));
           const preview = wearer ? gearUpgradePreview(p, wearer, it, next) : '';
           const strength = (level: number) => `${Math.round(upgradeMul(level) * 100)}%`;
-          rows.push({ kind: 'button', id: `upgrade-${it.uid}`, label: `Upgrade ${gearLabel(it)} to +${next} — ${cost.silver} Gold, ${cost.dust} Dust`, hint: gearHint(it),
+          rows.push({ kind: 'button', id: `upgrade-${it.uid}`, icon: gearIcon(it), label: `Upgrade ${gearLabel(it)} to +${next} — ${cost.silver} Gold, ${cost.dust} Dust`, hint: gearHint(it),
             detail: [`Affix strength ${strength(it.level)} → ${strength(next)}`, preview].filter(Boolean).join(' · '), disabled: p.silver < cost.silver || p.dust < cost.dust,
             action: act(() => { if (nextGearUpgrade(it, forgeMaxLevel(p.rank)) !== next || p.silver < cost.silver || p.dust < cost.dust || !p.stash.includes(it)) return false; p.silver -= cost.silver; p.dust -= cost.dust; it.level = next; }) });
         }
@@ -245,7 +312,13 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
           if (services?.repair) rows.push({ kind: 'button', id: `repair-${it.uid}`, label: `Repair ${it.name} — ${services.repair} Silver`, detail: `${HEROES[owner].name} · Condition ${Math.round(weapon.durability)} → 100`, disabled: p.heroes[owner].silver < services.repair, action: act(() => serviceArchiveWeapon(p, owner, it.uid, 'repair')) });
           if (services?.resupply) rows.push({ kind: 'button', id: `resupply-${it.uid}`, label: `Resupply ${it.name} — ${services.resupply} Silver`, detail: `${HEROES[owner].name} · Reserve ${weapon.gun!.reserve} → ${services.reserve}`, disabled: p.heroes[owner].silver < services.resupply, action: act(() => serviceArchiveWeapon(p, owner, it.uid, 'resupply')) });
         }
-        if (max) rows.push({ kind: 'button', label: `Salvage ${it.name}`, hint: 'Returns Battle-Dust, sometimes Storm Glass', action: act(() => guardRemoval(it, () => { const y = salvageYield(it, rng()); p.dust += y.dust; p.glass += y.glass; p.stash = p.stash.filter(x => x !== it); unequip(p, it.uid); })) });
+        if (max) rows.push(...guardRemoval(it, {
+          kind: 'button', label: `Salvage ${it.name}`, hint: 'Destroys this item for Battle-Dust and sometimes Storm Glass.',
+          action: act(() => {
+            if (!p.stash.includes(it)) return false;
+            const y = salvageYield(it, rng()); p.dust += y.dust; p.glass += y.glass; p.stash = p.stash.filter(x => x !== it); unequip(p, it.uid);
+          }),
+        }));
         if (isUnlocked('forge_reroll', p.rank) && !it.weapon) for (const [index, affix] of it.affixes.entries()) {
           if (it.locked !== undefined && it.locked !== index) continue;
           const cost = rerollCost(it);
@@ -273,7 +346,7 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
       { name: 'Capstone', items: () => [heroChoice(self), { kind: 'text', label: `Choose one (Mastery ${masterySkillTiers[4]}, 5 Marks)`, body: 'Requires a Tier 4 node.' }, ...nodesFor(heroSel).filter(n => n.tier === 5).map((n): Item => nodeItem(p, heroSel, n.id, act))] },
       { name: "Wardens' Arts", items: () => [heroChoice(self), { kind: 'text', label: 'Shared by every hero, paid in Gold', body: wallet() }, ...ARTS.map((a): Item => { const own = p.arts.includes(a.id); const ok = canBuyArt(p.arts, a.id, p.rank, p.silver);
         const preview = artShopPreview(p, heroSel, a);
-        return { kind: 'button', label: `${own ? '✓ ' : ''}${a.name} — ${own ? 'learned' : `${a.silver} Gold`}`, hint: `${a.desc}${!own && !ok.ok ? ` · needs ${ok.why}` : ''}`, detail: preview || undefined, disabled: own || !ok.ok, action: act(() => { p.silver -= a.silver; p.arts.push(a.id); }) }; })] },
+        return { kind: 'button', icon: artIcon(a.id), label: `${own ? '✓ ' : ''}${a.name} — ${own ? 'learned' : `${a.silver} Gold`}`, hint: `${a.desc}${!own && !ok.ok ? ` · needs ${ok.why}` : ''}`, detail: preview || undefined, disabled: own || !ok.ok, action: act(() => { p.silver -= a.silver; p.arts.push(a.id); }) }; })] },
     ]);
     case 'leaderboard': {
       let who: HeroId | 'all' = 'all';
@@ -341,10 +414,10 @@ function companionItems(p: Profile, save: () => void): Item[] {
 }
 function nodeItem(p: Profile, h: HeroId, id: string, act: (fn: () => boolean | void) => () => void): Item {
   const n = nodeById(id)! as ReturnType<typeof nodesFor>[number]; const own = p.heroes[h].nodes.includes(id); const ok = canBuy(h, p.heroes[h].nodes, id, p.heroes[h].level, p.heroes[h].marks);
-  return { kind: 'button', label: `${own ? '✓ ' : ''}T${n.tier === 5 ? 'C' : n.tier} ${n.name} — ${own ? 'learned' : `${n.cost} Mark${n.cost > 1 ? 's' : ''}`}`, hint: `${n.desc}${!own && !ok.ok ? ` · needs ${ok.why}` : ''}`, disabled: own || !ok.ok, action: act(() => { p.heroes[h].marks -= n.cost; p.heroes[h].nodes.push(id); }) };
+  return { kind: 'button', icon: skillIcon(n), label: `${own ? '✓ ' : ''}T${n.tier === 5 ? 'C' : n.tier} ${n.name} — ${own ? 'learned' : `${n.cost} Mark${n.cost > 1 ? 's' : ''}`}`, hint: `${n.desc}${!own && !ok.ok ? ` · needs ${ok.why}` : ''}`, disabled: own || !ok.ok, action: act(() => { p.heroes[h].marks -= n.cost; p.heroes[h].nodes.push(id); }) };
 }
 function cycleEquip(p: Profile, h: HeroId, s: EquipSlot): boolean {
-  const fits = [...characterItems(p, h), ...hordeCarryItems(p, h)].filter(it => it.slot === slotOf(s) && (!it.hero || it.hero === h) && !Object.entries(p.equipped[h]).some(([k, v]) => v === it.uid && k !== s));
+  const fits = characterItems(p, h).filter(it => !it.weapon && it.slot === slotOf(s) && (!it.hero || it.hero === h) && !Object.entries(p.equipped[h]).some(([k, v]) => v === it.uid && k !== s));
   const cur = p.equipped[h][s]; const i = fits.findIndex(x => x.uid === cur); const next = fits[i + 1];
   if (next) return equipCharacterItem(p, h, next, s, { mode: hordeCarryItems(p, h).includes(next) ? 'horde' : 'archive' });
   delete p.equipped[h][s]; return true;

@@ -2,6 +2,8 @@ import type { CampaignSim } from './campaign-sim';
 import type { EnemyId } from './data/enemies';
 import type { StoryChoice } from './campaign-story';
 import type { MeshBuilder } from '../engine/render/mesh';
+import { HUNT_REWARDS, isHuntReward } from './mission-two-rewards';
+import { grantCampaignReward } from './meta/mode-inventory';
 
 export interface HuntSave {
   cleared: string[]; actions: string[]; choice?: 'rescue' | 'scout'; checkpoint: [number, number]; defeated: boolean;
@@ -219,16 +221,14 @@ export class MissionTwoHunt {
     }
     if (id === 'orchard-load' || id === 'wood-log') for (const e of this.threats(target.x, target.z, 14)) s.damageEnemy(e, 42, { source: 'other', heavy: true, guardBreak: true, knock: 6, fromX: target.x, fromZ: target.z });
     if (id === 'gate-vial' || id === 'abbey-vial') s.playerActor.hp = Math.min(s.playerActor.maxHp, s.playerActor.hp + s.playerActor.maxHp * .55);
-    if (id === 'granary-latch' || id === 'scout-cache' || id === 'chapel-pages') this.item(id);
+    if (isHuntReward(id)) {
+      const item = grantCampaignReward(s.rewards.profile, s.player.hero, HUNT_REWARDS[id], s.storyPoint);
+      if (item) s.emit({ t: 'loot', name: item.name, rarity: item.rarity });
+    }
     if (id === 'granary-latch') for (const a of s.storyActors.filter(a => a.id === 'refugee_worker')) a.target = [-165, 148];
     s.reward(`mission-2:action:${id}`, target.title, id.includes('vial') ? 24 : 36);
     s.emit({ t: 'message', text: `${target.title} · complete${this.wardBroken && this.signalsStopped ? '. The abbey’s outer ward is open.' : ''}`, kind: 'info' });
     this.checkpoint = this.safePoint(target.x, target.z) ?? this.checkpoint; s.saveCheckpoint();
-  }
-  private item(id: string) {
-    const s = this.sim, profile = s.rewards.profile;
-    if (profile.stash.some(i => i.owner === s.player.hero && i.campaign?.reward === id)) return;
-    profile.stash.push({ uid: `m2-${id}-${Date.now().toString(36)}`, name: id === 'granary-latch' ? 'Ropekeeper’s Clasp' : id === 'scout-cache' ? 'Scout’s Edge' : 'Chapel Witness Manuscript', owner: s.player.hero, slot: 'attunement', rarity: 'uncommon', ilvl: 5, affixes: [{ id: id === 'granary-latch' ? 'hpMul' : id === 'scout-cache' ? 'meleeDmg' : 'magicDmg', v: .06 }], level: 0, rerolls: 0, campaign: { mission: 2, reward: id, essential: id === 'chapel-pages' } });
   }
   objective() {
     if (!this.active) return null;

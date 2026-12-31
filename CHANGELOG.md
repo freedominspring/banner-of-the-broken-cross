@@ -1,5 +1,15 @@
 # Banner of the Broken Cross — Release History
 
+## [0.33.15] - 2026-12-31
+
+- Follow each hero’s melee, ranged, magic, other and total kills on filling meters before assigning points in Horde and Campaign. The bars share a scale so players can compare contributions. Skip the tally with one press or use reduced motion. Skipping never changes the payout.
+- Learn one new three-hit finisher per hero. Open Character → Combat Moves at hero level 5, spend two Pilgrim Marks, then equip the move. The last hit costs eight stamina. Try the sequence free in Training.
+- See Horde and Campaign Silver for the active character, Gold for the profile and Valor for the current run. Identify the source purse before exchanging Silver. Review fees, proceeds and equipped gear before a market sale.
+- Keep each co-op menu tied to the correct player. Navigate filters, long lists, tabs and disabled rows with a controller. Return from an item action to the grid. Use touch controls on short screens and read names alongside the painted gear and ability icons.
+- Restore a reversible purchase or sale if saving fails. Keep Mission Two hunt rewards in Campaign and prevent duplicate credit on replay. Preserve original data when repairing missing gear labels, invalid rarities and unusable bonuses in older saves.
+- Add sound effects for inventory pages, loot, currency, purchases, finishers and the rising kill tally. Existing volume controls apply.
+- Checked the shared game with TypeScript, focused gameplay and browser tests, sprite and voice validation, and Android unit tests. Physical Android and Windows controller playthroughs remain outstanding. Export your profile before updating.
+
 ## [0.33.14] - 2026-12-30
 
 - Windows and Android prepare opening Horde routes, likely enemy textures and the voice index during loading. Prepare small enemy sheets between waves when a frame has time to spare. Reuse sprite layers, spatial buckets and pursuit routes while barricades remain closed, and reduce repeated HUD and weapon checks.

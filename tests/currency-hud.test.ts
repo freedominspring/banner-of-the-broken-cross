@@ -20,7 +20,7 @@ describe('currency HUD balances', () => {
     const state: CurrencyHudState = { mode: 'horde', valor: 500, primary: { profile, hero: 'christian' } };
     const before = currencyHudBalances(state);
     expect(before.run).toEqual({ id: 'valor', label: 'Run Valor', amount: 500 });
-    expect(before.primary!.savedValor).toEqual({ id: 'saved-valor', label: 'Saved Valor', amount: 12_450 });
+    expect(before.primary!.savedValor).toEqual({ id: 'saved-valor', label: 'Lifetime Horde Valor earned', amount: 12_450 });
     expect(amounts(before.primary!.character)).toEqual({ 'horde-silver': 205, 'campaign-silver': 91, 'pilgrim-marks': 7, 'attribute-points': 3 });
     expect(amounts(before.primary!.profile)).toEqual({ gold: 1_234_567, 'battle-dust': 13, 'storm-glass': 19 });
 
@@ -112,7 +112,7 @@ it('renders complete formatted balances live and detaches a guest wallet in spec
   expect(records('valor')).toEqual(['314']);
   expect(cells('valor')[0].children[0].textContent).toBe('Party Valor');
   expect(records('saved-valor')).toEqual(['100,123', '42,321']);
-  expect(cells('saved-valor')[0].children[0].textContent).toBe('Saved Valor');
+  expect(cells('saved-valor')[0].children[0].textContent).toBe('Lifetime Horde Valor earned');
   expect(cells('saved-valor')[0].parentElement).toBe(cells('valor')[0].parentElement);
   const guestWallet = visibleDescendants(mount).find(node => node.dataset.player === 'guest');
   expect(visibleDescendants(guestWallet!)).toContain(cells('saved-valor')[1]);

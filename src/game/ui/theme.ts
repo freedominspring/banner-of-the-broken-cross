@@ -60,7 +60,8 @@ export function ensureTheme(doc: Document = document) {
 .bh-title .bh-init { font-family: ${FONTS.black}; text-transform: none; font-size: 1.35em; color: #7a1a0e; letter-spacing: 0; }
 .bh-rule { height: 10px; margin: 2px 40px 6px; background: radial-gradient(circle at 50% 50%, #7a1a0e 0 3px, transparent 4px), linear-gradient(#5a3a18, #5a3a18) center/100% 1px no-repeat; }
 .bh-tabs { display: flex; gap: 6px; justify-content: center; padding: 2px 20px 6px; flex-wrap: wrap; }
-.bh-tab { font-family: ${FONTS.title}; font-size: 14px; letter-spacing: .1em; padding: 6px 14px 8px; cursor: pointer; color: #6a4a26; border-bottom: 2px solid transparent; }
+.bh-tab { background: transparent; border: 0; font-family: ${FONTS.title}; font-size: 14px; letter-spacing: .1em; padding: 6px 14px 8px; cursor: pointer; color: #513313; border-bottom: 2px solid transparent; }
+.bh-tab:focus-visible { outline: 2px solid #552b0b; outline-offset: -3px; }
 .bh-tab.on { color: #3a1606; border-bottom-color: #8a2a10; text-shadow: 0 0 10px rgba(255,150,40,.55); }
 .bh-body { overflow-y: auto; padding: 6px 22px 14px; min-height: 0; perspective: 900px; }
 .bh-body.turn > * { animation: bh-page .42s cubic-bezier(.3,.7,.3,1) both; transform-origin: left center; }
@@ -73,8 +74,11 @@ button.bh-row { -webkit-appearance: none; appearance: none; border: 0; backgroun
 .bh-row .bh-detail { margin-top: 3px; color: #442d19; font-size: max(14px, .8em); line-height: 1.35; white-space: normal; }
 .bh-row.with-detail.disabled { opacity: 1; }
 .bh-row.with-detail.disabled .l > span { opacity: .55; }
-.bh-row.sel { color: #fff1d0; background: radial-gradient(ellipse at 18% 50%, rgba(255,190,90,.95), rgba(196,92,24,.9) 45%, rgba(70,24,6,.92) 100%); box-shadow: 0 0 18px rgba(255,140,40,.55), inset 0 0 0 1px rgba(255,220,150,.6); animation: bh-candle 2.4s ease-in-out infinite; }
-.bh-row.sel .v { color: #ffe6b0; }
+.bh-row.sel { color: #fff1d0; background: linear-gradient(105deg, #582810, #713611 58%, #411c0b); box-shadow: inset 0 0 0 1px #efbc74; }
+.bh-row.sel:focus-visible { outline: 2px solid #351606; outline-offset: 1px; }
+.bh-row.sel.disabled, .bh-row.sel.with-detail.disabled .l > span { opacity: 1; }
+.bh-row.sel.disabled .l::before { content: 'Unavailable · '; }
+.bh-row.sel .v, .bh-row.sel .l { color: #ffe6b0; }
 .bh-row.sel .bh-detail { color: #fff1d0; }
 .bh-row.sel::before, .bh-row.sel::after { content: ""; position: absolute; width: 3px; height: 3px; border-radius: 50%; background: ${EMBER}; box-shadow: 0 0 6px 2px rgba(255,120,30,.8); bottom: 6px; pointer-events: none; }
 .bh-row.sel::before { left: 10%; animation: bh-ember 1.7s ease-out infinite; } .bh-row.sel::after { left: 70%; animation: bh-ember 2.3s ease-out .6s infinite; }
@@ -119,17 +123,18 @@ const PAD_UI: Record<Exclude<GlyphDevice, 'kbm'>, Record<'confirm' | 'back' | 't
 };
 export function padTypeOf(id: string): Exclude<GlyphDevice, 'kbm'> { const s = id.toLowerCase(); return /054c|playstation|dualsense|dualshock|sony/.test(s) ? 'playstation' : /057e|nintendo|switch|pro controller/.test(s) ? 'nintendo' : /xbox|xinput|045e|microsoft/.test(s) ? 'xbox' : 'generic'; }
 /** prompt bar HTML for menus, matching the active device (§22.5) */
-export function promptBar(dev: GlyphDevice, tabs: boolean, extra: [string, string][] = [], inventoryPages = false): string {
+export function promptBar(dev: GlyphDevice, tabs: boolean, extra: [string, string][] = [], pageAction?: 'Pages' | 'Scroll'): string {
   const chip = (g: string, round = false) => `<span class="bh-chip${round ? ' round' : ''}">${g}</span>`;
   const items: string[] = [];
   if (dev === 'kbm') {
     items.push(`${chip('Enter')}Select`, `${chip('Bksp')}Back`);
     if (tabs) items.push(`${chip('Q')}${chip('E')}Tabs`);
+    if (pageAction) items.push(`${chip('PgUp')}${chip('PgDn')}${pageAction}`);
   } else {
     const u = PAD_UI[dev], pair = (labels: string) => labels.split(' ').map(label => chip(label)).join('');
     items.push(`${chip(u.confirm, true)}Select`, `${chip(u.back, true)}Back`);
     if (tabs) items.push(`${pair(u.tabs)}Tabs`);
-    if (inventoryPages) items.push(`${pair(u.pages)}Inventory pages`);
+    if (pageAction) items.push(`${pair(u.pages)}${pageAction}`);
   }
   for (const [g, l] of extra) items.push(`${chip(g)}${l}`);
   return items.map(s => `<span>${s}</span>`).join('');

@@ -19,9 +19,9 @@ export function enemySilver(rng: Rng, round: number, elite: boolean) {
 }
 export function exchangeSilver(p: Profile, hero: HeroId, amount: number, mode: InventoryMode = 'archive') {
   if (mode === 'campaign') return false;
-  if (!Number.isInteger(amount) || amount <= 0 || p.heroes[hero].silver < amount) return false;
+  if (!Number.isSafeInteger(amount) || amount <= 0 || !Number.isSafeInteger(p.heroes[hero].silver) || p.heroes[hero].silver < amount) return false;
   const gold = Math.floor(amount / SILVER_PER_GOLD);
-  if (!gold) return false;
+  if (!gold || !Number.isSafeInteger(p.silver + gold)) return false;
   p.heroes[hero].silver -= gold * SILVER_PER_GOLD; p.silver += gold; return true;
 }
 export function characterItems(p: Profile, hero: HeroId, pack: Item[] = [], context: InventoryContext = { mode: 'archive' }) {
@@ -29,7 +29,7 @@ export function characterItems(p: Profile, hero: HeroId, pack: Item[] = [], cont
 }
 export function equipCharacterItem(p: Profile, hero: HeroId, item: Item, slot?: EquipSlot, context: InventoryContext = { mode: 'archive' }, pack: Item[] = []) {
   const actual = characterItems(p, hero, pack, context).find(it => it.uid === item.uid);
-  if (!actual || actual.owner && actual.owner !== hero || actual.hero && actual.hero !== hero || context.training) return false;
+  if (!actual || actual.weapon || actual.owner && actual.owner !== hero || actual.hero && actual.hero !== hero || context.training) return false;
   if (context.mode === 'campaign' && !itemValidAtStoryPoint(p, hero, actual, context.point)) return false;
   const dest = slot ?? (item.slot === 'relic' ? 'relic1' : item.slot);
   if (slotOf(dest) !== actual.slot) return false;
@@ -53,11 +53,13 @@ export function equipCharacterWeapon(p: Profile, hero: HeroId, uid: string, held
   if (isFirearm(item.weapon.id) && (context.noHordeFirearms || hordeFirearmRule(p) === 'disabled')) return false;
   if (item.owner && item.owner !== hero || item.hero && item.hero !== hero) return false;
   item.owner = hero;
+  if (p.equipped[hero].attunement === uid) delete p.equipped[hero].attunement;
   for (const other of allOwnedItems(p)) if (other.owner === hero && other.weapon?.heldSlot === heldSlot) delete other.weapon.heldSlot;
   item.weapon.heldSlot = heldSlot; return true;
 }
 export function authoredSaleKey(item: Item) { return item.campaign && (item.campaign.essential || !/^(shop:|drop:|weapon:)/.test(item.campaign.reward)) ? `${item.campaign.mission}:${item.campaign.reward}` : undefined; }
 export function characterSaleValue(p: Profile, hero: HeroId, item: Item, context: InventoryContext = { mode: 'archive' }) {
+  if (item.rarity === 'mythic') return 0;
   const key = authoredSaleKey(item);
   const story = campaignInventory(p, hero);
   return context.mode === 'campaign' && !campaignWalletAttempt(p, hero)?.replay && key && (story.saleCredits[key] || story.recoveryOnly[key])
@@ -68,12 +70,13 @@ export function campaignSaleWarning(item: Item) {
 }
 export function sellCharacterItem(p: Profile, hero: HeroId, uid: string, acknowledged = false, pack: Item[] = [], context: InventoryContext = { mode: 'archive' }) {
   const item = characterItems(p, hero, pack, context).find(it => it.uid === uid);
-  if (!item || context.training || campaignSaleWarning(item) && !acknowledged) return false;
+  if (!item || item.rarity === 'mythic' || context.training || campaignSaleWarning(item) && !acknowledged) return false;
   const story = campaignInventory(p, hero), carry = modeInventories(p).horde[hero]?.items ?? [];
   const list = context.mode === 'campaign' ? (story.items.includes(item) ? story.items : modeInventories(p).campaignLegacy.includes(item) ? modeInventories(p).campaignLegacy : pack) : p.stash.includes(item) ? p.stash : carry.includes(item) ? carry : pack;
   const index = list.indexOf(item);
   if (index < 0) return false;
   const value = characterSaleValue(p, hero, item, context);
+  if (!Number.isSafeInteger(characterSilver(p, hero, context.mode) + value)) return false;
   const replay = context.mode === 'campaign' ? campaignWalletAttempt(p, hero) : undefined;
   if (replay?.replay) replay.sold.push(uid);
   else list.splice(index, 1);

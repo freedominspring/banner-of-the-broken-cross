@@ -8,7 +8,8 @@ import { applyCompanionLoadout, joinCoopCompanion, removeCompanion, stepCompanio
 import { GameplayInventory } from '../src/game/meta/gameplay-inventory';
 import { newProfile, importProfile, exportProfile } from '../src/game/meta/save';
 import { createWeaponItem } from '../src/game/meta/carried-weapons';
-import { beginHordeRun, hordeCarryItems, depositHordeItem, equipCharacterWeapon, withdrawArchiveItem } from '../src/game/meta/character-inventory';
+import { beginHordeRun, hordeCarryItems, depositHordeItem, equipCharacterItem, equipCharacterWeapon, withdrawArchiveItem } from '../src/game/meta/character-inventory';
+import { runMods } from '../src/game/meta/loadout';
 import type { Item } from '../src/game/meta/loot';
 import { WEAPONS } from '../src/game/data/weapons';
 import { HEROES } from '../src/game/data/heroes';
@@ -32,6 +33,40 @@ function rack(sim: Sim, kind: 'rack' | 'catalogue' = 'rack') {
     x: sim.playerTf.x, z: sim.playerTf.z, radius: 3, zone: 'bw', ref: gunId }];
   sim.zoneOpen = () => true;
 }
+
+describe('Archive-prepared carry', () => {
+  it('clears old weapon references from attunement without changing the selected hand', () => {
+    const p = newProfile(), staff = createWeaponItem('pilgrim_staff', 'christian', { uid: 'staff' })!;
+    staff.weapon!.heldSlot = 1; p.stash.push(staff); p.equipped.christian.attunement = staff.uid;
+    beginHordeRun(p, 'christian', { withdraw: [staff.uid] });
+    const restored = importProfile(exportProfile(p))!;
+    expect(restored.equipped.christian.attunement).toBeUndefined();
+    expect(hordeCarryItems(restored, 'christian')).toEqual([staff]);
+  });
+  it('applies prepared bonuses in previews and restores the staff to its held slot at spawn', () => {
+    const p = newProfile(), staff = createWeaponItem('pilgrim_staff', 'christian', { uid: 'staff' })!;
+    const token: Item = { ...gear('token'), slot: 'attunement', affixes: [{ id: 'dmgMul', v: .10 }] };
+    p.stash.push(staff, token);
+    beginHordeRun(p, 'christian', { withdraw: ['staff', 'token'] });
+    expect(equipCharacterItem(p, 'christian', token)).toBe(true);
+    expect(equipCharacterItem(p, 'christian', staff)).toBe(false);
+    expect(equipCharacterWeapon(p, 'christian', 'staff', 1)).toBe(true);
+    expect(p.equipped.christian.attunement).toBe('token');
+    expect(runMods(p, 'christian').mods.dmgMul).toBeCloseTo(1.10);
+    const { sim } = game(importProfile(exportProfile(p))!);
+    expect(sim.player.spoils[1]?.inventoryUid).toBe('staff');
+  });
+  it('adopts a guest’s prepared bag under the host run ID exactly once and banks any firearms', () => {
+    const guest = newProfile(), { inventory } = game();
+    guest.stash.push({ ...gear('wraps'), owner: 'natalie' }, createWeaponItem('service_pistol', 'natalie', { uid: 'pistol' })!);
+    beginHordeRun(guest, 'natalie', { runId: 'prepared', withdraw: ['wraps', 'pistol'] });
+    inventory.registerPlayer(guest, 'natalie'); inventory.registerPlayer(guest, 'natalie');
+    expect(guest.inventory.horde.natalie).toMatchObject({ runId: inventory.runId, started: true });
+    expect(hordeCarryItems(guest, 'natalie').map(it => it.uid)).toEqual(['wraps']);
+    expect(guest.stash.map(it => it.uid)).toEqual(['pistol']);
+    expect(guest.inventory.receipts).toEqual({});
+  });
+});
 
 describe('controller drawing a stowed firearm', () => {
   it('draws and fires a single RT tap from the actor eye even without a new camera sample', () => {

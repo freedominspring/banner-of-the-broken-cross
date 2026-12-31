@@ -43,6 +43,9 @@ beforeAll(async () => {
         if (id !== '\0' + entry) return;
         return [
           `export { MenuPanel } from ${JSON.stringify(sourcePath('../src/game/ui/menu.ts'))};`,
+          `export { BrowserDevices } from ${JSON.stringify(sourcePath('../src/engine/input/devices.ts'))};`,
+          `export { newProfile } from ${JSON.stringify(sourcePath('../src/game/meta/save.ts'))};`,
+          `export { openProfileMenu } from ${JSON.stringify(sourcePath('../src/game/ui/profile-menu.ts'))};`,
           `export { InventoryBrowser } from ${JSON.stringify(sourcePath('../src/game/ui/inventory-browser.ts'))};`,
         ].join('\n');
       },
@@ -52,12 +55,15 @@ beforeAll(async () => {
     const { output } = await bundle.generate({ format: 'iife', name: 'InventoryFixture' });
     const script = output.find(file => file.type === 'chunk')?.code;
     if (!script) throw new Error('Inventory fixture could not bundle');
-    const css = await readFile(sourcePath('../src/game/ui/inventory-browser.css'), 'utf8');
+    const css = await readFile(sourcePath('../src/game/ui/inventory-browser.css'), 'utf8')
+      + await readFile(sourcePath('../src/engine/input/touch-controls.css'), 'utf8');
     fixtureHtml = `<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1">
       <style>${css}</style><main></main><script>${script}</script><script>
       const pad = { index: 0, id: 'Xbox Controller', connected: true, axes: [0, 0, 0, 0],
         buttons: Array.from({ length: 17 }, () => ({ value: 0, pressed: false, touched: false })) };
-      Object.defineProperty(navigator, 'getGamepads', { value: () => [pad] });
+      const pads = [pad];
+      Object.defineProperty(navigator, 'getGamepads', { value: () => pads });
+      new InventoryFixture.BrowserDevices(document.createElement('canvas'));
       let now = performance.now(), nextFrame = 0, queue = new Map();
       window.requestAnimationFrame = callback => { queue.set(++nextFrame, callback); return nextFrame; };
       window.cancelAnimationFrame = id => queue.delete(id);
@@ -136,6 +142,70 @@ async function press(button: number) {
 }
 
 describe('inventory controller navigation in the shared browser UI', () => {
+  it('allows native keyboard editing and a return to the grid with gameplay listeners mounted', async () => {
+    await openInventory(3);
+    await page.keyboard.press('ArrowUp');
+    expect(await focused()).toBe('category');
+    await page.keyboard.press('ArrowDown');
+    expect(await page.locator('select[data-nav=category]').inputValue()).toBe('equipped');
+    await page.keyboard.press('ArrowUp');
+    await page.keyboard.press('Shift+Tab');
+    expect(await focused()).toBe('search');
+    await page.keyboard.type('Item 1');
+    expect(await page.locator('input').inputValue()).toBe('Item 1');
+    expect(await tiles()).toEqual(['item-gear-1']);
+    await page.keyboard.press('Enter');
+    expect(await focused()).toBe('item-gear-1');
+    await page.keyboard.press('ArrowUp');
+    await page.keyboard.press('e');
+    expect(await page.locator('.bh-tab.on').textContent()).toBe('Empty');
+  });
+
+  it('keeps a guest profile on the guest pad and scrolls through informational and locked rows', async () => {
+    await openInventory(2, landscapeTouch);
+    await page.evaluate(() => {
+      const ui = (window as any).InventoryFixture;
+      const profile = ui.newProfile(1);
+      profile.stash = Array.from({ length: 12 }, (_, i) => ({
+        uid: 'test-' + i, name: 'Shared gloves ' + i, slot: 'hands', rarity: 'common', ilvl: 1, level: 0, rerolls: 0, affixes: [],
+      }));
+      const pads = navigator.getGamepads() as Gamepad[], pad = pads[0];
+      const host = { ...pad, index: 0, buttons: pad.buttons.map(b => ({ ...b })) };
+      Object.assign(pad, { index: 1 });
+      pads.unshift(host);
+      ui.openProfileMenu(document.querySelector('main'), profile, () => {}, () => {}, () => {}, 'christian', undefined,
+        { padIndex: () => 1, ownerLabel: 'P2 · Slot 2' });
+      host.buttons[5].pressed = true;
+      window.inventoryControllerFixture.sample([]);
+      host.buttons[5].pressed = false;
+      window.inventoryControllerFixture.sample([]);
+    });
+    expect(await page.locator('.bh-title').textContent()).toContain('P2 · Slot 2');
+    expect(await page.locator('.bh-tab.on').textContent()).toBe('Profile Level');
+    const tabVisible = () => page.locator('.bh-tab.on').evaluate(tab => {
+      const bounds = tab.getBoundingClientRect(), strip = tab.parentElement!.getBoundingClientRect();
+      return bounds.left >= strip.left - 1 && bounds.right <= strip.right + 1;
+    });
+    expect(await tabVisible()).toBe(true);
+    await press(LB);
+    expect(await page.locator('.bh-tab.on').textContent()).toBe('Ownership & Currency');
+    expect(await tabVisible()).toBe(true);
+    await press(RB);
+    expect(await tabVisible()).toBe(true);
+    await press(RB);
+    expect(await page.locator('.bh-tab.on').textContent()).toBe('Shared Inventory');
+    expect(await page.locator('.bh-foot').textContent()).toContain('Scroll');
+    await press(RT);
+    expect(await page.locator('.bh-body').evaluate(e => e.scrollTop)).toBeGreaterThan(0);
+    await press(LT);
+    for (let i = 0; i < 12; i++) await press(DOWN);
+    expect(await page.locator('.bh-body').evaluate(e => e.scrollTop)).toBeGreaterThan(0);
+    await press(RB);
+    await press(DOWN);
+    await press(DOWN);
+    expect(await page.locator('.bh-row.sel').getAttribute('aria-disabled')).toBe('true');
+  });
+
   it.each([
     { label: 'Windows-sized', viewport: desktop },
     { label: 'touch landscape', viewport: landscapeTouch },

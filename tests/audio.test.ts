@@ -282,3 +282,17 @@ describe('audio source lifecycle', () => {
     expect(loop).toHaveBeenCalledWith('music', null, 0);
   });
 });
+
+it('has paired reward, gear, combat and tally effects with limits on rapid repeats', () => {
+  for (const name of ['silver', 'gold', 'loot', 'form', 'page', 'purchase', 'tally.tick.low', 'tally.tick.mid', 'tally.tick.high', 'tally.complete']) {
+    const event = manifest.events['ui.' + name];
+    expect(event.bus).toBe('ui');
+    expect(event.cooldownMs).toBeGreaterThan(0);
+    expect(event.maxVoices).toBeLessThanOrEqual(2);
+    for (const file of event.files) {
+      expect(file.path).toMatch(/\.ogg$/);
+      expect(file.fallback).toBe(file.path.replace(/\.ogg$/, '.mp3'));
+      expect(fileAllowed(file)).toBe(true);
+    }
+  }
+});

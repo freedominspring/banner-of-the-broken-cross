@@ -1,3 +1,4 @@
+import { HERO_FORMS } from '../data/hero-forms';
 import { HEROES, HERO_IDS, type HeroId } from '../data/heroes';
 import { HERO_MAGIC_SCHOOLS, MAGIC_SCHOOLS, type MagicSchoolId } from '../data/magic';
 import { MASTERY_SPELLS, arcanaSpellCost, nativeSpellPrice, THREAD_CHARGE_COST, type MasterySpell } from '../data/spell-variants';
@@ -51,7 +52,7 @@ export function spellCostLabel(spell: SpellDef, arcana: number) {
   return cost ? `${cost} ${resource}` : 'No resource cost';
 }
 export const COMBAT_MOVE_CATALOG: readonly CombatMoveDef[] = Object.freeze(HERO_IDS.flatMap(hero => {
-  const h = HEROES[hero];
+  const h = HEROES[hero], form = HERO_FORMS[hero];
   const trained = (sequence: string, attack: string, heavy: boolean): CombatMoveDef => Object.freeze({
     id: heavy ? `${hero}:heavy` : `${hero}:combo:${sequence}`, hero,
     name: `${attack} — Committed`, attack, sequence,
@@ -61,6 +62,9 @@ export const COMBAT_MOVE_CATALOG: readonly CombatMoveDef[] = Object.freeze(HERO_
   });
   return [Object.freeze({ id: `${hero}:native`, hero, name: 'Native kit', description: 'All original attacks and combos, with their original costs and damage.',
     sequence: '', attack: '', level: 1, cost: 0, damageMul: 1, extraStamina: 0 }),
+    Object.freeze({ id: hero + ':form', hero, name: form.attack.name, attack: form.attack.name, sequence: form.sequence,
+      cost: 2, level: 5, damageMul: 1, extraStamina: 8,
+      description: form.effect + ' Final strike costs 8 stamina. Try it free in Training.' }),
     trained('H', h.heavy.name, true), ...Object.entries(h.combos).map(([sequence, attack]) => trained(sequence, attack.name, false))];
 }));
 export const spellCatalogFor = (hero: HeroId): readonly SpellDef[] => SPELL_CATALOG.filter(s => s.hero === hero);

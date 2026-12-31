@@ -48,6 +48,20 @@ beforeEach(async () => {
 afterEach(async () => { await page?.close(); });
 
 describe('Settings with touch, keyboard and a simulated controller', () => {
+  it('lets the controller cancel a keyboard assignment and rejects reserved shortcuts', async () => {
+    await page.getByRole('button', { name: 'Keyboard', exact: true }).tap();
+    const binding = page.getByRole('button', { name: /^Rebind Dodge/ });
+    const original = await binding.getAttribute('aria-label');
+    await binding.tap();
+    await page.evaluate(() => (window as any).fixture.setButton(1, true));
+    await page.getByRole('button', { name: 'Cancel rebinding' }).waitFor({ state: 'detached', timeout: 3000 });
+    await page.evaluate(() => (window as any).fixture.setButton(1, false));
+    await binding.tap();
+    await page.keyboard.press('i');
+    expect(await binding.getAttribute('aria-label')).toBe(original);
+    expect(await page.locator('.bh-foot').textContent()).toContain('reserved');
+  });
+
   it('adjusts a labeled setting in both directions and preserves keyboard focus', async () => {
     await page.getByRole('button', { name: 'Controls', exact: true }).tap();
     const decrease = page.getByRole('button', { name: /^Decrease Mouse sensitivity/ });

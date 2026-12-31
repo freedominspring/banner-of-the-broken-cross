@@ -1,4 +1,18 @@
-# Developer handoff for v0.33.14
+# Developer handoff
+
+## v0.33.15 gameplay and menu update
+
+Read the [patch notes](CHANGELOG.md) and use the Git tag for the current source revision. The `baseExport` field in `SOURCE-RELEASE.json` preserves the earlier source export record. The native Windows packages and timing investigation below refer to v0.33.14.
+
+For a quick check, open a disposable profile, visit the Archive and open Inventory. Select gear, switch filters, inspect an action and use Back to return to the grid. Try Christian’s Light → Heavy → Light in Training. Finish a Horde run and compare the hero meters with the kill summary. Skip once to reveal rewards and verify that the same press leaves the points unspent. Repeat with a second player and check that each spends from the correct purse.
+
+Run `npm run test:public` and the targeted checks below. Browser tests require Playwright Chromium or the project's supported system browser.
+
+```sh
+npm test -- --no-file-parallelism tests/inventory-controller-dom.test.ts tests/character-profile-menus.test.ts tests/mode-inventory.test.ts tests/ownership.test.ts tests/combat-loadout.test.ts tests/ability-icons.test.ts tests/battle-tally.test.ts tests/results-tally-dom.test.ts tests/audio.test.ts
+```
+
+## v0.33.14 release record
 
 This document records the state of the game at the Windows and Android release. Check [the current changelog](CHANGELOG.md) for later changes. The [immutable game tree](https://github.com/freedominspring/banner-of-the-broken-cross/tree/v0.33.14) and [release downloads](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.14) belong together. [Return to this guide on main](https://github.com/freedominspring/banner-of-the-broken-cross/blob/main/HANDOFF.md) after checking out the game tag. The novels and their separate sharing terms also live on main.
 

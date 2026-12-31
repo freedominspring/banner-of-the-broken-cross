@@ -19,7 +19,7 @@ import {
   depositHordeItem, acceptHordePickup, pickupGuard, recoverHordeCarry,
   beginCampaignSession, applyCampaignSceneGear, checkpointCampaignInventory,
   grantCampaignItem, grantCampaignReward, itemValidAtStoryPoint,
-  hordeRunReceipt,
+  hordeRunReceipt, campaignCarryCount, endCampaignSession,
 } from '../src/game/meta/character-inventory';
 
 const gear = (uid: string, extra: Partial<Item> = {}): Item => ({ uid, name: uid, slot: 'hands', rarity: 'common', ilvl: 5, level: 0, rerolls: 0, affixes: [], ...extra });
@@ -27,6 +27,64 @@ const point = { mission: 1, scene: 0, beat: 0 };
 const storyGear = (uid: string, extra: Partial<Item> = {}) => gear(uid, { campaign: { mission: 1, reward: uid, essential: false }, ...extra });
 const outcome = (runId: string, pack: Item[] = []) => ({ hero: 'christian' as const, runId, pack, rounds: 3, kills: 12, extracted: false, difficulty: 'warden', bestCombo: 3, salvaged: 0 });
 const uids = (p: ReturnType<typeof newProfile>) => allOwnedItems(p).map(it => it.uid).sort();
+
+describe('Campaign inventory across checkpoints and replay attempts', () => {
+  it('keeps a deliberately empty slot on refresh and Continue after receiving a scene kit', () => {
+    const p = newProfile(), scene = CAMPAIGN_ROUTE.findIndex(s => s.hero === 'christian'), at = { ...point, scene };
+    beginCampaignSession(p, 1, 'beginning');
+    applyCampaignSceneGear(p, CAMPAIGN_ROUTE[scene], at);
+    const story = campaignInventory(p, 'christian');
+    expect(story.equipped.hands).toBeTruthy();
+    delete story.equipped.hands;
+    applyCampaignSceneGear(p, CAMPAIGN_ROUTE[scene], at);
+    expect(story.equipped.hands).toBeUndefined();
+    p.campaign!.checkpoints = { 1: { scene, beat: 0 } };
+    const q = importProfile(exportProfile(p))!;
+    beginCampaignSession(q, 1, 'continue');
+    applyCampaignSceneGear(q, CAMPAIGN_ROUTE[scene], at);
+    expect(campaignInventory(q, 'christian').equipped.hands).toBeUndefined();
+  });
+  it('counts only unsold purchases from the active replay and keeps locked permanent items counted', () => {
+    const p = newProfile(), context = { mode: 'campaign' as const, point };
+    grantCampaignItem(p, 'bard', gear('later'), { ...point, scene: 2 });
+    p.campaign!.completed = [1]; p.campaign!.checkpoints = { 1: { scene: 0, beat: 0 } };
+    beginCampaignSession(p, 1, 'beginning'); creditCharacterSilver(p, 'bard', 120, 'campaign');
+    expect(buyCampaignItem(p, 'bard', 'work-wrap', point)).toBe(true);
+    expect(campaignCarryCount(p, 'bard')).toBe(2);
+    const [first] = characterItems(p, 'bard', [], context);
+    expect(sellCharacterItem(p, 'bard', first.uid, false, [], context)).toBe(true);
+    expect(campaignCarryCount(p, 'bard')).toBe(1);
+    expect(buyCampaignItem(p, 'bard', 'work-wrap', point)).toBe(true);
+    endCampaignSession(p);
+    expect(campaignCarryCount(p, 'bard')).toBe(1);
+    const q = importProfile(exportProfile(p))!;
+    beginCampaignSession(q, 1, 'continue');
+    expect(campaignCarryCount(q, 'bard')).toBe(2);
+    expect(characterItems(q, 'bard', [], context)).toHaveLength(1);
+    beginCampaignSession(q, 1, 'beginning');
+    expect(campaignCarryCount(q, 'bard')).toBe(1);
+    expect(characterItems(q, 'bard', [], context)).toEqual([]);
+  });
+  it('recovers old Hunt records only for matching checkpoint actions, preserving branch choice and UIDs', () => {
+    const p = newProfile(), story = campaignInventory(p, 'christian');
+    const scene = MISSION_TWO_ROUTE.findIndex(s => s.beats.some(b => b.hunt));
+    const beat = MISSION_TWO_ROUTE[scene].beats.findIndex(b => b.hunt);
+    const actions = ['granary-latch', 'chapel-pages', 'scout-cache'];
+    p.campaign!.checkpoints = { 2: { scene, beat, hunt: { actions, choice: 'rescue', cleared: [], defeated: false, checkpoint: [0, 5] } } };
+    for (const reward of actions) {
+      const item = gear('m2-' + reward + '-old', { slot: 'attunement', owner: 'christian', campaign: { mission: 2, reward, essential: reward === 'chapel-pages' } });
+      story.items.push(item); story.origins[item.uid] = { mission: 2, scene: 999, beat: 300 };
+    }
+    const q = importProfile(exportProfile(p))!;
+    const visible = () => characterItems(q, 'christian', [], { mode: 'campaign' }).map(it => it.uid);
+    for (let i = 0; i < 2; i++) {
+      beginCampaignSession(q, 2, 'continue');
+      expect(visible()).toEqual(['m2-granary-latch-old', 'm2-chapel-pages-old']);
+      expect(campaignInventory(q, 'christian').items).toHaveLength(3);
+    }
+    beginCampaignSession(q, 2, 'beginning'); expect(visible()).toEqual([]);
+  });
+});
 
 describe('lossless mode inventory migration', () => {
   it('preserves legacy source keys, shared XP/levels, Gold and each possession once', () => {
