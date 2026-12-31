@@ -23,6 +23,8 @@ export default defineConfig({
         if (typeof name === 'string' && /^[a-zA-Z0-9][a-zA-Z0-9_.-]+$/.test(name)) this.emitFile({ type: 'asset', fileName: name, source: readFileSync(name) });
       }
     }}, {name:'keep-model-library-in-source-archive',
+    // Development and test servers do not own a production dist directory.
+    apply: 'build',
     configResolved(config) {
       if(resolve(config.root,config.build.outDir)!==resolve(config.root,'dist'))throw Error('Review archive packaging before changing build.outDir');
       archivedModelOutput=resolve(config.root,'dist','models');

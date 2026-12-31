@@ -5,7 +5,8 @@ import { MenuPanel, type Item, type Tab } from '../ui/menu';
 import type { AudioEngine } from '../../engine/audio';
 import { HEROES, HERO_IDS, STARTER_IDS, type HeroId } from '../data/heroes';
 import type { Profile } from '../meta/save';
-import { exportProfile, hordeFirearmRule } from '../meta/save';
+import { openProfileExport } from '../ui/profile-export';
+import { hordeFirearmRule } from '../meta/save';
 import { openProfileImport } from '../ui/profile-import';
 import { hordeRulePrompt, hordeRuleStatus } from '../ui/horde-firearms-choice';
 import { RECRUITS, UNLOCKS, wardenXpToNext, masteryXpToNext, masteryCap, masterySkillTiers, forgeMaxLevel, isUnlocked, hordeRewardMultiplier, hordeDifficultyGold } from '../meta/progression';
@@ -17,18 +18,19 @@ import { skinsFor, skinUnlocked } from '../meta/skins';
 import { equippedItems, runMods } from '../meta/loadout';
 import { MOD_LABEL, type ModKey } from '../meta/mods';
 import { Rng } from '../../engine/math';
-import { CODEX, codexTitle, codexCategory, CodexBook } from '../codex';
+import { CODEX, codexTitle, codexCategory } from '../codex';
 import { activeChallenges, rotate, claim, isComplete, type Challenge } from '../meta/challenges';
 import type { StationId } from './archive';
 import { careerHordeKills, LB_BOARDS, view as lbView } from '../meta/leaderboard';
 import { hordeKillRows } from '../horde-kills';
 import { companionSlots, DUO_STRIKES } from '../companions';
 import { OMENS, omenTiers, sanitizeOmens, omenMul } from '../meta/omens';
-import { campaignSaleWarning, exchangeSilver, HORDE_SILVER_RESERVE, surplusHordeSilver, hordeGoods, buyHordeItem, archiveWeaponServices, serviceArchiveWeapon, planHordeCarry, characterItems, modeInventories, archiveBankItems, hordeCarryItems, hordeCarryCapacity, beginHordeRun, withdrawArchiveItem, depositHordeItem, equipCharacterItem } from '../meta/character-inventory';
-import { itemOwner, ownershipGuide } from '../ui/ownership';
+import { campaignSaleWarning, HORDE_SILVER_RESERVE, surplusHordeSilver, hordeGoods, buyHordeItem, archiveWeaponServices, serviceArchiveWeapon, planHordeCarry, characterItems, modeInventories, archiveBankItems, hordeCarryItems, hordeCarryCapacity, beginHordeRun, withdrawArchiveItem, depositHordeItem, equipCharacterItem } from '../meta/character-inventory';
+import { itemOwner, ownershipGuide, saveSilverExchange } from '../ui/ownership';
+import { commitMenuTransaction, type MenuSave } from '../ui/menu-save';
 import { artShopPreview, gearShopPreview, gearUpgradePreview, archiveWeaponTemperPreview } from '../shop-previews';
 export interface StationCtx {
-  ui: HTMLElement; audio: AudioEngine; profile: Profile; save(): void; onClose(): void;
+  ui: HTMLElement; audio: AudioEngine; profile: Profile; save: MenuSave; onClose(): void;
   play(hero: HeroId, difficulty: 'pilgrim' | 'warden' | 'vigil' | 'legend', training?: boolean): void;
   profileSlot?(): number | null;
   setMenu?(panel: MenuPanel): void;
@@ -55,6 +57,13 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
   const guardRemoval = (item: Gear, perform: () => boolean | void) => { if (!campaignSaleWarning(item)) { perform(); return; } pendingRemoval = { item, perform }; };
   const act = (fn: () => boolean | void, ok = 'ui.confirm') => () => { const r = fn(); c.audio.play(r === false ? 'ui.back' : ok); c.save(); m?.refresh(); };
   const wallet = () => `Profile Gold ${p.silver.toLocaleString('en-US')} · shared Battle-Dust ${p.dust} · shared Storm Glass ${p.glass}`;
+  let exchangeFailed = false;
+  const convert = (hero: HeroId, amount: number) => {
+    const result = saveSilverExchange(p, hero, amount, c.save);
+    exchangeFailed = result === 'failed';
+    c.audio.play(result === 'saved' ? 'ui.confirm' : 'ui.error');
+    m?.refresh();
+  };
   const open = (title: string, tabs: Tab[], wide = true, navigateBack?: () => boolean) => { m = new MenuPanel(c.ui, { title, id: `station-${id}`, tabs: tabs.map(tab => ({ ...tab, items: () => pendingRemoval ? [
     { kind: 'text', label: 'Campaign item warning', body: campaignSaleWarning(pendingRemoval.item)! },
     { kind: 'button', label: 'Keep the item', action: act(() => { pendingRemoval = null; }) },
@@ -69,7 +78,7 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
       const chooseRulesAndLaunch = (hero: HeroId) => {
         if (hordeFirearmRule(p)) { launch(hero); return; }
         const redraw = () => m?.setTab(0);
-        rulePrompt = hordeRulePrompt(p, () => c.save(), () => launch(hero), () => { rulePrompt = undefined; redraw(); }, redraw, id => c.audio.play(id));
+        rulePrompt = hordeRulePrompt(p, () => commitMenuTransaction(c.save), () => launch(hero), () => { rulePrompt = undefined; redraw(); }, redraw, id => c.audio.play(id));
         redraw();
       };
       return open('The Bronze Doors', [{ name: 'Step Through', items: () => {
@@ -118,7 +127,13 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
           { kind: 'button', id: `deposit-${it.uid}`, label: `Deposit · ${gearLabel(it)}`, hint: 'Return this item to its Archive bank; equipped items are unequipped', action: act(() => depositHordeItem(p, heroSel, it.uid).ok) },
         ]),
       ] },
-      { name: 'Character purses', items: () => [{ kind: 'text', label: wallet(), body: 'One-way exchange: 1 Horde Silver = 1 profile Gold, no fee. Campaign Silver is separate and cannot be exchanged or funded from Gold. Each button spends only the named character’s Horde / Archive purse.' }, ...HERO_IDS.map((h): Item => ({ kind: 'button', label: `${HEROES[h].name} · ${surplusHordeSilver(p, h)} Silver → Gold`, detail: `Keep ${HORDE_SILVER_RESERVE} Silver for this hero’s gear and upkeep.`, disabled: !surplusHordeSilver(p, h), action: act(() => exchangeSilver(p, h, surplusHordeSilver(p, h))) })), ...HERO_IDS.map((h): Item => ({ kind: 'button', label: `${HEROES[h].name} · ${p.heroes[h].silver} Horde Silver → ${p.heroes[h].silver} profile Gold`, disabled: p.heroes[h].silver <= 0, action: act(() => exchangeSilver(p, h, p.heroes[h].silver)) })), ...ownershipGuide()] },
+      { name: 'Character purses', items: () => [
+        { kind: 'text', label: wallet(), body: 'One-way exchange: 1 Horde Silver = 1 profile Gold, no fee. Campaign Silver is separate and cannot be exchanged or funded from Gold. Each button spends only the named character’s Horde / Archive purse.' },
+        ...(exchangeFailed ? [{ kind: 'text' as const, label: 'Could not save the exchange', body: 'Both balances were restored. Please try again.' }] : []),
+        ...HERO_IDS.map((h): Item => ({ kind: 'button', label: `${HEROES[h].name} · ${surplusHordeSilver(p, h)} Silver → Gold`, detail: `Keep ${HORDE_SILVER_RESERVE} Silver for this hero’s gear and upkeep.`, disabled: !surplusHordeSilver(p, h), action: () => convert(h, surplusHordeSilver(p, h)) })),
+        ...HERO_IDS.map((h): Item => ({ kind: 'button', label: `${HEROES[h].name} · ${p.heroes[h].silver} Horde Silver → ${p.heroes[h].silver} profile Gold`, disabled: p.heroes[h].silver <= 0, action: () => convert(h, p.heroes[h].silver) })),
+        ...ownershipGuide(),
+      ] },
       { name: 'Belt', items: () => [{ kind: 'text', label: 'Carried into the next run', body: BELT_GOODS.map(g => `${g.name}: ${p.belt[g.id] ?? 0}`).join('\n') + "\nBuy more at the Farmers' Stalls in the Copy Hall." }] },
     ]);
     case 'salome': {
@@ -141,15 +156,18 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
       return open("Archivist Salome's Desk", [
         { name: 'Records', items: () => [{ kind: 'text', label: `Warden Rank ${p.rank}`, body: `${p.xp.toLocaleString('en-US')} / ${wardenXpToNext(p.rank).toLocaleString('en-US')} XP to Rank ${p.rank + 1}\nMastery cap ${masteryCap(p.rank)}\n${HERO_IDS.filter(h => STARTER_IDS.includes(h) || p.recruits.includes(h)).map(h => `${HEROES[h].name}: Mastery ${p.heroes[h].level} (${p.heroes[h].xp}/${masteryXpToNext(p.heroes[h].level)}), ${p.heroes[h].marks} Marks`).join('\n')}` },
           { kind: 'text', label: 'The ledger of runs', body: `Runs ${p.stats.runs} · Extractions ${p.stats.extractions} · Best round ${p.stats.bestRound} · Kills ${p.stats.kills.toLocaleString('en-US')} · Best combo ${p.stats.bestCombo}\n${wallet()}` }] },
-        { name: 'Codex', items: () => { const known = new Set([...p.codex, ...new CodexBook().unlocked]); const es = CODEX.filter(e => known.has(e.id));
+        { name: 'Codex', items: () => { const known = new Set(p.codex); const es = CODEX.filter(e => known.has(e.id));
           return [{ kind: 'text', label: `The Codex · ${es.length} of ${CODEX.length} recorded`, body: 'Salome copies every entry you bring back from the Library.' },
             ...(['enemy', 'boss', 'location', 'feature', 'door'] as const).flatMap((cat): Item[] => { const xs = es.filter(e => codexCategory(e.id) === cat); return xs.length ? [{ kind: 'text', label: `${cat[0].toUpperCase()}${cat.slice(1)}s (${xs.length}/${CODEX.filter(e => codexCategory(e.id) === cat).length})`, body: xs.map(e => `${codexTitle(e.id)}: ${e.text}`).join('\n\n') }] : []; })]; } },
         { name: 'Unlocks', items: () => UNLOCKS.map((u): Item => ({ kind: 'text', label: `${p.rank >= u.rank ? '✓' : '·'} Rank ${u.rank}: ${u.label}`, body: u.available ? undefined : u.kind === 'arena' ? 'Coming soon: this arena is not in this build' : 'Not in this build yet' })) },
         { name: 'Profile', items: () => [
-          { kind: 'button', label: 'Export profile code', hint: 'Copies a text code to the clipboard (also shown below)', action: () => { const code = exportProfile(p); void navigator.clipboard?.writeText(code).catch(() => {}); lastExport = code; c.audio.play('ui.confirm'); m?.refresh(); } },
+          { kind: 'button', id: 'profile-export', label: 'Export profile code', hint: 'Copy the complete code or save a text file', action: () => {
+            const finish = () => { const panel = openStation('salome', c); panel.setTab(3); c.setMenu?.(panel); };
+            const panel = openProfileExport(c.ui, p, finish, id => c.audio.play(id));
+            c.setMenu?.(panel);
+          } },
           { kind: 'button', id: 'profile-import', label: 'Import profile code', hint: 'Review before replacing this save slot', action: openImport },
           ...(importError ? [{ kind: 'text' as const, label: 'Import unavailable', body: importError }] : []),
-          ...(lastExport ? [{ kind: 'text' as const, label: 'Last export', body: lastExport.slice(0, 120) + (lastExport.length > 120 ? '…' : '') }] : []),
         ] },
       ]);
     }
@@ -304,7 +322,6 @@ export function openStation(id: StationId, c: StationCtx): MenuPanel {
     }
   }
 }
-let lastExport = '';
 /** §16 Omens: run modifiers that stack for reward (Tier I at Rank 15, Tier II at Rank 45). Hardcore Pilgrim is one of them, strictly opt-in. */
 function omenItems(p: Profile, save: () => void): Item[] {
   const t = omenTiers(p.rank); if (!t) return [{ kind: 'text', label: 'Omens open at Warden Rank 15', body: 'Run modifiers that stack for reward, the Hardcore Pilgrim mode among them.' }];

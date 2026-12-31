@@ -23,6 +23,18 @@ describe('witch-hunt terrain grounding and terrain-relative combat', () => {
     for (const id of ['hooded_servant', 'orc_spearman'] as const) ground(s, s.spawnEnemy(id, 35, 600));
     expect(s.world.get(boss, 'enemy')!.model).toBe('ash_witch');
   });
+  it('keeps nearest pellet order, ties and the next living target after a kill', () => {
+    const s = hunt(); s.arena.terrainHeight = () => 0;
+    s.arena.grid.fill(-5, 590, 6, 612, i => { s.arena.grid.solid[i] = 0; s.arena.grid.navCost[i] = 1; });
+    const enemies = [604, 599, 599, 601].map(z => s.spawnEnemy('orc_grunt', 0, z));
+    const ray = (nearest: boolean) => raycastEnemies(s, [0, .7, 594], [0, 0, 1], 12, undefined, nearest).hits;
+    expect(ray(false).map(hit => hit.e)).toEqual([enemies[1], enemies[2], enemies[3], enemies[0]]);
+    for (const hit of ray(false)) {
+      expect(ray(true)).toEqual([hit]);
+      s.world.get(hit.e, 'actor')!.dead = true;
+    }
+    expect(ray(true)).toEqual([]);
+  });
   it.each([-1.5, 0, 3.5])('registers body and head hits relative to enemy feet at elevation %f', y => {
     const s = hunt(); s.arena.terrainHeight = () => y;
     s.arena.grid.fill(-5, 590, 6, 612, i => { s.arena.grid.solid[i] = 0; s.arena.grid.navCost[i] = 1; });

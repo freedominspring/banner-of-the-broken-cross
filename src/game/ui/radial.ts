@@ -47,3 +47,6 @@ export class RadialMenu {
 }
 // §7 commands: Follow · Hold Position · Focus Target · Defend Barricade · Regroup
 export const COMPANION_SLICES: Slice[] = COMPANION_ORDERS.map(o => ({ id: o.id, label: o.label, enabled: true }));
+export function companionSlices(mode: 'campaign' | 'horde'): Slice[] {
+  return mode === 'horde' ? COMPANION_SLICES : COMPANION_SLICES.filter(o => o.id !== 'explore' && o.id !== 'doors');
+}

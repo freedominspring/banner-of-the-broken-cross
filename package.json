@@ -1,7 +1,7 @@
 {
   "name": "barbelo-horde",
   "private": true,
-  "version": "0.33.13",
+  "version": "0.33.14",
   "type": "module",
   "license": "MIT OR Apache-2.0",
   "scripts": {
@@ -23,6 +23,7 @@
     "test:pc": "vitest run --config vitest.pc.config.mjs",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:public": "npm run version:check && vitest run --no-file-parallelism --maxWorkers=1 tests/combat-spawn-03314.test.ts tests/save-combat-03314.test.ts tests/sprite-warm-03314.test.ts tests/horde-pursuit.test.ts tests/voice-engine.test.ts tests/campaign-terrain.test.ts",
     "sim": "vitest run tests/sim.test.ts",
     "smoke": "node scripts/smoke.mjs",
     "mouse:smoke": "node scripts/mouse-camera-smoke.mjs",

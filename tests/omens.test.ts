@@ -11,8 +11,8 @@ const DT = 1 / 60;
 const start = (omens: string[], seed = 5) => { const s = new Sim({ hero: 'christian', seed, godMode: true, omens }); s.skipIntermission(); s.step(DT, emptyCommand()); return s; };
 
 describe('Omens: the table', () => {
-  it('has the six §16 Omens at Tier I with their rewards, and stacks additively', () => {
-    expect(OMENS.filter(o => o.tier === 1).map(o => [o.name, o.reward])).toEqual([['The Lamp Is Failing', 0.1], ['Endless Brethren', 0.15], ['The Forgetting', 0.1], ['Masks in the Stacks', 0.15], ['No Bread Shared', 0.2], ['Hardcore Pilgrim', 0.35]]);
+  it('has all seven Tier I Omens with their rewards, and stacks additively', () => {
+    expect(OMENS.filter(o => o.tier === 1).map(o => [o.name, o.reward])).toEqual([['The Lamp Is Failing', 0.1], ['Endless Brethren', 0.15], ['The Forgetting', 0.1], ['Masks in the Stacks', 0.15], ['No Bread Shared', 0.2], ['The Eight Unbound', 0.15], ['Hardcore Pilgrim', 0.35]]);
     expect(omenMul(['hardcore', 'no_bread'])).toBeCloseTo(1.55); expect(omenMul([])).toBe(1);
   });
   it('Tier I opens at Rank 15, Tier II at 45; a Tier II Omen replaces its Tier I form; unknown ids are dropped', () => {

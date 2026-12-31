@@ -53,8 +53,13 @@ export function openSettings(parent: HTMLElement, ctx: { opts: GameOptions; mapp
     if (!detail || !['lowest','low','original'].includes(detail.resolution) || typeof detail.message !== 'string') return;
     spriteResolutionMessage = detail.message;
     if (detail.error) {
-      o.graphics.spriteResolution = detail.resolution;
-      saveOptions(o); ctx.audio.play('ui.error');
+      // In-game rollback belongs to the match even after this panel closes.
+      // A standalone settings host can still report an error via this event.
+      if(o.graphics.spriteResolution!==detail.resolution){
+        o.graphics.spriteResolution=detail.resolution;
+        saveOptions(o);
+      }
+      ctx.audio.play('ui.error');
     }
     panel.refresh();
   };

@@ -110,7 +110,13 @@ export function migrate(raw: any): Profile {
       if (c.party && Number.isFinite(c.party.charge) && ['lit', 'carrying', 'following', 'dismissed'].every(key => typeof c.party[key] === 'boolean')) checkpoints[id].party = { charge: Math.max(0, Math.min(100, c.party.charge)), lit: c.party.lit, carrying: c.party.carrying, following: c.party.following, dismissed: c.party.dismissed };
       const h = c.hunt;
       if (id === '2' && h && Array.isArray(h.cleared) && Array.isArray(h.actions) && Array.isArray(h.checkpoint) && h.checkpoint.length === 2 && h.checkpoint.every((n: unknown) => typeof n === 'number' && Number.isFinite(n)) && Math.abs(h.checkpoint[0]) < 390 && h.checkpoint[1] >= -10 && h.checkpoint[1] < 640) {
-        checkpoints[id].hunt = { cleared: h.cleared.filter((v: unknown) => typeof v === 'string').slice(0, 20), actions: h.actions.filter((v: unknown) => typeof v === 'string').slice(0, 30), checkpoint: [h.checkpoint[0], h.checkpoint[1]], defeated: h.defeated === true, ...(['rescue', 'scout'].includes(h.choice) ? { choice: h.choice } : {}) };
+        checkpoints[id].hunt = {
+          cleared: h.cleared.filter((v: unknown) => typeof v === 'string').slice(0, 20),
+          actions: h.actions.filter((v: unknown) => typeof v === 'string').slice(0, 30),
+          checkpoint: [h.checkpoint[0], h.checkpoint[1]], defeated: h.defeated === true,
+          ...(['rescue', 'scout'].includes(h.choice) ? { choice: h.choice } : {}),
+          ...(Array.isArray(h.villageGuards) ? { villageGuards: [...new Set<number>(h.villageGuards.filter((v: unknown): v is number => typeof v === 'number' && Number.isInteger(v) && v >= 0 && v < 16))].slice(0, 6) } : {}),
+        };
       }
     }
     p.campaign = { completed: ids.filter((x, i, a) => a.indexOf(x) === i).sort((a, b) => a - b), ...(Array.isArray(p.campaign.rewarded) ? { rewarded: [...new Set(rewarded)] } : {}), ...(Object.keys(checkpoints).length ? { checkpoints } : {}) };
@@ -138,6 +144,15 @@ function checkpointData(value: unknown, depth = 0): unknown {
 type Store = Pick<Storage, 'getItem' | 'setItem'>;
 const browserStore = (): Store | null => typeof localStorage !== 'undefined' ? localStorage : null;
 export interface SaveSlots { version: 1; active: number; profiles: (Profile | null)[] }
+type EncodedProfile = Pick<Profile, 'profileId' | 'hordeFirearms'> & { json: string };
+interface EncodedSlots { text: string; active: number; profiles: (EncodedProfile | null)[] }
+// Cache only immutable serialized data, never a mutable profile that a caller
+// could change between saves. A different slot selection, import, restore or
+// external writer invalidates this shortcut on the very next autosave.
+const committedSlots = new WeakMap<Store, EncodedSlots>();
+const encodeProfile = (p: Profile): EncodedProfile => ({
+  profileId: p.profileId, hordeFirearms: p.hordeFirearms, json: JSON.stringify(p),
+});
 const validSlot = (slot: number) => Number.isInteger(slot) && slot >= 0 && slot < SAVE_SLOT_COUNT;
 
 /** The slot record is authoritative. Read the original profile key only for
@@ -175,7 +190,7 @@ function storedProfile(raw: unknown, slot: number): Profile | null {
   return migrate({ ...profile, profileId: `legacy-${slot + 1}-${fnv(JSON.stringify(profile))}` });
 }
 
-function uniqueProfileSlot(slots: SaveSlots, profileId: string): number {
+function uniqueProfileSlot(slots: SaveSlots | EncodedSlots, profileId: string): number {
   const index = slots.profiles.findIndex(p => p?.profileId === profileId);
   return index >= 0 && !slots.profiles.some((p, i) => i !== index && p?.profileId === profileId) ? index : -1;
 }
@@ -187,16 +202,27 @@ export function profileSaveSlot(profileId: string, s: Store | null = browserStor
 
 export class SaveSlotConflict extends Error {}
 
-function writeSaveSlot(slots: SaveSlots, slot: number, p: Profile, s: Store | null) {
+function writeSaveSlot(slots: SaveSlots | EncodedSlots, slot: number, p: Profile, s: Store | null) {
   const updated = p.updated;
   p.updated = Date.now();
-  slots.profiles[slot] = p;
-  try { s?.setItem(SAVE_SLOTS_KEY, JSON.stringify(slots)); }
+  if (!s) return;
+  let encoded: EncodedProfile;
+  try {
+    encoded = encodeProfile(p);
+    const profiles = 'text' in slots ? slots.profiles.slice()
+      : slots.profiles.map((other, i) => other && i !== slot ? encodeProfile(other) : null);
+    profiles[slot] = encoded;
+    // Only previously JSON-encoded fields and the validated slot index enter
+    // this record. Each profile, including the legacy mirror, is encoded once.
+    const text = `{"version":1,"active":${slots.active},"profiles":[${profiles.map(entry => entry?.json ?? 'null').join(',')}]}`;
+    s.setItem(SAVE_SLOTS_KEY, text);
+    committedSlots.set(s, { text, active: slots.active, profiles });
+  }
   catch (error) { p.updated = updated; throw error; }
   if (slot === slots.active) {
     // Old readers can still use the mirror. A failed mirror write cannot undo
     // the committed slot record or cause callers to roll back successful saves.
-    try { s?.setItem(SAVE_KEY, JSON.stringify(p)); } catch { /* canonical slot already saved */ }
+    try { s.setItem(SAVE_KEY, encoded.json); } catch { /* canonical slot already saved */ }
   }
 }
 
@@ -284,7 +310,8 @@ export function loadProfile(s: Store | null = browserStore()): Profile {
 }
 
 export function saveProfile(p: Profile, s: Store | null = browserStore()) {
-  const slots = loadSaveSlots(s);
+  const cached = s && committedSlots.get(s);
+  const slots = cached && cached.text === s!.getItem(SAVE_SLOTS_KEY) ? cached : loadSaveSlots(s);
   const owner = uniqueProfileSlot(slots, p.profileId);
   if (owner < 0 && slots.profiles.some(Boolean)) {
     throw new SaveSlotConflict('This profile no longer has a unique save slot. Reload the save before continuing.');

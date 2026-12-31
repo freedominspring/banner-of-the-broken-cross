@@ -28,7 +28,7 @@ export class World<C extends Record<string, unknown>> {
   private gens: number[] = []; private free: number[] = []; alive = new Set<Entity>();
   stores: { [K in keyof C]: SparseSet<C[K]> };
   private qcache = new Map<string, { versions: number[]; list: Entity[] }>();
-  private pendingDestroy: Entity[] = [];
+  private pendingDestroy = new Set<Entity>();
   constructor(keys: (keyof C)[]) {
     this.stores = {} as any;
     for (const k of keys) (this.stores as any)[k] = new SparseSet();
@@ -44,14 +44,17 @@ export class World<C extends Record<string, unknown>> {
   has<K extends keyof C>(e: Entity, k: K) { return this.stores[k].has(e); }
   remove<K extends keyof C>(e: Entity, k: K) { this.stores[k].delete(e); }
   /** deferred destroy: applied at flush() so systems can iterate safely */
-  destroy(e: Entity) { if (this.alive.has(e)) this.pendingDestroy.push(e); }
+  destroy(e: Entity) { if (this.alive.has(e)) this.pendingDestroy.add(e); }
+  /** A cached query still includes these entities until the current phase ends. */
+  isPendingDestroy(e: Entity) { return this.pendingDestroy.has(e); }
   flush() {
+    if (!this.pendingDestroy.size) return;
     for (const e of this.pendingDestroy) {
       if (!this.alive.has(e)) continue;
       for (const k in this.stores) this.stores[k].delete(e);
       this.alive.delete(e); const idx = entityIndex(e); this.gens[idx] = (this.gens[idx] + 1) & 0xfff; this.free.push(idx);
     }
-    this.pendingDestroy.length = 0;
+    this.pendingDestroy.clear();
   }
   /** entities having all listed components (cached; invalidated by store versions) */
   query(...keys: (keyof C)[]): readonly Entity[] {

@@ -144,12 +144,34 @@ export class Sim {
   /** A captured human recipient can bank drops even after disconnect/slot reuse. */
   onLootDrop?: (item: Item, companion: number, profileId?: string | null) => boolean;
   /** All permanent loot, including direct chest/floor bankLoot calls. */
-  onInventoryPickup?: (item: Item, owner: RewardOwner) => import('./types').InventoryPickupResult;
+  onInventoryPickup?: (item: Item, owner: RewardOwner, source?: 'purchase') => import('./types').InventoryPickupResult;
   onWeaponPickup?: import('./meta/carried-weapons').WeaponPickupGuard;
-  onWeaponStateChanged?: () => void;
+  onWeaponStateChanged?: (player?: Player) => void;
   onHealingCast?: (player: Player) => number | undefined;
   canReceiveWeapon?: (player: Player) => boolean;
-  private weaponSaveSignature = '';
+  private readonly weaponStates = new WeakMap<Player, unknown[]>();
+  private checkWeapons(player: Player) {
+    // Keep separate snapshots so one player's shot never rewrites a guest's
+    // profile. Compare scalar state directly, without joining strings at 60 Hz.
+    let fields = this.weaponStates.get(player);
+    if (!fields) { fields = []; this.weaponStates.set(player, fields); }
+    let i = 0, changed = false;
+    const check = (next: unknown) => {
+      if (fields![i] !== next) { fields![i] = next; changed = true; }
+      i++;
+    };
+    for (const spoil of player.spoils) {
+      check(!!spoil);
+      if (!spoil) continue;
+      const gun = spoil.gun;
+      check(spoil.inventoryUid); check(spoil.tier); check(spoil.durability);
+      check(gun?.mag); check(gun?.reserve); check(gun?.lastShot);
+      check(!!gun?.reloadT); check(gun?.reloadDur); check(gun?.reloadEmpty);
+      check(gun?.magIn); check(gun?.activeTried);
+    }
+    if (i !== fields.length) { fields.length = i; changed = true; }
+    if (changed) this.onWeaponStateChanged?.(player);
+  }
   primaryProfileId?: string;
   onRunEnd?: (reason: NonNullable<Sim['outcome']>) => void;
   private coinRng: Rng;
@@ -344,8 +366,8 @@ export class Sim {
     if (this.onWeaponStateChanged) {
       // Save real ammo/condition/tempering changes, not per-frame cooldown/heat
       // decay. Full snapshots are taken by the callback and every end path.
-      const signature = [this.player, ...this.companions.flatMap(c => c.nativeCaster ? [c.nativeCaster] : [])].map(p => p.spoils.map(s => s ? [s.inventoryUid, s.tier, s.durability, s.gun?.mag, s.gun?.reserve, s.gun?.lastShot, !!s.gun?.reloadT, s.gun?.reloadDur, s.gun?.reloadEmpty, s.gun?.magIn, s.gun?.activeTried].join(':') : '-').join('|')).join(';');
-      if (signature !== this.weaponSaveSignature) { this.weaponSaveSignature = signature; this.onWeaponStateChanged(); }
+      this.checkWeapons(this.player);
+      for (const c of this.companions) if (c.nativeCaster) this.checkWeapons(c.nativeCaster);
     }
     this.world.flush();
   }
@@ -370,8 +392,18 @@ export class Sim {
   aliveEnemies(): Entity[] { return this.world.query('enemy').filter(e => !this.world.get(e, 'actor')!.dead); }
 
   updateFlow(dt: number) {
-    this.flowTimer -= dt; const t = this.navigationTarget(); const c = this.arena.grid.cellAt(t.x, t.z);
-    if (this.flowTimer <= 0 || (c !== this.flowCell && this.flowTimer < 0.15)) { this.flow.build(t.x, t.z); this.flowCell = c; this.flowTimer = 0.25; }
+    // A zero timer on entry means a door, gate or other topology change.
+    // Reaching the periodic deadline alone doesn't change a stationary field.
+    const invalidated = this.flowTimer <= 0;
+    this.flowTimer -= dt;
+    const t = this.navigationTarget(), c = this.arena.grid.cellAt(t.x, t.z);
+    if (this.flowTimer <= 0 || (c !== this.flowCell && this.flowTimer < 0.15)) {
+      if (invalidated || c !== this.flowCell) {
+        this.flow.build(t.x, t.z);
+        this.flowCell = c;
+      }
+      this.flowTimer = 0.25;
+    }
   }
 
   // ---------------------------------------------------------------- director (§8.3)
@@ -1207,12 +1239,16 @@ export class Sim {
   canRepairBarricade(_ti: number) { return true; }
   setBarricade(ti: number, seg: number) {
     const th = this.arena.thresholds[ti]; const b = th.barricade; const pad = 0.6;
-    if (seg > th.segments && !this.canRepairBarricade(ti)) return;
+    if (seg > th.segments && !this.canRepairBarricade(ti)) return false;
     // a repair never walls an enemy in (Aseel seed 1051 R5 soft-lock): anyone standing in the window is put back outside it
     if (!this.personalValor && seg > th.segments) for (const e of this.aliveEnemies()) { const t = this.world.get(e, 'tf')!;
       if (t.x < Math.min(b[0], b[2]) - pad || t.x > Math.max(b[0], b[2]) + pad || t.z < Math.min(b[1], b[3]) - pad || t.z > Math.max(b[1], b[3]) + pad) continue;
       t.x = t.px = th.spawn[0] + this.rng.range(-0.4, 0.4); t.z = t.pz = th.spawn[1] + this.rng.range(-0.4, 0.4); const en = this.world.get(e, 'enemy')!; en.threshold = ti; en.state = 'breach'; en.t = 1.2; this.releaseTokens(e); }
-    setBarricade(this.arena, ti, seg); this.flowTimer = 0;
+    // Losing or replacing a plank on an already closed breach changes its
+    // durability, not the collision surface or the navigation costs.
+    const changed = setBarricade(this.arena, ti, seg);
+    if (changed) this.flowTimer = 0;
+    return changed;
   }
   heroDef() { return HEROES[this.player.hero]; }
   isEnemyActor(a: Actor | undefined) { return !!a && a.team === 1 && !a.dead; }

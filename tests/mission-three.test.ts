@@ -77,13 +77,23 @@ describe('Mission Three story gear and consumables',()=>{
     for(const scene of [0,5,11,13]) {
       const s=checkpoint(newProfile(),scene);expect(s.player.belt.every(slot=>slot.n===0)).toBe(true);
       const gear=inventoryItems(s.rewards.profile,s.player.hero,{mode:'campaign',point:s.storyPoint}).map(i=>i.uid),equipment={...campaignInventory(s.rewards.profile,s.player.hero).equipped};
-      s.playerActor.hp=s.playerActor.maxHp/2;const hp=s.playerActor.hp;
+      // Match every passive regeneration tick against an idle player in the
+      // same scene. Neither instant healing nor a delayed effect is allowed.
+      const idle=checkpoint(newProfile(),scene);
+      s.playerActor.hp=s.playerActor.maxHp/2;
+      idle.playerActor.hp=idle.playerActor.maxHp/2;
+      const step=(command: ReturnType<typeof emptyCommand>)=>{
+        s.step(1/60,command);
+        idle.step(1/60,emptyCommand());
+        expect(s.playerActor.hp).toBe(idle.playerActor.hp);
+        expect(s.player.healOverT).toBe(0);
+      };
       // Even a generic pickup/refill cannot introduce a usable story item.
       for(const slot of s.player.belt)slot.n=1;
-      const fire=emptyCommand();fire.consumable=3;s.step(1/60,fire);expect(s.hazards.some(h=>h.kind==='fire')).toBe(false);
-      const heal=emptyCommand();heal.consumable=0;s.step(1/60,heal);expect(s.player.healOverT).toBe(0);expect(s.playerActor.hp).toBe(hp);
-      s.player.beltSel=2;const pad=emptyCommand();pad.consumableUse=true;s.step(1/60,pad);expect(s.player.saltT).toBe(0);
-      pad.consumableUse=false;pad.consumableCycle=true;s.step(1/60,pad);expect(s.player.beltSel).toBe(2);expect(s.player.belt.every(slot=>slot.n===0)).toBe(true);
+      const fire=emptyCommand();fire.consumable=3;step(fire);expect(s.hazards.some(h=>h.kind==='fire')).toBe(false);
+      const heal=emptyCommand();heal.consumable=0;step(heal);
+      s.player.beltSel=2;const pad=emptyCommand();pad.consumableUse=true;step(pad);expect(s.player.saltT).toBe(0);
+      pad.consumableUse=false;pad.consumableCycle=true;step(pad);expect(s.player.beltSel).toBe(2);expect(s.player.belt.every(slot=>slot.n===0)).toBe(true);
       expect(inventoryItems(s.rewards.profile,s.player.hero,{mode:'campaign',point:s.storyPoint}).map(i=>i.uid)).toEqual(gear);expect(campaignInventory(s.rewards.profile,s.player.hero).equipped).toEqual(equipment);
     }
   });

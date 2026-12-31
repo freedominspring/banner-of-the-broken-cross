@@ -11,6 +11,8 @@ export function stepProjectiles(sim: Sim, dt: number) {
   const projs = sim.world.query('proj');
   const circles = sim.hazards.filter(h => h.kind === 'circle');
   for (const e of projs) {
+    // Interception is immediate even though ECS removal is deferred until flush.
+    if (sim.world.isPendingDestroy(e)) continue;
     const pr = sim.world.get(e, 'proj')!; const t = sim.world.get(e, 'tf')!;
     pr.life -= dt; if (pr.life <= 0) { endProj(sim, e); continue; }
     // homing (turn rate in deg/s), horizontal + vertical
@@ -62,7 +64,16 @@ export function stepProjectiles(sim: Sim, dt: number) {
       }
     } else {
       // player projectiles: eat enemy spells they touch
-      if (pr.eatsProjectiles) for (const o of projs) { if (o === e) continue; const op = sim.world.get(o, 'proj'); const ot = sim.world.get(o, 'tf'); if (!op || !ot || op.team !== 1) continue; if (dist2(ot.x, ot.z, t.x, t.z) < (pr.radius + 0.4) ** 2 && Math.abs(ot.y - t.y) < 1) { sim.world.destroy(o); sim.emit({ t: 'cast', kind: 'fizzle', x: ot.x, y: ot.y, z: ot.z }); } }
+      if (pr.eatsProjectiles) for (const o of projs) {
+        if (o === e || sim.world.isPendingDestroy(o)) continue;
+        const op = sim.world.get(o, 'proj');
+        if (op?.team !== 1) continue;
+        const ot = sim.world.get(o, 'tf');
+        if (ot && dist2(ot.x, ot.z, t.x, t.z) < (pr.radius + 0.4) ** 2 && Math.abs(ot.y - t.y) < 1) {
+          sim.world.destroy(o);
+          sim.emit({ t: 'cast', kind: 'fizzle', x: ot.x, y: ot.y, z: ot.z });
+        }
+      }
       let done = false;
       for (const en of sim.enemiesNear(t.x, t.z, pr.radius + 0.2)) {
         if (pr.hitList.includes(en)) continue; const ea = sim.world.get(en, 'actor')!, et = sim.world.get(en, 'tf')!; if (t.y > et.y + ea.height + 0.3 || t.y < et.y - pr.radius) continue;

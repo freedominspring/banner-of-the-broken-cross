@@ -20,7 +20,7 @@ import { findObjectiveRoute } from './objectives';
 import { buildCampaignCell, type CampaignCellId } from './campaign-cells';
 import { FlowField } from '../engine/grid';
 import { Sim, type EnemyKillContext, type SimOptions } from './sim';
-import { CAMPAIGN_DIFFICULTIES, campaignCheckpoint, campaignDifficulty, type CampaignStartMode } from './campaign';
+import { CAMPAIGN_DIFFICULTIES, campaignCheckpoint, campaignDifficulty, markCampaignComplete, type CampaignStartMode } from './campaign';
 import { applyCampaignSceneGear, checkpointCampaignInventory, grantCampaignReward, receiveCampaignItem, campaignInventory, type StoryPoint } from './meta/mode-inventory';
 import { affixText, type Affix, type EquipSlot, type Item } from './meta/loot';
 
@@ -292,7 +292,7 @@ export class CampaignSim extends Sim {
     // remain supported as well.
     if (this.cmd.interactPress || this.cmd.jump) { this.cmd.jump = false; this.advanceStory(); }
   }
-  protected override directorOwnsControl() { return this.choreography.active; }
+  protected override directorOwnsControl() { return this.choreography.active || this.hunt.active && this.hunt.defeated; }
 
   private syncCoopStoryRole() {
     if (!this.coopStoryPlayable) this.humanCmd = emptyCommand();
@@ -311,7 +311,11 @@ export class CampaignSim extends Sim {
     if (notify) this.onCheckpoint?.();
   }
   override finish(reason: Parameters<Sim['finish']>[0]) {
-    if (!this.outcome) this.saveCheckpoint();
+    if (this.outcome) return;
+    // Only chapter extraction consumes Continue. A legacy demo ending keeps
+    // its checkpoint and attempt purse without unlocking another chapter.
+    if (this.completed && reason === 'extracted') markCampaignComplete(this.rewards.profile, this.missionId);
+    else this.saveCheckpoint();
     super.finish(reason);
   }
   override spawnEnemy(id: EnemyId, x: number, z: number, options: Parameters<Sim['spawnEnemy']>[3] = {}) {
@@ -381,6 +385,13 @@ export class CampaignSim extends Sim {
     const receipt = fresh && primary && this.storyScene.viewpoint !== 'antagonist'
       ? this.rewards.award(rewardKey ?? `mission-${this.missionId}:kill:${e}`, owner.hero, 'Enemy defeated', 4, false) : null;
     super.killEnemy(e, source, kind, hit);
+    if (eligible && e === this.hunt.boss && this.hunt.active) {
+      // A killing blow can land mid-system, before the remaining enemies and
+      // arrows take their turns. Protect both seats for the handoff to the
+      // director, where it is safe to flush the encounter's ECS entities.
+      this.player.iframes = Math.max(this.player.iframes, .25);
+      for (const c of this.companions) c.invulnT = Math.max(c.invulnT, .25);
+    }
     if (receipt) this.publishReward(receipt, 4, false);
     else if (fresh && rewardKey) this.saveCheckpoint();
     if (eligible) this.encounterEnemyKeys.delete(e);
@@ -461,7 +472,6 @@ export class CampaignSim extends Sim {
     this.reward(`mission-${this.missionId}:${this.storyScene.id}:complete`, 'Scene completed', 50);
     if (this.storySceneIndex + 1 < this.scenes.length) { this.setScene(this.storySceneIndex + 1, true); this.saveCheckpoint(); return; }
     this.completed = true; this.reward(`mission-${this.missionId}:complete`, 'Mission completed', 100);
-    delete this.rewards.profile.campaign?.checkpoints?.[this.missionId];
     this.stats.roundsSurvived = this.scenes.length;
     for (const enemy of this.world.query('enemy')) this.world.destroy(enemy);
     this.world.flush();

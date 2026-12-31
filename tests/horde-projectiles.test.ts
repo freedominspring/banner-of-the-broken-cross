@@ -111,8 +111,10 @@ describe('Horde camera aim and projectiles on every storey', () => {
   it('restores world commands and heights when the local simulation throws', () => {
     const s = tower(2), command = cameraCommand(2);
     vi.spyOn(s, 'stepDirector').mockImplementation(() => { throw new Error('test interruption'); });
-    expect(() => s.step(DT, command)).toThrow('test interruption');
+    const guest = cameraCommand(2, { eyeY: 25.7 });
+    expect(() => s.step(DT, command, guest)).toThrow('test interruption');
     expect(s.cmd).toBe(command); expect(command.eyeY).toBe(25.35);
+    expect(s.humanCmd).toBe(guest); expect(guest.eyeY).toBe(25.7);
     expect(s.playerTf.y).toBe(24); expect(s.arena.terrainHeight!(0, -20)).toBe(24);
   });
 });

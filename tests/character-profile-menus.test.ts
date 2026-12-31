@@ -5,7 +5,9 @@ import { openStation, type StationCtx } from '../src/game/hub/stations';
 import { MenuPanel, type Item, type MenuOpts } from '../src/game/ui/menu';
 import { InventoryBrowser } from '../src/game/ui/inventory-browser';
 import { carryCapacity } from '../src/game/meta/carry-capacity';
-import { hordeFirearmRule, newProfile } from '../src/game/meta/save';
+import { hordeFirearmRule, loadSaveSlots, newProfile, saveProfile } from '../src/game/meta/save';
+import { archiveSaves } from '../src/game/ui/menu-save';
+import { saveRecovery } from '../src/game/ui/profile-export';
 import { hordeCoopDenial, HORDE_COOP_RESTRICTED } from '../src/game/ui/horde-firearms-choice';
 import { HEROES, HERO_IDS, type HeroId } from '../src/game/data/heroes';
 import { type Item as Gear, baseValue, EQUIP_SLOTS, slotOf } from '../src/game/meta/loot';
@@ -75,6 +77,76 @@ function profile(p = newProfile(1)) {
 }
 
 beforeEach(() => vi.clearAllMocks());
+
+describe('Archive menu save failures', () => {
+  function archive() {
+    const entries = new Map<string, string>();
+    let full = false;
+    const store = {
+      getItem: (key: string) => entries.get(key) ?? null,
+      setItem: (key: string, value: string) => { if (full) throw new Error('Storage full'); entries.set(key, value); },
+    };
+    const p = newProfile(1); p.heroes.christian.silver = 110;
+    saveProfile(p, store);
+    full = true;
+    const play = vi.fn(), resume = vi.fn(), sound = vi.fn();
+    let menu: MenuPanel | undefined;
+    const recover = vi.fn((retry: () => boolean) => {
+      menu?.close();
+      saveRecovery(parent, [p], retry, resume, panel => { menu = panel; }, sound);
+    });
+    const saves = archiveSaves(() => saveProfile(p, store), recover);
+    const ctx: StationCtx = { ui: parent, audio: { play: sound } as unknown as StationCtx['audio'], profile: p,
+      save: saves.save, onClose: resume, play, replace: vi.fn() };
+    return { p, saves, recover, resume, play, sound, freeSpace: () => { full = false; },
+      stored: () => loadSaveSlots(store).profiles[0]!,
+      open: (id: 'kit' | 'doors' | 'board') => harness(menu = openStation(id, ctx)), current: () => harness(menu!) };
+  }
+
+  it('restores reversible purchases and choices so an unrelated later save cannot commit them', async () => {
+    const f = archive(), { p, saves, sound } = f, initial = carryCapacity(p);
+    const inventory = harness(openCharacterInventory(parent, p, 'christian', [], undefined, saves.save, vi.fn(), sound));
+    button(page(inventory, 0), 'carry-capacity-upgrade').action();
+    expect(text(page(inventory, 0))).toContain('No Gold was spent');
+    button(page(inventory, 5), 'silver-exchange-10').action();
+    expect(text(page(inventory, 5))).toContain('Both balances were restored');
+    const profile = harness(openProfileMenu(parent, p, saves.save, vi.fn(), sound));
+    button(page(profile, 4), 'silver-exchange-all').action();
+    expect(text(page(profile, 4))).toContain('Both balances were restored');
+    const kit = f.open('kit'), purse = () => kit.options.tabs.find(t => t.name === 'Character purses')!.items();
+    button(purse(), HEROES.christian.name).action();
+    expect(text(purse())).toContain('Both balances were restored');
+    const doors = f.open('doors');
+    for (const id of ['go-christian', 'horde-rule-disabled', 'horde-rule-confirm-disabled']) button(page(doors, 0), id).action();
+    expect(text(page(doors, 0))).toContain('Your choice could not be saved');
+    await Promise.resolve();
+    expect(f.play).not.toHaveBeenCalled(); expect(f.recover).not.toHaveBeenCalled();
+    expect(saves.pending).toBe(false);
+    f.freeSpace(); expect(saves.save()).toBe(true);
+    for (const check of [p, f.stored()]) {
+      expect([check.silver, check.heroes.christian.silver, carryCapacity(check)]).toEqual([250, 110, initial]);
+      expect(hordeFirearmRule(check)).toBeUndefined();
+    }
+    button(page(doors, 0), 'horde-rule-confirm-disabled').action();
+    expect(f.play).toHaveBeenCalledOnce(); expect(hordeFirearmRule(f.stored())).toBe('disabled');
+  });
+
+  it('lets Notice Board construction finish before showing one blocking save retry panel', async () => {
+    const f = archive(); f.p.silver += 7;
+    const board = f.open('board');
+    expect(f.saves.pending).toBe(true); expect(f.saves.save()).toBe(false);
+    await Promise.resolve();
+    expect(f.current()).not.toBe(board); expect(f.current().options.id).toBe('save-recovery');
+    const retry = button(page(f.current(), 0), 'retry-save');
+    retry.action();
+    expect(f.resume).not.toHaveBeenCalled(); expect(f.stored().silver).toBe(250);
+    f.freeSpace(); expect(f.saves.save()).toBe(false);
+    retry.action();
+    expect(f.saves.pending).toBe(false); expect(f.recover).toHaveBeenCalledOnce();
+    expect(f.resume).toHaveBeenCalledOnce(); expect(f.stored().silver).toBe(257);
+    expect(f.saves.save()).toBe(true);
+  });
+});
 
 describe('Archive run preparation and Forge', () => {
   function station(id: 'doors' | 'vault', p: ReturnType<typeof newProfile>) {

@@ -148,12 +148,20 @@ export class HordeTowerSim extends Sim {
   override enemiesNear(x: number, z: number, r: number) {
     const local = this.localFloorStep ? 0 : this.floor * FLOOR_HEIGHT;
     const height = this.localFloorStep ? this.arena.terrainHeight?.(x, z) ?? local : local;
-    return super.enemiesNear(x, z, r).filter(e => this.inLocalPlay(e) && Math.abs(this.world.get(e, 'tf')!.y - height) < Math.max(2.2, r * .24));
+    const near = super.enemiesNear(x, z, r), tolerance = Math.max(2.2, r * .24);
+    let count = 0;
+    for (const e of near) {
+      if (this.inLocalPlay(e) && Math.abs(this.world.get(e, 'tf')!.y - height) < tolerance) near[count++] = e;
+    }
+    near.length = count;
+    return near;
   }
   override setSanctum(_open: boolean) { super.setSanctum(true); }
   private syncStairAccess() {
+    this.flowTimer = 0;
     for (const state of this.floors.values()) {
       setTowerStairAccess(state.arena, this.unlocked);
+      state.flowTimer = 0;
       this.pursuit.invalidate(state.arena.grid);
     }
   }
@@ -235,7 +243,11 @@ export class HordeTowerSim extends Sim {
     for (const goal of goals) {
       const fallback = this.pursuit.spawnPoint(grid, goal.point, radius, this.time, goal.key, p => {
         if (p.z < STAIR.entry || !zones.has(grid.zoneAt(p.x, p.z))) return Infinity;
-        const spacing = Math.min(...goals.map(({ point }) => Math.hypot(point.x - p.x, point.z - p.z)));
+        let spacing = 2;
+        for (const { point } of goals) {
+          const dx = point.x - p.x, dz = point.z - p.z;
+          if (Math.abs(dx) < spacing && Math.abs(dz) < spacing) spacing = Math.min(spacing, Math.hypot(dx, dz));
+        }
         return spacing < 2 ? 30 * (2 - spacing) : grid.los(p.x, p.z, goal.point.x, goal.point.z, .05) ? 5 : 0;
       });
       if (fallback) return { ...fallback, threshold: -1 };
@@ -464,6 +476,15 @@ export class HordeTowerSim extends Sim {
     for (let floor = this.floor + dir; dir && floor !== to + dir; floor += dir) if (!this.unlocked.has(floor)) return;
     return { point: dir ? this.stairMouth(dir) : point, key: dir ? `stairs:${dir}` : `actor:${actor}`, floors: Math.abs(to - this.floor) };
   }
+  /** Prime the two common sizes before the first wave. Expire the time
+   * allowance immediately so the first actual target change still wins. */
+  prepareOpeningRoutes() {
+    const goal = this.pursuitGoal(this.player.e);
+    if (!goal) return;
+    for (const radius of [.5, .6]) {
+      this.pursuit.distance(this.arena.grid, goal.point, goal.point, radius, this.time - 1, goal.key);
+    }
+  }
   private pursuitDistance(from: PursuitPoint, goal: PursuitGoal, radius: number) {
     return this.pursuit.distance(this.arena.grid, from, goal.point, radius, this.time, goal.key);
   }
@@ -490,24 +511,35 @@ export class HordeTowerSim extends Sim {
     return route.path[0] ?? goal;
   }
   private choosePursuit(e: Entity) {
-    const from = this.world.get(e, 'tf')!, radius = this.world.get(e, 'actor')!.radius;
     const candidates = this.party().filter(actor => {
       const c = this.companions.find(companion => companion.e === actor);
       return !c || c.stealthT <= 0;
     });
     if (!candidates.length) { this.pursued.delete(e); return; }
+    // A sole party member wins even with an unreachable route (the enemy
+    // then looks for a breach). Avoid building a field just to rank one actor.
+    if (candidates.length === 1) {
+      const actor = candidates[0];
+      if (!this.pursuitGoal(actor)) { this.pursued.delete(e); return; }
+      this.pursued.set(e, actor);
+      return actor;
+    }
+    const from = this.world.get(e, 'tf')!, radius = this.world.get(e, 'actor')!.radius;
     const sticky = this.pursued.get(e);
     const stair = this.crossings.get(e);
-    const scored = candidates.flatMap(actor => {
+    let best: { actor: Entity; cost: number; air: number } | undefined;
+    let previousCost: number | undefined;
+    for (const actor of candidates) {
       const goal = this.pursuitGoal(actor);
-      if (!goal) return [];
+      if (!goal) continue;
       const air = Math.hypot(goal.point.x - from.x, goal.point.z - from.z);
-      return [{ actor, cost: air + this.pursuitDistance(from, goal, radius) * .2 + 68 * goal.floors, air }];
-    }).sort((a, b) => a.cost - b.cost || a.air - b.air);
-    const best = scored[0], previous = scored.find(value => value.actor === sticky);
+      const cost = air + this.pursuitDistance(from, goal, radius) * .2 + 68 * goal.floors;
+      if (!best || cost < best.cost || cost === best.cost && air < best.air) best = { actor, cost, air };
+      if (actor === sticky) previousCost = cost;
+    }
     if (!best) { this.pursued.delete(e); return; }
-    const keeping = previous && (previous.cost < best.cost + 12 || stair?.entered || !Number.isFinite(best.cost));
-    const target = (keeping ? previous : best).actor;
+    const keeping = previousCost !== undefined && (previousCost < best.cost + 12 || stair?.entered || !Number.isFinite(best.cost));
+    const target = keeping && sticky !== undefined ? sticky : best.actor;
     this.pursued.set(e, target);
     return target;
   }
@@ -523,9 +555,11 @@ export class HordeTowerSim extends Sim {
     const grid = this.arena.grid;
     if (!goal) return t;
     if (this.crossings.get(e)?.entered && !this.crossings.get(target)?.entered) return this.travelPoint(e, to);
-    if (this.pursuit.straight(grid, t, goal.point, radius)) return goal.floors ? goal.point : undefined;
-    const canAttack = Math.hypot(t.x - goal.point.x, t.z - goal.point.z) <= (enemy.def.range ?? enemy.def.reach);
-    if (!goal.floors && canAttack && grid.los(t.x, t.z, goal.point.x, goal.point.z, .05)) return;
+    const inReach = !goal.floors && Math.hypot(t.x - goal.point.x, t.z - goal.point.z) <= (enemy.def.range ?? enemy.def.reach);
+    if (inReach) {
+      // Attacking only requires sight. No need to sample a walkable path.
+      if (grid.los(t.x, t.z, goal.point.x, goal.point.z, .05)) return;
+    } else if (this.pursuit.straight(grid, t, goal.point, radius)) return goal.floors ? goal.point : undefined;
     return this.pursuit.waypoint(grid, t, goal.point, radius, this.time, goal.key) ?? this.waitOrBreach(e, goal, radius);
   }
   private waitOrBreach(e: Entity, goal: PursuitGoal, radius: number) {
@@ -573,9 +607,9 @@ export class HordeTowerSim extends Sim {
     });
   }
   override setBarricade(index: number, segments: number) {
-    const old = this.arena.thresholds[index].segments;
-    super.setBarricade(index, segments);
-    if (old !== this.arena.thresholds[index].segments) this.pursuit.invalidate(this.arena.grid);
+    const changed = super.setBarricade(index, segments);
+    if (changed) this.pursuit.invalidate(this.arena.grid, this.arena.thresholds[index].barricade);
+    return changed;
   }
   override companionTravelTarget(c: Companion) {
     if (c.order !== 'follow' && c.order !== 'regroup' && c.order !== 'explore') return;
@@ -648,9 +682,14 @@ export class HordeTowerSim extends Sim {
     const humanFloors = [...new Set([primaryFloor, ...this.companions.filter(c => c.human && targetable(this, c)).map(c => this.entityFloor(c.e))])];
     const directorFloor = humanFloors[this.spawned % humanFloors.length];
     const active = new Set([directorFloor, ...this.entityFloors.values()]);
-    for (const floor of active) this.runFloorFrame(floor, sdt, cmd, humanCmd, floor === directorFloor);
-    this.inFloor(primaryFloor);
-    this.cmd = cmd; this.humanCmd = humanCmd;
+    try {
+      for (const floor of active) this.runFloorFrame(floor, sdt, cmd, humanCmd, floor === directorFloor);
+    } finally {
+      // Both cameras provide world-space commands, even if a floor update
+      // aborts after temporarily converting their eye heights to local space.
+      this.cmd = cmd; this.humanCmd = humanCmd;
+      this.inFloor(primaryFloor);
+    }
     this.finishStep();
     const moving = [this.player.e, ...this.companions.filter(c => !c.spectator).map(c => c.e), ...this.world.query('enemy')];
     this.advanceCrossings(moving);
@@ -695,14 +734,14 @@ export class HordeTowerSim extends Sim {
     arena.terrainHeight = (x, z) => z < STAIR.entry && hasUpper ? stairHeight(floor, x, z) - height : 0;
     // The upper mouth of this flight is part of this collision context while a stair is active.
     if (hasUpper) arena.grid.fill(-11, -27, -5, -26, i => { arena.grid.solid[i] = 0; arena.grid.navCost[i] = 1; });
-    for (const e of this.world.query('tf')) { const t = this.world.get(e, 'tf')!; t.y -= height; t.py -= height; }
+    if (height !== 0) for (const e of this.world.query('tf')) { const t = this.world.get(e, 'tf')!; t.y -= height; t.py -= height; }
     try {
       if (direct) this.stepDirector(dt);
       this.stepLocal(dt);
       this.stepRoomHazards(dt);
       this.trackFloorEntities(floor);
     } finally {
-      for (const e of this.world.query('tf')) { const t = this.world.get(e, 'tf')!; t.y += height; t.py += height; }
+      if (height !== 0) for (const e of this.world.query('tf')) { const t = this.world.get(e, 'tf')!; t.y += height; t.py += height; }
       this.world.query = query; this.unfilteredQuery = null; this.localFloorStep = false;
       arena.terrainHeight = terrain;
       arena.grid.collide = collide;
@@ -826,7 +865,7 @@ export class HordeTowerSim extends Sim {
         // Use the central typed result directly. bankLoot's ordinary-drop
         // rejection path creates ground gear, which would create free stock
         // if a rejected paid item were refunded and left purchasable again.
-        const result = this.onInventoryPickup(item, request.owner ?? { hero: request.hero, companion: -1, profileId: this.primaryProfileId });
+        const result = this.onInventoryPickup(item, request.owner ?? { hero: request.hero, companion: -1, profileId: this.primaryProfileId }, 'purchase');
         if (result !== 'accepted') { this.emit({ t: 'denied', reason: 'Carry rejected the item; purchase unchanged.' }); return false; }
         this.emit({ t: 'loot', name: item.name, rarity: item.rarity });
       } else this.bankLoot(item, request.owner);

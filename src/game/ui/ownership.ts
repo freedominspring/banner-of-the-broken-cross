@@ -4,6 +4,7 @@ import { HEROES, type HeroId } from '../data/heroes';
 import { exchangeSilver, HORDE_SILVER_RESERVE, SILVER_PER_GOLD, surplusHordeSilver } from '../meta/character-inventory';
 import { characterSilver, type InventoryMode } from '../meta/mode-inventory';
 import type { Item } from './menu';
+import { commitMenuTransaction, type MenuSave } from './menu-save';
 
 export function itemOwner(item: Gear): string {
   return item.owner ? `Owner: ${HEROES[item.owner]?.name ?? item.owner}` : 'Owner: Player Profile · shared';
@@ -20,16 +21,26 @@ export function ownershipGuide(): Item[] {
   ];
 }
 
+/** The Kit Chest and both inventory screens must roll back the same purses. */
+export function saveSilverExchange(p: Profile, hero: HeroId, amount: number, save: MenuSave, mode: InventoryMode = 'archive') {
+  const character = p.heroes[hero], beforeSilver = character.silver, beforeGold = p.silver;
+  if (!exchangeSilver(p, hero, amount, mode)) return 'unavailable';
+  try { commitMenuTransaction(save); }
+  catch { character.silver = beforeSilver; p.silver = beforeGold; return 'failed'; }
+  return 'saved';
+}
+
 /** Explicit source/destination, unchanged 1:1 exchange, and saved feedback.
  * Keep the existing button labels and character-tab indices compatible. */
-export function silverExchange(p: Profile, save: () => void, redraw: () => void, sound: (id: string) => void, mode: InventoryMode = 'archive') {
+export function silverExchange(p: Profile, save: MenuSave, redraw: () => void, sound: (id: string) => void, mode: InventoryMode = 'archive') {
   let notice = '';
   const convert = (hero: HeroId, amount: number) => {
     const character = p.heroes[hero], beforeSilver = character.silver, beforeGold = p.silver;
-    if (!exchangeSilver(p, hero, amount, mode)) { notice = mode === 'campaign' ? 'Campaign Silver stays in this story and cannot be exchanged.' : 'Not enough Silver in the selected character’s purse. Nothing was transferred.'; sound('ui.error'); redraw(); return; }
+    const result = saveSilverExchange(p, hero, amount, save, mode);
+    if (result === 'unavailable') { notice = mode === 'campaign' ? 'Campaign Silver stays in this story and cannot be exchanged.' : 'Not enough Silver in the selected character’s purse. Nothing was transferred.'; sound('ui.error'); redraw(); return; }
     const paid = beforeSilver - character.silver, received = p.silver - beforeGold;
-    try { save(); notice = `Saved: ${HEROES[hero].name} paid ${paid} Silver → this Player Profile received ${received} Gold. Remaining: ${character.silver} character Silver · ${p.silver} profile Gold.`; }
-    catch { character.silver = beforeSilver; p.silver = beforeGold; notice = 'Could not save the exchange. Both balances were restored; nothing was transferred. Please try again.'; sound('ui.error'); }
+    if (result === 'saved') notice = `Saved: ${HEROES[hero].name} paid ${paid} Silver → this Player Profile received ${received} Gold. Remaining: ${character.silver} character Silver · ${p.silver} profile Gold.`;
+    else { notice = 'Could not save the exchange. Both balances were restored; nothing was transferred. Please try again.'; sound('ui.error'); }
     redraw();
   };
   return (hero: HeroId): Item[] => mode === 'campaign' ? [

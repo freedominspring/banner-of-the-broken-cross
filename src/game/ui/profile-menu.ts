@@ -8,6 +8,7 @@ import { SKINS, skinUnlocked } from '../meta/skins';
 import { CONSUMABLES, type ConsumableId } from '../data/consumables';
 import { MenuPanel, type Item } from './menu';
 import { itemOwner, ownershipGuide, silverExchange } from './ownership';
+import type { MenuSave } from './menu-save';
 import { hordeRuleStatus } from './horde-firearms-choice';
 import { CAMPAIGN_MISSIONS } from '../campaign';
 
@@ -17,7 +18,7 @@ const plannedMissionCount = CAMPAIGN_MISSIONS.length - playableMissions.length;
 
 /** Player-wide progression. Character-owned gear is never part of the shared
  * stash, and character Silver is never spent on profile-wide purchases. */
-export function openProfileMenu(parent: HTMLElement, p: Profile, save: () => void, close: () => void, sound: (id: string) => void, activeHero: HeroId = 'christian', previewStats?: () => ShopPreviewContext): MenuPanel {
+export function openProfileMenu(parent: HTMLElement, p: Profile, save: MenuSave, close: () => void, sound: (id: string) => void, activeHero: HeroId = 'christian', previewStats?: () => ShopPreviewContext): MenuPanel {
   let panel: MenuPanel;
   let exchangeHero = HERO_IDS.includes(activeHero) ? activeHero : 'christian';
   const changed = () => { save(); panel.refresh(); paintSummary(); };

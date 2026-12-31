@@ -258,6 +258,23 @@ describe('voice load failures never synthesize or strand a story gate', () => {
     expect(f.context.stateListeners.size).toBe(0); expect(f.context.sources.every(source => source.connections.size === 0)).toBe(true);
   });
 
+  it('shares scene preparation with playback without starting audio or blocking retry', async () => {
+    const f = fixture();
+    const ready = Promise.all([f.engine.warmManifest(), f.engine.warmManifest()]);
+    expect(f.context.sources).toHaveLength(0);
+    const voice = await say(f.engine);
+    expect(await ready).toEqual([true, true]);
+    expect(f.fetcher).toHaveBeenCalledTimes(2); // one index, one actual clip
+    expect(voice.state).toBe('playing'); end(f.context); await voice.finished;
+    const retry = fixture();
+    retry.fetcher.mockRejectedValueOnce(new Error('transient'));
+    expect(await retry.engine.warmManifest()).toBe(false);
+    expect(await retry.engine.warmManifest()).toBe(true);
+    const left = fixture();
+    const pending = left.engine.warmManifest(); left.engine.dispose();
+    expect(await pending).toBe(false);
+  });
+
   it('times out a stalled load, aborts it and can retry the manifest', async () => {
     vi.useFakeTimers();
     const never = deferred<Response>(), fetcher = vi.fn<typeof fetch>().mockImplementationOnce(() => never.promise)

@@ -17,7 +17,7 @@ import type { Profile } from './save';
 import type { HordeExtractionMilestone } from '../horde-extraction';
 import type { HordeKillBreakdown } from '../horde-kills';
 import type { HordeBankedGold } from '../horde-run-receipt';
-import { endHordeRun, modeInventories, hordeRunReceipt } from './mode-inventory';
+import { compactHordeReceipts, endHordeRun, modeInventories, hordeRunReceipt } from './mode-inventory';
 export interface RunOutcome { hero: HeroId; rounds: number; kills: number; extracted: boolean; difficulty: string; bestCombo: number; pack: Item[]; salvaged: number; stats?: Partial<RunStatsLite>; codex?: string[]; now?: number; /** round the run was in when it ended (leaderboard) */ reached?: number; seed?: number; /** §7 companions brought */ companions?: HeroId[]; /** §16 Omens taken */ omens?: string[]; /** §17.2 Map Secrets completed this run */ secrets?: string[]; /** Weekly Pilgrimage week this run counted for */ pilgrimage?: string; /** §6 set pieces completed */ setPieces?: string[] }
 export interface Banked { /** Weekly Pilgrimage */ pilgrimage?: { best: number; newBest: boolean; reward?: { silver: number; xp: number } }; /** §13.3 commissions delivered */ commissions?: Item[]; /** §17.2 secrets newly completed */ secrets?: string[]; /** §7 reward multiplier applied (Lone Vigil 1.25, −10% per companion) */ companionMul?: number; gold?: number; enemySilver?: number; xpSources?: { run: number; floor: number; record: number; catchUp: number }; signatureFeat?: string; extractionReward?: Item; xp: number; silver: number; dust: number; record: { rounds: number; xp: number; silver?: number; gold?: number }; rankUps: number; rank: number; masteryUps: number; mastery: number; items: Item[]; skins: string[]; sold: number; challenges: string[]; recruited: string[]; leaderboard: LbResult }
 export interface Banked { goldBreakdown?: HordeBankedGold; masteryGains?: Partial<Record<HeroId, number>>; savedValor?: number }
@@ -75,7 +75,11 @@ export function bankRun(p: Profile, r: RunOutcome): Banked {
   legacyRunIds.set(r, runId);
   const previous = hordeRunReceipt(p, r.hero, runId);
   if (previous?.hero && previous.hero !== r.hero) return emptyBanked(p, r.hero);
-  if (previous?.banked) return replayBanked(previous.banked);
+  if (previous?.banked) {
+    const paid = previous.banked;
+    const leaderboard = paid.leaderboard ?? emptyBanked(p, r.hero).leaderboard;
+    return replayBanked({ ...paid, leaderboard });
+  }
   if (inventory.horde[r.hero] && inventory.horde[r.hero]!.runId !== runId) return emptyBanked(p, r.hero);
   const deposited = endHordeRun(p, r.hero, runId, r.pack);
   const bankedItems = previous ? previous.items.map(uid => p.stash.find(it => it.uid === uid)).filter((it): it is Item => !!it) : deposited;
@@ -135,5 +139,6 @@ export function bankRun(p: Profile, r: RunOutcome): Banked {
   p.stats.savedValor += savedValor;
   const banked = { pilgrimage, commissions, extractionReward, secrets, companionMul: cm, xp, xpSources: { ...xpSources, catchUp: catchUpXp }, silver, gold, goldBreakdown, masteryGains, enemySilver: r.enemySilver, savedValor, dust, record, rankUps, rank: p.rank, masteryUps, mastery: hp.level, items: bankedItems, skins, sold: sold.length, challenges: ch.filter(c => !c.signatureFeat).map(c => c.label), signatureFeat: ch.find(c => c.signatureFeat)?.label, recruited, leaderboard };
   hordeRunReceipt(p, r.hero, runId)!.banked = banked;
+  compactHordeReceipts(inventory);
   return banked;
 }

@@ -7,6 +7,7 @@ import type { Item as Gear, EquipSlot } from '../meta/loot';
 import { baseValue, affixText, EQUIP_SLOTS } from '../meta/loot';
 import { characterItems, equipCharacterItem, equipCharacterWeapon, campaignInventory, campaignSaleWarning, characterSaleValue, sellCharacterItem, hordeGoods, campaignGoods, buyCampaignItem, buyHordeItem, equipmentFor, characterSilver, archiveBankItems, hordeCarryItems, hordeCarryCapacity, withdrawArchiveItem, depositHordeItem, beginHordeRun, modeInventories, hordeRunReceipt, type InventoryContext, type TransferResult } from '../meta/character-inventory';
 import { itemOwner, ownershipGuide, silverExchange } from './ownership';
+import { commitMenuTransaction, type MenuSave } from './menu-save';
 import { MenuPanel, type Item, type MenuOpts } from './menu';
 import { InventoryBrowser } from './inventory-browser';
 import { buyCarryCapacity, carryCapacity, carryCapacityUpgrade } from '../meta/carry-capacity';
@@ -51,7 +52,7 @@ function attackDescription(a: AttackDef) {
 /** Tab indices: Inventory 0, Spellbook 1, Combat Moves 2, Training 3, Skills 4, Purse 5, Horde Archive Bank 6. */
 export interface CharacterWeaponActions { equip(uid: string, slot: 0 | 1): boolean; unequip(uid: string): boolean }
 export interface CharacterBankActions { withdraw(uid: string): TransferResult; deposit(uid: string): TransferResult }
-export function openCharacterInventory(parent: HTMLElement, p: Profile, hero: HeroId, pack: Gear[], shop: string | undefined, save: () => void, close: () => void, sound: (id: string) => void, initialTab: number = 0, context: InventoryContext = { mode: 'archive' }, weapons?: CharacterWeaponActions, bank?: CharacterBankActions, input?: Pick<MenuOpts, 'padIndex' | 'excludePadIndex'> & { onControllerBack?: () => void }): MenuPanel {
+export function openCharacterInventory(parent: HTMLElement, p: Profile, hero: HeroId, pack: Gear[], shop: string | undefined, save: MenuSave, close: () => void, sound: (id: string) => void, initialTab: number = 0, context: InventoryContext = { mode: 'archive' }, weapons?: CharacterWeaponActions, bank?: CharacterBankActions, input?: Pick<MenuOpts, 'padIndex' | 'excludePadIndex'> & { onControllerBack?: () => void }): MenuPanel {
   let panel: MenuPanel, pendingSale: string | null = null;
   let capacityNotice = '';
   type Button = Extract<Item, { kind: 'button' }>;
@@ -108,7 +109,7 @@ export function openCharacterInventory(parent: HTMLElement, p: Profile, hero: He
       kind: 'button', id: 'carry-capacity-upgrade', label: `Add ${offer.slots} carry slots · ${offer.cost.toLocaleString()} Gold`,
       detail: 'Permanent for this Player Profile in Horde and Campaign.', disabled: p.silver < offer.cost,
       action: () => {
-        if (!buyCarryCapacity(p, save)) { capacityNotice = 'Could not save the upgrade. No Gold was spent.'; sound('ui.error'); }
+        if (!buyCarryCapacity(p, () => commitMenuTransaction(save))) { capacityNotice = 'Could not save the upgrade. No Gold was spent.'; sound('ui.error'); }
         else capacityNotice = `Carry capacity is now ${carryCapacity(p).toLocaleString()} per character.`;
         panel.refresh(); paintSummary();
       },

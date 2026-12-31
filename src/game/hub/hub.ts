@@ -15,12 +15,14 @@ import { MenuPanel } from '../ui/menu';
 import { openCharacterInventory } from '../ui/character-inventory';
 import { createCurrencyHud } from '../ui/currency-hud';
 import { openProfileMenu } from '../ui/profile-menu';
-import { openSettings, loadOptions } from '../ui/settings';
+import { saveRecovery } from '../ui/profile-export';
+import { archiveSaves } from '../ui/menu-save';
+import { openSettings, loadOptions, saveOptions } from '../ui/settings';
 import { ensureTheme, FONTS } from '../ui/theme';
 import { HEROES, type HeroId } from '../data/heroes';
 import { buildArchiveGrid, buildArchiveMesh, archiveLights, stationNear, STATIONS, ROOMS, type StationId } from './archive';
 import { openStation } from './stations';
-import { importIntoSaveSlot, profileSaveSlot, SaveSlotConflict, saveProfile, type Profile } from '../meta/save';
+import { importIntoSaveSlot, profileSaveSlot, saveProfile, type Profile } from '../meta/save';
 import { hubTime } from '../meta/market';
 import { endCampaignSession, recoverHordeCarry, hordeCarryItems } from '../meta/character-inventory';
 import { wardenXpToNext } from '../meta/progression';
@@ -32,17 +34,16 @@ export interface HubOptions { ui: HTMLElement; audio: AudioEngine; profile: Prof
 const SCENE: SceneU = { sunDir: [0.3, 0.9, 0.2], sunCol: [0.35, 0.33, 0.32], skyCol: [0.22, 0.22, 0.26], groundCol: [0.12, 0.1, 0.08], fogCol: [0.06, 0.055, 0.06], fogDensity: 0.02, fogHeight: 7 };
 const NPCS: { id: string; x: number; z: number; yaw: number }[] = [{ id: 'salome', x: 4.6, z: 18.4, yaw: Math.PI }, { id: 'kayfa', x: 12.4, z: -16.6, yaw: 0 }, { id: 'nicanor', x: -18.6, z: 7.4, yaw: Math.PI / 2 }, { id: 'copyist', x: 20.8, z: 5, yaw: -Math.PI / 2 }];
 export function openHub(o: HubOptions): { close(): void } {
-  ensureTheme(); const p = o.profile; const save = () => saveProfile(p);
+  ensureTheme(); const p = o.profile;
   const storySession = !!p.inventory?.session;
   endCampaignSession(p);
   const recovered = recoverHordeCarry(p, true);
-  if (storySession || recovered.length) save();
   const canvas = document.getElementById('game') as HTMLCanvasElement; canvas.style.display = 'block';
   const r = new Renderer(canvas); const grid = buildArchiveGrid(); const mesh = buildArchiveMesh(grid); r.setWorld(new Float32Array(mesh.data), mesh.count); r.setDynamic(new Float32Array(0), 0);
   const sprites = new SpriteLibrary((src,baseOnly) => r.createTexture(src,false,baseOnly), tex => r.deleteTexture(tex)); r.characters = sprites;
 
   const opts = loadOptions(); const devices = new BrowserDevices(canvas);
-  r.applyGraphics(opts.graphics);
+  r.applyGraphics(opts.graphics, resolution => { opts.graphics.spriteResolution = resolution; saveOptions(opts); });
   const mapper = new InputMapper(opts.bindings, opts.input);
   Object.assign(mapper.settings, opts.input); for (const b of ['master', 'music', 'sfx', 'ui', 'vo', 'ambience'] as Bus[]) o.audio.busGain[b] = opts.audio[b]; o.audio.applyBusGains();
   const cam = new OrbitCamera(); Object.assign(cam.settings, opts.camera);
@@ -75,7 +76,7 @@ export function openHub(o: HubOptions): { close(): void } {
     if(!loading.isConnected)ui.appendChild(loading);
     if(!loading.querySelector('button')) {
       const back=document.createElement('button');back.textContent='Return to title';back.style.marginTop='12px';
-      back.onclick=()=>{close();o.back();};loading.appendChild(back);
+      back.onclick=()=>{if (close()) o.back();};loading.appendChild(back);
     }
     hint.textContent='Unable to load characters · P opens the menu';
   };
@@ -100,9 +101,16 @@ export function openHub(o: HubOptions): { close(): void } {
   };
   mapper.onDeviceChange = () => { if (sprites.ready && !spriteFailure) paintArchiveHint(); };
   const glyphFor = (a: string) => glyph(mapper.bindings, a as never, mapper.activeDevice, mapper.padType);
+  const saves = archiveSaves(() => saveProfile(p), retry => {
+    releaseMouse();
+    menu?.close();
+    saveRecovery(o.ui, [p], retry, resume, panel => { menu = panel; }, id => o.audio.play(id));
+  });
+  const save = saves.save;
+  const saveBeforeExit = () => save();
   const ctx = {
     ui: o.ui, audio: o.audio, profile: p, save, onClose: resume,
-    play: (h: HeroId, d: 'pilgrim' | 'warden' | 'vigil' | 'legend', tr?: boolean) => { if (close()) o.play(h, d, tr); else o.back(); },
+    play: (h: HeroId, d: 'pilgrim' | 'warden' | 'vigil' | 'legend', tr?: boolean) => { if (close()) o.play(h, d, tr); },
     profileSlot: () => profileSaveSlot(p.profileId),
     setMenu: (panel: MenuPanel) => { menu = panel; },
     replace: (q: Profile, slot: number) => {
@@ -121,8 +129,8 @@ export function openHub(o: HubOptions): { close(): void } {
     { kind: 'button', label: 'Character Level / Attributes', action: () => { m.close(); menu = null; inventory(3, true); } },
     { kind: 'button', label: 'Player Profile / Gold / Shared Inventory', action: () => { m.close(); menu = null; playerProfile(); } },
     { kind: 'choice', label: 'Walk the Archive as', get: () => hero, set: v => { hero = v as HeroId; }, options: (Object.keys(HEROES) as HeroId[]).filter(h => STARTER_IDS.includes(h) || p.recruits.includes(h)).map(h => ({ v: h, label: HEROES[h].name })) },
-    { kind: 'button', label: 'Settings', action: () => { m.close(); menu = openSettings(o.ui, { opts, mapper, devices, audio: o.audio, apply: () => { r.applyGraphics(opts.graphics); Object.assign(mapper.settings, opts.input); mapper.bindings = opts.bindings; Object.assign(cam.settings, opts.camera); Object.assign(o.audio.busGain, opts.audio); o.audio.mono = opts.audio.mono; o.audio.applyBusGains(); }, onClose: () => { menu = null; pause(); } }); } },
-    { kind: 'button', id: 'to-title', label: 'Return to the title', action: () => { m.close(); menu = null; close(); o.back(); } },
+    { kind: 'button', label: 'Settings', action: () => { m.close(); menu = openSettings(o.ui, { opts, mapper, devices, audio: o.audio, apply: () => { r.applyGraphics(opts.graphics, resolution => { opts.graphics.spriteResolution = resolution; saveOptions(opts); }); Object.assign(mapper.settings, opts.input); mapper.bindings = opts.bindings; Object.assign(cam.settings, opts.camera); Object.assign(o.audio.busGain, opts.audio); o.audio.mono = opts.audio.mono; o.audio.applyBusGains(); }, onClose: () => { menu = null; pause(); } }); } },
+    { kind: 'button', id: 'to-title', label: 'Return to the title', action: () => { m.close(); menu = null; if (close()) o.back(); } },
   ] }] }); menu = m; };
   const inventory = (initialTab = 0, fromPause = false) => {
     if (menu) return;
@@ -134,7 +142,7 @@ export function openHub(o: HubOptions): { close(): void } {
   const playerProfile = () => { if (menu) return; releaseMouse(); menu = openProfileMenu(o.ui, p, save, () => { menu?.close(); resume(); }, id => o.audio.play(id), hero); };
   const onKey = (e: KeyboardEvent) => { if (closed || menu || e.repeat) return; if (e.code === 'KeyP') { e.preventDefault(); pause(); } if (e.code === 'KeyI') { e.preventDefault(); inventory(); } if (e.code === 'KeyO') { e.preventDefault(); inventory(1); } if (e.code === 'KeyL') { e.preventDefault(); playerProfile(); } };
   window.addEventListener('keydown', onKey);
-  const g = window as any; g.__hub = { sprites, renderer: r, profile: p, mapper, open, get near() { return stationNear(me.x, me.z)?.id ?? null; }, me, cam, stations: STATIONS, get menuOpen() { return !!menu; }, close: () => { menu?.close(); resume(); } };
+  const g = window as any; g.__hub = { saveBeforeExit, sprites, renderer: r, profile: p, mapper, open, get near() { return stationNear(me.x, me.z)?.id ?? null; }, me, cam, stations: STATIONS, get menuOpen() { return !!menu; }, close: () => { if (saves.pending) return; menu?.close(); resume(); } };
   void o.audio.loop('music', 'music.hub', 2);
   const draw = (e: number, id: string, anim: string, yaw: number, x: number, z: number) => {
     const def = e === 0 ? SKINS.find(s => s.id === p.heroes[hero].skin) : undefined;
@@ -209,17 +217,13 @@ export function openHub(o: HubOptions): { close(): void } {
     for (let k = 0; k < Math.round(18*opts.fx.particles); k++) { const a = r.time * 0.05 + k * 2.1; r.particles.push(Math.sin(a * 1.3 + k) * 9, 3 + (k % 4), Math.cos(a + k * 0.7) * 9 + 4, 0.05, 1, 0.9, 0.7, 0.35, 0, 0, 0, 0); } // decorative dust only
     r.render(cam.vp, cam.eye, cam.right, cam.up, cam.fwd, SCENE); r.decals.count = 0; r.particles.count = 0; r.particlesAlpha.count = 0;
   };
+  if (storySession || recovered.length) save();
   raf = requestAnimationFrame(frame);
   function close() {
-    if (closed) return false;
+    if (closed || !saveBeforeExit()) return false;
     closed = true; cancelAnimationFrame(raf); menu?.close(); menu = null;
     currencyHud.close(); sprites.dispose(); r.dispose(); devices.dispose();
     window.removeEventListener('keydown', onKey); ui.remove(); canvas.style.display = 'none'; delete g.__hub;
-    try { save(); }
-    catch (error) {
-      if (error instanceof SaveSlotConflict) return false;
-      throw error;
-    }
     return true;
   }
   return { close };

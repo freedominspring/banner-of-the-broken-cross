@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { CAMPAIGN_MISSIONS, CAMPAIGN_MISSION_ONE, missionIsLaunchable } from '../src/game/campaign';
 import { CAMPAIGN_CHARACTER_BIBLE, CAMPAIGN_ROUTE, CAMPAIGN_STORY } from '../src/game/campaign-story';
 import { CampaignSim } from '../src/game/campaign-sim';
+import { arcanaHealthRegenFraction } from '../src/game/arcana-regeneration';
 import { LOOKS } from '../src/engine/render/sprites';
 import { buildCampaignTavern } from '../src/game/map';
 import { buildWorldMesh } from '../src/game/render/world-mesh';
@@ -187,14 +188,33 @@ describe('campaign chapter map', () => {
     for (const [name, x, z] of CAMPAIGN_CELLS[id].landmarks) expect(Number.isFinite(flow.distAt(x, z)), `${id}: ${name} must be reachable`).toBe(true);
   });
   it('replaces cell state at every scene change and preserves the hero’s health', () => {
-    const sim = new CampaignSim({ hero: 'bard' });
+    // Separate the scene handoff from the healing applied by live simulation
+    // ticks. Dialogue and choices can also change the hero's maximum HP.
+    let transitions = 0, expectedFraction = .5;
+    class SceneProbe extends CampaignSim {
+      override stepDirector(dt: number) {
+        const scene = this.storySceneIndex, fraction = this.playerActor.hp / this.playerActor.maxHp;
+        super.stepDirector(dt);
+        if (this.storySceneIndex !== scene) {
+          transitions++;
+          expect(this.playerActor.hp).toBe(this.playerActor.maxHp * fraction);
+        }
+      }
+      protected override stepLocal(dt: number) {
+        expectedFraction += arcanaHealthRegenFraction(this.opts.heroAttributes.magic) * dt;
+        super.stepLocal(dt);
+      }
+    }
+    const sim = new SceneProbe({ hero: 'bard' });
     const oldArena = sim.arena, oldFlow = sim.flow;
     sim.playerActor.hp = sim.playerActor.maxHp / 2;
     sim.hazards.push({ kind: 'fire', x: 0, z: 3, r: 1, life: 100, maxLife: 100, dps: 0, team: 1 });
     advanceCampaign(sim, 1);
     expect(sim.arena).not.toBe(oldArena); expect(sim.flow).not.toBe(oldFlow);
     expect(sim.arena.campaignCell).toBe('alley'); expect(sim.hazards).toHaveLength(0);
-    expect(sim.playerActor.hp).toBe(sim.playerActor.maxHp / 2);
+    expect(transitions).toBe(1);
+    expect(expectedFraction).toBeGreaterThan(.5);
+    expect(sim.playerActor.hp).toBeCloseTo(sim.playerActor.maxHp * expectedFraction, 10);
     expect(sim.arena.grid.solidAt(0, 3)).toBeGreaterThan(0);
   });
   it('keeps every story objective and fight spawn connected to its cell entrance', () => {

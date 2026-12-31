@@ -145,7 +145,11 @@ export interface SpriteDraw {
   motionPose?: SpriteMotionPose;
 }
 interface SpriteFacing {
-  dir: number; count: number; order: readonly string[]; row: number;
+  dir: number; count: number; row: number; flip: boolean;
+}
+interface PreparedPose {
+  name: string; layers: SpriteLayerOptions[]; canonical?: AnimSheet;
+  overlays: { layer: SpriteLayerOptions; attachment: CharSprites; clip: string; sheet: AnimSheet }[];
 }
 type SpriteViewJob =
   | { draw: SpriteDraw; facing?: SpriteFacing; anchor?: undefined }
@@ -284,9 +288,15 @@ export function spriteFrame(s: Pick<AnimSheet, 'frames'|'fps'|'loop'|'hitFrame'>
 }
 export function frameUV(s: AnimSheet, t: number, dirIdx: number, order: readonly string[], mirror: boolean, frame = spriteFrame(s,t), indexCount = 8): [number,number,number,number] {
   const [row, rowFlip] = rowFor(dirIdx, s.directionOrder ?? order, mirror, s.rows,indexCount);
-  const rect = s.frameRects?.[row]?.[frame] ?? [((s.sourceColumn ?? 0)+frame)*s.fw, ((s.sourceRow ?? 0)+row)*s.fh, s.fw, s.fh];
-  const [x,y,w,h] = rect, u0=x/s.w, u1=(x+w)/s.w, v0=y/s.h, v1=(y+h)/s.h;
-  const flip = rowFlip || s.rows === 1 && s.mirrorFacing && [5,6,7].includes(dirIdx);
+  return sampledUV(s,row,frame,rowFlip || singleFrameFlip(s,dirIdx));
+}
+function singleFrameFlip(s: AnimSheet,dir: number) {
+  return s.rows===1 && !!s.mirrorFacing && (dir===5 || dir===6 || dir===7);
+}
+function sampledUV(s: AnimSheet,row: number,frame: number,flip: boolean): [number,number,number,number] {
+  const rect=s.frameRects?.[row]?.[frame];
+  const x=rect?rect[0]:((s.sourceColumn ?? 0)+frame)*s.fw,y=rect?rect[1]:((s.sourceRow ?? 0)+row)*s.fh;
+  const u0=x/s.w,u1=(x+(rect?rect[2]:s.fw))/s.w,v0=y/s.h,v1=(y+(rect?rect[3]:s.fh))/s.h;
   return flip ? [u1,v0,u0,v1] : [u0,v0,u1,v1];
 }
 export function validateSheet(id: string, a: ManifestAnimation, c: ManifestChar, w: number, h: number) {
@@ -391,6 +401,13 @@ interface SpriteImageAsset {
 }
 export class SpriteLibrary {
   chars=new Map<string,CharSprites>(); attachments=new Map<string,CharSprites>();
+  /** Per-match cumulative work, including both eyes when playing co-op. */
+  readonly stats={textureUploads:0,warmUploads:0,warmBytes:0,intermissionUploads:0,intermissionBytes:0,submitted:0,culled:0,poseHits:0};
+  private warmed=false;
+  private readonly uploaded = new WeakSet<object>();
+  private readonly upcoming: AnimSheet[] = [];
+  private decoding?: { sheet: AnimSheet; img: HTMLImageElement; bytes: number; ready: boolean };
+  private readonly poses=new WeakMap<CharSprites,Map<string,PreparedPose>>();
   ready=false; manifestLoaded=false; errors:string[]=[]; draws:SpriteDraw[]=[];
   trails:{a:number[];b:number[];alpha:number}[]=[];
   private readonly jointChildren = new Map<SpriteDraw, SpriteDraw[]>();
@@ -408,7 +425,7 @@ export class SpriteLibrary {
     let tex:WebGLTexture|undefined;
     return ()=>{
       if(this.disposed)throw new Error('Sprite library disposed');
-      if(!tex) {tex=this.makeTex(source(),baseLevelOnly());this.textures.add(tex);owned?.add(tex);}
+      if(!tex) {const pixels=source();tex=this.makeTex(pixels,baseLevelOnly());this.uploaded.add(pixels);this.stats.textureUploads++;this.textures.add(tex);owned?.add(tex);}
       return tex;
     };
   }
@@ -465,9 +482,14 @@ export class SpriteLibrary {
       for(const id of this.chars.keys())if(id.includes('@'))this.chars.delete(id);
       this.outfitVariants.clear();
       for(const tex of this.textures)this.deleteTex(tex);this.textures.clear();
+      this.cancelUpcoming();
       this.resolution=level;this.resolutionError='';
     } catch(error) {
       if(this.disposed || serial!==this.resolutionSerial)return;
+      // Stop sibling workers from decoding the rest of a failed staging set.
+      // Permit retry even when it was the shared resolution index that failed.
+      this.resolutionSerial++;
+      this.resolutionIndex=undefined;
       this.resolutionError=String(error);this.desiredResolution=this.resolution;
       throw error;
     }
@@ -613,8 +635,10 @@ export class SpriteLibrary {
     return action?{action,clip:actions![action]}:undefined;
   }
   animation(c:CharSprites,anim:string,options:SpritePoseOptions={}) {
+    return this.bodyAnimation(c,anim,options,this.layers(c,options));
+  }
+  private bodyAnimation(c:CharSprites,anim:string,options:SpritePoseOptions,layers:SpriteLayerOptions[]) {
     const have=(n:string)=>c.anims.has(n);
-    const layers=this.layers(c,options);
     if(layers.length || c.jointAttachment) {
       // A joint-equipped actor stays on its own painted, weapon-free body.
       // Legacy aliases may still exist during migration, but cannot route
@@ -653,6 +677,126 @@ export class SpriteLibrary {
     const name=resolveAnim(have,anim,c.aliases);
     if(!name)throw new Error('Missing required sprite animation: '+c.id+'/'+anim);
     return name;
+  }
+  /** Share only immutable, manifest-defined poses. Player loadouts, unarmed
+   * scenes and custom layers are resolved from their current options. Frame,
+   * motion, hit timing and view-specific facing never enter this cache. */
+  private preparePose(c:CharSprites,anim:string,options:SpritePoseOptions):PreparedPose {
+    const cacheable=this.manifestLoaded && !options.unarmed && !options.skin
+      && options.attachment===undefined && options.layers===undefined;
+    let cache=cacheable?this.poses.get(c):undefined;
+    const prior=cache?.get(anim);
+    if(prior){this.stats.poseHits++;return prior;}
+    const layers=this.layers(c,options),name=this.bodyAnimation(c,anim,options,layers);
+    const canonical=anim==='run'||anim==='walk'?c.anims.get(resolveAnim(n=>c.anims.has(n),anim,c.aliases)):undefined;
+    const overlays:PreparedPose['overlays']=[];
+    for(const layer of layers) {
+      const weapon=(layer.kind ?? 'weapon')==='weapon';
+      if(weapon && (STORY_ACTIONS.has(anim.replace(/_unarmed$/,'')) || STORY_ACTIONS.has(name.replace(/_unarmed$/,'')) || options.unarmed && !layer.showWhenUnarmed)
+        || layer.hideAnimations?.some(action=>action===anim || action===name || action===name.replace(/_unarmed$/,'')))continue;
+      const attachment=this.attachments.get(layer.id)!;
+      const clip=resolveAnim(n=>attachment.anims.has(n),layer.animation ?? anim,attachment.aliases)
+        || (!layer.animation?resolveAnim(n=>attachment.anims.has(n),'idle',attachment.aliases):'');
+      if(!clip)throw new Error('Missing joint equipment animation: '+layer.id+'/'+(layer.animation ?? anim));
+      const posedLayer=weapon && (STOWED_ACTION.test(anim) || STOWED_ACTION.test(name.replace(/_unarmed$/,''))) && layer.stowedSlot?{...layer,slot:layer.stowedSlot}:layer;
+      overlays.push({layer:posedLayer,attachment,clip,sheet:attachment.anims.get(clip)!});
+    }
+    const pose={layers,name,canonical,overlays};
+    if(cacheable){
+      if(!cache)this.poses.set(c,cache=new Map());
+      cache.set(anim,pose);
+    }
+    return pose;
+  }
+  /** Called once on the loading screen. Resolve the likely opening enemies'
+   * actual body and gear getters without creating actors or advancing time.
+   * Everything outside the upload budget stays lazy, including large atlases. */
+  warmFirstView(ids:readonly string[]):number {
+    if(this.warmed || this.disposed || !this.ready)return 0;
+    this.warmed=true;
+    const roster=new Set<CharSprites>(),seen=new Set<HTMLImageElement>();
+    for(const id of ids){
+      const character=this.chars.get(id);
+      if(character && !id.includes('@'))roster.add(character);
+      if(roster.size===3)break;
+    }
+    const warm=(sheet:AnimSheet)=>{
+      const img=sheet.img;
+      if(!img || seen.has(img) || this.stats.warmUploads>=6)return;
+      seen.add(img);
+      let w=img.naturalWidth??img.width,h=img.naturalHeight??img.height,bytes=0;
+      if(!Number.isSafeInteger(w)||!Number.isSafeInteger(h)||w<=0||h<=0)return;
+      // Budget RGBA8 plus all potential mip levels at original detail.
+      for(;;) {
+        bytes+=w*h*4;
+        if(sheet.baseLevelOnly || (w===1&&h===1))break;
+        w=Math.max(1,Math.floor(w/2));h=Math.max(1,Math.floor(h/2));
+      }
+      if(bytes+this.stats.warmBytes>32*1024*1024)return;
+      const before=this.stats.textureUploads;
+      void sheet.tex;
+      if(this.stats.textureUploads>before){this.stats.warmBytes+=bytes;this.stats.warmUploads++;}
+    };
+    for(const anim of ['run','idle','attack'])for(const c of roster) {
+      if(this.stats.warmUploads>=6)return this.stats.warmUploads;
+      if(!resolveAnim(n=>c.anims.has(n),anim,c.aliases))continue;
+      const pose=this.preparePose(c,anim,{});
+      warm(c.anims.get(pose.name)!);
+      for(const overlay of pose.overlays)warm(overlay.sheet);
+    }
+    return this.stats.warmUploads;
+  }
+  /** During a quiet intermission, decode off the draw path. Only the next
+   * eligible frame may upload one small image. Skip larger original sheets. */
+  cancelUpcoming() {
+    this.upcoming.length = 0;
+    this.decoding = undefined;
+  }
+  planUpcoming(actors: readonly {id:string; attack:string}[]) {
+    this.cancelUpcoming();
+    if (this.disposed || !this.ready || this.stats.intermissionBytes >= 12 * 1024 * 1024) return;
+    const seen = new Set<HTMLImageElement>();
+    const include = (sheet: AnimSheet) => {
+      const img = sheet.img;
+      if (!img || seen.has(img) || this.uploaded.has(img)) return;
+      seen.add(img);
+      this.upcoming.push(sheet);
+    };
+    for (const action of ['run', 'idle', 'attack', 'hit']) for (const actor of actors) {
+      const c = this.chars.get(actor.id), anim = action === 'attack' ? actor.attack : action;
+      if (!c || !resolveAnim(n => c.anims.has(n), anim, c.aliases)) continue;
+      const pose = this.preparePose(c, anim, {});
+      include(c.anims.get(pose.name)!);
+      for (const layer of pose.overlays) include(layer.sheet);
+    }
+  }
+  prepareNextSheet() {
+    if (this.disposed || !this.ready) return;
+    const job = this.decoding;
+    if (job) {
+      if (!job.ready) return;
+      this.decoding = undefined;
+      if (job.sheet.img !== job.img || this.uploaded.has(job.img)) return;
+      const start = performance.now();
+      void job.sheet.tex;
+      this.stats.intermissionUploads++;
+      this.stats.intermissionBytes += job.bytes;
+      // Never force more speculative uploads this break after a slow driver call.
+      if (performance.now() - start > 3) this.cancelUpcoming();
+      return;
+    }
+    const sheet = this.upcoming.shift(), img = sheet?.img;
+    if (!sheet || !img || this.uploaded.has(img)) return;
+    const pixels = (img.naturalWidth ?? img.width) * (img.naturalHeight ?? img.height);
+    // Upper bound with mip levels, including a one-pixel-wide atlas.
+    const bytes = pixels * (sheet.baseLevelOnly ? 4 : 8);
+    if (!(bytes > 0 && bytes <= 1024 * 1024 && bytes + this.stats.intermissionBytes <= 12 * 1024 * 1024)) return;
+    const task = this.decoding = { sheet, img, bytes, ready: false as boolean };
+    // A decode may have been discarded since loading. Never upload in this
+    // callback. Combat, cancellation, a new detail level or disposal may win.
+    void img.decode().then(() => { task.ready = true; }, () => {
+      if (this.decoding === task) this.decoding = undefined;
+    });
   }
   skin(id:string,skinId:string,recolor:(px:Uint8ClampedArray)=>void):string {
     if(!skinId || skinId==='default')return id;
@@ -713,7 +857,7 @@ export class SpriteLibrary {
     this.serial++;this.draws.length=this.trails.length=0;this.jointChildren.clear();
     // Keep four recent material variants per identity. Never evict this/last
     // frame's co-op draw, and actually release replaced GPU textures.
-    for(const owner of new Set([...this.outfitVariants.values()].map(v=>v.owner))) {
+    if(this.outfitVariants.size>4)for(const owner of new Set([...this.outfitVariants.values()].map(v=>v.owner))) {
       const variants=[...this.outfitVariants].filter(([,v])=>v.owner===owner).sort((a,b)=>a[1].seen-b[1].seen);
       let count=variants.length;
       for(const [key,entry] of variants)if(count>4 && entry.seen<this.serial-1) {
@@ -729,7 +873,7 @@ export class SpriteLibrary {
     if(!this.ready || this.disposed)return;
     const identity=id;
     if(options.skin && options.recolor)id=this.skin(id,options.skin,px=>options.recolor!(new Uint8Array(px.buffer,px.byteOffset,px.byteLength)));
-    const character=this.get(id),layers=this.layers(character,options),name=this.animation(character,anim,options),sheet=character.anims.get(name)!;
+    const character=this.get(id),{layers,name,canonical,overlays}=this.preparePose(character,anim,options),sheet=character.anims.get(name)!;
     const {pivot,worldHeight}=spriteMetrics(character,sheet);
     const token=options.token ?? '';let state=this.motions.get(entity);
     const groundY=options.groundY ?? y;
@@ -738,7 +882,6 @@ export class SpriteLibrary {
         x,y:groundY,z,gait:0,gaitDirection:1,walking:false,contacts:[]};this.motions.set(entity,state);
     }
     const locomotion=/^(run|walk)$/.test(anim) && options.phase===undefined;
-    const canonical=locomotion?character.anims.get(resolveAnim(n=>character.anims.has(n),anim,character.aliases)):undefined;
     const contacts=sheet.footContacts ?? canonical?.footContacts ?? character.footContacts ?? [0,.5];
     if(locomotion) {
       if(!state.contacts.length)state.gait=contacts[0];
@@ -801,26 +944,17 @@ export class SpriteLibrary {
     draw.motionPose=state.presentation?.pose;
     this.draws.push(draw);
     let jointChildren: SpriteDraw[] | undefined;
-    for(const layer of layers) {
-      const weapon=(layer.kind ?? 'weapon')==='weapon';
-      if(weapon && (STORY_ACTIONS.has(anim.replace(/_unarmed$/,'')) || STORY_ACTIONS.has(name.replace(/_unarmed$/,'')) || options.unarmed && !layer.showWhenUnarmed)
-        || layer.hideAnimations?.some(action=>action===anim || action===name || action===name.replace(/_unarmed$/,'')))continue;
-      const attachment=this.attachments.get(layer.id)!;
-      const clip=resolveAnim(n=>attachment.anims.has(n),layer.animation ?? anim,attachment.aliases)
-        || (!layer.animation?resolveAnim(n=>attachment.anims.has(n),'idle',attachment.aliases):'');
-      if(!clip)throw new Error('Missing joint equipment animation: '+layer.id+'/'+(layer.animation ?? anim));
-      const overlay=attachment.anims.get(clip)!;
-      const posedLayer=weapon && (STOWED_ACTION.test(anim) || STOWED_ACTION.test(name.replace(/_unarmed$/,''))) && layer.stowedSlot?{...layer,slot:layer.stowedSlot}:layer;
-      const child: SpriteDraw = {...draw,id:layer.id,anim:clip,character:attachment,sheet:overlay,jointTo:draw,layer:posedLayer,
+    for(const {layer,attachment,clip,sheet:overlay} of overlays) {
+      const child: SpriteDraw = {...draw,id:layer.id,anim:clip,character:attachment,sheet:overlay,jointTo:draw,layer,
         frame:locomotion?Math.floor((state.posePhase ?? 0)*overlay.frames+1e-7)%overlay.frames:spriteFrame(overlay,0,state.posePhase,contact),
         scale:draw.scale*(layer.scale ?? 1),emissive:0,
-        tint:draw.tint.map((value,i)=>value*(layer.tint?.[i] ?? 1))};
+        tint:layer.tint?draw.tint.map((value,i)=>value*layer.tint![i]):draw.tint};
       this.draws.push(child);
       (jointChildren ??= []).push(child);
     }
     if (jointChildren) this.jointChildren.set(draw, jointChildren);
     const equipment=options.unarmed?undefined:options.attachment;
-    const equippedClip=equipment && resolveAnim(n=>character.anims.has(n),anim+'_'+equipment,character.aliases);
+    const equippedClip=equipment && !layers.length && resolveAnim(n=>character.anims.has(n),anim+'_'+equipment,character.aliases);
     if(equipment && !equippedClip && !layers.length) {
       const attachmentId=character.attachmentAliases?.[equipment] ?? equipment;
       const attachment=this.attachments.get(attachmentId);
@@ -857,7 +991,8 @@ export class SpriteLibrary {
     const dir = dirIndexHyst(draw.yaw, camYaw, draw.directions.get(key) ?? -1, undefined, count);
     draw.directions.set(key, dir);
     const order = draw.sheet.directionOrder ?? draw.character.order;
-    return { dir, count, order, row: rowFor(dir, order, draw.character.mirror, draw.sheet.rows, count)[0] };
+    const [row,rowFlip]=rowFor(dir,order,draw.character.mirror,draw.sheet.rows,count);
+    return {dir,count,row,flip:rowFlip || singleFrameFlip(draw.sheet,dir)};
   }
 
   /** Map a point on this camera's sampled sprite frame into the world. */
@@ -865,15 +1000,14 @@ export class SpriteLibrary {
     point: (draw: SpriteDraw, row: number) => readonly [number, number] | undefined): [number, number, number] | undefined {
     const draw = this.draws.find(candidate => candidate.entity === entity && !candidate.jointTo && !candidate.attachmentTo);
     if (!draw) return;
-    const { dir, count, order, row } = this.facing(draw, camYaw, view);
+    const { row,flip } = this.facing(draw, camYaw, view);
     const anchor = point(draw, row);
     if (!anchor) return;
     const c = draw.character, s = draw.sheet, rect = s.frameRects?.[row]?.[draw.frame];
     const { pivot, worldHeight } = spriteMetrics(c, s);
     const height = worldHeight * draw.scale;
     const width = c.worldWidth === undefined ? height * (rect ? rect[2] / rect[3] : s.fw / s.fh) : c.worldWidth * draw.scale;
-    const uv = frameUV(s, 0, dir, order, c.mirror, draw.frame, count);
-    const side = (anchor[0] - pivot[0]) * width * (uv[0] > uv[2] ? -1 : 1);
+    const side = (anchor[0] - pivot[0]) * width * (flip ? -1 : 1);
     const up = (pivot[1] - anchor[1]) * height * (draw.motionPose?.scaleY ?? 1);
     const lean = draw.motionPose ? draw.motionPose.leanX * camRight[0] + draw.motionPose.leanZ * camRight[2] : 0;
     const across = Math.cos(lean) * side + Math.sin(lean) * up;
@@ -884,9 +1018,10 @@ export class SpriteLibrary {
 
   emit(sink:SpriteSink,camYaw:number,eye:readonly number[],view='main',camRight:readonly number[]=[-Math.cos(camYaw),0,Math.sin(camYaw)],hideEntity?:number) {
     const facing = (draw: SpriteDraw) => this.facing(draw, camYaw, view);
+    const sinYaw=Math.sin(camYaw),cosYaw=Math.cos(camYaw);
     // The actor pass groups equipment once. Each eye still resolves anchors,
     // facing, visibility and draw order using its own camera.
-    const jobs: SpriteViewJob[] = [];
+    const jobs: SpriteViewJob[] = [],front: SpriteViewJob[] = [];
     for (const draw of this.draws) {
       if (draw.jointTo || draw.entity === hideEntity || draw.attachmentTo?.entity === hideEntity && hideEntity !== undefined) continue;
       const children = this.jointChildren.get(draw);
@@ -896,7 +1031,7 @@ export class SpriteLibrary {
       }
       const bodyFacing = facing(draw);
       const { dir, count, row } = bodyFacing;
-      const front: SpriteViewJob[] = [];
+      front.length=0;
       for (let index = 0; index < children.length; index++) {
         const layer = children[index];
         const slot=layer.layer!.slot,track=draw.sheet.anchors?.[slot],fallback=draw.character.equipmentSlots?.[slot];
@@ -911,20 +1046,18 @@ export class SpriteLibrary {
     }
     for (const job of jobs) {
       const { draw } = job;
-      const c=draw.character,s=draw.sheet,{dir,count,row,order}=job.facing ?? facing(draw);
-      const uv=frameUV(s,0,dir,order,c.mirror,draw.frame,count);
+      const c=draw.character,s=draw.sheet,{row,flip}=job.facing ?? facing(draw);
       const rect=s.frameRects?.[row]?.[draw.frame];
       const {pivot,worldHeight}=spriteMetrics(c,s);
       let height=worldHeight*draw.scale*(job.anchor?.scale ?? 1);
       const aspect=c.worldWidth===undefined?(rect?rect[2]/rect[3]:s.fw/s.fh):c.worldWidth/worldHeight;
-      const fade=draw.cameraFade?Math.max(.12,Math.min(1,(Math.hypot(eye[0]-draw.x,eye[2]-draw.z)-.6)/1.35)):1;
-      let x=draw.x,y=draw.y,z=draw.z,px=uv[0]>uv[2]?1-pivot[0]:pivot[0],py=pivot[1],rotation=0;
+      let x=draw.x,y=draw.y,z=draw.z,px=flip?1-pivot[0]:pivot[0],py=pivot[1],rotation=0;
       if (draw.jointTo && job.anchor) {
         const { anchor, depth, bodyFacing } = job;
         const body=draw.jointTo,bc=body.character,bs=body.sheet;
         const br=bs.frameRects?.[bodyFacing.row]?.[body.frame];
         const metrics=spriteMetrics(bc,bs),bh=metrics.worldHeight*body.scale,bw=bc.worldWidth===undefined?bh*(br?br[2]/br[3]:bs.fw/bs.fh):bc.worldWidth*body.scale;
-        const bodyUV=frameUV(bs,0,bodyFacing.dir,bodyFacing.order,bc.mirror,body.frame,bodyFacing.count),bodyFlip=bodyUV[0]>bodyUV[2],flip=uv[0]>uv[2];
+        const bodyFlip=bodyFacing.flip;
         const side=((bodyFlip?1-anchor.x:anchor.x)-(bodyFlip?1-metrics.pivot[0]:metrics.pivot[0]))*bw;
         x+=camRight[0]*side;z+=camRight[2]*side;y+=(metrics.pivot[1]-anchor.y)*bh;
         const grip=s.grips?.[row]?.[draw.frame] ?? s.grip ?? c.grip ?? {x:pivot[0],y:pivot[1]};
@@ -932,16 +1065,16 @@ export class SpriteLibrary {
         rotation=(bodyFlip?Math.PI-(anchor.rotation ?? 0):anchor.rotation ?? 0)
           -(flip?Math.PI-(grip.rotation ?? 0):grip.rotation ?? 0);
         const offset=(anchor.behind?1:-1)*depth;
-        x+=Math.sin(camYaw)*offset;z+=Math.cos(camYaw)*offset;
+        x+=sinYaw*offset;z+=cosYaw*offset;
       } else if(draw.attachmentTo) {
         const body=draw.attachmentTo, bc=body.character, bs=body.sheet;
         const bodyFacing=facing(body),br=bs.frameRects?.[bodyFacing.row]?.[body.frame];
         const bodyMetrics=spriteMetrics(bc,bs),bh=bodyMetrics.worldHeight*body.scale,bw=bc.worldWidth===undefined?bh*(br?br[2]/br[3]:bs.fw/bs.fh):bc.worldWidth*body.scale;
-        const anchor=bc.weaponAnchor ?? [.68,.59], bodyUV=frameUV(bs,0,bodyFacing.dir,bodyFacing.order,bc.mirror,body.frame,bodyFacing.count),flip=bodyUV[0]>bodyUV[2];
+        const anchor=bc.weaponAnchor ?? [.68,.59],flip=bodyFacing.flip;
         const side=((flip?1-anchor[0]:anchor[0])-(flip?1-bodyMetrics.pivot[0]:bodyMetrics.pivot[0]))*bw;
         x+=camRight[0]*side;z+=camRight[2]*side;y+=(bodyMetrics.pivot[1]-anchor[1])*bh;
         // Move slightly toward this view to avoid coplanar body/cutout fighting.
-        x-=Math.sin(camYaw)*.025;z-=Math.cos(camYaw)*.025;
+        x-=sinYaw*.025;z-=cosYaw*.025;
       }
       const root=draw.jointTo ?? draw.attachmentTo ?? draw,pose=root.motionPose;
       let width=height*aspect;
@@ -956,14 +1089,18 @@ export class SpriteLibrary {
         y=root.y-sine*side+cosine*up;
         height*=pose.scaleY;rotation+=lean;
       }
-      const rotate:[]|[number]=draw.jointTo || rotation!==0?[rotation]:[];
       // Resolve the actual rotated, anchored quad before touching the lazy GPU
       // texture. Per-view culling never changes sampled gait or authored art.
-      if(sink.spriteVisible && !sink.spriteVisible(x,y,z,width,height,px,py,rotation))continue;
+      if(sink.spriteVisible && !sink.spriteVisible(x,y,z,width,height,px,py,rotation)){this.stats.culled++;continue;}
+      this.stats.submitted++;
+      const uv=sampledUV(s,row,draw.frame,flip);
+      const fade=draw.cameraFade?Math.max(.12,Math.min(1,(Math.hypot(eye[0]-draw.x,eye[2]-draw.z)-.6)/1.35)):1;
+      const rotate:[]|[number]=draw.jointTo || rotation!==0?[rotation]:[];
       sink.sprite(s.tex,x,y,z,width,height,...uv,draw.tint[0],draw.tint[1],draw.tint[2],draw.tint[3]*fade,draw.flash,py,draw.emissive,px,...rotate);
     }
   }
   dispose() {
+    this.cancelUpcoming();
     this.disposed=true;this.ready=false;this.loadAbort.abort();
     for(const img of this.pendingImages) {
       if(typeof img.removeAttribute==='function')img.removeAttribute('src');else img.src='';

@@ -5,7 +5,7 @@ export function openProfileImport(parent: HTMLElement, slot: number, replace: (p
   onClose: () => void, sound: (id: string) => void): MenuPanel {
   const doc = parent.ownerDocument;
   const description = doc.createElement('p');
-  description.textContent = `Paste a BARBELO1 code to review replacing Save Slot ${slot + 1}.`;
+  description.textContent = `Paste a BARBELO1 code or open a text file to review replacing Save Slot ${slot + 1}.`;
   const label = doc.createElement('label');
   label.htmlFor = 'profile-import-code';
   label.textContent = 'Profile code';
@@ -21,6 +21,19 @@ export function openProfileImport(parent: HTMLElement, slot: number, replace: (p
 
   const status = doc.createElement('p');
   status.setAttribute('role', 'status');
+  const file = doc.createElement('input');
+  file.type = 'file'; file.accept = '.txt,text/plain'; file.setAttribute('aria-label', 'Open exported text file');
+  file.onchange = async () => {
+    const selected = file.files?.[0];
+    if (!selected) return;
+    try {
+      if (selected.size > 24 * 1024 * 1024) throw Error();
+      const code = (await selected.text()).trim();
+      if (selected !== file.files?.[0] || preview) return;
+      if (!code.startsWith('BARBELO1.')) throw Error();
+      field.value = code; status.textContent = 'Code loaded. Review the profile before replacing a save.'; review.focus();
+    } catch { status.textContent = 'Choose a valid exported profile text file.'; sound('ui.error'); }
+  };
   const review = doc.createElement('button'), cancel = doc.createElement('button');
   const accept = doc.createElement('button');
   review.type = cancel.type = accept.type = 'button';
@@ -43,7 +56,7 @@ export function openProfileImport(parent: HTMLElement, slot: number, replace: (p
       return;
     }
     preview = imported;
-    field.hidden = label.hidden = review.hidden = true;
+    file.hidden = field.hidden = label.hidden = review.hidden = true;
     field.style.display = 'none';
     description.textContent = `Import Warden Rank ${imported.rank} into Save Slot ${slot + 1}? The slot’s current profile will be kept under Load Game → Previous Saves.`;
     status.textContent = '';
@@ -66,17 +79,18 @@ export function openProfileImport(parent: HTMLElement, slot: number, replace: (p
 
   const content: MenuContent = {
     mount(host) {
-      host.append(description, label, field, status, review, cancel, accept);
+      host.append(description, label, field, file, status, review, cancel, accept);
       field.focus();
     },
     refresh() {},
     move(x, y) {
-      const controls = preview ? [cancel, accept] : [field, review, cancel];
+      const controls = preview ? [cancel, accept] : [field, review, file, cancel];
       const index = controls.findIndex(control => control === doc.activeElement);
       controls[(index + (x || y) + controls.length) % controls.length]?.focus();
     },
     confirm() {
       if (doc.activeElement === review) review.click();
+      else if (doc.activeElement === file) file.click();
       else if (doc.activeElement === cancel) cancel.click();
       else if (doc.activeElement === accept) accept.click();
       else review.focus();

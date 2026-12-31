@@ -47,7 +47,7 @@ export function muzzle(sim: Sim, p: Player, cmd: PlayerCommand): [number, number
 
 interface RayHit { e: Entity; t: number; weak: boolean }
 /** hitscan against capsule hurtboxes + weak-spot (head) spheres; walls stop the ray */
-export function raycastEnemies(sim: Sim, o: [number, number, number], d: [number, number, number], range: number, ignore?: Set<Entity>): { hits: RayHit[]; wallT: number } {
+export function raycastEnemies(sim: Sim, o: [number, number, number], d: [number, number, number], range: number, ignore?: Set<Entity>, nearestOnly = false): { hits: RayHit[]; wallT: number } {
   const ex = o[0] + d[0] * range, ez = o[2] + d[2] * range;
   const wallFrac = sim.arena.grid.raycast(o[0], o[2], ex, ez, 1.2);
   // also floor
@@ -62,6 +62,13 @@ export function raycastEnemies(sim: Sim, o: [number, number, number], d: [number
     }
   } else if (d[1] < -1e-3) wallT = Math.min(wallT, (o[1] - 0.02) / -d[1]);
   const hits: RayHit[] = [];
+  // The camera and non-piercing pellets only consume the nearest hit. Equal
+  // distances retain the first hit, matching a stable sort. A piercing round
+  // still uses the complete list, and every pellet sees earlier kills.
+  const record = (e: Entity, t: number, weak: boolean) => {
+    if (!nearestOnly) hits.push({ e, t, weak });
+    else if (!hits.length || t < hits[0].t) hits[0] = { e, t, weak };
+  };
   const hlen = Math.hypot(d[0], d[2]) || 1e-6;
   for (const e of sim.aliveEnemies()) {
     const t = sim.world.get(e, 'tf')!; const a = sim.world.get(e, 'actor')!; if (ignore?.has(e)) continue;
@@ -70,21 +77,21 @@ export function raycastEnemies(sim: Sim, o: [number, number, number], d: [number
     const hy = t.y + a.height - 0.32; const hr = en.def.id === 'gray_hound' ? 0.32 : 0.3;
     const hx = t.x + (en.def.id === 'gray_hound' ? Math.sin(t.yaw) * 0.5 : 0), hz = t.z + (en.def.id === 'gray_hound' ? Math.cos(t.yaw) * 0.5 : 0);
     const cx = hx - o[0], cy = hy - o[1], cz = hz - o[2]; const th = cx * d[0] + cy * d[1] + cz * d[2];
-    if (th > 0 && th < wallT) { const px = o[0] + d[0] * th - hx, py = o[1] + d[1] * th - hy, pz = o[2] + d[2] * th - hz; if (px * px + py * py + pz * pz < hr * hr) { hits.push({ e, t: th, weak: true }); continue; } }
+    if (th > 0 && th < wallT) { const px = o[0] + d[0] * th - hx, py = o[1] + d[1] * th - hy, pz = o[2] + d[2] * th - hz; if (px * px + py * py + pz * pz < hr * hr) { record(e, th, true); continue; } }
     // body: vertical capsule (closest approach in XZ)
     const bx = t.x - o[0], bz = t.z - o[2]; const tb = (bx * d[0] + bz * d[2]) / (hlen * hlen);
     if (tb <= 0 || tb > wallT) continue;
     const qx = o[0] + d[0] * tb - t.x, qz = o[2] + d[2] * tb - t.z; const y = o[1] + d[1] * tb;
-    if (qx * qx + qz * qz < a.radius * a.radius * 1.1 && y > t.y && y < t.y + a.height - 0.1) hits.push({ e, t: tb, weak: false });
+    if (qx * qx + qz * qz < a.radius * a.radius * 1.1 && y > t.y && y < t.y + a.height - 0.1) record(e, tb, false);
   }
-  hits.sort((a, b) => a.t - b.t);
+  if (hits.length > 1) hits.sort((a, b) => a.t - b.t);
   return { hits, wallT };
 }
 /** aim point from the camera ray (parallax fix) */
 function aimPoint(sim: Sim, p: Player, cmd: PlayerCommand): [number, number, number] {
   const d = aimDir(cmd);
   const eye: [number, number, number] = isFinite(cmd.eyeX) ? [cmd.eyeX, cmd.eyeY, cmd.eyeZ] : muzzle(sim, p, cmd);
-  const r = raycastEnemies(sim, eye, d, 80); const tt = r.hits.length ? r.hits[0].t : r.wallT;
+  const r = raycastEnemies(sim, eye, d, 80, undefined, true); const tt = r.hits.length ? r.hits[0].t : r.wallT;
   return [eye[0] + d[0] * tt, eye[1] + d[1] * tt, eye[2] + d[2] * tt];
 }
 function spreadDir(sim: Sim, base: [number, number, number], deg: number): [number, number, number] {
@@ -307,7 +314,7 @@ function fireGun(sim: Sim, p: Player, s: Spoil, cmd: PlayerCommand, cadenceCarry
   let firstPellet: { x: number; y: number; z: number; tracer: boolean } | undefined;
   const extraPellets: NonNullable<Extract<SimEvent, { t: 'shot' }>['extraPellets']> = [];
   for (let k = 0; k < gs.pellets; k++) {
-    const d = spreadDir(sim, bd, spread); const r = raycastEnemies(sim, mz, d, gs.range * 1.6);
+    const d = spreadDir(sim, bd, spread); const r = raycastEnemies(sim, mz, d, gs.range * 1.6, undefined, !gs.pierce);
     let pierce = gs.pierce ?? 0; let endT = r.wallT;
     for (const h of r.hits) {
       const fall = gunFalloff(gs.range, h.t);

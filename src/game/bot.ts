@@ -126,14 +126,21 @@ export class PlaytestBot {
 }
 
 /** run a full headless session; returns summary */
-export function simulateRun(o: { hero: 'christian' | 'wayward' | 'natalie'; seed: number; skill?: BotSkill; maxRounds?: number; maxTime?: number; rank?: number; godMode?: boolean }, SimCtor: new (o: any) => Sim) {
+export function simulateRun(o: { hero: 'christian' | 'wayward' | 'natalie'; seed: number; skill?: BotSkill; maxRounds?: number; maxTime?: number; rank?: number; godMode?: boolean; onProgress?: (sim: Sim, steps: number) => void }, SimCtor: new (o: any) => Sim) {
   const sim = new SimCtor({ hero: o.hero, seed: o.seed, rank: o.rank ?? 1, demo: true, godMode: !!o.godMode });
   const bot = new PlaytestBot(o.skill ?? AVERAGE); const dt = 1 / 60; const maxT = o.maxTime ?? 60 * 40;
-  let steps = 0; let nanErr = '';
+  let steps = 0, lastTime = sim.time; let nanErr = '';
   while (sim.phase !== 'over' && sim.time < maxT && sim.round <= (o.maxRounds ?? 12)) {
     if (sim.phase === 'intermission' && sim.phaseT > 3 && !sim.aliveEnemies().length && sim.round > 0 && sim.time % 1 < dt && !bot.skill.shop) sim.skipIntermission();
     sim.step(dt, bot.command(sim, dt)); sim.drain(); steps++;
-    if (steps % 600 === 0) { const t = sim.playerTf; if (!isFinite(t.x) || !isFinite(t.z) || !isFinite(sim.playerActor.hp)) { nanErr = 'player NaN'; break; } }
+    if (!Number.isFinite(sim.time)) throw new Error('Non-finite simulation clock at step ' + steps);
+    if (steps % 600 === 0) {
+      o.onProgress?.(sim, steps);
+      if (sim.time <= lastTime) throw new Error('Simulation clock stopped at step ' + steps);
+      lastTime = sim.time;
+      const t = sim.playerTf;
+      if (!isFinite(t.x) || !isFinite(t.z) || !isFinite(sim.playerActor.hp)) { nanErr = 'player NaN'; break; }
+    }
   }
   return { round: sim.round, outcome: sim.outcome, time: sim.time, kills: sim.kills, valor: sim.totalValor, doors: sim.arena.doors.filter(d => d.open).length, stats: sim.stats, nanErr, hp: sim.playerActor.hp };
 }

@@ -1,8 +1,8 @@
 # Banner of the Broken Cross
 
-**v0.33.13 · Windows and Android alpha**
+**v0.33.14 · Windows and Android alpha**
 
-[Get the game](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.13) · [Patch notes](CHANGELOG.md) · [Android build instructions](docs/android-port.md) · [Sharing terms](COPYRIGHT-AND-SHARING.txt)
+[Get the game](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.14) · [Patch notes](CHANGELOG.md) · [Developer guide](docs/development.md) · [Coding agents](docs/agent-guide.md) · [Contributing](CONTRIBUTING.md) · [Sharing terms](COPYRIGHT-AND-SHARING.txt)
 
 Play through three story missions or defend the Library of Barbelo in endless Horde mode. The game shares a TypeScript and WebGL2 engine across Windows and Android.
 
@@ -10,19 +10,20 @@ Play through three story missions or defend the Library of Barbelo in endless Ho
 
 Choose the Android APK, the Windows Setup ZIP for a managed installation, or the portable Windows ZIP for itch.io. Each Windows ZIP has two parts. Follow the instructions on the release page to join the matching parts and verify the file before extracting it. Both ZIPs include the complete developer source. The automatically generated GitHub source archives are for developers and may contain an LFS pointer in place of the Blender library.
 
-## Build from source
+## Work on the game
 
-Install Node.js 24, Git and Git LFS. Clone this repository, then run the following commands from the project folder.
+Start with [Contributing](CONTRIBUTING.md) for the first local run and [the code map](docs/development.md) for gameplay, saves, performance and debugging. [Coding agents](docs/agent-guide.md) have a short checklist with tests by change. See [Windows development](docs/windows-development.md) or [Android development](docs/android-development.md) for the native targets.
+
+In a fresh clone with Node.js 24, Git and Git LFS installed, run these commands from the repository root. The dependency installation configures local version hooks. A production build also needs FFmpeg and FFprobe.
 
 ```sh
 git lfs pull
 npm ci
-npm run build
+npm run test:public
+npm run dev
 ```
 
-Run `npm run dev` for local browser development. For Android, supply your own signing configuration for a separate build. No private signing key or user save is bundled.
-
-This public snapshot is based on game revision d84fb75e4de23391c35037c4d8b4c381dedcd9c5. It omits private operator records and uses portable authoring paths. The historical model archive checks against v0.14.0 require the original development history. Building the game does not require that tag.
+This public snapshot is based on game revision 655b5461a0f2364a0204443c357aac54f5ddece5. It omits private operator records and uses portable authoring paths. The historical model archive checks against v0.14.0 require the original development history. Building the game does not require that tag.
 
 ## Playing the game
 

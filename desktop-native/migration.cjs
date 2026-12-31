@@ -27,4 +27,47 @@ async function readLegacy(legacyFolder,backupFolder){
   fs.writeFileSync(receipt,JSON.stringify({source:'WebView2 local storage',entries,hashes:before},null,2),{flag:'wx'});
   fs.rmSync(snapshot,{recursive:true,force:true});return entries;
 }
-module.exports={decodeStorage,decodeEntry,readLegacy};
+// The native bridge accepts only the game's portable save format. Recheck
+// canonical base64, object shape and the checksum used by game/meta/save.ts.
+function validProfileCode(code) {
+  if(typeof code!=='string'||code.length>16*1024*1024)return false;
+  const match=/^BARBELO1\.([0-9a-z]{1,7})\.([a-zA-Z0-9+/]+={0,2})$/.exec(code);
+  if(!match)return false;
+  const json=Buffer.from(match[2],'base64').toString('utf8');
+  if(Buffer.from(json,'utf8').toString('base64')!==match[2])return false;
+  let hash=0x811c9dc5;
+  for(let i=0;i<json.length;i++)hash=Math.imul(hash^json.charCodeAt(i),0x01000193)>>>0;
+  if(hash.toString(36)!==match[1])return false;
+  try{const raw=JSON.parse(json);return !!raw&&typeof raw==='object'&&!Array.isArray(raw);}
+  catch{return false;}
+}
+async function exportProfileFile(code,dialog) {
+  if(!validProfileCode(code))throw new Error('Invalid Banner profile code.');
+  const result=await dialog.showSaveDialog({
+    title:'Export Banner profile to a new text file',
+    defaultPath:'Banner-profile-'+new Date().toISOString().replace(/[:.]/g,'-')+'.txt',
+    filters:[{name:'Text file',extensions:['txt']}],
+  });
+  if(result.canceled)return false;
+  const file=result.filePath;
+  if(!file||!path.isAbsolute(file)||path.extname(file).toLowerCase()!=='.txt'
+    ||file.slice(path.parse(file).root.length).includes(':')
+    ||/^(con|prn|aux|nul|com[1-9]|lpt[1-9]) *\./i.test(path.basename(file)))
+    throw new Error('Choose a new .txt file for the profile.');
+  try {
+    // Never truncate an older backup or follow an existing link. The native
+    // picker alone supplies the path, never an IPC argument from the renderer.
+    await fs.promises.writeFile(file,code,{flag:'wx',encoding:'utf8',flush:true});
+    return true;
+  } catch(error) {
+    throw new Error(error.code==='EEXIST'?'Choose a new file to preserve the existing backup.':'Profile export failed. Check available space and folder permissions.');
+  }
+}
+// This self-contained function executes inside the trusted game page.
+async function saveBeforeClose() {
+  if((await window.__game?.stop?.())===false)return false;
+  if((await window.__hub?.saveBeforeExit?.())===false)return false;
+  await window.__hub?.close?.();
+  return true;
+}
+module.exports={decodeStorage,decodeEntry,readLegacy,exportProfileFile,saveBeforeClose};

@@ -54,6 +54,14 @@ static LRESULT CALLBACK game_proc(HWND hwnd,UINT message,WPARAM wp,LPARAM lp) {
   if(message==WM_KILLFOCUS) release_pointer();
   if(message==WM_DPICHANGED) {auto rect=reinterpret_cast<RECT*>(lp);SetWindowPos(hwnd,nullptr,rect->left,rect->top,rect->right-rect->left,rect->bottom-rect->top,SWP_NOZORDER);}
   if(message==WM_MOUSEMOVE&&pointer_locked) return 0;
+  // WM_MOUSEWHEEL alone supplies screen coordinates. Preserve signed values
+  // on monitors to the left of the primary display before the UI's DPI step.
+  if(message==WM_MOUSEWHEEL) {
+    POINT point={static_cast<short>(LOWORD(lp)),static_cast<short>(HIWORD(lp))};
+    if(ScreenToClient(hwnd,&point)&&events.size()<512)
+      events.push_back({message,wp,MAKELPARAM(point.x,point.y)});
+    return 0;
+  }
   if(message==WM_SIZE||message==WM_DPICHANGED||message==WM_SETFOCUS||message==WM_KILLFOCUS||
     (message>=WM_KEYFIRST&&message<=WM_KEYLAST)||(message>=WM_MOUSEFIRST&&message<=WM_MOUSELAST)) {
     if(events.size()<512) events.push_back({message,wp,lp});
@@ -215,7 +223,9 @@ EXPORT int presenter_paint(void* instance,uint64_t shared_handle) {
   p->context->End(p->fence.Get()); p->context->Flush();
   // Electron may recycle the frame as soon as release() is called. Finish GPU consumption first.
   auto start=GetTickCount64();
-  while((hr=p->context->GetData(p->fence.Get(),nullptr,0,0))==S_FALSE) {
+  // End + Flush above has already submitted the query. Polling must not
+  // trigger more driver flushes or release the shared frame before completion.
+  while((hr=p->context->GetData(p->fence.Get(),nullptr,0,D3D11_ASYNC_GETDATA_DONOTFLUSH))==S_FALSE) {
     if(GetTickCount64()-start>1000) return fail(DXGI_ERROR_DEVICE_HUNG,"Shared texture GPU fence");
     // A slow GPU must not make the main/input thread busy-spin for the entire
     // fence wait. Keep a short fast path, then yield a real millisecond; the
