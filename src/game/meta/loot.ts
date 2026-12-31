@@ -51,7 +51,10 @@ export const UNIQUES: { id: string; name: string; slot: Slot; text: string; impl
   { id: 'caiaphas', name: "Caiaphas's Strip of Names", slot: 'relic', text: 'Heavy elites arrive in sequence, never together.', implemented: true },
 ];
 export interface Affix { id: ModKey; v: number }
-export interface Item { uid: string; name: string; slot: Slot; rarity: Rarity; ilvl: number; affixes: Affix[]; unique?: string; level: number; rerolls: number; locked?: number; hero?: HeroId; owner?: HeroId; campaign?: { mission: number; reward: string; essential: boolean }; weapon?: import('./carried-weapons').CarriedWeapon }
+export interface Item { uid: string; name: string; slot: Slot; rarity: Rarity; ilvl: number; affixes: Affix[]; unique?: string; level: number; rerolls: number; locked?: number; hero?: HeroId; owner?: HeroId; campaign?: { mission: number; reward: string; essential: boolean }; weapon?: import('./carried-weapons').CarriedWeapon;
+  /** Repair only the displayable copy. Keep the source record in profile exports. */
+  recovery?: { fields: string; original: string };
+}
 export const itemLevel = (round: number, difficulty = 'warden') => 5 + 2 * round + ({ pilgrim: 0, warden: 2, vigil: 5, legend: 10 } as Record<string, number>)[difficulty];
 export function rollRarity(rng: Rng, rank: number, min: Rarity = 'common'): Rarity {
   const pool = RARITY_ORDER.filter(r => RARITY_ORDER.indexOf(r) >= RARITY_ORDER.indexOf(min) && rank >= RARITIES[r].minRank);

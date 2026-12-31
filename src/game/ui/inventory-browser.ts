@@ -65,6 +65,7 @@ export class InventoryBrowser implements MenuContent {
     this.search = doc.createElement('input');
     this.search.type = 'search'; this.search.value = this.query; this.search.placeholder = 'Find an item';
     this.search.autocomplete = 'off'; this.search.spellcheck = false; this.search.dataset.nav = 'search';
+    this.search.enterKeyHint = 'search';
     this.search.oninput = () => { this.query = this.search.value; this.updateListing(true); };
     this.categories = this.selector('category', this.options.locations ? [...categories, ...locations] : categories, this.category, value => { this.category = value; });
     this.sorts = this.selector('sort', sorts, this.order, value => { this.order = value; });
@@ -156,7 +157,9 @@ export class InventoryBrowser implements MenuContent {
       icon.className = 'inventory-icon'; icon.setAttribute('aria-hidden', 'true');
       icon.style.backgroundImage = itemVisual(item); icon.style.backgroundPosition = itemVisualPosition(item);
       const title = tile.ownerDocument.createElement('strong'); title.textContent = item.name;
-      const tag = tile.ownerDocument.createElement('small'); tag.textContent = [RARITIES[item.rarity].name, equipped && 'Equipped', place].filter(Boolean).join(' · ');
+      const slot = item.weapon?.heldSlot;
+      const tag = tile.ownerDocument.createElement('small');
+      tag.textContent = [RARITIES[item.rarity].name, slot !== undefined ? 'Held ' + (slot + 1) : equipped && 'Equipped', place].filter(Boolean).join(' · ');
       tile.append(icon, title, tag);
       tile.onclick = () => {
         this.select(item.uid, true);
@@ -205,6 +208,7 @@ export class InventoryBrowser implements MenuContent {
     for (const tile of this.tiles()) {
       const selected = tile.dataset.uid === this.uid;
       tile.tabIndex = selected ? 0 : -1; tile.setAttribute('aria-pressed', `${selected}`);
+      if (!selected) tile.removeAttribute('aria-describedby');
     }
     const entry = this.listing.slice(this.page * INVENTORY_PAGE_SIZE, (this.page + 1) * INVENTORY_PAGE_SIZE).find(candidate => candidate.item.uid === this.uid);
     this.details.hidden = !entry;
@@ -212,6 +216,8 @@ export class InventoryBrowser implements MenuContent {
     const { text, actions } = this.options.detail(entry);
     const heading = this.root.ownerDocument.createElement('h3'); heading.textContent = entry.item.name;
     const description = heading.ownerDocument.createElement('p'); description.textContent = text;
+    description.id = 'inventory-item-description';
+    this.selectedTile()?.setAttribute('aria-describedby', description.id);
     const controls = heading.ownerDocument.createElement('div'); controls.className = 'inventory-actions';
     controls.append(...actions.map(action => this.action(action, 'action')));
     this.details.replaceChildren(heading, description, controls);
@@ -228,8 +234,9 @@ export class InventoryBrowser implements MenuContent {
     button.dataset.label = action.label;
     if (action.id) button.dataset.id = action.id;
     if (action.hint) button.title = action.hint;
-    if (action.detail) {
-      const detail = button.ownerDocument.createElement('small'); detail.textContent = action.detail; button.append(detail);
+    const explanation = action.detail || (action.disabled && action.hint);
+    if (explanation) {
+      const detail = button.ownerDocument.createElement('small'); detail.textContent = explanation; button.append(detail);
     }
     button.disabled = !!action.disabled;
     button.classList.toggle('disabled', button.disabled);
@@ -334,11 +341,11 @@ export class InventoryBrowser implements MenuContent {
     } else if (active instanceof HTMLButtonElement) active.click();
   }
 
-  back(controller = false) {
+  back() {
     if (this.options.cancel?.()) return true;
     if (this.adjusting) { this.adjustFilter(); return true; }
     const active = this.active();
-    if (active === this.search || controller && active && this.details.contains(active)) {
+    if (active === this.search || active && this.details.contains(active)) {
       this.focus(this.initialFocus());
       return true;
     }
@@ -346,6 +353,10 @@ export class InventoryBrowser implements MenuContent {
   }
 
   key(event: KeyboardEvent) {
+    if (event.target === this.search && event.code === 'Enter') {
+      this.focus(this.initialFocus());
+      return true;
+    }
     const target: Record<string, number> = { PageUp: this.page - 1, PageDown: this.page + 1, Home: 0, End: this.lastPage };
     if (!Object.hasOwn(target, event.code)) return false;
     this.changePage(target[event.code]);

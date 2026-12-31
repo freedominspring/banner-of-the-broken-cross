@@ -11,7 +11,7 @@ class Element {
   append(...elements: Element[]) { elements.forEach(e => this.appendChild(e)); }
   appendChild(e: Element) { e.parent = this; this.children.push(e); return e; }
   remove() { if (this.parent) this.parent.children = this.parent.children.filter(e => e !== this); }
-  scrollIntoView() {} addEventListener() {}
+  scrollIntoView() {} addEventListener() {} focus() {} setAttribute() {}
 }
 let frames: Map<number, FrameRequestCallback>, serial: number, parent: HTMLElement, events: EventTarget;
 const press = (code: string, repeat = false) => { const e = new Event('keydown', { cancelable: true }); Object.assign(e, { code, repeat }); events.dispatchEvent(e); return e; };

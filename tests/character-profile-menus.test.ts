@@ -5,7 +5,7 @@ import { openStation, type StationCtx } from '../src/game/hub/stations';
 import { MenuPanel, type Item, type MenuOpts } from '../src/game/ui/menu';
 import { InventoryBrowser } from '../src/game/ui/inventory-browser';
 import { carryCapacity } from '../src/game/meta/carry-capacity';
-import { hordeFirearmRule, loadSaveSlots, newProfile, saveProfile } from '../src/game/meta/save';
+import { hordeFirearmRule, loadSaveSlots, newProfile, saveProfile, migrate } from '../src/game/meta/save';
 import { archiveSaves } from '../src/game/ui/menu-save';
 import { saveRecovery } from '../src/game/ui/profile-export';
 import { hordeCoopDenial, HORDE_COOP_RESTRICTED } from '../src/game/ui/horde-firearms-choice';
@@ -18,6 +18,7 @@ import { nodesFor } from '../src/game/meta/skills';
 import { campaignInventory, grantCampaignItem, beginHordeRun, endHordeRun, hordeCarryItems, type InventoryContext } from '../src/game/meta/character-inventory';
 import { createWeaponItem } from '../src/game/meta/carried-weapons';
 import { GameplayInventory } from '../src/game/meta/gameplay-inventory';
+import { beginCampaignGuestSession, beginCampaignSession } from '../src/game/meta/mode-inventory';
 import { Sim } from '../src/game/sim';
 
 // Test real progression/inventory/loadout actions through the menu's public
@@ -33,7 +34,7 @@ vi.mock('../src/game/ui/menu', () => {
     root = element(); tab = 0; items: Item[] = [];
     constructor(_parent: HTMLElement, public options: MenuOpts) {
       this.root.ownerDocument = { createElement: element };
-      this.root.querySelector = () => ({ before: (node: any) => this.root.append(node) });
+      this.root.querySelector = () => ({ before: (...nodes: any[]) => this.root.append(...nodes) });
       this.items = readTab(options, 0);
     }
     refresh = vi.fn(() => { this.items = readTab(this.options, this.tab); });
@@ -79,6 +80,76 @@ function profile(p = newProfile(1)) {
 beforeEach(() => vi.clearAllMocks());
 
 describe('Archive menu save failures', () => {
+  it('rolls back Marks, moves and character upgrades on declined writes', () => {
+    const p = newProfile(); Object.assign(p.heroes.christian, { marks: 10, level: 15, attributePoints: 2 });
+    const save = vi.fn(() => false);
+    const panel = harness(openCharacterInventory(parent, p, 'christian', [], undefined, save, vi.fn(), vi.fn()));
+    const before = structuredClone(p);
+    for (const id of ['christian:form', 'christian:heavy']) {
+      button(page(panel, 2), 'move-buy-' + id).action();
+      expect(text(page(panel, 2))).toContain('Could not save');
+      expect(p).toEqual(before);
+    }
+    button(page(panel, 3), 'attribute-hp').action();
+    expect(save).toHaveBeenCalledTimes(3); expect(p).toEqual(before);
+  });
+  it('rolls back the Campaign purse, equipped item and checkpoint for declined purchases and sales', () => {
+    const p = newProfile(), session = beginCampaignSession(p, 1, 'beginning'), story = campaignInventory(p, 'christian');
+    const item = gear('keepsake', { owner: 'christian', campaign: { mission: 1, reward: 'keepsake', essential: true } });
+    grantCampaignItem(p, 'christian', item, session.point); story.equipped.hands = item.uid; story.silver = 100;
+    const save = vi.fn(() => { throw Error('Storage full'); });
+    const panel = harness(openCharacterInventory(parent, p, 'christian', [], 'Merchant', save, vi.fn(), vi.fn(), 5, { mode: 'campaign', point: session.point }));
+    const before = structuredClone(p);
+    button(page(panel, 5), 'Buy Reinforced Work Wraps').action();
+    expect(text(page(panel, 5))).toContain('Could not save'); expect(p).toEqual(before);
+    button(page(panel, 0), 'Sell keepsake').action(); button(page(panel, 0), 'Sell anyway').action();
+    expect(p).toEqual(before); expect(story.items[0]).toBe(item);
+    expect(text(page(panel, 0))).toContain('Could not save'); expect(save).toHaveBeenCalledTimes(2);
+  });
+  it('preserves live carry and weapon selection on storage errors without a second save', () => {
+    let full = false;
+    const p = newProfile(), save = vi.fn(() => { if (full) throw Error('Storage full'); });
+    p.heroes.christian.silver = 100;
+    const inventory = new GameplayInventory({ profile: p, hero: 'christian', save });
+    const sim = new Sim({ hero: 'christian', ...inventory.options() }); inventory.bind(sim);
+    const gun = createWeaponItem('service_pistol', 'christian')!;
+    sim.bankLoot(gun);
+    const committed = vi.fn(), menuSave = vi.fn(() => false);
+    const panel = harness(openCharacterInventory(parent, p, 'christian', sim.pack, 'Quartermaster', menuSave, vi.fn(), vi.fn(), 0, inventory.context(), {
+      equip: (uid, slot) => inventory.equipWeapon(p, 'christian', uid, slot), unequip: uid => inventory.unequipWeapon(p, 'christian', uid),
+    }, undefined, { onCommitted: committed }));
+    const pack = sim.pack, before = structuredClone(p);
+    button(page(panel, 5), 'Buy Reinforced Work Wraps').action();
+    expect(p).toEqual(before); expect(sim.pack).toBe(pack);
+    full = true;
+    button(page(panel, 0), 'weapon-equip-' + gun.uid + '-0').action();
+    expect(sim.player.spoils[0]).toBeNull(); expect(p).toEqual(before);
+    full = false;
+    button(page(panel, 0), 'weapon-equip-' + gun.uid + '-0').action();
+    expect(sim.player.spoils[0]?.inventoryUid).toBe(gun.uid);
+    const equipped = structuredClone(p); full = true;
+    button(page(panel, 0), 'Unequip ' + gun.name).action();
+    expect(sim.player.spoils[0]?.inventoryUid).toBe(gun.uid); expect(p).toEqual(equipped);
+    expect(committed).toHaveBeenCalledOnce(); expect(menuSave).toHaveBeenCalledOnce();
+    button(page(panel, 0), 'Sell ' + gun.name).action();
+    expect(p).toEqual(equipped); expect(sim.pack[0]).toBe(gun);
+  });
+  it('keeps Copy Hall stock, ownership, listings and purses consistent on declined trades', () => {
+    const p = newProfile(); p.rank = 40; p.silver = 100000; p.heroes.christian.silver = 200;
+    const item = gear('storm-born', { rarity: 'mythic', owner: 'christian' });
+    p.stash.push(item); p.equipped.christian.hands = item.uid;
+    const save = vi.fn(() => false);
+    const ctx: StationCtx = { ui: parent, audio: { play: vi.fn() } as unknown as StationCtx['audio'], profile: p,
+      save, onClose: vi.fn(), play: vi.fn(), replace: vi.fn() };
+    const panel = harness(openStation('exchange', ctx));
+    const before = structuredClone(p);
+    button(page(panel, 0), p.market.stock[0].name).action(); expect(p).toEqual(before);
+    button(page(panel, 1), 'horde-supply-work-wrap').action(); expect(p).toEqual(before);
+    expect(button(page(panel, 2), item.name).disabled).toBe(true);
+    button(page(panel, 3), 'List ' + item.name).action(); expect(p).toEqual(before);
+    button(page(panel, 3), 'Confirm · List').action(); expect(p).toEqual(before);
+    expect(save).toHaveBeenCalledTimes(3); expect(text(page(panel, 3))).toContain('Could not save');
+  });
   function archive() {
     const entries = new Map<string, string>();
     let full = false;
@@ -112,6 +183,7 @@ describe('Archive menu save failures', () => {
     expect(text(page(inventory, 5))).toContain('Both balances were restored');
     const profile = harness(openProfileMenu(parent, p, saves.save, vi.fn(), sound));
     button(page(profile, 4), 'silver-exchange-all').action();
+    button(page(profile, 4), 'silver-exchange-confirm').action();
     expect(text(page(profile, 4))).toContain('Both balances were restored');
     const kit = f.open('kit'), purse = () => kit.options.tabs.find(t => t.name === 'Character purses')!.items();
     button(purse(), HEROES.christian.name).action();
@@ -341,6 +413,27 @@ describe('paused Horde Archive Bank', () => {
 });
 
 describe('physical weapon and authored sale controls', () => {
+  it('holds prepared melee weapons in Archive and explains the spawn restriction on firearms', () => {
+    const p = newProfile(), staff = createWeaponItem('pilgrim_staff', 'christian', { uid: 'staff' })!;
+    p.stash.push(staff, createWeaponItem('service_pistol', 'christian', { uid: 'pistol' })!);
+    beginHordeRun(p, 'christian', { withdraw: ['staff'] });
+    const { panel, save } = character(p);
+    button(page(panel, 0), 'weapon-equip-staff-0').action();
+    expect(staff.weapon!.heldSlot).toBe(0); expect(save).toHaveBeenCalledOnce();
+    for (const control of ['weapon-equip-pistol-1', 'bank-transfer-pistol']) {
+      const gun = button(page(panel, 0), control);
+      expect(gun.disabled).toBe(true); expect(gun.hint).toMatch(/bank at spawn/i); gun.action();
+    }
+    expect(save).toHaveBeenCalledOnce();
+  });
+  it('inspects legacy gear with missing affixes without losing the original record', () => {
+    const raw = { uid: 'old', name: 'Old gloves', slot: 'hands', rarity: 'common', ilvl: 1, level: 0, rerolls: 0 };
+    const p = migrate({ stash: [raw] }), { panel } = character(p);
+    expect(text(page(panel, 0))).toContain('Repaired bonuses');
+    expect(p.stash[0].affixes).toEqual([]);
+    expect(JSON.parse(p.stash[0].recovery!.original)).toEqual(raw);
+    expect(migrate(p).stash[0]).toEqual(p.stash[0]);
+  });
   it('uses the production weapon callbacks to select two counted items without refilling ammo or duplicating them', () => {
     const p = newProfile(), inventory = new GameplayInventory({ profile: p, hero: 'christian', save: () => {} });
     const sim = new Sim({ hero: 'christian', ...inventory.options() }); inventory.bind(sim);
@@ -373,6 +466,19 @@ describe('physical weapon and authored sale controls', () => {
 });
 
 describe('character menu navigation and progression', () => {
+  it('shows the guest’s temporary Campaign Silver, solo balance and shared Valor without mixing purses', () => {
+    const p = newProfile(), point = { mission: 2, scene: 10, beat: 1 };
+    p.heroes.natalie.silver = 47;
+    p.inventory.campaign.natalie.canonicalSilver = 312;
+    beginCampaignGuestSession(p, 2, point);
+    campaignInventory(p, 'natalie').silver = 14;
+    const panel = harness(openCharacterInventory(parent, p, 'natalie', [], undefined, vi.fn(), vi.fn(), vi.fn(), 0,
+      { mode: 'campaign', point }, undefined, undefined, { ownerLabel: 'P2', valor: { amount: 725, name: 'Party Valor' } }));
+    expect(nodeText(summary(panel))).toContain('47 Horde Silver · 14 Campaign Silver (guest) · 250 Profile Gold · 725 Party Valor');
+    expect(nodeText(summary(panel))).toContain('Ongoing Campaign balance · 312 Silver');
+    expect(text(page(panel, 5))).toContain('Guest purse · temporary');
+    expect(text(page(panel, 5))).not.toContain('Replay purse');
+  });
   it('keeps the legacy call and the six public tab indices', () => {
     const f = character();
     expect(f.panel.options.tabs.map(t => t.name)).toEqual(['Inventory', 'Spellbook', 'Combat Moves', 'Character Level / Training', 'Skills', 'Purse / Shop']);
@@ -395,7 +501,7 @@ describe('character menu navigation and progression', () => {
     const { panel } = character(p);
     button(page(panel, 0), 'character-training').action();
     expect(panel.tab).toBe(3);
-    expect(nodeText(summary(panel))).toContain('43 Silver');
+    expect(nodeText(summary(panel))).toContain('43 Horde Silver · 0 Campaign Silver · 250 Profile Gold · No active run');
     expect(summary(panel).children[0].children[2]).toMatchObject({ tag: 'progress', value: 250, max: 500 });
   });
   it('spends one earned training point and guards repeated or stale actions', () => {
@@ -510,16 +616,17 @@ describe('character inventory and purse', () => {
     button(page(panel, 5), 'Buy Reinforced Work Wraps').action();
     expect(story.items[0].owner).toBe('christian'); expect(story.silver).toBe(15); expect(p.stash).toEqual([]);
     expect(page(panel, 5).some(it => it.label.startsWith('Convert'))).toBe(false); expect(p.heroes.christian.silver).toBe(35); expect(save).toHaveBeenCalledOnce();
-    expect(p.heroes.natalie.silver).toBe(999); expect(nodeText(summary(panel))).toContain('15 campaign Silver');
+    expect(p.heroes.natalie.silver).toBe(999); expect(nodeText(summary(panel))).toContain('35 Horde Silver · 15 Campaign Silver');
     const archive = character(p, 'christian', undefined, 5).panel;
-    button(page(archive, 5), 'Convert all').action(); expect(p.silver).toBe(285); expect(p.heroes.christian.silver).toBe(0); expect(story.silver).toBe(15);
+    button(page(archive, 5), 'Convert all').action();
+    button(page(archive, 5), 'silver-exchange-confirm').action(); expect(p.silver).toBe(285); expect(p.heroes.christian.silver).toBe(0); expect(story.silver).toBe(15);
   });
   it('puts Campaign purchase comparisons on rows before the player can buy', () => {
     const p = newProfile(1);
     const { panel } = character(p, 'christian', 'merchant', 5, [], { mode: 'campaign', point: { mission: 3, scene: 0, beat: 0 } });
     const boots = button(page(panel, 5), 'Buy Crosswind Boots');
     expect(boots.disabled).toBe(true);
-    expect(boots.detail).toBe('Loadout max health 150 → 162 · Recover 50 stamina at rest 1.67s → 1.54s');
+    expect(boots.detail).toBe('Need 65 more Campaign Silver. · Loadout max health 150 → 162 · Recover 50 stamina at rest 1.67s → 1.54s');
     expect(p.stash).toEqual([]);
   });
   it('retains all campaign shop locations', () => {
@@ -563,7 +670,9 @@ describe('character Spellbook and Combat Moves', () => {
   it('guards character levels and Marks, then learns and equips exactly one technique', () => {
     const p = newProfile(1); p.heroes.christian.marks = 3;
     const { panel, save } = character(p, 'christian', undefined, 2);
-    const [native, heavy, combo] = combatMoveCatalogFor('christian');
+    const moves = combatMoveCatalogFor('christian');
+    const native = moves.find(m => m.id === 'christian:native')!, heavy = moves.find(m => m.id === 'christian:heavy')!;
+    const combo = moves.find(m => m.id.startsWith('christian:combo:'))!;
     const learnHeavy = button(page(panel, 2), `move-buy-${heavy.id}`);
     expect(learnHeavy.disabled).toBe(true); learnHeavy.action(); expect(save).not.toHaveBeenCalled();
     p.heroes.christian.level = 3; learnHeavy.action(); learnHeavy.action();
@@ -580,7 +689,7 @@ describe('character Spellbook and Combat Moves', () => {
   it('prevents stale equip after a level change and displays the stamina tradeoff', () => {
     const p = newProfile(1); p.heroes.christian.level = 3;
     const { panel, save } = character(p, 'christian', undefined, 2);
-    const heavy = combatMoveCatalogFor('christian')[1];
+    const heavy = combatMoveCatalogFor('christian').find(m => m.id === 'christian:heavy')!;
     button(page(panel, 2), `move-buy-${heavy.id}`).action();
     const equip = button(page(panel, 2), `move-equip-${heavy.id}`);
     p.heroes.christian.level = 1; equip.action();
@@ -601,9 +710,45 @@ describe('player Profile menu', () => {
     const p = newProfile(1); p.rank = 8; p.xp = 1200; p.silver = 2222; p.heroes.christian.level = 3; p.heroes.christian.silver = 9999;
     const { panel } = profile(p);
     expect(nodeText(summary(panel))).toContain('Profile Level 8 · Warden Rank');
-    expect(nodeText(summary(panel))).toContain('2222 Gold'); expect(nodeText(summary(panel))).not.toContain('9999');
+    expect(nodeText(summary(panel))).toContain('2,222 Gold'); expect(nodeText(summary(panel))).not.toContain('9,999');
     expect(summary(panel).children[0].children[2]).toMatchObject({ value: 1200, max: wardenXpToNext(8) });
     p.rank = 60; expect(text(page(panel, 0))).toContain('Maximum Profile Level reached');
+  });
+  it('distinguishes the active character’s two purses from the profile and its lifetime record', () => {
+    const p = newProfile(1); p.heroes.natalie.silver = 71; p.stats.savedValor = 2100;
+    p.inventory.campaign.natalie.silver = 23; p.inventory.campaign.natalie.canonicalSilver = 92;
+    const panel = harness(openProfileMenu(parent, p, vi.fn(), vi.fn(), vi.fn(), 'natalie', undefined,
+      { campaign: true, valor: { name: 'Party Valor', amount: 301 } }));
+    const wallet = panel.root.children.find(node => node.className === 'profile-character-wallet')!;
+    expect(nodeText(wallet)).toContain('Natalie Gabler · 71 Horde Silver · 23 Campaign Silver · 301 Party Valor');
+    expect(text(page(panel, 4))).toContain('Lifetime Horde Valor · 2,100');
+  });
+  it('displays the guest’s session purse without changing solo Campaign Silver', () => {
+    const p = newProfile(1); p.inventory.campaign.natalie.silver = 850;
+    beginCampaignGuestSession(p, 2, { mission: 2, scene: 1, beat: 0 });
+    campaignInventory(p, 'natalie').silver = 117;
+    const panel = harness(openProfileMenu(parent, p, vi.fn(), vi.fn(), vi.fn(), 'natalie', undefined, { campaign: true }));
+    const wallet = panel.root.children.find(node => node.className === 'profile-character-wallet')!;
+    expect(nodeText(wallet)).toContain('117 Campaign Silver (guest)');
+    expect(p.inventory.campaign.natalie.silver).toBe(850);
+  });
+  it.each(['refused', 'thrown'])('refunds Wardens’ Arts after a %s save, then allows one clean retry', failure => {
+    const p = newProfile(1); p.silver = 1000;
+    let retry = false;
+    const save = vi.fn(() => {
+      if (retry) return true;
+      if (failure === 'thrown') throw new Error('Write failed');
+      return false;
+    });
+    const panel = harness(openProfileMenu(parent, p, save, vi.fn(), vi.fn()));
+    const buy = () => button(page(panel, 2), 'profile-art-art_parry1');
+    buy().action();
+    expect(save).toHaveBeenCalledWith('rollback');
+    expect(p.arts).toEqual([]); expect(p.silver).toBe(1000);
+    expect(buy().detail).toContain('Gold was restored');
+    retry = true; buy().action();
+    expect(p.arts).toEqual(['art_parry1']); expect(p.silver).toBe(600);
+    expect(buy().detail).toBeUndefined();
   });
   it('keeps character-owned gear out of Shared Inventory and labels separate owned counts', () => {
     const p = newProfile(1), shared = gear('archive accessory', { slot: 'relic' });
@@ -685,6 +830,7 @@ describe('player Profile menu', () => {
     const panel = harness(openProfileMenu(parent, p, save, vi.fn(), vi.fn(), 'natalie'));
     expect(text(page(panel, 4))).toContain(`FROM ${HEROES.natalie.name} · 15 Silver`);
     button(page(panel, 4), 'silver-exchange-all').action();
+    button(page(panel, 4), 'silver-exchange-confirm').action();
     expect(p.heroes.natalie.silver).toBe(0); expect(p.silver).toBe(265); expect(save).toHaveBeenCalledOnce();
   });
 });

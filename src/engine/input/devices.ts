@@ -26,6 +26,9 @@ export class BrowserDevices {
   }
   private onKeyDown = (e: KeyboardEvent) => {
       if (this.capture) { if (e.code !== 'Escape') e.preventDefault(); this.capture(e.code, null); return; }
+      // Native form editing belongs to the dialog. Do not turn text, arrows
+      // or Tab into gameplay input, even during a device handoff.
+      if (e.target instanceof Element && e.target.closest('input,textarea,select,[contenteditable="true"]')) return;
       if (['Tab', 'Space', 'AltLeft', 'AltRight', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'F1'].includes(e.code) || (e.code.startsWith('Key') && this.pointerLocked)) e.preventDefault();
       this.keys.add(e.code); this.tapKeys.add(e.code); this.activity = true;
   };

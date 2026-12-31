@@ -2,8 +2,10 @@ import { HERO_IDS, type HeroId } from '../data/heroes';
 import { isFirearm } from '../data/weapons';
 import { CAMPAIGN_ROUTE, type StoryScene, type StoryRewardItem } from '../campaign-story';
 import { MISSION_TWO_ROUTE } from '../mission-two-story';
+import { isHuntReward } from '../mission-two-rewards';
 import { MISSION_THREE_ROUTE } from '../mission-three-story';
-import { EQUIP_SLOTS, slotOf, type Item, type EquipSlot } from './loot';
+import { EQUIP_SLOTS, RARITIES, slotOf, type Item, type EquipSlot } from './loot';
+import { MOD_LABEL } from './mods';
 import { carryCapacity } from './carry-capacity';
 import type { InventoryPickupResult } from '../types';
 import type { Profile } from './save';
@@ -52,6 +54,16 @@ const compatible = (it: Item, hero: HeroId) => owns(it, hero) && (!it.hero || it
 const items = (raw: unknown): Item[] => Array.isArray(raw) ? raw.filter(it => it && typeof it.uid === 'string' && it.uid && EQUIP_SLOTS.some(slot => slotOf(slot) === it.slot)).map(it => {
   const copy = { ...it }, weapon = it.slot === 'attunement' ? sanitizeCarriedWeapon(it.weapon) : undefined;
   if (weapon) copy.weapon = weapon; else delete copy.weapon;
+  const repaired: string[] = [];
+  if (typeof it.name !== 'string' || !it.name.trim()) { copy.name = 'Recovered ' + it.slot; repaired.push('name'); }
+  if (typeof it.rarity !== 'string' || !Object.hasOwn(RARITIES, it.rarity)) { copy.rarity = 'common'; repaired.push('rarity'); }
+  for (const key of ['ilvl', 'level', 'rerolls']) if (!Number.isFinite(it[key]) || it[key] < 0) {
+    copy[key] = key === 'ilvl' ? 1 : 0; repaired.push(key);
+  }
+  const affixes = Array.isArray(it.affixes) ? it.affixes.filter((a: unknown) => a && typeof a === 'object'
+    && 'id' in a && typeof a.id === 'string' && Object.hasOwn(MOD_LABEL, a.id) && 'v' in a && Number.isFinite(a.v)) : [];
+  if (!Array.isArray(it.affixes) || it.affixes.length !== affixes.length) { copy.affixes = affixes; repaired.push('bonuses'); }
+  if (repaired.length) copy.recovery = { fields: repaired.join(', '), original: JSON.stringify(it) };
   return copy;
 }) : [];
 const pointValid = (p: any): p is StoryPoint => p && [p.mission, p.scene, p.beat].every(Number.isInteger) && p.mission >= 1 && p.mission <= 80 && p.scene >= 0 && p.scene < 1000 && p.beat >= 0 && p.beat <= 300;
@@ -159,8 +171,16 @@ export function migrateModeInventories(p: Profile, raw: any) {
   const recovered: Item[] = [];
   for (const h of HERO_IDS) {
     data.campaign[h].items = dedupe(data.campaign[h].items);
-    for (const it of data.campaign[h].items) { it.owner = h; data.campaign[h].origins[it.uid] ??= rewardOrigin(it); }
+    const story = data.campaign[h];
+    for (const it of story.items) {
+      it.owner = h;
+      const origin = story.origins[it.uid];
+      if (!origin || origin.mission === 2 && origin.scene === 999 && origin.beat === 300 && it.campaign?.mission === 2 && isHuntReward(it.campaign.reward)) {
+        story.origins[it.uid] = rewardOrigin(it);
+      }
+    }
   }
+  if (data.session?.mission === 2) restoreHuntActions(p, data.session);
   data.campaignLegacy = dedupe(data.campaignLegacy);
   for (const h of HERO_IDS) {
     const carry = data.horde[h];
@@ -182,6 +202,14 @@ export function migrateModeInventories(p: Profile, raw: any) {
     const refs = HERO_IDS.filter(h => Object.values(p.equipped[h] ?? {}).includes(it.uid));
     if (refs.length === 1) it.owner = refs[0];
     else if (refs.length > 1) for (const h of refs) for (const slot of EQUIP_SLOTS) if (p.equipped[h]?.[slot] === it.uid) delete p.equipped[h][slot];
+  }
+  // Older Kit Chest actions could mark a weapon as an accessory. Clear only
+  // the invalid reference, preserving its bank/carry location and held slot.
+  for (const hero of HERO_IDS) {
+    const uid = p.equipped[hero].attunement;
+    if (uid && (data.horde[hero]?.items.find(it => it.uid === uid) ?? p.stash.find(it => it.uid === uid))?.weapon) {
+      delete p.equipped[hero].attunement;
+    }
   }
 }
 // Guest story gear and purses are scoped to the live visit. Serializing a
@@ -220,8 +248,18 @@ export function hordeCarryItems(p: Profile, hero: HeroId): Item[] { return modeI
 // Legacy run snapshots are normalized on load and never limit space earned or
 // purchased during an active run.
 export function hordeCarryCapacity(p: Profile, _hero: HeroId) { return carryCapacity(p); }
-/** Retained story gear occupies a slot even when the current scene locks it. */
-export function campaignCarryCount(p: Profile, hero: HeroId, _point?: StoryPoint) { return campaignInventory(p, hero).items.length; }
+/** Keep all permanent gear, including future-scene kit. Only unsold temporary
+ * gear of the live attempt needs a slot. Other attempts can still Continue. */
+export function campaignCarryCount(p: Profile, hero: HeroId, _point?: StoryPoint) {
+  const story = campaignInventory(p, hero), attempt = campaignWalletAttempt(p, hero);
+  const sold = new Set(attempt?.sold);
+  let count = 0;
+  for (const item of story.items) {
+    const id = story.transient[item.uid];
+    if (!id || id === attempt?.id && !sold.has(item.uid)) count++;
+  }
+  return count;
+}
 export function campaignCarryFull(p: Profile, hero: HeroId, point?: StoryPoint) { return campaignCarryCount(p, hero, point) >= carryCapacity(p); }
 export function itemValidAtStoryPoint(p: Profile, hero: HeroId, it: Item, point?: StoryPoint) {
   const story = campaignInventory(p, hero), at = point ?? story.point ?? { mission: 1, scene: 0, beat: 0 };
@@ -239,7 +277,11 @@ export function inventoryItems(p: Profile, hero: HeroId, context: InventoryConte
     if (!carry || context.runId && carry.runId !== context.runId || hordeRunReceipt(p, hero, carry.runId)) return [];
     return carry.items.filter(it => !it.campaign && owns(it, hero));
   }
-  return unique([...archiveBankItems(p, hero), ...pack.filter(it => !it.campaign)]).filter(it => owns(it, hero));
+  // The Archive menu, kit chest and equipment previews must all see prepared
+  // items. Live matches use their run-scoped context and callbacks instead.
+  const prepared = modeInventories(p).horde[hero];
+  return unique([...archiveBankItems(p, hero), ...(prepared && !prepared.started ? prepared.items : []), ...pack])
+    .filter(it => !it.campaign && owns(it, hero));
 }
 
 export type TransferResult = { ok: true; item: Item } | { ok: false; reason: 'not-found' | 'wrong-owner' | 'campaign-item' | 'full' | 'no-run' | 'training' | 'firearms-disabled' };
@@ -290,8 +332,13 @@ export function beginHordeRun(p: Profile, hero: HeroId, options: { runId?: strin
   const data = modeInventories(p), runId = options.runId ?? data.horde[hero]?.runId ?? `horde-${p.profileId}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
   if (options.training) return { profileId: p.profileId, hero, runId, get capacity() { return carryCapacity(p); }, items: [], training: true };
   const existing = data.horde[hero];
-  if (existing && existing.runId !== runId) endHordeRun(p, hero, existing.runId);
   if (receiptFor(data, hero, runId)) throw new Error('This Horde run has already ended');
+  if (existing && existing.runId !== runId) {
+    // Joining a host adopts its match ID. The guest has prepared a bag, not
+    // played a separate match. Keep that bag and apply ordinary spawn rules.
+    if (options.started && !existing.started && !options.withdraw) existing.runId = runId;
+    else endHordeRun(p, hero, existing.runId);
+  }
   const carry = data.horde[hero] ??= { runId, capacity: carryCapacity(p), items: [], started: false };
   carry.capacity = carryCapacity(p);
   if (options.started && !carry.started) {
@@ -362,10 +409,31 @@ function rewardOrigin(it: Item): StoryPoint {
   const mission = it.campaign?.mission ?? 1, route = mission === 1 ? CAMPAIGN_ROUTE : mission === 2 ? MISSION_TWO_ROUTE : mission === 3 ? MISSION_THREE_ROUTE : [];
   for (let scene = 0; scene < route.length; scene++) for (let beat = 0; beat < route[scene].beats.length; beat++) {
     const b = route[scene].beats[beat];
+    if (mission === 2 && b.hunt && it.campaign && isHuntReward(it.campaign.reward)) return { mission, scene, beat };
     if (b.rewardItem?.id === it.campaign?.reward || b.choice?.options.some(o => o.beats.some(b => b.rewardItem?.id === it.campaign?.reward))) return { mission, scene, beat: beat + 1 };
   }
   // Unknown provenance is kept but locked until the mission's story grants it.
   return { mission, scene: 999, beat: 300 };
+}
+/** Old Hunt actions wrote directly to the Archive. Repair availability for
+ * existing UIDs only when this checkpoint records the same choice and action.
+ * Never use lifetime reward receipts to unlock the opposite replay branch. */
+function restoreHuntActions(p: Profile, session: CampaignSession) {
+  const checkpoint = p.campaign?.checkpoints?.[2], hunt = checkpoint?.hunt;
+  if (!checkpoint || !hunt || session.point.scene !== checkpoint.scene || session.point.beat !== checkpoint.beat) return;
+  const scene = MISSION_TWO_ROUTE[checkpoint.scene];
+  if (!scene?.beats[checkpoint.beat]?.hunt) return;
+  const story = p.inventory.campaign[scene.hero], attempt = story.attempts[2];
+  const available = session.available[scene.hero] ??= [];
+  for (const action of hunt.actions) {
+    if (!isHuntReward(action) || action === 'granary-latch' && hunt.choice !== 'rescue' || action === 'scout-cache' && hunt.choice !== 'scout') continue;
+    const matches = story.items.filter(it => it.campaign?.mission === 2 && it.campaign.reward === action
+      && (!story.transient[it.uid] || story.transient[it.uid] === session.id));
+    // A previously available or sold copy already resolves this action.
+    if (matches.some(it => available.includes(it.uid) || attempt?.id === session.id && attempt.sold.includes(it.uid))) continue;
+    const legacy = matches.find(it => it.uid.startsWith(`m2-${action}-`));
+    if (legacy) available.push(legacy.uid);
+  }
 }
 export function receiveCampaignItem(p: Profile, hero: HeroId, it: Item, point: StoryPoint,
   options: { authoredAcquisition?: boolean } = {}): InventoryPickupResult {
@@ -376,7 +444,7 @@ export function receiveCampaignItem(p: Profile, hero: HeroId, it: Item, point: S
   if (owned && !ownItem && !data.campaignLegacy.includes(owned)) return 'ignored';
   // Story rewards and kits have no pickup to return to. Preserve their
   // acquisition even for a full or old over-cap save; ordinary gear waits.
-  if (!ownItem && !options.authoredAcquisition && story.items.length >= carryCapacity(p)) return 'full';
+  if (!ownItem && !options.authoredAcquisition && campaignCarryFull(p, hero)) return 'full';
   if (!it.campaign) it.campaign = { mission: point.mission, reward: `drop:${it.uid}`, essential: false };
   if (owned && data.campaignLegacy.includes(owned)) data.campaignLegacy.splice(data.campaignLegacy.indexOf(owned), 1);
   const item = owned ?? it; item.owner = hero;
@@ -458,6 +526,7 @@ export function beginCampaignSession(p: Profile, mission: number, start: 'beginn
     restoreLegacyStorySilver(story, point, story.attempts[mission]);
     if (start === 'beginning') story.kitGrants = story.kitGrants.filter(key => !key.startsWith(`campaign-kit-${mission}-`));
   }
+  if (mission === 2 && checkpoint) restoreHuntActions(p, data.session);
   return data.session;
 }
 export function beginCampaignGuestSession(p: Profile, mission: number, point: StoryPoint): CampaignSession {
@@ -508,7 +577,9 @@ export function applyCampaignSceneGear(p: Profile, scene: StoryGearScene, point:
     const equipped = story.items.find(it => it.uid === story.equipped[slot]);
     const valid = equipped && itemValidAtStoryPoint(p, scene.hero, equipped, point);
     const required = spec.essential && (grantedNow || entered && !returning);
-    if ((!valid || required) && story.items.some(it => it.uid === uid && itemValidAtStoryPoint(p, scene.hero, it, point))) story.equipped[slot] = uid;
+    // An empty slot after a grant can be a deliberate Unequip. Only issue
+    // that scene's defaults once, while retaining authored entry requirements.
+    if ((grantedNow && !valid || required) && story.items.some(it => it.uid === uid && itemValidAtStoryPoint(p, scene.hero, it, point))) story.equipped[slot] = uid;
   }
   for (const slot of EQUIP_SLOTS) {
     const it = story.items.find(it => it.uid === story.equipped[slot]);

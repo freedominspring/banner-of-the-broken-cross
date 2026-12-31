@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { HERO_FORMS } from '../src/game/data/hero-forms';
 import { HEROES, HERO_IDS, type HeroId } from '../src/game/data/heroes';
 import { MAGIC_SCHOOLS, HERO_MAGIC_SCHOOLS, magicLevelMultiplier } from '../src/game/data/magic';
 import { MASTERY_SPELLS, arcanaSpellCost, arcanaSpellDuration } from '../src/game/data/spell-variants';
@@ -53,9 +54,9 @@ describe('per-character loadout catalog, migration and ownership', () => {
     for (const hero of HERO_IDS) {
       expect(spellCatalogFor(hero).filter(s => !s.mastery).map(s => s.name)).toEqual(MAGIC_SCHOOLS[HERO_MAGIC_SCHOOLS[hero]].spells);
       const catalog = combatMoveCatalogFor(hero);
-      expect(catalog).toHaveLength(2 + Object.keys(HEROES[hero].combos).length);
+      expect(catalog).toHaveLength(3 + Object.keys(HEROES[hero].combos).length);
       for (const move of catalog.filter(m => m.cost > 0)) {
-        expect(move.attack).toBe(move.sequence === 'H' ? HEROES[hero].heavy.name : HEROES[hero].combos[move.sequence].name);
+        expect(move.attack).toBe(move.id === hero + ':form' ? HERO_FORMS[hero].attack.name : move.sequence === 'H' ? HEROES[hero].heavy.name : HEROES[hero].combos[move.sequence].name);
         expect(move.damageMul).toBeLessThanOrEqual(1.15); expect(move.extraStamina).toBeGreaterThan(0);
         expect(move.level).toBe(move.sequence === 'H' ? 3 : 5); expect(move.cost).toBe(move.sequence === 'H' ? 1 : 2);
       }
@@ -567,5 +568,36 @@ describe('independent human P2 loadouts', () => {
     expect(c.nativeCaster!.radiance).toBeCloseTo(before - 30);
     expect(c.nativeCaster!.spoils[0]?.gun?.mag).toBe(rounds);
     expect(sim.player.focus).toBe(p1Focus); expect(sim.player.radiance).toBe(p1Radiance);
+  });
+});
+
+describe('hero forms', () => {
+  it.each(HERO_IDS)('%s has a distinct three-strike technique with a free practice trial', hero => {
+    const profile = newProfile(), h = profile.heroes[hero], key = hero + ':form';
+    const { attack, sequence } = HERO_FORMS[hero];
+    const execute = (practice: boolean) => {
+      const sim = new Sim({ hero, ...simOptionsFor(profile, hero) });
+      sim.practiceForms = practice;
+      const p = sim.player;
+      for (const input of sequence) {
+        stepPlayer(sim, 1 / 60, cmd(input === 'H' ? { heavyPress: true } : { light: true }));
+        if (p.state === 'charge') stepPlayer(sim, 1 / 60, cmd());
+        expect(p.state).toBe('attack');
+        const tm = attackTiming(p, p.attack!);
+        p.t = tm.s + tm.a + tm.r;
+        stepPlayer(sim, 1 / 60, cmd());
+      }
+      return p.attack?.name;
+    };
+    expect(execute(false)).not.toBe(attack.name);
+    expect(execute(true)).toBe(attack.name);
+    expect(combatLoadoutFor(profile, hero).ownedMoves).toEqual([]);
+    h.level = 5; h.marks = 2;
+    expect(buyCombatMove(profile, hero, key)).toBe(true);
+    expect(h.marks).toBe(0);
+    expect(execute(false)).not.toBe(attack.name);
+    expect(equipCombatMove(profile, hero, key)).toBe(true);
+    expect(execute(false)).toBe(attack.name);
+    expect(combatLoadoutFor(migrate(JSON.parse(JSON.stringify(profile))), hero).move).toBe(key);
   });
 });

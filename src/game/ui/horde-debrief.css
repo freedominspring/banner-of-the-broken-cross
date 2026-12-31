@@ -59,3 +59,86 @@
 .horde-debrief__empty { margin: .3rem 0; color: #624324; font-style: italic; }
 .horde-debrief__banked .horde-debrief__caption { display: block; margin-top: .4rem; }
 .horde-debrief__status { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
+
+.horde-debrief__heroes {
+  width: 100%;
+  border-spacing: 0;
+  margin-top: .6em;
+  font-size: clamp(14px, 1.8vw, 18px);
+  background: #fff7da70;
+  border: 1px solid #80532766;
+  font-variant-numeric: tabular-nums;
+}
+.horde-debrief__heroes :is(th,td) { padding: .48em .35em; text-align: right; }
+.horde-debrief__heroes th:first-child { text-align: left; }
+.horde-debrief__heroes thead { color: #ffe6af; background: #452917; font-size: .88em; }
+.horde-debrief__heroes tbody tr:nth-child(even) { background: #71380010; }
+.horde-debrief__heroes td:last-child { background: #d89b3238; font-size: 1.16em; }
+@media (max-width: 600px), (max-height: 450px) {
+  .horde-debrief { padding: 6px; font-size: 14px; margin: .25rem 0; }
+  .horde-debrief__heroes { font-size: 13px; }
+  .horde-debrief__heroes :is(th,td) { padding: .35em .22em; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #results [data-revealed] { animation: reward-reveal .32s ease-out both; }
+  @keyframes reward-reveal { from { opacity: .25; transform: translateY(5px); } }
+}
+
+#results [hidden] { display: none !important; }
+#results button.bh-row { width: auto; min-height: 44px; cursor: pointer; }
+#results .battle-actions { max-height: 31vh; overflow-y: auto; }
+@media (max-height: 520px), (max-width: 600px) {
+  #results .battle-actions { padding: 0 4px 8px !important; }
+  #results .battle-actions > div { gap: 4px !important; margin-top: 3px !important; }
+  #results button.bh-row { min-width: 0 !important; padding: 4px 8px; font-size: 14px !important; }
+  #results .bh-title { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { #results * { animation: none !important; } }
+@media (max-height: 540px), (max-width: 650px) {
+  #results .bh-corner, #results .bh-rule { display: none; }
+  #results .bh-parch:has(.horde-debrief) { padding: 6px 8px 12px !important; }
+  #results .horde-debrief[aria-busy="false"] .horde-debrief__header { display: none; }
+  #results .horde-debrief__heroes { margin-top: 0; }
+  #results .horde-debrief[aria-busy="true"] .horde-debrief__heroes { margin-top: 5px; }
+}
+
+.horde-debrief__heroes { table-layout: fixed; }
+.horde-debrief__heroes th:first-child { width: 29%; }
+.horde-debrief__heroes :is(th, td) { box-sizing: border-box; }
+.horde-debrief__heroes tbody th { font-size: .95em; }
+.horde-debrief__heroes td { vertical-align: bottom; }
+.kill-meter {
+  display: block; overflow: hidden; box-sizing: border-box;
+  height: 12px; margin-top: 3px; position: relative; border-radius: 3px;
+  border: 1px solid #543927; background: #423021;
+  box-shadow: inset 0 2px 3px #100800aa, 0 1px #fff1c3;
+}
+.kill-meter > span {
+  display: block; height: 100%; transform: scaleX(0); transform-origin: left;
+  background: linear-gradient(#ffffff47, transparent 49%, #23100738), var(--ink, #ce642d);
+  box-shadow: inset -2px 0 #fff0b7;
+}
+.kill-meter::after {
+  content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 calc(20% - 1px), #27140544 calc(20% - 1px) 20%);
+}
+.horde-debrief__heroes td:nth-child(3) { --ink: #6fb891; }
+.horde-debrief__heroes td:nth-child(4) { --ink: #80bdeb; }
+.horde-debrief__heroes td:nth-child(5) { --ink: #d0b3c7; }
+.horde-debrief__heroes td:last-child { --ink: #f2b532; }
+.horde-debrief__roster .kill-meter { height: 7px; --ink: #e5ad51; }
+.horde-debrief__roster td { min-width: 3em; }
+@media (max-width: 470px) {
+  .horde-debrief__heroes th:first-child { width: 25%; }
+  .horde-debrief__heroes thead th { font-size: 11px; }
+  .horde-debrief__roster { font-size: .82em; }
+  .horde-debrief__roster td { min-width: 2.6em; }
+}
+@media (max-height: 450px) {
+  .kill-meter { height: 9px; margin-top: 1px; }
+  .horde-debrief__heroes :is(td, th) { padding-block: .21em; }
+}
+@media (forced-colors: active) {
+  .kill-meter { border-color: CanvasText; }
+  .kill-meter > span { forced-color-adjust: none; background: Highlight; }
+}

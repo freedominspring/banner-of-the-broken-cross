@@ -566,6 +566,212 @@
   }
  },
  "events": {
+  "ui.silver": {
+   "bus": "ui",
+   "volume": 0.25,
+   "pitchVariance": 0.05,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 190,
+   "files": [
+    {
+     "path": "ui/bbc_silver_1.ogg",
+     "fallback": "ui/bbc_silver_1.mp3",
+     "duration": 0.252,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    },
+    {
+     "path": "ui/bbc_silver_2.ogg",
+     "fallback": "ui/bbc_silver_2.mp3",
+     "duration": 0.295,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.gold": {
+   "bus": "ui",
+   "volume": 0.52,
+   "pitchVariance": 0.02,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 150,
+   "files": [
+    {
+     "path": "ui/bbc_gold_1.ogg",
+     "fallback": "ui/bbc_gold_1.mp3",
+     "duration": 1.424,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.tally.tick.low": {
+   "bus": "ui",
+   "volume": 0.24,
+   "pitchVariance": 0.015,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 80,
+   "files": [
+    {
+     "path": "ui/bbc_tally_low_1.ogg",
+     "fallback": "ui/bbc_tally_low_1.mp3",
+     "duration": 0.17,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.tally.tick.mid": {
+   "bus": "ui",
+   "volume": 0.22,
+   "pitchVariance": 0.015,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 80,
+   "files": [
+    {
+     "path": "ui/bbc_tally_mid_1.ogg",
+     "fallback": "ui/bbc_tally_mid_1.mp3",
+     "duration": 0.131,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.tally.tick.high": {
+   "bus": "ui",
+   "volume": 0.22,
+   "pitchVariance": 0.015,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 80,
+   "files": [
+    {
+     "path": "ui/bbc_tally_high_1.ogg",
+     "fallback": "ui/bbc_tally_high_1.mp3",
+     "duration": 0.103,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.tally.complete": {
+   "bus": "ui",
+   "volume": 0.6,
+   "pitchVariance": 0,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 200,
+   "files": [
+    {
+     "path": "ui/bbc_seal_1.ogg",
+     "fallback": "ui/bbc_seal_1.mp3",
+     "duration": 0.42,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.purchase": {
+   "bus": "ui",
+   "volume": 0.62,
+   "pitchVariance": 0.025,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 125,
+   "files": [
+    {
+     "path": "ui/bbc_learn_1.ogg",
+     "fallback": "ui/bbc_learn_1.mp3",
+     "duration": 1.07,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.loot": {
+   "bus": "ui",
+   "volume": 0.4,
+   "pitchVariance": 0.04,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 190,
+   "files": [
+    {
+     "path": "ui/bbc_gear_1.ogg",
+     "fallback": "ui/bbc_gear_1.mp3",
+     "duration": 0.437,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    },
+    {
+     "path": "ui/bbc_gear_2.ogg",
+     "fallback": "ui/bbc_gear_2.mp3",
+     "duration": 0.45,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.page": {
+   "bus": "ui",
+   "volume": 0.42,
+   "pitchVariance": 0.03,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 130,
+   "files": [
+    {
+     "path": "ui/bbc_page_1.ogg",
+     "fallback": "ui/bbc_page_1.mp3",
+     "duration": 0.51,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
+  "ui.form": {
+   "bus": "ui",
+   "volume": 0.42,
+   "pitchVariance": 0.04,
+   "spatial": false,
+   "loop": false,
+   "maxVoices": 2,
+   "cooldownMs": 220,
+   "files": [
+    {
+     "path": "ui/bbc_strike_1.ogg",
+     "fallback": "ui/bbc_strike_1.mp3",
+     "duration": 1.071,
+     "channels": 1,
+     "author": "Banner of the Broken Cross · original Sound effects",
+     "license": "OWN"
+    }
+   ]
+  },
   "melee.swing.light": {
    "category": "melee",
    "bus": "sfx",

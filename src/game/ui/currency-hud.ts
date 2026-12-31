@@ -25,7 +25,7 @@ const PROFILE_BALANCES = {
   'battle-dust': 'Battle-Dust',
   'storm-glass': 'Storm Glass',
 } as const;
-const SAVED_VALOR = { id: 'saved-valor', label: 'Saved Valor' } as const;
+const SAVED_VALOR = { id: 'saved-valor', label: 'Lifetime Horde Valor earned' } as const;
 type CurrencyId = 'valor' | typeof SAVED_VALOR.id | keyof typeof CHARACTER_BALANCES | keyof typeof PROFILE_BALANCES;
 interface CurrencyBalance { id: CurrencyId; label: string; amount: number }
 interface CurrencyWallet {

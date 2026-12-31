@@ -13,6 +13,7 @@ class ElementStub {
   append(...elements: ElementStub[]) { this.children.push(...elements); }
   replaceChildren() { this.children = []; }
   remove() { this.removed = true; }
+  scrollIntoView() {}
 }
 class Key extends Event {
   constructor(public code: string, public repeat = false) { super('keydown', { cancelable: true }); }

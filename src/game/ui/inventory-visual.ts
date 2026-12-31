@@ -33,7 +33,7 @@ export function itemVisual(_item: Gear): string {
 }
 
 /** Use on a square thumbnail with background-size: 400% 1200%. */
-export function itemVisualPosition(item: Gear): string {
+export function itemVisualPosition(item: Pick<Gear, 'name' | 'slot' | 'weapon'>): string {
   const weapon = item.weapon && weaponPurchaseIcon(item.weapon.id);
   const named = namedArt[item.slot]?.find(([name]) => name.test(item.name));
   const glyph = weapon?.glyph ?? named?.[1] ?? slotArt[item.slot];

@@ -137,7 +137,7 @@ export function openHub(o: HubOptions): { close(): void } {
     releaseMouse();
     const onControllerBack = fromPause ? () => { menu?.close(); menu = null; pause(); } : undefined;
     menu = openCharacterInventory(o.ui, p, hero, [], undefined, save, () => { menu?.close(); resume(); },
-      id => o.audio.play(id), initialTab, { mode: 'archive' }, undefined, undefined, { onControllerBack });
+      id => o.audio.play(id), initialTab, { mode: 'archive' }, undefined, undefined, { onControllerBack, glyphFor });
   };
   const playerProfile = () => { if (menu) return; releaseMouse(); menu = openProfileMenu(o.ui, p, save, () => { menu?.close(); resume(); }, id => o.audio.play(id), hero); };
   const onKey = (e: KeyboardEvent) => { if (closed || menu || e.repeat) return; if (e.code === 'KeyP') { e.preventDefault(); pause(); } if (e.code === 'KeyI') { e.preventDefault(); inventory(); } if (e.code === 'KeyO') { e.preventDefault(); inventory(1); } if (e.code === 'KeyL') { e.preventDefault(); playerProfile(); } };

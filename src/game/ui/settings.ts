@@ -3,6 +3,7 @@ import { bindingEq, defaultSettings, defaultBindings, GAMEPLAY_ACTIONS, InputMap
 import { bindingLabel } from '../../engine/input/glyphs';
 import { defaultSubtitleSettings, type SubtitleSettings } from './subtitles';
 import { MenuPanel, type Item } from './menu';
+import { padTypeOf } from './theme';
 import type { AudioEngine, Bus } from '../../engine/audio';
 import type { BrowserDevices } from '../../engine/input/devices';
 import { defaultGraphics, normalizeGraphics, RESOLUTIONS, WINDOW_SIZES, GRAPHICS_PRESETS, gameDisplay, setGameDisplay, setGameWindowSize, confirmGameDisplay, type DisplayStatus, type DisplayMode, type GraphicsOptions } from '../../engine/render/graphics';
@@ -94,6 +95,11 @@ export function openSettings(parent: HTMLElement, ctx: { opts: GameOptions; mapp
     const done = (binding: Binding | null, message?: string) => {
       if (!stopCapture || panel.closed) return;
       stopCapture();
+      if (binding?.type === 'key' && ['KeyI', 'KeyL', 'KeyO', 'KeyP', 'F3'].includes(binding.code)) {
+        message = bindingLabel(binding) + ' is reserved for menus or display controls. Choose another key.';
+        binding = null;
+        ctx.audio.play('ui.error');
+      }
       if (binding) {
         const mapper = ctx.mapper ?? new InputMapper(o.bindings, o.input);
         const conflicts = mapper.rebind(action, 0, binding, 'swap');
@@ -124,7 +130,7 @@ export function openSettings(parent: HTMLElement, ctx: { opts: GameOptions; mapp
       stopCapture = undefined;
     };
     const message = dev === 'pad' ? 'Press a controller button to bind it. Start or Backspace cancels.'
-      : ctx.devices ? 'Press a key or mouse button to bind it. Backspace cancels.' : 'Press a key to bind it. Backspace cancels.';
+      : (ctx.devices ? 'Press a key or mouse button.' : 'Press a key.') + ' Backspace or controller Back / Start cancels.';
     panel.setCapture(message, () => done(null), dev === 'pad');
     window.addEventListener('keydown', onKey, true);
     if (pad) {
@@ -149,10 +155,14 @@ export function openSettings(parent: HTMLElement, ctx: { opts: GameOptions; mapp
       };
     }
   };
+  const padLabel = (binding: Binding) => {
+    const current = [...(navigator.getGamepads?.() ?? [])].find(pad => pad?.connected);
+    return bindingLabel(binding, current ? padTypeOf(current.id) : ctx.mapper?.padType);
+  };
   const binds = (dev: 'kbm' | 'pad'): Item[] => [
     ...REBINDABLE.filter(a => ACTION_LABEL[a]).map((a): Item => a === 'execution' && dev === 'pad'
-      ? { kind: 'text', label: 'Execution (pad)', body: 'Press B + Y together without aiming.' }
-      : { kind: 'bind', label: (ACTION_LABEL[a] ?? a) + (dev === 'pad' ? ' (pad)' : ''), value: () => (o.bindings[a]?.[dev] ?? []).map(b => bindingLabel(b)).join(' / ') || '—', action: () => capture(a, dev) }),
+      ? { kind: 'text', label: 'Execution (pad)', body: 'Press ' + padLabel(o.bindings.execution.pad[0]) + ' together without aiming.' }
+      : { kind: 'bind', label: (ACTION_LABEL[a] ?? a) + (dev === 'pad' ? ' (pad)' : ''), value: () => (o.bindings[a]?.[dev] ?? []).map(b => dev === 'pad' ? padLabel(b) : bindingLabel(b)).join(' / ') || '—', action: () => capture(a, dev) }),
     { kind: 'button', label: 'Reset to defaults', action: () => { const d = defaultBindings(); o.bindings = d; if (ctx.mapper) ctx.mapper.bindings = d; save(); panel.refresh(); } },
   ];
   panel = new MenuPanel(parent, {

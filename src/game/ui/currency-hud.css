@@ -147,3 +147,49 @@
 .currency-hud [hidden] {
   display: none;
 }
+
+/* A fixed shape and a written name identify each purse even without colour. */
+.currency-hud { font-size: calc(clamp(12px, 1.12vw, 14px) * var(--wallet-scale, 1)); }
+.currency-hud [data-currency] dt::before {
+  display: inline-block;
+  margin-right: .32em;
+  vertical-align: -.08em;
+}
+.currency-hud [data-currency$="-silver"] dt::before,
+.currency-hud [data-currency="gold"] dt::before {
+  content: "";
+  width: .76em; height: .76em;
+  background: radial-gradient(circle at 34% 24%, #fff, #b2c9da 54%, #43586b 58%, #cee2f3 74%);
+  border-radius: 50%;
+  border: 1px solid #d4e8ff;
+}
+.currency-hud [data-currency="gold"] dt::before {
+  border-color: #ffe2a1;
+  background: linear-gradient(120deg, #ffed96, #d99421 50%, #fcd272);
+  border-radius: 2px;
+  transform: rotate(45deg) scale(.86);
+}
+.currency-hud [data-currency="gold"] { color: #ffd77c; }
+.currency-hud [data-currency$="-silver"] { color: #d3eaff; }
+.currency-hud [data-currency="valor"] dt::before {
+  content: ""; width: .74em; height: .95em; background: #90dded;
+  clip-path: polygon(0 0,100% 0,100% 100%,50% 70%,0 100%);
+}
+.currency-hud[data-mode] [data-currency="valor"] {
+  color: #b0eef8; background: #112934; border-color: #569ebd;
+}
+.currency-hud[data-mode] [data-currency="valor"] dd { color: #deffff; }
+.currency-hud [data-currency="saved-valor"] { display: none; }
+body:has(#mobile-controls) .currency-hud[data-mode="archive"] {
+  top: max(8px, env(safe-area-inset-top), var(--mobile-safe-top,0px));
+  inset-inline: max(90px, env(safe-area-inset-left), var(--mobile-safe-left,0px)) max(90px,env(safe-area-inset-right),var(--mobile-safe-right,0px));
+}
+@media (max-height: 540px), (max-width: 760px) {
+  .currency-hud [data-currency]:is([data-currency="pilgrim-marks"],[data-currency="attribute-points"],[data-currency="battle-dust"],[data-currency="storm-glass"]),
+  .currency-hud[data-mode="campaign"] [data-currency="horde-silver"],
+  .currency-hud:is([data-mode="horde"],[data-mode="training"]) [data-currency="campaign-silver"] { display: none; }
+  .currency-hud__wallet { max-width: min(100%, 265px); }
+  .currency-hud dl > div { flex-wrap: wrap; }
+  .currency-hud__line { gap: .2em .4em; }
+  .currency-hud[data-mode="campaign"] { bottom: auto; top: 23vh; }
+}

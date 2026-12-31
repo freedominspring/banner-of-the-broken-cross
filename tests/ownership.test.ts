@@ -19,6 +19,35 @@ describe('ownership and currency explanations', () => {
   });
 });
 describe('explicit saved Silver-to-Gold exchange', () => {
+  it('previews each purse before conversion and plays the Gold cue only on a committed transfer', () => {
+    const p = newProfile(); p.heroes.christian.silver = 125;
+    const sound = vi.fn(), save = vi.fn(() => true);
+    const exchange = silverExchange(p, save, vi.fn(), sound), items = exchange('christian');
+    expect(button(items, 'silver-exchange-10').detail).toContain('Horde Silver · 125 → 115. Profile Gold · 250 → 260.');
+    expect(button(items, 'silver-exchange-surplus').detail).toContain('Horde Silver · 125 → 75. Profile Gold · 250 → 300.');
+    expect(button(items, 'silver-exchange-all').detail).toContain('Horde Silver · 125 → 0. Profile Gold · 250 → 375.');
+    save.mockReturnValueOnce(false);
+    button(items, 'silver-exchange-surplus').action();
+    expect(sound).not.toHaveBeenCalledWith('ui.gold');
+    button(items, 'silver-exchange-surplus').action();
+    expect(sound).toHaveBeenLastCalledWith('ui.gold');
+    expect([p.heroes.christian.silver, p.silver]).toEqual([75, 300]);
+  });
+  it('requires a separate confirmation and discards cancelled, stale or cross-hero quotes', () => {
+    const p = newProfile(); p.heroes.christian.silver = 37; p.heroes.natalie.silver = 41;
+    const save = vi.fn(), exchange = silverExchange(p, save, vi.fn(), vi.fn());
+    const quote = () => {
+      button(exchange('christian'), 'silver-exchange-all').action();
+      return button(exchange('christian'), 'silver-exchange-confirm');
+    };
+    const cancel = quote(); button(exchange('christian'), 'silver-exchange-cancel').action(); cancel.action();
+    const stale = quote(); p.heroes.christian.silver++; stale.action();
+    const other = quote(); exchange('natalie'); other.action();
+    expect(save).not.toHaveBeenCalled();
+    expect([p.silver, p.heroes.christian.silver, p.heroes.natalie.silver]).toEqual([250, 38, 41]);
+    const final = quote(); final.action(); final.action();
+    expect(save).toHaveBeenCalledOnce(); expect(p.silver).toBe(288);
+  });
   it('shows the source, destination, rate, direction and accurate saved receipt', () => {
     const p = newProfile(1); p.heroes.christian.silver = 35; p.heroes.natalie.silver = 90;
     const save = vi.fn(), redraw = vi.fn(), exchange = silverExchange(p, save, redraw, vi.fn());
@@ -40,6 +69,7 @@ describe('explicit saved Silver-to-Gold exchange', () => {
     const p = newProfile(1); p.heroes.christian.silver = 21;
     const save = vi.fn(() => { throw Error('Storage full'); }), exchange = silverExchange(p, save, vi.fn(), vi.fn());
     button(exchange('christian'), 'silver-exchange-all').action();
+    button(exchange('christian'), 'silver-exchange-confirm').action();
     expect(p.heroes.christian.silver).toBe(21); expect(p.silver).toBe(250);
     expect(body(exchange('christian'))).toContain('Both balances were restored'); expect(body(exchange('christian'))).not.toContain('Saved:');
   });
@@ -48,6 +78,7 @@ describe('explicit saved Silver-to-Gold exchange', () => {
     const snapshot = structuredClone(two), heroBefore = structuredClone(one.heroes.natalie);
     const exchange = silverExchange(one, vi.fn(), vi.fn(), vi.fn());
     button(exchange('natalie'), 'silver-exchange-all').action();
+    button(exchange('natalie'), 'silver-exchange-confirm').action();
     expect(two).toEqual(snapshot); expect(one.heroes.natalie).toEqual({ ...heroBefore, silver: 0 });
     expect(one.silver).toBe(267); expect(one.stash).toEqual([]); expect(one.recruits).toEqual([]);
   });

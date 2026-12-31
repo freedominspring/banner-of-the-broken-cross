@@ -19,11 +19,18 @@ export const DEMAND_MIN = 0.6, DEMAND_MAX = 1.6, GLUT = 0.03, RECOVER = 0.02, DA
 export const demandOf = (p: Profile, slot: string) => p.market.demand[slot] ?? 1;
 /** AffixQuality 0.8–1.4 from how many affixes roll near their top */
 export const affixQuality = (it: Item) => Math.max(0.8, Math.min(1.4, 0.8 + 0.15 * it.affixes.length + (it.unique ? 0.2 : 0)));
-export const price = (p: Profile, it: Item) => Math.round(baseValue(it) * affixQuality(it) * demandOf(p, it.slot));
+// Storm-Born has no vendor value. Use the highest priced tier as the auction
+// baseline, with the actual item's level, quality and current demand.
+export const price = (p: Profile, it: Item) => Math.round(baseValue(it.rarity === 'mythic' ? { ...it, rarity: 'legendary' } : it) * affixQuality(it) * demandOf(p, it.slot));
+export function auctionQuote(p: Profile, it: Item) {
+  const ask = Math.round(price(p, it) * 1.1);
+  return { ask, fee: Math.ceil(ask * LIST_FEE), payout: Math.round(ask * (1 - SALE_TAX)) };
+}
 /** the max vendor rarity per marketplace tier: Tier 1 Common–Rare (Rank 5), Tier 2 Epic (10), Tier 3 Legendary (20) */
 export function vendorMaxRarity(rank: number): Rarity { return rank >= 20 ? 'legendary' : rank >= 10 ? 'epic' : 'rare'; }
 const today = (now: number) => new Date(now).toISOString().slice(0, 10);
 export function sellPrice(p: Profile, it: Item, now = Date.now()): number {
+  if (it.rarity === 'mythic' || it.campaign) return 0;
   let v = price(p, it) * sellRate(p.rank);
   if (p.market.day === today(now) && p.market.daySales >= DAILY_CAP && RARITY_ORDER.indexOf(it.rarity) <= 1) v *= 0.5; // daily soft cap
   return Math.max(1, Math.round(v));
@@ -34,8 +41,9 @@ export function canAuction(p: Profile) { return isUnlocked('market_t2', p.rank);
 export function sellItem(p: Profile, uid: string, now = Date.now(), acknowledged = false): number {
   modeInventories(p);
   if (!canSell(p)) return 0; const i = p.stash.findIndex(x => x.uid === uid); if (i < 0) return 0; const it = p.stash[i];
-  if (it.campaign) return 0;
-  const v = sellPrice(p, it, now); p.stash.splice(i, 1); unequip(p, uid); p.silver += v;
+  const v = sellPrice(p, it, now);
+  if (!v || !Number.isSafeInteger(p.silver + v)) return 0;
+  p.stash.splice(i, 1); unequip(p, uid); p.silver += v;
   p.market.demand[it.slot] = Math.max(DEMAND_MIN, demandOf(p, it.slot) - GLUT);
   const d = today(now); if (p.market.day !== d) { p.market.day = d; p.market.daySales = 0; } if (RARITY_ORDER.indexOf(it.rarity) <= 1) p.market.daySales++;
   return v;
@@ -59,7 +67,10 @@ export function buyItem(p: Profile, uid: string, owner?: import('../data/heroes'
 /** Drift-Market: list at your ask (5% listing fee, paid now); 10% tax comes off the sale */
 export function listItem(p: Profile, uid: string, ask: number, acknowledged = false): boolean {
   modeInventories(p);
-  if (!canAuction(p)) return false; const i = p.stash.findIndex(x => x.uid === uid); if (i < 0 || ask <= 0) return false; const fee = Math.ceil(ask * LIST_FEE); if (p.silver < fee) return false;
+  if (!canAuction(p) || !Number.isSafeInteger(ask) || ask <= 0) return false;
+  const i = p.stash.findIndex(x => x.uid === uid);
+  const fee = Math.ceil(ask * LIST_FEE);
+  if (i < 0 || p.silver < fee) return false;
   if (p.stash[i].campaign) return false;
   p.silver -= fee; const [it] = p.stash.splice(i, 1); unequip(p, uid); p.market.listings.push({ item: it, ask, listedTick: p.market.tick, bids: [] }); return true;
 }

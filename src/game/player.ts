@@ -19,6 +19,7 @@ import { advanceExecution, beginExecution, observeExecutionHealth, resetExecutio
 import { stepBelt, applyRadialPick } from './belt';
 import { newBelt } from './data/consumables';
 import { magicLevelMultiplier } from './data/magic';
+import { HERO_FORMS } from './data/hero-forms';
 import { combatMoveForAttack } from './meta/combat-loadout';
 import { combatMaxHp, parryWindowSeconds, resolveCombatStats, staminaRecoveryRate } from './combat-stats';
 import { createWeaponItem, restoreWeaponItem, snapshotPlayerWeapons, type PersistentSpoil, type WeaponGrantOptions, type WeaponPickupGuard, type WeaponMode } from './meta/carried-weapons';
@@ -112,6 +113,23 @@ export function softTarget(sim: Sim, x: number, z: number, yaw: number, maxD = 4
     if (s < bs) { bs = s; best = e; }
   }
   return best;
+}
+
+// Use the same input buffer as native attacks, including inputs during heavy recovery.
+function tryForm(sim: Sim, p: Player, cmd: PlayerCommand) {
+  const form = HERO_FORMS[p.hero];
+  if (!form || p.seq.length !== 2 || !form.sequence.startsWith(p.seq)) return false;
+  const final = form.sequence[2];
+  if ((final === 'L' ? p.bufLight : p.bufHeavy) <= 0) return false;
+  const trained = combatMoveForAttack(sim.opts.combatLoadout, p.hero, sim.opts.heroLevel, form.attack.name);
+  if (!trained && !sim.practiceForms) return false;
+  if (p.stamina < (trained?.extraStamina ?? 8)) return false;
+  if (!trained) { p.stamina -= 8; p.staminaDelay = Math.max(.6, p.staminaDelay); }
+  p.bufLight = p.bufHeavy = 0;
+  startAttack(sim, p, form.attack, final, cmd);
+  p.seq = ''; p.chain = 0;
+  sim.emit({ t: 'message', text: form.attack.name, cue: 'ui.form', kind: 'info' });
+  return true;
 }
 
 function startAttack(sim: Sim, p: Player, atk: AttackDef, seqChar: string, cmd: PlayerCommand) {
@@ -324,6 +342,7 @@ export function stepPlayer(sim: Sim, dt: number, cmd: PlayerCommand) {
       // abilities & ultimate
       if (tryAbilities(sim, p, cmd)) break;
       // melee input
+      if (p.comboWindow > 0 && !rangedBusy(p, cmd) && tryForm(sim, p, cmd)) break;
       if (p.bufHeavy > 0 && !rangedBusy(p, cmd)) {
         p.bufHeavy = 0; p.seq = p.comboWindow > 0 ? p.seq : '';
         if (p.hero === 'wayward' && sprinting) { startAttack(sim, p, h.combos.SH, 'H', cmd); p.seq = ''; break; }
@@ -375,7 +394,12 @@ export function stepPlayer(sim: Sim, dt: number, cmd: PlayerCommand) {
       // chain / combo / cancel window (recovery)
       if (p.t >= tm.s + tm.a) {
         if ((p.blockHeld || p.parryT === 0) && meleeDefenseReady(p.t, tm, p.hitList.size > 0)) { p.state = 'free'; p.comboWindow = 0.4; break; }
+        if (tryForm(sim, p, cmd)) break;
         if (p.bufHeavy > 0) { const combo = h.combos[p.seq + 'H']; if (combo) { p.bufHeavy = 0; startAttack(sim, p, combo, 'H', cmd); break; } if (p.seq.endsWith('L') || p.seq === '') { p.bufHeavy = 0; p.state = 'charge'; p.chargeT = 0; break; } }
+        if (p.bufLight > 0 && atk.kind === 'heavy' && p.seq === 'H' && HERO_FORMS[p.hero]?.sequence === 'HLH'
+          && (sim.practiceForms || combatMoveForAttack(sim.opts.combatLoadout, p.hero, sim.opts.heroLevel, HERO_FORMS[p.hero].attack.name))) {
+          p.bufLight = 0; p.chain = 1; startAttack(sim, p, h.lights[0], 'L', cmd); break;
+        }
         if (p.bufLight > 0 && atk.kind === 'light') {
           const idx = p.chain; if (idx < h.lights.length) {
             p.bufLight = 0;

@@ -12,7 +12,7 @@ import { markCampaignComplete, missionIsUnlocked } from '../src/game/campaign';
 import { npcRoutine } from '../src/game/campaign-npcs';
 import { emptyCommand } from '../src/game/types';
 import { joinCoopCompanion, targetable, hitCompanion } from '../src/game/companions';
-import { campaignInventory } from '../src/game/meta/mode-inventory';
+import { campaignInventory, inventoryItems } from '../src/game/meta/mode-inventory';
 
 const make = () => new CampaignSim({ hero: 'christian', campaignMission: 2, seed: 22, godMode: true, campaignProfile: newProfile() });
 const move = (s: CampaignSim, x: number, z: number) => { const t=s.playerTf; t.x=t.px=x;t.z=t.pz=z;t.y=t.py=s.arena.terrainHeight?.(x,z)??0; };
@@ -93,6 +93,18 @@ describe('Mission Two independent environments and cast',()=>{
 });
 
 describe('Mission Two hunt and in-engine performances',()=>{
+  it.each([['granary-latch', 0], ['scout-cache', 1]] as const)('makes %s and the manuscript usable immediately and after reload', (reward, option) => {
+    const s = make(); huntStart(s);
+    const target = HUNT_ACTIONS.find(it => it.id === reward)!;
+    move(s, target.x, target.z); s.step(1/60, emptyCommand()); expect(s.chooseStoryOption(option)).toBe(true);
+    action(s, reward); action(s, 'chapel-pages');
+    const visible = (game: CampaignSim) => inventoryItems(game.rewards.profile, 'christian', { mode: 'campaign', point: game.storyPoint })
+      .filter(it => it.campaign?.reward === reward || it.campaign?.reward === 'chapel-pages');
+    const items = visible(s); expect(items).toHaveLength(2);
+    const campaignProfile = migrate(JSON.parse(JSON.stringify(s.rewards.profile)));
+    const resumed = new CampaignSim({ hero: 'christian', campaignMission: 2, campaignProfile, seed: 22, godMode: true });
+    expect(visible(resumed).map(it => it.uid)).toEqual(items.map(it => it.uid));
+  });
   it('freezes attacks on the same tick that a district performance starts',()=>{
     const s=make();huntStart(s);move(s,0,110);const before=[s.playerTf.x,s.playerTf.z];const c=emptyCommand();c.light=true;c.moveY=1;s.step(1/60,c);
     expect(s.choreography.active).toBe(true);expect(s.player.attack).toBeNull();expect([s.playerTf.x,s.playerTf.z]).toEqual(before);

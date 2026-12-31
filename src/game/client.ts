@@ -82,7 +82,7 @@ import { PlaytestBot, SKILLED } from './bot';
 import { hordeFirearmRule, loadSaveSlots, saveProfile, type HordeFirearmsRule, type Profile } from './meta/save';
 import { previewBankedHordeExtraction, type Banked } from './meta/rewards';
 import { ARTS, canBuyArt } from './meta/skills';
-import { affixText } from './meta/loot';
+import { affixText, EQUIP_SLOTS, slotOf } from './meta/loot';
 import { masterySkillTiers } from './meta/progression';
 import { nearestFullHordeLoot, requestFullHordeLoot, type HordeLootAction } from './horde-loot-choice';
 import { SKINS, recolorPixels } from './meta/skins';
@@ -283,7 +283,11 @@ async function runGame(o: ClientOptions, hero: HeroId) {
   const hordeSessionRule: HordeFirearmsRule | undefined = tower ? (gameProfile && hordeFirearmRule(gameProfile)) || 'enabled' : undefined;
   if (tower) { tower.prepareOpeningRoutes(); preloadHordePurchaseArt(); void r.loadRoomWallAtlas('./ui/horde-room-walls.webp'); }
   const sim: Sim = campaignSim ?? tower ?? new Sim(simOptions);
+  sim.practiceForms = !!o.training;
   inventory.bind(sim, campaignSim?.rewards);
+  const replayPurse = !!(campaignSim && gameProfile?.inventory.session?.replay);
+  sim.battleTally.join(sim.rewardOwner());
+  for (const c of sim.companions) sim.battleTally.join(sim.rewardOwner(c.hero, c.slot));
   if (tower && gameProfile && !o.training) {
     sim.extractionBonusPreview = () => previewBankedHordeExtraction(gameProfile, {
       rounds: sim.stats.roundsSurvived, kills: sim.stats.kills, difficulty: sim.opts.difficulty,
@@ -394,10 +398,11 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     if (coop) { coop.mapper.settings = opts.input; coop.mapper.bindings = opts.bindings; }
     mapper.settings = opts.input; mapper.bindings = opts.bindings; Object.assign(cam.settings, opts.camera, { shake: opts.fx.shake });
     Object.assign(fx.settings, { shake: opts.fx.shake, flashes: opts.fx.flashes, gore: opts.fx.gore, particles: opts.fx.particles }); Object.assign(hud.settings, opts.hud);
+    hudRoot.style.setProperty('--wallet-scale', String(hud.settings.scale));
     for (const b of ['master', 'music', 'sfx', 'ui', 'vo', 'ambience'] as Bus[]) o.audio.busGain[b] = opts.audio[b]; o.audio.mono = opts.audio.mono; o.audio.applyBusGains(); sub.settings = opts.subtitles; if (chatterSub) chatterSub.settings = opts.subtitles;
   };
   type CoopSession = {
-    padIndex: number; slot: number; hero: HeroId; companion: Companion; mapper: InputMapper; resolver: CommandResolver; cam: OrbitCamera;
+    padIndex: number; saveSlot: number; slot: number; hero: HeroId; companion: Companion; mapper: InputMapper; resolver: CommandResolver; cam: OrbitCamera;
     weaponRadial: RadialMenu;
     feedback: { kick: { pitch: number; yaw: number }; trauma: number; punch: number };
   };
@@ -414,6 +419,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
   let curtainTimers: number[] = [];
   function fadeToStoryScene() {
     if (!campaignSim) return;
+    sim.battleTally.join(sim.rewardOwner());
     if (o.profile && !o.training) endProgression.register(o.profile, sim.player.hero);
     for (const timer of curtainTimers) window.clearTimeout(timer); curtainTimers = [];
     storyCurtain.style.backgroundImage = 'none'; storyCurtain.style.opacity = '1';
@@ -460,6 +466,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     if (!companion) return;
     profile = inventory.registerPlayer(profile, chosenHero);
     if (!o.training) endProgression.register(profile, chosenHero);
+    sim.battleTally.join({ hero: chosenHero, companion: 0, profileId: profile.profileId });
     coopSlot = companion.slot; p2Cmd = emptyCommand(); guestEdges.clear();
     companion.rewardProfile = profile.profileId;
     applyCompanionLoadout(sim, companion, profile);
@@ -467,7 +474,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     coopProfile = profile; coopHero = chosenHero;
     const p2cam = makeCamera(), ct = sim.world.get(companion.e, 'tf')!;
     p2cam.snap(ct.x, ct.y, ct.z, followYaw());
-    coop = { padIndex, slot: companion.slot, hero: chosenHero, companion, mapper: new InputMapper(opts.bindings, opts.input), resolver: new CommandResolver(), cam: p2cam,
+    coop = { padIndex, saveSlot: selection.slot, slot: companion.slot, hero: chosenHero, companion, mapper: new InputMapper(opts.bindings, opts.input), resolver: new CommandResolver(), cam: p2cam,
       weaponRadial: new RadialMenu('weapon'), feedback: { kick: { pitch: 0, yaw: 0 }, trauma: 0, punch: 0 } };
     splitBar.style.display = 'block'; p2Status.style.display = 'block';
     sim.emit({ t: 'message', text: `Player 2 joined as ${HEROES[chosenHero].name}${campaignSim?.missionId === 2 ? ' · authored story role replaces the Prince’s AI' : ''}`, kind: 'info' });
@@ -499,6 +506,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
       }
       coop = null; p2Cmd = emptyCommand(); guestEdges.clear(); splitBar.style.display = 'none'; p2Status.style.display = 'none';
       if (menu && menu === guestInventoryMenu) openPauseAgain();
+      else if (menu?.root.id === 'pause-menu') menu.refresh();
       sim.emit({ t: 'message', text: campaignSim ? 'Player 2 controller disconnected; the story continues solo' : 'Player 2 controller disconnected; companion returned to AI control', kind: 'warn' });
     }
     const a = second !== undefined && (devices.padAt(second)?.buttons[PAD.A]?.value ?? 0) > 0.5;
@@ -514,8 +522,17 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     if (!saveBlocked && !inventory.flushRewards()) { recoverSave(); return; }
     if (menu || mapOpen || coopPickerOpen || spriteFailure || over || stopped) return; paused = true; pauseSpeech(); devices.wantLock = false; devices.unlock(); o.audio.play('ui.open');
     const merchant = campaignShopAt(sim.playerTf);
+    const balance = (profile: Profile, id: HeroId, guest: boolean) => {
+      const valor = playerMenuInput(guest).valor;
+      const mode = campaignSim ? 'campaign' : 'horde';
+      const silver = campaignSim && (guest || replayPurse) ? 'Temporary' : campaignSim ? 'Campaign' : 'Horde';
+      return [guest ? 'P2' : 'P1', HEROES[id].name, silver + ' Silver ' + characterSilver(profile, id, mode),
+        'Profile Gold ' + profile.silver, valor.name + ' ' + valor.amount].join(' · ');
+    };
     menu = new MenuPanel(o.ui, { title: 'Paused', id: 'pause-menu', sound: id => o.audio.play(id), onBack: closeMenu, excludePadIndex: () => coop?.padIndex, tabs: [{ name: 'Pause', items: () => [
       { kind: 'button', label: 'Resume', action: closeMenu },
+      ...(gameProfile ? [{ kind: 'text' as const, label: balance(gameProfile, sim.player.hero, false) }] : []),
+      ...(coop && coopProfile ? [{ kind: 'text' as const, label: balance(coopProfile, coop.companion.hero, true) }] : []),
       ...(o.profile ? [{ kind: 'button' as const, label: 'Character Inventory', hint: 'Character Silver and equipment · keyboard I', action: () => inventoryFromPause() }] : []),
       ...(hordeSessionRule === 'disabled' ? [{ kind: 'text' as const, label: 'Horde · No Firearms', body: 'Firearms are unavailable for this party. Look for No Firearms perks on the walls.' }] : []),
       ...(merchant ? [{ kind: 'button' as const, label: `Trade · ${merchant.name}`, action: () => inventoryFromPause(CHARACTER_PURSE_TAB) }] : []),
@@ -551,7 +568,8 @@ async function runGame(o: ClientOptions, hero: HeroId) {
   function openPauseAgain() { menu?.close(); menu = null; guestInventoryMenu = null; openPause(); }
   function openHordeGuide() {
     if (!tower) return;
-    menu = new MenuPanel(o.ui, { title: `Horde Field Guide · ${floorLabel(tower.floor)}`, id: 'horde-guide', wide: true, sound: id => o.audio.play(id), onBack: openPauseAgain, tabs: [{ name: 'Explore and advance', items: () => [
+    menu = new MenuPanel(o.ui, { title: `Horde Field Guide · ${floorLabel(tower.floor)}`, id: 'horde-guide', wide: true, browseRows: true,
+      excludePadIndex: () => coop?.padIndex, sound: id => o.audio.play(id), onBack: openPauseAgain, tabs: [{ name: 'Explore and advance', items: () => [
       { kind: 'text', label: 'Run rewards', body: `${tower.bonusXp} bonus XP earned, banked when the match ends. Carry ${sim.pack.length}/${sim.packMax}, including equipped gear. Full carry leaves drops in the world for their owner. Every carried item returns to that character’s Archive bank on death, extraction or exit. Enemy Silver is already saved to its earning character.` },
       { kind: 'button', label: tower.guideVisible ? 'Hide beginner reminders' : 'Show beginner reminders', action: () => { tower.guideVisible = !tower.guideVisible; menu?.refresh(); } },
       ...HORDE_GUIDE.map(([label, body]) => ({ kind: 'text' as const, label, body })),
@@ -592,9 +610,10 @@ async function runGame(o: ClientOptions, hero: HeroId) {
         closeMenu();
       };
       const salvage = `${options.salvage.dust} Battle-Dust${options.salvage.glass ? ` · ${options.salvage.glass} Storm Glass` : ''}`;
+      const wornSlot = (uid: string) => EQUIP_SLOTS.find(slot => profile.equipped[owner.hero][slot] === uid);
       const content = new InventoryBrowser({
         sound: id => o.audio.play(id),
-        entries: () => options.swap.map(item => ({ item, equipped: item.weapon?.heldSlot !== undefined })),
+        entries: () => options.swap.map(item => ({ item, equipped: !!wornSlot(item.uid) })),
         summary: () => ({
           title: `Recover ${item.name}`,
           text: `${HEROES[owner.hero].name} · ${item.affixes.map(affix => affixText(affix, item.level)).join(' · ') || item.rarity}${warning ? ' · ' + warning : ''}`,
@@ -603,13 +622,17 @@ async function runGame(o: ClientOptions, hero: HeroId) {
             { kind: 'button', label: 'Leave it here', action: closeMenu },
           ],
         }),
-        detail: ({ item: old }) => ({
-          text: `${old.slot} · ${old.rarity}${old.affixes.length ? ' · ' + old.affixes.map(affix => affixText(affix, old.level)).join(' · ') : ''}`,
-          actions: [{ kind: 'button', label: `Swap out ${old.name}`, detail: 'Sends the carried item to its owner’s Archive', action: () => choose({ swapUid: old.uid }) }],
-        }),
+        detail: ({ item: old }) => {
+          const worn = wornSlot(old.uid);
+          const effect = worn ? slotOf(worn) === item.slot ? `Equip ${item.name} in ${worn}.` : `Leave ${worn} empty.` : '';
+          return {
+            text: `${old.slot} · ${old.rarity}${old.affixes.length ? ' · ' + old.affixes.map(affix => affixText(affix, old.level)).join(' · ') : ''}`,
+            actions: [{ kind: 'button', label: `Swap out ${old.name}`, detail: `Bank ${old.name}. ${effect}`, action: () => choose({ swapUid: old.uid }) }],
+          };
+        },
       });
       menu = new MenuPanel(o.ui, { title: 'Carry full', id: 'horde-full-loot', wide: true, sound: id => o.audio.play(id), onBack: closeMenu,
-        ...(owner.companion < 0 ? { excludePadIndex: () => coop?.padIndex } : { padIndex: () => coop?.padIndex }),
+        ...playerMenuInput(owner.companion >= 0),
         tabs: [{ name: 'Recover the drop', items: () => [], content }] });
       if (owner.companion >= 0) guestInventoryMenu = menu;
     };
@@ -622,7 +645,9 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     if (coop) { coop.mapper.update(devices.pollPad(coop.padIndex), 0); coop.resolver.reset(); clearCommandEdges(p2Cmd); clearGuestCombatInput(coop.companion); }
     paused = false; pauseSpeech(false); devices.wantLock = !spriteFailure && !over && !stopped; o.audio.play('ui.close');
   }
-  function refreshLoadout(profile: Profile, playerTwo = false, persist = true) {
+  function refreshLoadout(profile: Profile, playerTwo = false, persist = true, onFailure?: 'rollback') {
+    // Reversible trades must reach storage before changing the live loadout.
+    if (persist && !o.training && onFailure === 'rollback') saveProfile(profile);
     inventory.refreshWeaponSelection(profile);
     if (campaignSim) inventory.syncCampaign(profile, playerTwo && coop ? coop.companion.hero : sim.player.hero);
     if (!playerTwo) {
@@ -631,9 +656,18 @@ async function runGame(o: ClientOptions, hero: HeroId) {
       Object.assign(sim.opts, loadout); sim.refreshHeroAttributes();
     } else if (coop) applyCompanionLoadout(sim, coop.companion, profile);
     if (!playerTwo && coop && coopProfile?.profileId === profile.profileId) applyCompanionLoadout(sim, coop.companion, profile);
-    if (persist && !o.training) saveProfile(profile);
+    if (persist && !o.training && onFailure !== 'rollback') inventory.saveReward(profile);
+  }
+  function playerMenuInput(playerTwo: boolean) {
+    const valor = { name: o.training ? 'Practice Valor' : campaignSim && coop ? 'Party Valor' : 'Run Valor',
+      amount: playerTwo && tower && coop?.companion.nativeCaster ? tower.valorFor(tower.ownerForPlayer(coop.companion.nativeCaster)) : sim.valor };
+    const owner = playerTwo
+      ? { padIndex: () => coop?.padIndex, ownerLabel: coop ? `P2 · Slot ${coop.saveSlot + 1}` : 'P2' }
+      : { excludePadIndex: () => coop?.padIndex, ownerLabel: coop ? 'P1' : undefined };
+    return { ...owner, valor };
   }
   function openPlayerProfile(playerTwo = false) {
+    if (playerTwo && !coop) { openPauseAgain(); return; }
     const profile = playerTwo ? coopProfile : gameProfile;
     if (!profile || menu || mapOpen || coopPickerOpen || over || spriteFailure) return;
     inventory.syncWeapons(profile);
@@ -642,7 +676,9 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     const previewStats = () => playerTwo
       ? profileShopContext(profile, activeHero, inventory.context(profile, activeHero), coop?.companion.nativeCaster)
       : liveShopContext(sim);
-    menu = openProfileMenu(o.ui, profile, () => refreshLoadout(profile, playerTwo), closeMenu, id => o.audio.play(id), activeHero, previewStats);
+    menu = openProfileMenu(o.ui, profile, onFailure => refreshLoadout(profile, playerTwo, true, onFailure), closeMenu, id => o.audio.play(id), activeHero, previewStats,
+      { ...playerMenuInput(playerTwo), campaign: !!campaignSim, onControllerBack: openPauseAgain });
+    if (playerTwo) guestInventoryMenu = menu;
   }
   function campaignShopAt(shopper: { x: number; z: number }) {
     if (!campaignSim || campaignSim.choreography.active || campaignSim.vision.active) return undefined;
@@ -654,6 +690,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     return shop;
   }
   function openInventory(initialTab = 0, playerTwo = false, onControllerBack?: () => void) {
+    if (playerTwo && !coop) { openPauseAgain(); return; }
     const profile = playerTwo ? coopProfile : gameProfile, activeHero = playerTwo ? coop?.companion.hero ?? coopHero : sim.player.hero;
     if (!profile || !activeHero || menu || mapOpen || coopPickerOpen || over || spriteFailure) return;
     inventory.syncWeapons(profile);
@@ -663,8 +700,8 @@ async function runGame(o: ClientOptions, hero: HeroId) {
       ? { name: 'Library quartermaster' } : campaignShopAt(shopper);
     const context = inventory.context(profile, activeHero);
     let previousSilver = characterSilver(profile, activeHero, context.mode);
-    menu = openCharacterInventory(o.ui, profile, activeHero, playerTwo ? [] : sim.pack, shop?.name, () => {
-      refreshLoadout(profile, playerTwo);
+    menu = openCharacterInventory(o.ui, profile, activeHero, playerTwo ? [] : sim.pack, shop?.name, onFailure => {
+      refreshLoadout(profile, playerTwo, true, onFailure);
       const current = characterSilver(profile, activeHero, context.mode), earned = current - previousSilver;
       previousSilver = current;
       if (earned > 0) {
@@ -678,7 +715,9 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     }, campaignSim || o.training ? undefined : {
       withdraw: uid => inventory.transferBankItem(profile, activeHero, uid, 'withdraw', context.runId),
       deposit: uid => inventory.transferBankItem(profile, activeHero, uid, 'deposit', context.runId),
-    }, { ...(playerTwo ? { padIndex: () => coop?.padIndex } : { excludePadIndex: () => coop?.padIndex }), onControllerBack });
+    }, { ...playerMenuInput(playerTwo), onControllerBack,
+      glyphFor: a => playerTwo && coop ? glyph(coop.mapper.bindings, a as never, 'pad', coop.mapper.padType) : glyphFor(a),
+      onCommitted: () => refreshLoadout(profile, playerTwo, false) });
     if (playerTwo) guestInventoryMenu = menu;
   }
   function openStoryChoice() {
@@ -719,6 +758,9 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     if (saveBlocked || stopped) return;
     saveBlocked = paused = true;
     pauseSpeech(); devices.wantLock = false; devices.unlock();
+    // An ordinary menu change can trigger recovery, just like a combat
+    // reward. Release the previous menu's handlers before mounting Retry.
+    menu?.close(); menu = null; guestInventoryMenu = null;
     mapHandle?.close(); mapHandle = null; mapOpen = false;
     if (resultsTimer !== null) { clearTimeout(resultsTimer); resultsTimer = null; }
     saveRecovery(o.ui, [...recipients.profilesById.values()],
@@ -786,11 +828,15 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     resultsHandle?.close(); resultsHandle = null;
     mapHandle?.close(); mapHandle = null; mapOpen = false; menu?.close(); menu = null;
     over = true; devices.wantLock = false; devices.unlock(); const s = sim.stats; const reason = sim.outcome ?? '';
-    const summary: RunSummary = { reason, campaign: !!campaignSim, hero: campaignSim?.player.hero ?? hero, rounds: s.roundsSurvived, kills: s.kills, meleeKills: s.meleeKills, gunKills: s.gunKills, magicKills: s.magicKills, finishers: s.finishers, perfectParries: s.perfectParries, perfectKills:s.perfectKills, perfectBonusValor:s.perfectBonusValor, bestCombo: s.bestCombo, accuracy: s.shots ? Math.round(100 * s.shotsHit / s.shots) : 0, valor: s.valorEarned, dmgDealt: s.damageDealt, dmgTaken: s.damageTaken, tierTime: s.meterTimeInTier };
+    const summary: RunSummary = { reason, campaign: !!campaignSim, scenes: campaignSim ? campaignSim.storySceneIndex + 1 : undefined, replayPurse, hero: campaignSim?.player.hero ?? hero, rounds: s.roundsSurvived, kills: s.kills, meleeKills: s.meleeKills, gunKills: s.gunKills, magicKills: s.magicKills, finishers: s.finishers, perfectParries: s.perfectParries, perfectKills:s.perfectKills, perfectBonusValor:s.perfectBonusValor, bestCombo: s.bestCombo, accuracy: s.shots ? Math.round(100 * s.shotsHit / s.shots) : 0, valor: s.valorEarned, dmgDealt: s.damageDealt, dmgTaken: s.damageTaken, tierTime: s.meterTimeInTier };
     if (!bank(reason === 'extracted')) { recoverSave(); return; }
     const b = banked;
     const levels = endProgression.report();
-    if (!announcedLevels) { announcedLevels = true; levelUpAnnouncement = announceLevelUps(levels, id => o.audio.play(id)); }
+    const announce = () => {
+      if (announcedLevels || stopped) return;
+      announcedLevels = true;
+      levelUpAnnouncement = announceLevelUps(levels, id => o.audio.play(id));
+    };
     const exits = o.profile ? [
       ...(requestedExit ? [{ label: 'Continue', action: () => guardedResultExit(() => quitTo(requestedExit!)) }] : []),
       { label: 'Again', action: () => guardedResultExit(() => quitTo(() => startGame({ ...o, hero }))) },
@@ -807,8 +853,9 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     const availableArts = !campaignSim && gameProfile ? ARTS.filter(art => canBuyArt(gameProfile.arts, art.id, gameProfile.rank, Number.MAX_SAFE_INTEGER).ok) : [];
     const nextArt = availableArts.sort((a, b) => a.silver - b.silver)[0];
     const nextSkillTier = gameProfile && masterySkillTiers.find(tier => tier > gameProfile.heroes[hero].level);
-    const horde = campaignSim || o.training ? undefined : {
-      data: hordeDebriefData(sim.hordeKills, inventory.hordeReceipt?.snapshot()), animate: !viewedDebrief,
+    const horde = o.training ? undefined : {
+      data: { ...hordeDebriefData(sim.hordeKills, inventory.hordeReceipt?.snapshot()), heroes: sim.battleTally.snapshot(), campaign: !!campaignSim },
+      animate: !viewedDebrief, onFinish: announce,
     };
     if (horde) viewedDebrief = true;
     const rs = openResults(o.ui, summary, buttons, id => o.audio.play(id), b ? { xp: b.xp, silver: b.silver, rank: b.rank, rankUps: b.rankUps, mastery: b.mastery, masteryUps: b.masteryUps, items: b.items.map(i => ({ name: i.name, rarity: i.rarity, owner: i.owner })), skins: b.skins, challenges: b.challenges, recruited: b.recruited, record: b.record,
