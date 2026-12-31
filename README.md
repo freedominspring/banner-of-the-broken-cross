@@ -16,6 +16,8 @@ Choose the Android APK, the Windows Setup ZIP for a managed installation, or the
 
 ## Work on the game
 
+Start with the [v0.33.14 developer and AI handoff](HANDOFF.md) for project setup, test commands, release provenance and the remaining frame timing investigation.
+
 Start with [Contributing](CONTRIBUTING.md) for the first local run and [the code map](docs/development.md) for gameplay, saves, performance and debugging. [Coding agents](docs/agent-guide.md) have a short checklist with tests by change. See [Windows development](docs/windows-development.md) or [Android development](docs/android-development.md) for the native targets.
 
 In a fresh clone with Node.js 24, Git and Git LFS installed, run these commands from the repository root. The dependency installation configures local version hooks. A production build also needs FFmpeg and FFprobe.
