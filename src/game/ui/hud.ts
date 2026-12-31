@@ -47,6 +47,7 @@ export interface HudSettings { damageNumbers: boolean; hitmarkers: boolean; scal
 export interface CampaignHud { id: number; title: string; subtitle: string; stages: readonly { name: string; objective: string }[] }
 
 export class Hud {
+  private readonly warningEnemies: number[] = [];
   readonly silverCoins = new SilverCoinFeedback();
   silverViews?: SilverCoinView[];
   objectiveGuidance: ObjectiveGuidance | null = null;
@@ -164,6 +165,9 @@ export class Hud {
     if (vig > 0.01) { const rg = g.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.8); rg.addColorStop(0, 'rgba(120,0,0,0)'); rg.addColorStop(1, `rgba(120,0,0,${0.55 * vig})`); g.fillStyle = rg; g.fillRect(0, 0, W, H); }
     if (this.flash > 0.01) { g.fillStyle = `rgba(255,248,230,${this.flash * 0.35})`; g.fillRect(0, 0, W, H); }
     cv.dataset.silverCoins = String(this.silverCoins.draw(g, this.silverViews ?? [{ vp, x: 0, width: W, height: H, scale: S, hero: p.hero, companion: -1 }]));
+    // Reuse the floor and state checks for threats but draw them above damage text.
+    const warnings = this.warningEnemies;
+    warnings.length = 0;
     // ---- enemy bars, damage numbers
     for (const e of sim.world.query('enemy')) {
       if ('isEntityOnVisibleFloor' in sim && !(sim as HordeTowerSim).isEntityOnVisibleFloor(e)) continue;
@@ -171,6 +175,7 @@ export class Hud {
       const f = ac.hp / ac.maxHp; if (!b) { b = { shown: f, chip: f, t: 0 }; this.bars.set(e, b); }
       if (f < b.shown - 1e-4) { b.t = 2.5; b.shown = f; } b.chip = Math.max(f, b.chip - 0.5 * this.drawDelta); b.t -= this.drawDelta;
       if (ac.dead) { this.bars.delete(e); continue; }
+      if (en.state === 'windup' || en.hordeSpecialist && en.state === 'aim') warnings.push(e);
       const opening = en.ripostable > 0 || en.finisherT > 0 || en.guardBroken > 0;
       const signatureAttack = en.hordeSpecialist && (en.state === 'windup' || en.state === 'aim');
       const isBoss = en.def.id === 'masked_eight'; const show = opening || b.t > 0 || en.elite || signatureAttack || p.lockTarget === e;
@@ -200,9 +205,8 @@ export class Hud {
     }
     for (const fl of this.floats) { const [sx, sy, vis] = worldToScreen(vp, fl.x, fl.y, fl.z, W, H); if (!vis) continue; g.globalAlpha = Math.min(1, (0.9 - fl.t) * 3); const pop = 1 + Math.max(0, 0.15 - fl.t) * 3; text(fl.text, sx, sy, fl.size * pop, fl.color, 'center', true); g.globalAlpha = 1; }
     // ---- off-screen threats (telegraphing enemies outside the view)
-    for (const e of sim.world.query('enemy')) {
-      if ('isEntityOnVisibleFloor' in sim && !(sim as HordeTowerSim).isEntityOnVisibleFloor(e)) continue;
-      const en = sim.world.get(e, 'enemy')!; if (en.state !== 'windup' && !(en.hordeSpecialist && en.state === 'aim')) continue; const tf = sim.world.get(e, 'tf')!;
+    for (const e of warnings) {
+      const en = sim.world.get(e, 'enemy')!; const tf = sim.world.get(e, 'tf')!;
       const [sx, sy, vis] = worldToScreen(vp, tf.x, tf.y + 1.2, tf.z, W, H); if (vis && sx > 0 && sx < W && sy > 0 && sy < H) continue;
       const ang = Math.atan2(tf.x - sim.playerTf.x, tf.z - sim.playerTf.z) - this.camYaw; const r = Math.min(W, H) * 0.32; const cx = W / 2 - Math.sin(ang) * r, cy = H / 2 - Math.cos(ang) * r;
       g.save(); g.translate(cx, cy); g.rotate(-ang); g.fillStyle = en.telegraphKind === 'red' ? '#ff3020' : en.telegraphKind === 'yellow' ? '#ffd030' : '#ffffff'; g.beginPath(); g.moveTo(0, -16 * S); g.lineTo(11 * S, 6 * S); g.lineTo(-11 * S, 6 * S); g.fill(); g.restore();

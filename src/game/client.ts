@@ -34,7 +34,7 @@ import { buildWorldMesh, h01 } from './render/world-mesh';
 import { DynamicMeshCache, HordeHazardMeshCache } from './render/dynamic-cache';
 import { MeshBuilder } from '../engine/render/mesh';
 import { buildBackdrop } from './render/library-backdrop';
-import { RadialMenu, COMPANION_SLICES, weaponSlices } from './ui/radial';
+import { RadialMenu, companionSlices, weaponSlices } from './ui/radial';
 import { openMap } from './ui/map';
 import { playerModelMotion, enemyModelMotion, strikePhase, hasGroundDisplacement } from './render/model-motion';
 import { healingBodyPose, healingHandPoint } from './render/healing-pose';
@@ -65,9 +65,10 @@ import { VoiceAudioNotice, waitForVoiceAudio } from './voice-status';
 import { CodexBook, codexTitle, codexCategory, CODEX } from './codex';
 import { SubtitleLine, type SubtitleSettings } from './ui/subtitles';
 import { MenuPanel, type Item } from './ui/menu';
-import { openSettings, loadOptions, type GameOptions } from './ui/settings';
+import { saveRecovery } from './ui/profile-export';
+import { openSettings, loadOptions, saveOptions, type GameOptions } from './ui/settings';
 import { HEROES, type HeroId } from './data/heroes';
-import { ENEMIES, MASKS } from './data/enemies';
+import { ENEMIES, MASKS, compositionFor } from './data/enemies';
 import { CAMPAIGN_ROUTE } from './campaign-story';
 import { MISSION_TWO_ROUTE } from './mission-two-story';
 import { MISSION_THREE_ROUTE } from './mission-three-story';
@@ -90,7 +91,7 @@ import { chooseCoopPlayer } from './ui/coop';
 import { chooseFirstHordeRules, hordeCoopDenial } from './ui/horde-firearms-choice';
 import { removeCompanion, joinCoopCompanion, applyCompanionLoadout, clearGuestCombatInput, companionFinisherTarget, type Companion } from './companions';
 import { clearPlayerCombatInput } from './player';
-import { campaignDefinition, markCampaignComplete, type CampaignStartMode } from './campaign';
+import { campaignDefinition, type CampaignStartMode } from './campaign';
 import { appendCampaignPerformance } from './campaign-choreography';
 import { appendHuntScenery } from './mission-two-hunt';
 import { CampaignSim } from './campaign-sim';
@@ -192,7 +193,7 @@ function storyLighting(story: CampaignSim): SceneU {
 
 export async function startGame(o: ClientOptions) {
   const active = (window as any).__game;
-  if (active?.stop) active.stop();
+  if (active?.stop?.() === false) return;
   const campaign = campaignDefinition(o.campaignMission);
   const hero = campaign?.initialHero ?? o.hero ?? await pickHero(o);
   if (!hero) { o.back(); return; }
@@ -224,53 +225,15 @@ async function runGame(o: ClientOptions, hero: HeroId) {
   let scene = campaign ? TAVERN_SCENE : SCENE;
   const canvas = document.getElementById('game') as HTMLCanvasElement; canvas.style.display = 'block';
   let r: Renderer;
-  try { r = new Renderer(canvas, { roomWallAtlas: !campaign && !o.training }); } catch (e) { const d = document.createElement('div'); d.textContent = 'WebGL2 is required: ' + String(e).slice(0, 300); console.error(e); Object.assign(d.style, { position: 'absolute', inset: '40% 10%', textAlign: 'center', fontSize: '20px' }); o.ui.appendChild(d); return; }
+  try { r = new Renderer(canvas, { roomWallAtlas: !campaign && !o.training, spriteQuality: opts.graphics.spriteQuality }); } catch (e) { const d = document.createElement('div'); d.textContent = 'WebGL2 is required: ' + String(e).slice(0, 300); console.error(e); Object.assign(d.style, { position: 'absolute', inset: '40% 10%', textAlign: 'center', fontSize: '20px' }); o.ui.appendChild(d); return; }
   const fpsWeapon = new FirstPersonWeapon(r.gl);
   void fpsWeapon.preload();
-  const inventory = new GameplayInventory({ profile: o.profile, hero, training: o.training, campaign: campaign ? { mission: campaign.id, start: o.campaignStart } : undefined });
-  const gameProfile = inventory.profile;
-  const pilgrim = o.profile && !o.training && !campaign ? pilgrimOptions(o.profile) : {}; const setPiece = o.profile && !o.training && !campaign && o.profile.setPieceNext === 'aseel_ledge' && o.profile.rank >= 16 && !o.profile.recruits.includes('aseel') ? { setPiece: 'aseel_ledge' as const } : {}; if (o.profile && !o.training && !campaign) { delete o.profile.pilgrimNext; delete o.profile.setPieceNext; } // Horde contracts survive Campaign and training.
-  const simOptions = { hero, seed: o.seed ?? (Date.now() % 100000), startRound: o.startRound ?? 1, godMode: !!o.godMode, ...inventory.options(), ...(o.difficulty ? { difficulty: o.difficulty } : {}), ...(campaign ? { difficulty: o.difficulty ?? 'pilgrim' as const, startRound: 1 } : {}), ...pilgrim, ...setPiece, ...(o.companions?.length ? { companions: o.companions.map(h => ({ hero: h, level: 1 })), duoStrikes: true } : {}) };
-  const campaignSim = campaign ? new CampaignSim({ ...simOptions, campaignMission: campaign.id as 1 | 2 | 3, campaignStart: o.campaignStart, omens: [], setPiece: '', campaignProfile: gameProfile, onCampaignCheckpoint: () => { inventory.syncCampaign(); if (gameProfile && !o.training) saveProfile(gameProfile); }, onCampaignReward: (receipt, base, milestone) => {
-    inventory.syncCampaign();
-    if (gameProfile && !o.training) endProgression.register(gameProfile, receipt.hero);
-    if (gameProfile && !o.training) saveProfile(gameProfile);
-    if (coopProfile && !o.training && coop && milestone && campaignSim?.coopStoryPlayable && devices.padAt(coop.padIndex)) {
-      coopHero = coop.companion.hero;
-      inventory.syncCampaign(coopProfile, coopHero);
-      inventory.recipients.campaignRewards(coopProfile).award(`guest:${receipt.key}`, coopHero, receipt.label, base, true);
-      saveProfile(coopProfile);
-    }
-  } }) : null;
-  const tower = !campaign && !o.training ? new HordeTowerSim({ ...simOptions, floorPurchaseHooks: inventory.floorPurchaseHooks }) : null;
-  const hordeSessionRule: HordeFirearmsRule | undefined = tower ? (gameProfile && hordeFirearmRule(gameProfile)) || 'enabled' : undefined;
-  if (tower) { preloadHordePurchaseArt(); void r.loadRoomWallAtlas('./ui/horde-room-walls.webp'); }
-  const sim: Sim = campaignSim ?? tower ?? new Sim(simOptions);
-  inventory.bind(sim, campaignSim?.rewards);
-  if (tower && gameProfile && !o.training) {
-    sim.extractionBonusPreview = () => previewBankedHordeExtraction(gameProfile, {
-      rounds: sim.stats.roundsSurvived, kills: sim.stats.kills, difficulty: sim.opts.difficulty,
-      hordeBonusXp: tower.bonusXp, omens: sim.opts.omens,
-      companions: sim.companions.filter(c => !c.human && !c.rewardProfile).map(c => c.hero),
-    });
-  }
-  if (o.profile && !o.training) for (const c of sim.companions) endProgression.register(o.profile, c.hero);
-  if(campaignSim)scene=storyLighting(campaignSim);
-  // the persistent belt rides along: extra charges bought at the Farmers' Stalls are carried into this run
-  if (gameProfile && !o.training && !campaign) { for (const bs of sim.player.belt) { bs.n += gameProfile.belt[bs.id] ?? 0; delete gameProfile.belt[bs.id]; } saveProfile(gameProfile); }
-  let banked: Banked | CampaignBanked | null = null; let coopProfile: Profile | null = o.coopProfile ?? null; let coopHero: HeroId | null = null;
-  const recipients = inventory.recipients;
-  const bank = (extracted: boolean) => {
-    banked = inventory.finish(extracted, [...codex.unlocked]);
-    if (gameProfile && !o.training && campaign && campaignSim?.completed) { markCampaignComplete(gameProfile, campaign.id); saveProfile(gameProfile); }
-    return banked;
-  };
-  sim.onRunEnd = reason => bank(reason === 'extracted');
-  // Campaign character art follows the fixed story bible; player palette skins remain a Horde feature.
-  const skinDef = !campaign && o.profile ? SKINS.find(x => x.id === o.profile!.heroes[hero].skin) : undefined;
-  const bot = o.bot ? new PlaytestBot(SKILLED) : null;
+  // Nothing from a save (carry, a contract, a checkpoint, belt stock) is
+  // consumed until all mandatory art, including Storm models, is usable.
+  const voices = new VoiceEngine(o.audio);
+  const indexReady = opts.audio.vo > 0 && opts.audio.master > 0 ? voices.warmManifest() : undefined;
   const sprites = new SpriteLibrary((src,baseOnly) => r.createTexture(src,false,baseOnly), tex => r.deleteTexture(tex)); r.characters = sprites;
-  const stormModels = campaignSim?.missionId === 1 ? new ModelLibrary(r.gl) : undefined;
+  const stormModels = campaign?.id === 1 ? new ModelLibrary(r.gl) : undefined;
   r.models = stormModels;
   const spellSprites = new SpellSprites(r);
   const loading = document.createElement('div'); loading.textContent = 'Preparing character sprites…';
@@ -290,10 +253,66 @@ async function runGame(o: ClientOptions, hero: HeroId) {
       loading.textContent = 'Preparing Storm models…';
       await stormModels.load('./models/manifest.json', ['leviathan']);
     }
+    // Only predict the first few ordinary enemies. Avoid loading the full roster.
+    const firstWave = campaign?.id === 1 ? ['hooded_servant', 'masked_servant']
+      : campaign?.id === 2 ? ['hooded_servant', 'orc_shieldbearer']
+      : campaign?.id === 3 ? ['orc_grunt', 'orc_spearman', 'hooded_servant']
+      : ['orc_grunt', 'hooded_servant'];
+    sprites.warmFirstView(firstWave);
+    await indexReady;
     loading.remove();
     o.audio.warmEffects();
   }
-  catch (error) { inventory.finish(false); console.error(error); sprites.dispose(); stormModels?.dispose(); spellSprites.dispose(); fpsWeapon.dispose(); r.dispose(); loading.setAttribute('role', 'alert'); loading.textContent = `Game art could not load. ${String(error).slice(0, 1800)}`; const back = document.createElement('button'); back.textContent = 'Return to menu'; back.onclick = () => { loading.remove(); canvas.style.display = 'none'; o.back(); }; loading.appendChild(back); return; }
+  catch (error) { voices.dispose(); console.error(error); sprites.dispose(); stormModels?.dispose(); spellSprites.dispose(); fpsWeapon.dispose(); r.dispose(); loading.setAttribute('role', 'alert'); loading.textContent = `Game art could not load. ${String(error).slice(0, 1800)}`; const back = document.createElement('button'); back.textContent = 'Return to menu'; back.onclick = () => { loading.remove(); canvas.style.display = 'none'; o.back(); }; loading.appendChild(back); return; }
+  const inventory = new GameplayInventory({ profile: o.profile, hero, training: o.training, campaign: campaign ? { mission: campaign.id, start: o.campaignStart } : undefined });
+  const gameProfile = inventory.profile;
+  const pilgrim = o.profile && !o.training && !campaign ? pilgrimOptions(o.profile) : {}; const setPiece = o.profile && !o.training && !campaign && o.profile.setPieceNext === 'aseel_ledge' && o.profile.rank >= 16 && !o.profile.recruits.includes('aseel') ? { setPiece: 'aseel_ledge' as const } : {}; if (o.profile && !o.training && !campaign) { delete o.profile.pilgrimNext; delete o.profile.setPieceNext; } // Horde contracts survive Campaign and training.
+  const simOptions = { hero, seed: o.seed ?? (Date.now() % 100000), startRound: o.startRound ?? 1, godMode: !!o.godMode, ...inventory.options(), ...(o.difficulty ? { difficulty: o.difficulty } : {}), ...(campaign ? { difficulty: o.difficulty ?? 'pilgrim' as const, startRound: 1 } : {}), ...pilgrim, ...setPiece, ...(o.companions?.length ? { companions: o.companions.map(h => ({ hero: h, level: 1 })), duoStrikes: true } : {}) };
+  const campaignSim = campaign ? new CampaignSim({ ...simOptions, campaignMission: campaign.id as 1 | 2 | 3, campaignStart: o.campaignStart, omens: [], setPiece: '', campaignProfile: gameProfile, onCampaignCheckpoint: () => { inventory.syncCampaign(); if (gameProfile && !o.training) inventory.saveReward(gameProfile); }, onCampaignReward: (receipt, base, milestone) => {
+    inventory.syncCampaign();
+    if (gameProfile && !o.training) endProgression.register(gameProfile, receipt.hero);
+    if (gameProfile && !o.training) inventory.saveReward(gameProfile);
+    if (coopProfile && !o.training && coop && milestone && campaignSim?.coopStoryPlayable && devices.padAt(coop.padIndex)) {
+      coopHero = coop.companion.hero;
+      inventory.syncCampaign(coopProfile, coopHero);
+      inventory.recipients.campaignRewards(coopProfile).award(`guest:${receipt.key}`, coopHero, receipt.label, base, true);
+      inventory.saveReward(coopProfile);
+    }
+  } }) : null;
+  const tower = !campaign && !o.training ? new HordeTowerSim({ ...simOptions, floorPurchaseHooks: inventory.floorPurchaseHooks }) : null;
+  const hordeSessionRule: HordeFirearmsRule | undefined = tower ? (gameProfile && hordeFirearmRule(gameProfile)) || 'enabled' : undefined;
+  if (tower) { tower.prepareOpeningRoutes(); preloadHordePurchaseArt(); void r.loadRoomWallAtlas('./ui/horde-room-walls.webp'); }
+  const sim: Sim = campaignSim ?? tower ?? new Sim(simOptions);
+  inventory.bind(sim, campaignSim?.rewards);
+  if (tower && gameProfile && !o.training) {
+    sim.extractionBonusPreview = () => previewBankedHordeExtraction(gameProfile, {
+      rounds: sim.stats.roundsSurvived, kills: sim.stats.kills, difficulty: sim.opts.difficulty,
+      hordeBonusXp: tower.bonusXp, omens: sim.opts.omens,
+      companions: sim.companions.filter(c => !c.human && !c.rewardProfile).map(c => c.hero),
+    });
+  }
+  if (o.profile && !o.training) for (const c of sim.companions) endProgression.register(o.profile, c.hero);
+  if(campaignSim)scene=storyLighting(campaignSim);
+  // the persistent belt rides along: extra charges bought at the Farmers' Stalls are carried into this run
+  if (gameProfile && !o.training && !campaign) { for (const bs of sim.player.belt) { bs.n += gameProfile.belt[bs.id] ?? 0; delete gameProfile.belt[bs.id]; } inventory.saveReward(gameProfile); }
+  let banked: Banked | CampaignBanked | null = null; let coopProfile: Profile | null = o.coopProfile ?? null; let coopHero: HeroId | null = null;
+  const recipients = inventory.recipients;
+  const codex = CodexBook.forProfile(gameProfile, !!o.training);
+  let knownEntries = codex.unlocked.size;
+  const saveDiscoveries = () => {
+    if (!gameProfile || o.training || knownEntries === codex.unlocked.size) return;
+    gameProfile.codex = [...codex.unlocked]; knownEntries = codex.unlocked.size;
+    inventory.saveReward(gameProfile);
+  };
+  const bank = (extracted: boolean) => {
+    if (!inventory.finishSafely(extracted, [...codex.unlocked])) return false;
+    banked = inventory.primaryBanked;
+    return true;
+  };
+  sim.onRunEnd = reason => bank(reason === 'extracted');
+  // Campaign character art follows the fixed story bible; player palette skins remain a Horde feature.
+  const skinDef = !campaign && o.profile ? SKINS.find(x => x.id === o.profile!.heroes[hero].skin) : undefined;
+  const bot = o.bot ? new PlaytestBot(SKILLED) : null;
   const devices = new BrowserDevices(canvas); devices.wantLock = true;
   const mapper = new InputMapper(opts.bindings, opts.input); const resolver = new CommandResolver();
   const floorHeight = () => (sim.arena.hordeFloor ?? 0) * FLOOR_HEIGHT;
@@ -340,7 +359,6 @@ async function runGame(o: ClientOptions, hero: HeroId) {
   const splitBar = document.createElement('div'); Object.assign(splitBar.style, { position: 'absolute', top: '0', bottom: '0', left: '50%', width: '2px', transform: 'translateX(-1px)', background: 'rgba(225,184,106,.75)', boxShadow: '0 0 12px rgba(225,184,106,.35)', display: 'none' }); hudRoot.appendChild(splitBar);
   const p2Status = document.createElement('div'); Object.assign(p2Status.style, { position: 'absolute', top: '14px', right: '18px', padding: '5px 9px', color: '#f4ddb0', background: 'rgba(8,5,10,.6)', border: '1px solid rgba(225,184,106,.5)', font: '13px Georgia,serif', display: 'none' }); hudRoot.appendChild(p2Status);
   const director = new AudioDirector(o.audio); director.startRun(!!campaign);
-  const voices = new VoiceEngine(o.audio);
   let voiceNotice: VoiceAudioNotice | undefined;
   const voiceFailed = (cue: unknown, error?: string) => voiceNotice?.show(cue, error);
   const storySpeech = new VoiceLineSession(voices, voiceFailed, () => waitForVoiceAudio(o.audio));
@@ -368,23 +386,23 @@ async function runGame(o: ClientOptions, hero: HeroId) {
   };
   const pauseSpeech = (pause = true) => { storySpeech.setPaused(pause); chatterSpeech.setPaused(pause); if (pause) voices.pause(); else voices.resume(); };
   const stopSpeech = () => { storySpeech.clear(); chatterSpeech.clear(); barks.stop(); };
-  const codex = new CodexBook(); if (o.profile) for (const id of o.profile.codex) codex.unlocked.add(id);
   const lockHint = document.createElement('div'); lockHint.textContent = 'Click to enable mouse aiming · P pauses · I inventory · O spellbook · L profile'; Object.assign(lockHint.style, { position: 'absolute', top: '12px', left: '50%', transform: 'translateX(-50%)', color: '#cfc4a8', font: '14px Georgia, serif', background: 'rgba(0,0,0,0.5)', padding: '4px 10px' }); hudRoot.appendChild(lockHint);
   const apply = () => {
-    r.applyGraphics(opts.graphics); hud.debug = opts.graphics.showFps;
+    r.applyGraphics(opts.graphics, resolution => { opts.graphics.spriteResolution = resolution; saveOptions(opts); }); hud.debug = opts.graphics.showFps;
     sim.impactPauseEnabled = opts.fx.hitstop;
     if (tower) { lockHint.style.top = 'auto'; lockHint.style.bottom = '8px'; }
+    if (coop) { coop.mapper.settings = opts.input; coop.mapper.bindings = opts.bindings; }
     mapper.settings = opts.input; mapper.bindings = opts.bindings; Object.assign(cam.settings, opts.camera, { shake: opts.fx.shake });
     Object.assign(fx.settings, { shake: opts.fx.shake, flashes: opts.fx.flashes, gore: opts.fx.gore, particles: opts.fx.particles }); Object.assign(hud.settings, opts.hud);
     for (const b of ['master', 'music', 'sfx', 'ui', 'vo', 'ambience'] as Bus[]) o.audio.busGain[b] = opts.audio[b]; o.audio.mono = opts.audio.mono; o.audio.applyBusGains(); sub.settings = opts.subtitles; if (chatterSub) chatterSub.settings = opts.subtitles;
   };
-  apply();
   type CoopSession = {
     padIndex: number; slot: number; hero: HeroId; companion: Companion; mapper: InputMapper; resolver: CommandResolver; cam: OrbitCamera;
     weaponRadial: RadialMenu;
     feedback: { kick: { pitch: number; yaw: number }; trauma: number; punch: number };
   };
   let coop: CoopSession | null = null; let coopPickerOpen = false; let p2Cmd: PlayerCommand = emptyCommand(); let p2PadPrev = false;
+  apply();
   const primaryEdges = new CommandLatch(), guestEdges = new CommandLatch();
   let coopSlot: number | undefined;
   let cmd: PlayerCommand = emptyCommand(); let paused = false; let mapOpen = false; let mapHandle: { close(): void } | null = null; let resultsHandle: { close(): void } | null = null; const wRadial = new RadialMenu('weapon'), cRadial = new RadialMenu('companion'); let menu: MenuPanel | null = null; let over = false; let overScheduled = false; let campaignFinished = false; let resultsTimer: number | null = null; let stopped = false; let acc = 0; let last = performance.now(); let raf = 0; let fpsAcc = 0, fpsN = 0;
@@ -422,7 +440,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
       curtainTimers.push(window.setTimeout(() => { storyCurtain.style.opacity = '0'; curtainTimers.push(window.setTimeout(() => { storyCurtain.style.backgroundImage = 'none'; storyCurtain.style.backgroundColor = '#000'; }, 700)); }, plate ? 650 : 0));
     }, 350));
   }
-  const g = (window as any); g.__game = { get zones() { return sim.arena.zones ?? ZONES; }, get scene() { return scene; }, get renderedCell() { return renderedCell; }, sprites, renderer: r, sim, cam, fx, hud, dialogue: sub, director, barks, storySpeech, chatterSpeech, codex, mapper, resolver, progression: endProgression, get coop() { return coop; }, get cmd() { return cmd; }, pause: () => openPause(), stop: () => teardown(), get paused() { return paused; }, perf: { sim: 0, render: 0, hud: 0 } };
+  const g = (window as any); g.__game = { get zones() { return sim.arena.zones ?? ZONES; }, get scene() { return scene; }, get renderedCell() { return renderedCell; }, sprites, renderer: r, sim, cam, fx, hud, dialogue: sub, director, barks, storySpeech, chatterSpeech, codex, mapper, resolver, progression: endProgression, get coop() { return coop; }, get cmd() { return cmd; }, pause: () => openPause(), stop: () => teardown(), get paused() { return paused; }, perf: { sim: 0, render: 0, hud: 0, frameMs: 0, ticks: 0, spawns: 0, uploads: 0, stepMs: 0, drawMs: 0 } };
 
   const glyphFor = (a: string) => a === 'finisher'
     ? finisherGlyph(mapper.bindings, mapper.activeDevice, mapper.padType)
@@ -493,6 +511,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     openInventory(tab, playerTwo, openPauseAgain);
   }
   function openPause() {
+    if (!saveBlocked && !inventory.flushRewards()) { recoverSave(); return; }
     if (menu || mapOpen || coopPickerOpen || spriteFailure || over || stopped) return; paused = true; pauseSpeech(); devices.wantLock = false; devices.unlock(); o.audio.play('ui.open');
     const merchant = campaignShopAt(sim.playerTf);
     menu = new MenuPanel(o.ui, { title: 'Paused', id: 'pause-menu', sound: id => o.audio.play(id), onBack: closeMenu, excludePadIndex: () => coop?.padIndex, tabs: [{ name: 'Pause', items: () => [
@@ -686,7 +705,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     if (e.code === 'KeyL') { e.preventDefault(); openPlayerProfile(); }
     if (e.code === 'F3') hud.debug = !hud.debug;
   };
-  const pauseForBackground = () => { pauseSpeech(); if (!stopped && !over && !paused) openPause(); };
+  const pauseForBackground = () => { if (!stopped && !saveBlocked) inventory.flushRewards(); pauseSpeech(); if (!stopped && !over && !paused) openPause(); };
   const onVisibilityChange = () => { if (document.hidden) pauseForBackground(); };
   const onWindowBlur = () => pauseForBackground();
   const onControllerDisconnect = () => { touchInput.clear(); if (mapper.activeDevice === 'pad') pauseForBackground(); };
@@ -695,18 +714,33 @@ async function runGame(o: ClientOptions, hero: HeroId) {
   window.addEventListener('barbelo-mobile-controller-disconnect', onControllerDisconnect);
   window.addEventListener('keydown', onKey);
 
+  let saveBlocked = false;
+  function recoverSave() {
+    if (saveBlocked || stopped) return;
+    saveBlocked = paused = true;
+    pauseSpeech(); devices.wantLock = false; devices.unlock();
+    mapHandle?.close(); mapHandle = null; mapOpen = false;
+    if (resultsTimer !== null) { clearTimeout(resultsTimer); resultsTimer = null; }
+    saveRecovery(o.ui, [...recipients.profilesById.values()],
+      () => sim.outcome ? bank(sim.outcome === 'extracted') : inventory.flushRewards(),
+      () => {
+        saveBlocked = false; menu = null; acc = 0; last = performance.now();
+        if (sim.outcome) { overScheduled = true; results(); }
+        else { closeMenu(); openPause(); }
+      }, panel => { menu = panel; }, id => o.audio.play(id));
+  }
   function teardown() {
-    if (stopped) return false;
+    if (stopped || saveBlocked) return false;
+    if (!sim.outcome) sim.finish('abandoned');
+    if (!bank(sim.outcome === 'extracted')) { recoverSave(); return false; }
     stopped = true;
     director.stop();
     stopSpeech();
     voices.dispose();
     voiceNotice?.dispose();
-    campaignSim?.saveCheckpoint();
     sprites.dispose(); stormModels?.dispose(); spellSprites.dispose(); fpsWeapon.dispose(); r.dispose();
     levelUpAnnouncement?.stop(); levelUpAnnouncement = null;
     for (const timer of curtainTimers) window.clearTimeout(timer); curtainTimers = [];
-    bank(false);
     if (resultsTimer !== null) { clearTimeout(resultsTimer); resultsTimer = null; }
     mapHandle?.close(); mapHandle = null; mapOpen = false;
     resultsHandle?.close(); resultsHandle = null;
@@ -753,7 +787,8 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     mapHandle?.close(); mapHandle = null; mapOpen = false; menu?.close(); menu = null;
     over = true; devices.wantLock = false; devices.unlock(); const s = sim.stats; const reason = sim.outcome ?? '';
     const summary: RunSummary = { reason, campaign: !!campaignSim, hero: campaignSim?.player.hero ?? hero, rounds: s.roundsSurvived, kills: s.kills, meleeKills: s.meleeKills, gunKills: s.gunKills, magicKills: s.magicKills, finishers: s.finishers, perfectParries: s.perfectParries, perfectKills:s.perfectKills, perfectBonusValor:s.perfectBonusValor, bestCombo: s.bestCombo, accuracy: s.shots ? Math.round(100 * s.shotsHit / s.shots) : 0, valor: s.valorEarned, dmgDealt: s.damageDealt, dmgTaken: s.damageTaken, tierTime: s.meterTimeInTier };
-    const b = bank(reason === 'extracted');
+    if (!bank(reason === 'extracted')) { recoverSave(); return; }
+    const b = banked;
     const levels = endProgression.report();
     if (!announcedLevels) { announcedLevels = true; levelUpAnnouncement = announceLevelUps(levels, id => o.audio.play(id)); }
     const exits = o.profile ? [
@@ -785,16 +820,22 @@ async function runGame(o: ClientOptions, hero: HeroId) {
   }
   function quitTo(next: () => void) {
     if (!over && o.profile && !o.training && !spriteFailure) { requestedExit = next; endRequestedRun(); return; }
-    const b = o.back; o.back = () => {}; quit(false); o.back = b; next();
+    if (teardown()) next();
   }
 
   let padPausePrev = false;
   let spriteFailure = false;
+  let preparedRound = -1;
 
   const frame = (now: number) => {
     raf = requestAnimationFrame(frame);
     if (!framePacer.shouldRender(now, opts.graphics.frameLimit)) return;
     const realDt = (now - last) / 1000; const frameDt = Math.min(0.1, realDt); last = now; fpsAcc += realDt; fpsN++; if (fpsAcc > 0.5) { hud.fps = fpsN / fpsAcc; fpsAcc = 0; fpsN = 0; }
+    // Current sample for diagnostics, no accumulated log or personal data.
+    const perf = g.__game?.perf, uploadsBefore = sprites.stats.textureUploads;
+    if (perf) { perf.frameMs = realDt * 1000; perf.ticks = perf.spawns = perf.stepMs = perf.drawMs = perf.uploads = 0; }
+    if (inventory.hasPendingRewards) recoverSave();
+    if (saveBlocked) return;
     const raw = devices.poll(coop?.padIndex);
     if (!paused && !over && !stopped && sim.phase !== 'over') syncStorySpeech();
     storySpeech.update(frameDt, paused || over || stopped); chatterSpeech.update(frameDt, paused || over || stopped);
@@ -813,7 +854,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
       // radials: while open the camera holds still and the look input steers the selection
       const wHeld = mapper.held('weaponRadial'), cHeld = mapper.held('companionRadial');
       if (wHeld && !wRadial.open) wRadial.begin(weaponSlices(sim.player));
-      if (cHeld && !cRadial.open && !wRadial.open) cRadial.begin(tower ? COMPANION_SLICES : COMPANION_SLICES.filter(o => o.id !== 'explore' && o.id !== 'doors'));
+      if (cHeld && !cRadial.open && !wRadial.open) cRadial.begin(companionSlices(tower ? 'horde' : 'campaign'));
       const stick = raw.touch?.lookStick?.axes ?? (raw.pad ? [raw.pad.axes[2] ?? 0, raw.pad.axes[3] ?? 0] as [number, number] : undefined);
       const radialOwnedLook = wRadial.open || cRadial.open;
       let radialPick = '', companionOrder = '';
@@ -890,29 +931,36 @@ async function runGame(o: ClientOptions, hero: HeroId) {
             if (coop && (!sim.impactPauseEnabled || (sim.world.get(coop.companion.e, 'actor')?.hitstop ?? 0) <= 0)) guestEdges.deliver(p2Cmd, commandTime);
           }
           if (campaignSim && storyConfirmPending) { cmd.interactPress = !sub.advancePage(); cmd.jump = false; storyConfirmPending = false; }
-          sim.step(DT, cmd, coop ? p2Cmd : undefined); clearCommandEdges(cmd); clearCommandEdges(p2Cmd);
-          if (sim.phase !== 'over') syncStorySpeech();
-          if (campaignSim && (campaignSim.storySceneIndex !== lastStoryScene || campaignSim.arena.campaignCell !== renderedCell)) { lastStoryScene = campaignSim.storySceneIndex; fadeToStoryScene(); }
-          acc -= DT;
-          for (const ev of sim.drain()) {
-            handleWorldFx(fx, ev, groundHeight);
-            hud.handle(ev, sim); director.handle(ev, sim);
-            if (!storySpeech.pending) { if (campaignSim) barks.handleEnemy(ev, sim); else barks.handle(ev, sim); }
-            codex.handle(ev);
-            const slot = 'companionSlot' in ev ? ev.companionSlot : undefined;
-            const receiver = slot !== undefined && slot >= 0 && coop?.slot === slot ? coop : null;
-            if (receiver) {
-              const feedback = receiver.feedback;
-              if (ev.t === 'recoil') { feedback.kick.pitch += ev.pitch; feedback.kick.yaw += ev.yaw; }
-              if (ev.t === 'shot') { feedback.trauma = Math.min(1, feedback.trauma + ev.trauma); feedback.punch = Math.max(feedback.punch, ev.trauma * .6); }
-              if (ev.t === 'hurt' || ev.t === 'parry') feedback.trauma = Math.min(1, feedback.trauma + (ev.t === 'hurt' ? .3 : .2));
+          inventory.combatTick(() => {
+            sim.step(DT, cmd, coop ? p2Cmd : undefined); clearCommandEdges(cmd); clearCommandEdges(p2Cmd);
+            if (sim.phase !== 'over') syncStorySpeech();
+            if (campaignSim && (campaignSim.storySceneIndex !== lastStoryScene || campaignSim.arena.campaignCell !== renderedCell)) { lastStoryScene = campaignSim.storySceneIndex; fadeToStoryScene(); }
+            acc -= DT;
+            for (const ev of sim.drain()) {
+              handleWorldFx(fx, ev, groundHeight);
+              hud.handle(ev, sim); director.handle(ev, sim);
+              if (!storySpeech.pending) { if (campaignSim) barks.handleEnemy(ev, sim); else barks.handle(ev, sim); }
+              if (perf && ev.t === 'spawn') perf.spawns++;
+              codex.handle(ev);
+              const slot = 'companionSlot' in ev ? ev.companionSlot : undefined;
+              const receiver = slot !== undefined && slot >= 0 && coop?.slot === slot ? coop : null;
+              if (receiver) {
+                const feedback = receiver.feedback;
+                if (ev.t === 'recoil') { feedback.kick.pitch += ev.pitch; feedback.kick.yaw += ev.yaw; }
+                if (ev.t === 'shot') { feedback.trauma = Math.min(1, feedback.trauma + ev.trauma); feedback.punch = Math.max(feedback.punch, ev.trauma * .6); }
+                if (ev.t === 'hurt' || ev.t === 'parry') feedback.trauma = Math.min(1, feedback.trauma + (ev.t === 'hurt' ? .3 : .2));
+              }
+              if ((slot === undefined || slot < 0 || receiver) && (ev.t === 'shot' || ev.t === 'hurt' || ev.t === 'parry')) {
+                devices.rumble(ev.t === 'hurt' ? .6 : .2, .4, ev.t === 'hurt' ? 180 : 70, opts.input.vibration, receiver?.padIndex, coop?.padIndex);
+              }
             }
-            if ((slot === undefined || slot < 0 || receiver) && (ev.t === 'shot' || ev.t === 'hurt' || ev.t === 'parry')) {
-              devices.rumble(ev.t === 'hurt' ? .6 : .2, .4, ev.t === 'hurt' ? 180 : 70, opts.input.vibration, receiver?.padIndex, coop?.padIndex);
-            }
-          }
+            saveDiscoveries();
+          });
+          if (inventory.hasPendingRewards) { recoverSave(); return; }
+          if (sim.outcome || paused) { acc = 0; break; }
         }
-        if (n > MAX_STEPS) acc = 0; g.__game && (g.__game.perf.sim = g.__game.perf.sim * 0.9 + (performance.now() - t0) * 0.1);
+        if (n > MAX_STEPS) acc = 0;
+        if (perf) { perf.ticks = Math.min(n, MAX_STEPS); perf.stepMs = performance.now() - t0; perf.sim = perf.sim * 0.9 + perf.stepMs * 0.1; }
       }
       if (campaign && sim.phase === 'intermission' && sim.round >= campaign.stages.length && !campaignFinished) { campaignFinished = true; sim.finish('extracted'); }
       if (sim.phase === 'over' && !overScheduled) { stopSpeech(); overScheduled = true; resultsTimer = window.setTimeout(() => { resultsTimer = null; if (stopped) return; menu?.close(); menu = null; results(); }, 1200); }
@@ -920,7 +968,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     updateFloorFx(fx, frameDt, floorHeight()); hud.update(frameDt, paused); director.update(frameDt, sim);
     if (!paused && !over && sim.phase !== 'over') barks.update(frameDt, campaignSim ? 1 : sim.playerActor.hp / sim.playerActor.maxHp);
     if (!barks.current) chatterSpeech.clear();
-      const zid = (sim.arena.zones ?? ZONES)[sim.arena.grid.zoneAt(sim.playerTf.x, sim.playerTf.z)]?.id ?? ''; if (zid !== lastZone) { lastZone = zid; codex.enterZone(zid); }
+      const zid = (sim.arena.zones ?? ZONES)[sim.arena.grid.zoneAt(sim.playerTf.x, sim.playerTf.z)]?.id ?? ''; if (zid !== lastZone) { lastZone = zid; codex.enterZone(zid); saveDiscoveries(); }
     const firstAmbient = fx.parts.length;
     fx.ambient(frameDt, sim.playerTf.x, sim.playerTf.y, sim.playerTf.z, zid, !campaign);
     for (let i = firstAmbient; i < fx.parts.length; i++) fx.parts[i].y += floorHeight();
@@ -939,7 +987,23 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     }
     else { const b = barks.current; if (b) sub.show(SPEAKER_NAMES[b.speaker] ?? b.speaker, b.line.text, b.voicePending ? Math.min(1, b.t * 6) : Math.min(1, b.t * 6, (b.dur - b.t) * 4)); else sub.hide(); }
     const t1 = performance.now();
-    if (!spriteFailure) try { render(acc / DT, frameDt, realDt * 1000); }
+    if (!spriteFailure) try {
+      render(acc / DT, frameDt, realDt * 1000);
+      if (tower && !paused && !over && sim.phase === 'intermission' && sim.phaseT > .5) {
+        if (preparedRound !== sim.round) {
+          preparedRound = sim.round;
+          const upcoming = compositionFor(sim.round + 1).map(([id]) => {
+            const role = ENEMIES[id].role;
+            return {id, attack: role === 'ranged' ? 'ranged' : role === 'caster' ? 'cast' : 'attack'};
+          });
+          sprites.planUpcoming(upcoming);
+        }
+        if (performance.now() - now < 7) sprites.prepareNextSheet();
+      } else if (preparedRound !== -1 && sim.phase !== 'intermission') {
+        sprites.cancelUpcoming();
+        preparedRound = -1;
+      }
+    }
     catch (error) {
       spriteFailure = paused = true; pauseSpeech(); devices.unlock(); console.error(error);
       sprites.errors.push(String(error)); loading.setAttribute('role', 'alert');
@@ -947,11 +1011,15 @@ async function runGame(o: ClientOptions, hero: HeroId) {
       const back = document.createElement('button'); back.textContent = 'Return to menu';
       back.onclick = () => { loading.remove(); quit(false); }; loading.appendChild(back); o.ui.appendChild(loading);
     }
-    if (g.__game) g.__game.perf.render = g.__game.perf.render * 0.9 + (performance.now() - t1) * 0.1;
+    if (perf) {
+      perf.drawMs = performance.now() - t1;
+      perf.uploads = sprites.stats.textureUploads - uploadsBefore;
+      perf.render = perf.render * 0.9 + perf.drawMs * 0.1;
+    }
   };
 
   function render(alpha: number, dt: number, frameGapMs = 0) {
-    const enemiesPresent = sim.aliveEnemies().length > 0;
+    const enemiesPresent = sim.world.query('enemy').some(e => !sim.world.get(e, 'actor')!.dead);
     if (!paused && !over) r.updateCombatResolution(frameGapMs, enemiesPresent);
     r.resize(); r.time += dt; const t = sim.playerTf; const p = sim.player; const lerp = (a: number, b: number) => a + (b - a) * alpha;
     const vision = campaignSim?.vision;
@@ -1197,6 +1265,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
     }
     const merchant = !paused && !over && campaignShopAt(sim.playerTf);
     hud.merchantHint = merchant ? `${merchant.name} · ${mapper.activeDevice === 'kbm' ? 'I to trade' : `${glyphFor('pause')} → Trade`}` : '';
+    const hudStart = performance.now();
     hud.draw(sim, cam.vp, cmd, paused || over ? 0 : dt, !paused && !over && p2Cmd.aim, coop ? p2Cmd : undefined);
     if (tower && !paused && !over && !android) {
       const bounds = hud.cv.getBoundingClientRect();
@@ -1218,6 +1287,7 @@ async function runGame(o: ClientOptions, hero: HeroId) {
       if (!cmd.aim) drawWalls(cam,0,coop?hud.cv.width/2:hud.cv.width,t);
       if(coop && coopTf && !p2Cmd.aim)drawWalls(coop.cam,hud.cv.width/2,hud.cv.width/2,coopTf,coop.companion.nativeCaster);
     }
+    if (g.__game) g.__game.perf.hud = performance.now() - hudStart;
   }
   raf = requestAnimationFrame(frame);
 }

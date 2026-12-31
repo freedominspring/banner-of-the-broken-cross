@@ -158,12 +158,33 @@ export class VoiceEngine {
     catch (error) { voice?.fail(error instanceof Error ? error.message : 'Voice spatial audio failed'); }
   }
   clearCache(): void { this.cache.clear(); this.cacheBytes = 0; }
-  dispose(): void { this.disposed = true; this.stopAll(); this.clearCache(); this.manifest = null; }
+  private warming?: { controller: AbortController; task: Promise<VoiceManifest> };
+  /** Load the local index during scene preparation. Never unlock, decode or
+   * play audio on behalf of the player. Playback can retry a failed prefetch. */
+  async warmManifest(): Promise<boolean> {
+    if (this.disposed) return false;
+    if (this.manifest) return true;
+    if (!this.warming) {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), Math.min(2500, this.loadTimeoutMs));
+      const task = this.loadManifest(controller.signal).finally(() => {
+        clearTimeout(timeout);
+        if (this.warming?.controller === controller) this.warming = undefined;
+      });
+      this.warming = { controller, task };
+    }
+    try { await this.warming.task; return !this.disposed; }
+    catch { return false; }
+  }
+  dispose(): void { this.disposed = true; this.warming?.controller.abort(); this.stopAll(); this.clearCache(); this.manifest = null; }
 
   private async prepare(voice: RecordedVoice, output: { context: AudioContext; output: AudioNode }): Promise<void> {
     const signal = voice.abort.signal;
     const timeout = setTimeout(() => voice.fail('Voice loading timed out'), this.loadTimeoutMs);
     try {
+      if (this.warming) {
+        try { await abortable(this.warming.task, signal); } catch { checkAbort(signal); }
+      }
       const manifest = await this.loadManifest(signal);
       checkAbort(signal);
       const line = Object.hasOwn(manifest.lines, voice.key) ? manifest.lines[voice.key] : undefined;

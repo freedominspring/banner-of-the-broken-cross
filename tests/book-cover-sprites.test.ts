@@ -561,14 +561,44 @@ describe('book-cover refresh changes presentation only', () => {
       + readFileSync('assets/audio/voices/CREDITS-VOICE.md', 'utf8') + '\n';
     expect(readFileSync(noticesPath, 'utf8').replace(generatedVoiceCredit, '').replace(/\r\n/g, '\n'))
       .toBe(originalBytes(noticesPath).toString('utf8').replace(/\r\n/g, '\n'));
-    const additivePaths = new Set([licensePath, noticesPath]);
+    // The public release removed one 141-byte PNG text chunk from exactly
+    // these images. Prove every other byte still matches the fixed baseline.
+    const cleaned = ['art/characters/roster-preview.png',
+      ...['amara', 'aseel', 'bard', 'christian', 'edmund', 'kayfa', 'natalie', 'stone', 'walter', 'wayward']
+        .map(id => 'assets/models/portraits/' + id + '.png')];
+    for (const image of cleaned) {
+      const before = originalBytes(image);
+      const offset = 141;
+      expect(before.readUInt32BE(offset) + 12).toBe(141);
+      expect(before.toString('ascii', offset + 4, offset + 8)).toBe('tEXt');
+      const after = Buffer.concat([before.subarray(0, offset), before.subarray(offset + 141)]);
+      expect(readFileSync(image).equals(after), image).toBe(true);
+      const record = current.files.find((file: any) => file.path === image);
+      expect(record.bytes).toBe(after.length);
+      expect(record.sha256).toBe(createHash('sha256').update(after).digest('hex'));
+    }
+    // The historical catalogue hashed CRLF checkouts. The archive now
+    // records the exact LF blobs from Git, with checkout format pinned.
+    const manifestFiles = ['art', 'runtime'].map(key => {
+      const ref = current.manifests[key], old = original.manifests[key];
+      const lf = readFileSync(ref.path, 'utf8');
+      expect(lf).toBe(originalBytes(old.path).toString('utf8').replace(/\r\n/g, '\n'));
+      const crlf = lf.replace(/\n/g, '\r\n');
+      expect(old).toEqual({ path: ref.path, bytes: Buffer.byteLength(crlf),
+        sha256: createHash('sha256').update(crlf).digest('hex') });
+      expect(ref).toEqual({ path: old.path, bytes: Buffer.byteLength(lf),
+        sha256: createHash('sha256').update(lf).digest('hex') });
+      return ref.path;
+    });
+    const reviewedPaths = new Set([licensePath, noticesPath, ...cleaned, ...manifestFiles]);
     const originalFile = (file: any) => original.files.find((item: any) => item.path === file.path);
     expect({
       ...current,
+      manifests: { ...current.manifests, art: original.manifests.art, runtime: original.manifests.runtime },
       counts: { ...current.counts, bytes: current.counts.bytes - current.files
-        .filter((file: any) => additivePaths.has(file.path))
+        .filter((file: any) => reviewedPaths.has(file.path))
         .reduce((difference: number, file: any) => difference + file.bytes - originalFile(file).bytes, 0) },
-      files: current.files.map((file: any) => additivePaths.has(file.path)
+      files: current.files.map((file: any) => reviewedPaths.has(file.path)
         ? { ...file, bytes: originalFile(file).bytes, sha256: originalFile(file).sha256 } : file),
     }).toEqual(original);
     expect(current.files).toHaveLength(211);

@@ -33,7 +33,10 @@ export interface StoryInventory {
   initialSilver: Record<string, number>;
 }
 export interface HordeCarry { runId: string; capacity: number; items: Item[]; started: boolean }
-export interface CarryReceipt { hero: HeroId; items: string[]; banked?: Banked }
+// Actual ranked scores remain in profile.leaderboards. A historical receipt
+// does not also need to embed the full entry plus four views of the rankings.
+export type PaidRun = Omit<Banked, 'leaderboard'> & Partial<Pick<Banked, 'leaderboard'>>;
+export interface CarryReceipt { hero: HeroId; items: string[]; banked?: PaidRun }
 export interface ModeInventories {
   schema: 1; campaign: Record<HeroId, StoryInventory>;
   /** Unowned old campaign gear is held once until a compatible hero claims it. */
@@ -67,6 +70,22 @@ const validHero = (hero: unknown): hero is HeroId => HERO_IDS.includes(hero as H
 const receiptKey = (hero: HeroId, runId: string) => `${hero}:${runId}`;
 const receiptFor = (data: ModeInventories, hero: HeroId, runId: string) => data.receipts[receiptKey(hero, runId)] ?? (data.receipts[runId]?.hero === hero ? data.receipts[runId] : undefined);
 export function hordeRunReceipt(p: Profile, hero: HeroId, runId: string): CarryReceipt | undefined { return receiptFor(modeInventories(p), hero, runId); }
+
+/** Preserve every run key, transfer UID and paid summary for replay safety.
+ * Beyond the latest debriefs, a second copy of every weapon and commission
+ * serves no purpose. Actual possessions live in the bank and carry records. */
+export function compactHordeReceipts(data: ModeInventories) {
+  const receipts = Object.values(data.receipts);
+  let recent = 0;
+  for (let i = receipts.length - 1; i >= 0; i--) {
+    const receipt = receipts[i], banked = receipt.banked;
+    if (!banked || ++recent <= 16) continue;
+    if (banked.leaderboard || banked.items?.length || banked.commissions?.length || banked.extractionReward) {
+      const { commissions, extractionReward, leaderboard, ...summary } = banked;
+      receipt.banked = { ...summary, items: [] };
+    }
+  }
+}
 
 /** Additive schema marker: application/SAVE_VERSION and source keys stay fixed.
  * User-selected migration policy: all old hero Silver stays in Horde/Archive,
@@ -112,6 +131,7 @@ export function migrateModeInventories(p: Profile, raw: any) {
     }
   }
   for (const [id, receipt] of Object.entries(raw?.receipts ?? {}) as [string, any][]) if (validHero(receipt?.hero) && Array.isArray(receipt.items)) data.receipts[id.startsWith(`${receipt.hero}:`) ? id : receiptKey(receipt.hero, id)] = { hero: receipt.hero, items: receipt.items.filter((uid: unknown) => typeof uid === 'string'), ...(receipt.banked && typeof receipt.banked === 'object' ? { banked: receipt.banked } : {}) };
+  compactHordeReceipts(data);
   p.inventory = data;
   p.stash = items(p.stash);
   p.equipped = Object.fromEntries(HERO_IDS.map(h => [h, equipment(p.equipped[h])])) as Profile['equipped'];

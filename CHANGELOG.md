@@ -1,5 +1,16 @@
 # Banner of the Broken Cross — Release History
 
+## [0.33.14] - 2026-12-30
+
+- Windows and Android prepare opening Horde routes, likely enemy textures and the voice index during loading. Prepare small enemy sheets between waves when a frame has time to spare. Reuse sprite layers, spatial buckets and pursuit routes while barricades remain closed, and reduce repeated HUD and weapon checks.
+- Fix a pathfinding stall caused by rounding the same route cost differently during comparison and storage. Reuse the field while the player stays in one cell and rebuild when doors, stairs or barricades change. Skip redundant checks for enemies already in striking range.
+- Keep Continue available after legacy demo endings and grant permanent chapter Gold only on full extraction. Restore player commands and floor state after an interrupted split-screen step. Limit the campaign companion wheel to its five supported orders.
+- Batch combat rewards once per affected profile each tick. Keep permanent payout protection while compacting older run details. Save campaign completion, checkpoint removal and rewards together.
+- Keep progress available for retry or export when saving fails. Export a complete profile to text and review a file before importing. Keep the Codex personal to each profile and leave training discoveries out of saves.
+- Load required artwork before consuming belt supplies or contracts. Fix intercepted arrows dealing damage, late hits after the Ash Witch falls, and cancelled reinforcements returning after a reload.
+- Refresh both players’ controls after a reset and restore the previous sprite resolution if a change fails. Native Windows scrolling follows the mouse at display scale.
+- Add a public contributor guide, a focused test command for clean clones and platform build notes. Development and test servers leave production model output alone.
+
 ## [0.33.13] - 2026-12-30
 
 - Prepare Windows and Android for public distribution. Remove private metadata from portraits and voice records while preserving the artwork and all 816 voice lines.

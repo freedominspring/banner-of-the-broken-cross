@@ -3,7 +3,7 @@ import { describe, it, expect } from 'vitest';
 import { Sim } from '../src/game/sim';
 import { emptyCommand, type PlayerCommand } from '../src/game/types';
 import { compActor, compTf, hitCompanion, orderCompanions, noteDuoHit, rewardMul, enemyCountMul, companionSlots, COMPANION_ORDERS, DOWN_TIME, enemyTarget, joinCoopCompanion, removeCompanion } from '../src/game/companions';
-import { COMPANION_SLICES } from '../src/game/ui/radial';
+import { companionSlices } from '../src/game/ui/radial';
 import { newProfile } from '../src/game/meta/save';
 import { companionSpecs, simOptionsFor } from '../src/game/meta/loadout';
 import { bankRun } from '../src/game/meta/rewards';
@@ -116,8 +116,19 @@ describe('companions: fighting', () => {
 });
 
 describe('companions: orders', () => {
-  it('the radial offers exactly the five §7 commands', () => {
-    expect(COMPANION_SLICES.map(x => x.label)).toEqual(['Follow', 'Hold Position', 'Focus Target', 'Defend Barricade', 'Regroup']);
+  it('offers exactly five campaign commands and two additional tower commands in Horde', () => {
+    const common = [
+      { id: 'follow', label: 'Follow', enabled: true },
+      { id: 'hold', label: 'Hold Position', enabled: true },
+      { id: 'focus', label: 'Focus Target', enabled: true },
+      { id: 'barricade', label: 'Defend Barricade', enabled: true },
+      { id: 'regroup', label: 'Regroup', enabled: true },
+    ];
+    expect(companionSlices('campaign')).toEqual(common);
+    expect(companionSlices('horde')).toEqual([...common,
+      { id: 'explore', label: 'Explore', enabled: true },
+      { id: 'doors', label: 'Toggle Door Buying', enabled: true },
+    ]);
     expect(COMPANION_ORDERS.map(order => order.id)).toEqual(['follow','hold','focus','barricade','regroup','explore','doors']);
   });
   it('Hold Position keeps the companion put while the player walks off; Regroup brings them back', () => {

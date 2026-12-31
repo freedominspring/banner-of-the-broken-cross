@@ -99,7 +99,13 @@ export class Grid {
 export class FlowField {
   dist: Float32Array; private heap: Int32Array; private hs = 0; private grid: Grid;
   goalCell = -1;
-  constructor(grid: Grid) { this.grid = grid; this.dist = new Float32Array(grid.w * grid.h); this.heap = new Int32Array(grid.w * grid.h * 8); }
+  constructor(grid: Grid) {
+    this.grid = grid;
+    this.dist = new Float32Array(grid.w * grid.h);
+    // Only the current frontier is queued. Keep its high-water capacity for
+    // subsequent builds instead of reserving eight entries for every cell.
+    this.heap = new Int32Array(Math.min(2048, this.dist.length));
+  }
   build(gx: number, gz: number, maxCost = 400) {
     const g = this.grid; const dist = this.dist; dist.fill(Infinity);
     const start = g.cellAt(gx, gz); this.goalCell = start; if (start < 0) return;
@@ -113,7 +119,10 @@ export class FlowField {
         if (nx < 0 || nz < 0 || nx >= W || nz >= g.h) continue;
         const ni = nz * W + nx; const c = g.navCost[ni]; if (c <= 0) continue;
         if (ox !== 0 && oz !== 0) { if (g.navCost[z * W + nx] <= 0 || g.navCost[nz * W + x] <= 0) continue; }
-        const nd = d + (ox !== 0 && oz !== 0 ? 1.4142 : 1) * c;
+        // Compare at the precision we store. If Float32 rounded a cost up,
+        // equal routes otherwise enqueue that cell again, multiplying work
+        // across wide rooms even though the stored distance never improves.
+        const nd = Math.fround(d + (ox !== 0 && oz !== 0 ? 1.4142 : 1) * c);
         if (nd < dist[ni]) { dist[ni] = nd; this.push(ni); }
       }
     }
@@ -136,6 +145,11 @@ export class FlowField {
   }
   distAt(x: number, z: number) { const i = this.grid.cellAt(x, z); return i < 0 ? Infinity : this.dist[i]; }
   private push(i: number) {
+    if (this.hs === this.heap.length) {
+      const grown = new Int32Array(Math.max(1, this.hs * 2));
+      grown.set(this.heap);
+      this.heap = grown;
+    }
     const h = this.heap, d = this.dist; let n = this.hs++; h[n] = i;
     while (n > 0) { const p = (n - 1) >> 1; if (d[h[p]] <= d[h[n]]) break; const t = h[p]; h[p] = h[n]; h[n] = t; n = p; }
   }
@@ -150,9 +164,19 @@ const DX = [1, -1, 0, 0, 1, 1, -1, -1], DZ = [0, 0, 1, -1, 1, -1, 1, -1];
 /** spatial hash for dynamic actors (2m cells) */
 export class SpatialHash {
   private cells = new Map<number, number[]>(); constructor(public size = 2) {}
-  clear() { for (const v of this.cells.values()) v.length = 0; }
+  private occupied: number[][] = [];
+  clear() {
+    for (const bucket of this.occupied) bucket.length = 0;
+    this.occupied.length = 0;
+  }
   private key(cx: number, cz: number) { return ((cx + 1000) << 12) ^ (cz + 1000); }
-  insert(id: number, x: number, z: number) { const k = this.key(Math.floor(x / this.size), Math.floor(z / this.size)); let c = this.cells.get(k); if (!c) this.cells.set(k, (c = [])); c.push(id); }
+  insert(id: number, x: number, z: number) {
+    const k = this.key(Math.floor(x / this.size), Math.floor(z / this.size));
+    let c = this.cells.get(k);
+    if (!c) this.cells.set(k, (c = []));
+    if (!c.length) this.occupied.push(c);
+    c.push(id);
+  }
   query(x: number, z: number, r: number, out: number[]) {
     out.length = 0; const s = this.size; const a = Math.floor((x - r) / s), b = Math.floor((x + r) / s), c = Math.floor((z - r) / s), d = Math.floor((z + r) / s);
     for (let cz = c; cz <= d; cz++) for (let cx = a; cx <= b; cx++) { const l = this.cells.get(this.key(cx, cz)); if (l) for (const id of l) out.push(id); }

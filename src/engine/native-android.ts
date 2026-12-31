@@ -2,6 +2,7 @@ import { installAndroidStorage, type AndroidStorageBridge } from './android-stor
 export interface AndroidBridge extends Partial<AndroidStorageBridge> {
   ready(): void; information(): string; rumble(index: number, strong: number, weak: number, milliseconds: number): void;
   /** Native reports success synchronously; undefined supports older bridges/test fixtures. */
+  saveProfileText?(text: string): boolean;
   copyText(text: string): boolean | void; requestExit(): void;
 }
 export interface AndroidPadPacket { index: number; id: string; connected: boolean; buttons?: readonly number[]; axes?: readonly number[] }
@@ -51,7 +52,10 @@ export function initializeNativeAndroid(): (() => void) | undefined {
   (window as any).__BARBELO_ANDROID_EVENT__ = (raw: unknown) => {
     if (!raw || typeof raw !== 'object') return;
     const message = raw as { type?: string; pads?: unknown; paused?: boolean; insets?: unknown };
-    if (message.type === 'pads') {
+    if (message.type === 'profileExport') {
+      const status = (message as { status?: unknown }).status;
+      window.dispatchEvent(new CustomEvent('barbelo-profile-export', { detail: status === 'saved' || status === 'cancelled' ? status : 'failed' }));
+    } else if (message.type === 'pads') {
       const previous = pads, next: (Gamepad | null)[] = Array(4).fill(null);
       for (const rawPacket of Array.isArray(message.pads) ? message.pads : []) {
         const packet = normalizeAndroidPadPacket(rawPacket); if (!packet?.connected || next[packet.index]) continue;

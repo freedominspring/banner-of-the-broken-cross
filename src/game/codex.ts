@@ -14,6 +14,13 @@ export const codexTitle = (id: string) => id.replace(/^codex_(enemy|boss|locatio
 export const codexCategory = (id: string) => (id.match(/^codex_(enemy|boss|location|feature|door)_/)?.[1] ?? 'other');
 const KEY = 'barbelo.codex.v1';
 export class CodexBook {
+  /** The historical device-wide notebook belongs to anonymous play. Personal
+   * records already banked into a save remain there. Never guess their owner. */
+  static forProfile(profile?: { codex: string[] }, practice = false) {
+    const book = new CodexBook(profile || practice ? null : undefined);
+    for (const id of profile?.codex ?? []) book.unlocked.add(id);
+    return book;
+  }
   unlocked = new Set<string>(); fresh: string[] = [];
   constructor(private store: Pick<Storage, 'getItem' | 'setItem'> | null = typeof localStorage !== 'undefined' ? localStorage : null) { try { for (const id of JSON.parse(store?.getItem(KEY) ?? '[]')) this.unlocked.add(id); } catch { /* */ } }
   unlock(id: string) { if (!CODEX.some(e => e.id === id) || this.unlocked.has(id)) return false; this.unlocked.add(id); this.fresh.push(id); try { this.store?.setItem(KEY, JSON.stringify([...this.unlocked])); } catch { /* */ } return true; }

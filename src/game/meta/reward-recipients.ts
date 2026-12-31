@@ -49,7 +49,9 @@ export class RewardRecipients {
     if (!recipient) return;
     const campaign = this.options.campaign;
     if (!creditCharacterSilver(recipient, earnedHero, amount, campaign ? 'campaign' : 'horde')) return;
-    if (profileId && campaign) this.campaignRewards(recipient).award(
+    // CampaignSim already awards the host, including hits carrying its explicit
+    // profile ID. Only a guest needs a second ledger for that guest's XP.
+    if (profileId && campaign && recipient !== this.options.profile) this.campaignRewards(recipient).award(
       `mission-${campaign.missionId}:p2-kill:${campaign.killIndex()}`, earnedHero, 'Enemy defeated', 4, false);
     this.save(recipient);
     this.options.onSilverCredited?.(recipient, earnedHero, amount);

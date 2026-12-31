@@ -64,7 +64,11 @@ export class GameplayInventory {
   primaryBanked: Banked | CampaignBanked | null = null;
   private sim?: Sim;
   private finished = false;
-  private save: (profile: Profile) => void;
+  private readonly persist: (profile: Profile) => void;
+  private readonly dirty = new Map<Profile, (() => void)[]>();
+  private inTick = false;
+  private lastSaveError?: unknown;
+  private publishSettlement?: () => void;
   private campaign?: GameplayInventoryOptions['campaign'];
   private initialHero: HeroId;
   private weaponPlayers = new Map<Player, Participant>();
@@ -74,7 +78,7 @@ export class GameplayInventory {
   constructor(options: GameplayInventoryOptions) {
     this.training = !!options.training; this.initialHero = options.hero;
     this.profile = this.training && options.profile ? structuredClone(options.profile) : options.profile;
-    this.save = this.training ? () => {} : options.save ?? saveProfile;
+    this.persist = this.training ? () => {} : options.save ?? saveProfile;
     this.campaign = options.campaign;
     if (!this.training && !this.campaign) this.hordeReceipt = new HordeRunReceipt();
     if (this.profile) {
@@ -85,7 +89,7 @@ export class GameplayInventory {
       else endCampaignSession(this.profile);
     }
     this.runId = options.runId ?? (!this.campaign ? this.profile?.inventory.horde[options.hero]?.runId : undefined) ?? `match-${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-    this.recipients = new RewardRecipients({ profile: this.profile, training: this.training, save: this.save,
+    this.recipients = new RewardRecipients({ profile: this.profile, training: this.training, save: profile => this.saveReward(profile),
       onSilverCredited: (profile, hero, silver) => this.noteHordeIncome(profile, hero, { silver }),
       campaign: this.campaign ? { missionId: this.campaign.mission, killIndex: () => this.sim?.stats.kills ?? 0, point: () => this.storyPoint() } : undefined });
     if (this.profile) {
@@ -101,11 +105,61 @@ export class GameplayInventory {
     const role = profile === this.profile && hero === this.initialHero ? 'P1' : human ? 'P2' : 'Companion';
     return { profileId: profile.profileId, hero, role };
   }
-  /** Record income only after the actual wallet transaction was saved. */
+  /** All income is applied to the live profile exactly once. A failed storage
+   * write keeps the latest profile dirty. Retrying never reruns combat. */
+  get hasPendingRewards() { return this.dirty.size > 0; }
+  private markDirty(profile: Profile) {
+    if (!this.training && !this.dirty.has(profile)) this.dirty.set(profile, []);
+  }
+  saveReward(profile: Profile) {
+    if (this.training || this.finished) return;
+    this.markDirty(profile);
+    if (!this.inTick) this.flushRewards();
+  }
+  combatTick(step: () => void) {
+    if (this.inTick) { step(); return; }
+    this.inTick = true;
+    try { step(); }
+    finally {
+      this.inTick = false;
+      // Settlement already made its own synchronous attempt. Leave a failed
+      // result pending for the recovery UI rather than retrying every frame.
+      if (!this.finished && this.hasPendingRewards && !this.lastSaveError) this.flushRewards();
+    }
+  }
+  private acknowledge(profile: Profile) {
+    const actions = this.dirty.get(profile);
+    this.dirty.delete(profile);
+    if (!this.hasPendingRewards) this.lastSaveError = undefined;
+    if (actions) for (const action of actions) action();
+  }
+  /** Purchases and other reversible transactions retain synchronous errors so
+   * the caller can refund them. A successful write includes any prior income. */
+  private save(profile: Profile) {
+    this.persist(profile);
+    this.acknowledge(profile);
+  }
+  flushRewards(): boolean {
+    for (const profile of this.dirty.keys()) {
+      try { this.persist(profile); }
+      catch (error) { this.lastSaveError = error; continue; }
+      this.acknowledge(profile);
+    }
+    if (this.hasPendingRewards) return false;
+    const publish = this.publishSettlement;
+    this.publishSettlement = undefined;
+    publish?.();
+    return true;
+  }
+  /** Capture the original wave even if storage only succeeds on a later retry. */
   noteHordeIncome(profile: Profile, hero: HeroId, amounts: Partial<HordeReceiptCurrencies>) {
     if (!this.hordeReceipt || !this.sim || this.finished) return;
     const participant = this.participants.get(this.key(profile, hero));
-    if (participant?.profile === profile) this.hordeReceipt.earn(this.sim.round, this.receiptOwner(participant), amounts);
+    if (participant?.profile !== profile) return;
+    const round = this.sim.round, owner = this.receiptOwner(participant), receipt = this.hordeReceipt;
+    const pending = this.dirty.get(profile);
+    if (pending) pending.push(() => receipt.earn(round, owner, amounts));
+    else receipt.earn(round, owner, amounts);
   }
   private activeCarry(participant: Participant) {
     const { profile, hero, session } = participant, carry = profile.inventory.horde[hero];
@@ -124,7 +178,7 @@ export class GameplayInventory {
     const participant: Participant = { profile, hero, session, human, kills: 0, enemySilver: 0, savedValorEarned: 0,
       combat: { meleeKills: 0, gunKills: 0, magicKills: 0, finishers: 0, perfectParries: 0, revealedKills: 0, backstabs: 0, blueChains: 0 },
       credited: { rounds: 0, bonusXp: 0, contracts: 0 } };
-    this.participants.set(key, participant); this.save(profile); return participant;
+    this.participants.set(key, participant); this.saveReward(profile); return participant;
   }
   registerPlayer(profile: Profile, hero: HeroId): Profile {
     if (!this.campaign && !this.training && !this.noHordeFirearms && hordeFirearmRule(profile) === 'disabled') {
@@ -164,8 +218,12 @@ export class GameplayInventory {
       if (!participant.campaignGuestActive) return;
       endCampaignSession(profile);
       participant.campaignGuestActive = false;
-      this.save(profile);
-    } else this.closeHordeParticipation(participant);
+      this.saveReward(profile);
+    } else {
+      this.syncWeapons(profile);
+      this.closeHordeParticipation(participant);
+      this.saveReward(profile);
+    }
   }
   storyPoint(): StoryPoint {
     const sim = this.sim as CampaignSim | undefined;
@@ -232,14 +290,23 @@ export class GameplayInventory {
       };
       sim.resolveFullLoot = (item, owner, action) => this.resolveFullLoot(item, owner, action);
     }
-    sim.onInventoryPickup = this.receive;
+    sim.onInventoryPickup = (item, owner, source) => this.receive(item, owner, source !== 'purchase');
     sim.onWeaponPickup = this.receiveWeapon;
     sim.canReceiveWeapon = player => {
       if (this.campaign || this.training) return true;
       const participant = this.weaponPlayers.get(player);
       return !!participant?.session && pickupGuard(participant.profile, participant.hero, undefined, participant.session);
     };
-    sim.onWeaponStateChanged = () => { this.syncWeapons(); for (const p of new Set([...this.weaponPlayers.values()].map(x => x.profile))) this.save(p); };
+    sim.onWeaponStateChanged = player => {
+      if (this.finished) return;
+      if (player) {
+        const owner = this.weaponPlayers.get(player);
+        if (owner) { this.syncWeapons(owner.profile); this.saveReward(owner.profile); }
+        return;
+      }
+      this.syncWeapons();
+      for (const p of new Set([...this.weaponPlayers.values()].map(x => x.profile))) this.saveReward(p);
+    };
     if (sim.personalValor) (sim as HordeTowerSim).onFirearmUpgrade = (player, spoil) => {
       const participant = this.weaponPlayers.get(player), owner = sim.ownerForPlayer(player);
       if (!participant || participant.hero !== owner.hero || participant.profile.profileId !== owner.profileId) return false;
@@ -251,7 +318,7 @@ export class GameplayInventory {
       try { this.save(participant.profile); return true; }
       catch { item.weapon = previous; return false; }
     };
-    sim.onRunEnd = reason => { this.finish(reason === 'extracted'); };
+    sim.onRunEnd = reason => { this.finishSafely(reason === 'extracted'); };
     // Horde floor bonus drops still call the compatible legacy recipient hook.
     sim.onLootDrop = (item, slot, profileId) => { sim.receiveInventoryLoot(item, { hero: item.owner ?? item.hero ?? sim.player.hero, companion: slot, profileId }); return true; };
     if (this.campaign && this.profile) this.syncCampaign();
@@ -449,7 +516,7 @@ export class GameplayInventory {
     });
   }
 
-  receive = (item: Item, owner: RewardOwner): InventoryPickupResult => {
+  receive = (item: Item, owner: RewardOwner, reward = false): InventoryPickupResult => {
     if (this.training || this.finished) return 'ignored';
     const profile = owner.profileId ? this.recipients.profilesById.get(owner.profileId) : this.profile;
     if (!profile) return 'ignored';
@@ -458,11 +525,12 @@ export class GameplayInventory {
     if (this.campaign) {
       const point = this.storyPoint(), result = receiveCampaignItem(profile, owner.hero, item, point);
       if (result !== 'accepted') return result;
-      checkpointCampaignInventory(profile, owner.hero, point); this.save(profile); return 'accepted';
+      checkpointCampaignInventory(profile, owner.hero, point); this.saveReward(profile); return 'accepted';
     }
     if (!pickupGuard(profile, owner.hero, item, participant.session)) return 'full';
     const oldOwner = item.owner;
     if (!acceptHordePickup(profile, owner.hero, item, participant.session)) return 'ignored';
+    if (reward) { this.saveReward(profile); return 'accepted'; }
     try { this.save(profile); }
     catch (error) { const at = participant.session!.items.findIndex(it => it.uid === item.uid); if (at >= 0) participant.session!.items.splice(at, 1); item.owner = oldOwner; throw error; }
     return 'accepted';
@@ -470,7 +538,13 @@ export class GameplayInventory {
   /** The floor adapter owns its transaction; committed delivery is saved once. */
   get floorPurchaseHooks() {
     const primary = this.profile && this.participants.get(this.key(this.profile, this.initialHero));
-    return primary?.session ? createHordeFloorPurchaseHooks(primary.profile, primary.session, profile => { this.syncWeapons(profile); this.save(profile); }) : undefined;
+    return primary?.session ? createHordeFloorPurchaseHooks(primary.profile, primary.session, profile => {
+      this.syncWeapons(profile);
+      // This hook runs after non-refundable delivery. Keep the item dirty if
+      // storage fails, and let the existing purchase prompt show its warning.
+      this.markDirty(profile);
+      this.save(profile);
+    }) : undefined;
   }
   syncCampaign(profile = this.profile, hero?: HeroId) {
     if (!this.campaign || !profile) return;
@@ -522,19 +596,34 @@ export class GameplayInventory {
     this.equipmentViews.set(profile, { key, sources, profile: visual });
     return visual;
   }
+  /** Existing non-UI callers receive a storage error, while the game can keep
+   * its recovery controls open and repeat just the unacknowledged saves. */
   finish(extracted: boolean, codex: string[] = []): Banked | CampaignBanked | null {
-    if (this.finished || this.training || !this.sim) return this.primaryBanked;
+    if (!this.finishSafely(extracted, codex)) throw this.lastSaveError;
+    return this.primaryBanked;
+  }
+  finishSafely(extracted: boolean, codex: string[] = []): boolean {
+    if (this.finished) return this.flushRewards();
+    if (this.training || !this.sim) return true;
     const sim = this.sim, s = sim.stats;
+    let banked: Banked | CampaignBanked | null = null;
+    const drafts = new Map<Participant, HordeSettlementDraft>();
     this.syncWeapons();
     if (this.campaign) {
       const campaign = sim as CampaignSim;
-      if (this.profile) { this.syncCampaign(); this.primaryBanked = campaign.rewards.finish(sim.player.hero, campaign.completed, sim.pack, sim.salvaged); endCampaignSession(this.profile); this.save(this.profile); }
+      if (this.profile) {
+        this.syncCampaign();
+        banked = campaign.rewards.finish(sim.player.hero, campaign.completed, sim.pack, sim.salvaged, extracted);
+        endCampaignSession(this.profile);
+        this.markDirty(this.profile);
+      }
       for (const participant of this.participants.values()) if (participant.campaignGuestActive) {
-        this.disconnectPlayer(participant.profile, participant.hero);
+        endCampaignSession(participant.profile);
+        participant.campaignGuestActive = false;
+        this.markDirty(participant.profile);
       }
     } else {
       const bonus = (sim as Sim & { bonusXp?: number }).bonusXp ?? 0;
-      const drafts = new Map<Participant, HordeSettlementDraft>();
       const draftFor = (participant: Participant) => {
         let draft = drafts.get(participant);
         if (!draft) { draft = { currencies: {}, items: [] }; drafts.set(participant, draft); }
@@ -543,9 +632,7 @@ export class GameplayInventory {
       const returnGear = (participant: Participant, runId: string) => {
         const { profile, hero } = participant;
         endHordeRun(profile, hero, runId);
-        this.save(profile);
-        // The original transfer receipt also identifies the actual returned
-        // items if a prior call changed the in-memory bank but the save failed.
+        this.markDirty(profile);
         const returned = new Set(hordeRunReceipt(profile, hero, runId)?.items ?? []);
         draftFor(participant).items = profile.stash.filter(item => returned.has(item.uid));
       };
@@ -581,8 +668,8 @@ export class GameplayInventory {
           stats: primary ? { ...s, ...participant.combat } : participant.combat, codex: primary ? codex : [],
         };
         const result = bankRun(participant.profile, outcome);
-        this.save(participant.profile);
-        if (primary) this.primaryBanked = result;
+        this.markDirty(participant.profile);
+        if (primary) banked = result;
         const draft = draftFor(participant);
         const gold = result.goldBreakdown ?? { newRecords: result.gold ?? 0, pilgrimage: result.pilgrimage?.reward?.silver ?? 0 };
         draft.goldBreakdown = gold;
@@ -599,12 +686,16 @@ export class GameplayInventory {
           currency.attributePoints = (currency.attributePoints ?? 0) + count;
         }
       }
-      // Combine a companion's mastery from the party settlement with their
-      // own actual bank return, and publish only after every save succeeded.
+    }
+    // Seal once, then retry storage only. No second XP, replay, equipment or
+    // guest disconnect pass can occur between a failed save and recovery.
+    this.finished = true;
+    this.publishSettlement = () => {
+      this.primaryBanked = banked;
       for (const [participant, draft] of drafts) {
         this.hordeReceipt?.bank(this.receiptOwner(participant), draft.currencies, draft.items, draft.goldBreakdown);
       }
-    }
-    this.finished = true; return this.primaryBanked;
+    };
+    return this.flushRewards();
   }
 }

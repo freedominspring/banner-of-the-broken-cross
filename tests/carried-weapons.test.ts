@@ -30,7 +30,7 @@ describe('actual carried weapon factory and state',()=>{
     expect(sanitizeCarriedWeapon({schema:1,id:'__proto__',tier:0,durability:100})).toBeUndefined();expect(createWeaponItem('invented-gun','christian')).toBeUndefined();
     const item=createWeaponItem('service_pistol','christian')!;delete item.weapon!.gun;const empty=restoreWeaponItem(item,'christian')!;expect(empty.gun!.mag).toBe(0);expect(empty.gun!.reserve).toBe(0);
     item.weapon!.durability=0;expect(restoreWeaponItem(item,'christian')).toBeUndefined();
-    const sane=sanitizeCarriedWeapon({schema:1,id:'service_pistol',tier:500,durability:NaN,gun:{mag:9999,reserve:Infinity,reloadT:Infinity}})!;expect(sane.tier).toBe(3);expect(sane.durability).toBe(0);expect(sane.gun?.mag).toBe(12);expect(sane.gun?.reserve).toBe(0);
+    const sane=sanitizeCarriedWeapon({schema:1,id:'service_pistol',tier:500,durability:NaN,gun:{mag:9999,reserve:Infinity,reloadT:Infinity}})!;expect(sane.tier).toBe(4);expect(sane.durability).toBe(0);expect(sane.gun?.mag).toBe(12);expect(sane.gun?.reserve).toBe(0);
   });
   it('never routes Campaign loan weapons into Horde restoration or another character’s carry',()=>{
     const item=createWeaponItem('warden_sword','christian',{campaign:{mission:2,reward:'plain-loan-blade',essential:true}})!;

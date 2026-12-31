@@ -49,7 +49,7 @@ export class CampaignRewards {
     const receipt = { key, hero, label, ...gain, valor: milestone ? campaignObjectiveValor(amount, replay) : 0, replay, silver };
     this.receipts.push(receipt); return receipt;
   }
-  finish(hero: HeroId, completed: boolean, pack: Item[], salvaged: number): CampaignBanked {
+  finish(hero: HeroId, completed: boolean, pack: Item[], salvaged: number, extracted = completed): CampaignBanked {
     if (this.banked) return this.banked;
     const p = this.profile, xp = this.receipts.reduce((n, r) => n + r.xp, 0), rankUps = this.receipts.reduce((n, r) => n + r.rankUps, 0);
     const masteryUps = this.receipts.filter(r => r.hero === hero).reduce((n, r) => n + r.masteryUps, 0);
@@ -58,7 +58,9 @@ export class CampaignRewards {
     const completionSilver = completed && !this.training ? Math.round(60 * CAMPAIGN_DIFFICULTIES[this.difficulty].rewards) : 0;
     let silver = completionSilver;
     let gold = 0;
-    if (completed && !this.training && this.mission !== undefined) {
+    // Demo completions still earn attempt Silver. Only a full chapter
+    // extraction can claim the permanent profile Gold for this difficulty.
+    if (completed && extracted && !this.training && this.mission !== undefined) {
       const campaign = p.campaign ??= { completed: [] };
       const recorded = campaign.rewarded ??= [];
       const key = (difficulty: CampaignDifficulty) => `completion-gold:${this.mission}:${difficulty}`;

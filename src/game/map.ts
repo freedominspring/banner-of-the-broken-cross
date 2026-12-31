@@ -223,5 +223,13 @@ export function setDoorOpen(a: Arena, di: number, open: boolean) {
 }
 export function setBarricade(a: Arena, ti: number, segments: number) {
   const t = a.thresholds[ti]; t.segments = segments;
-  a.grid.fill(t.barricade[0], t.barricade[1], t.barricade[2], t.barricade[3], i => { a.grid.solid[i] = segments > 0 ? 1.2 : 0; a.grid.navCost[i] = segments > 0 ? 3 : 1; });
+  // Compare actual cells, including a newly constructed or restored arena
+  // whose threshold count can be correct before its geometry is installed.
+  const height = segments > 0 ? Math.fround(1.2) : 0, cost = segments > 0 ? 3 : 1;
+  let changed = false;
+  a.grid.fill(...t.barricade, i => {
+    if (a.grid.solid[i] === height && a.grid.navCost[i] === cost) return;
+    a.grid.solid[i] = height; a.grid.navCost[i] = cost; changed = true;
+  });
+  return changed;
 }

@@ -1,6 +1,6 @@
 const {app,BrowserWindow,protocol,net,ipcMain,dialog,shell}=require('electron');
 const fs=require('node:fs'),path=require('node:path'),{pathToFileURL}=require('node:url');
-const koffi=require('koffi'),{readLegacy}=require('./migration.cjs'),{keyName,signed16}=require('./keys.cjs');
+const koffi=require('koffi'),{readLegacy,exportProfileFile,saveBeforeClose}=require('./migration.cjs'),{keyName,signed16,mousePoint}=require('./keys.cjs');
 const {readInstance,instanceStorage,nativeTestStorage,setNativeUserData}=require('./instance.cjs');
 const test=process.argv.includes('--native-test'),instanceId=test?'primary':readInstance(__dirname),data=test?nativeTestStorage(__dirname,process.env.BARBELO_NATIVE_TEST_ROOT,process.pid):instanceStorage(process.env.LOCALAPPDATA,instanceId);
 app.setName('Banner of the Broken Cross');app.setAppUserModelId(instanceId==='primary'?'com.barbelo.horde':'com.barbelo.horde.'+instanceId);setNativeUserData(app,data,test);
@@ -22,6 +22,8 @@ const native=Object.fromEntries([
 native.pad=lib.func('presenter_pad','int',['int',koffi.out(koffi.pointer(koffi.array('int32_t',8)))]);
 let source,presenter,mode='windowed',timer,rollbackTimer,stopping=false,locked=false,frames=0,errors=0,legacy={};const modifiers=new Set();
 let padTick=0,lastPads='',frameRate=30;const rumbleTimers=new Map();
+const mouseTypes={512:['mouseMove'],513:['mouseDown','left'],514:['mouseUp','left'],516:['mouseDown','right'],517:['mouseUp','right'],519:['mouseDown','middle'],520:['mouseUp','middle']};
+let minimized=false,paintMaxMs=0,paintOverBudget=0,paintCount=0;
 if(!test)fs.mkdirSync(data,{recursive:true});
 const log=value=>fs.appendFileSync(path.join(data,'native-renderer.log'),JSON.stringify({time:Date.now(),...value})+'\n');
 log({startup:true,version:app.getVersion(),instanceId});
@@ -38,11 +40,32 @@ function setMode(next){
   if(next==='exclusive'){native.focus();const hr=native.exclusive(presenter,1);if(hr){const message=native.error();native.exclusive(presenter,0);resize();throw new Error(message);}if(!native.isExclusive(presenter))throw new Error('The driver refused exclusive fullscreen');mode=next;}
   resize();native.focus();source.webContents.send('game-event',{type:'display'});log({display:status()});return status();
 }
-async function stop(){if(stopping)return;stopping=true;clearInterval(timer);unlock();
+let savingOnClose=false,exportingProfile=false;
+async function stop(rendererGone=false){
+  if(stopping||(!rendererGone&&(savingOnClose||exportingProfile)))return;
+  // Keep the render and input loops alive until the page confirms its save.
+  // A renderer crash is different: no page survives to ask or recover in.
+  if(!rendererGone&&source&&!source.isDestroyed()){
+    savingOnClose=true;
+    try{
+      unlock();
+      const saved=await source.webContents.executeJavaScript('('+saveBeforeClose.toString()+')()');
+      if(stopping)return;
+      if(saved!==true)throw new Error('Save refused');
+      source.webContents.session.flushStorageData();
+    }catch{
+      if(stopping)return;
+      try{setMode('windowed');}catch{/* The existing window can still recover. */}
+      dialog.showErrorBox('Banner of the Broken Cross — save incomplete',
+        'The game could not confirm your save. The window is staying open. Check disk space and try again, or export your profile to a new text file.');
+      native.focus();
+      return;
+    }finally{savingOnClose=false;}
+  }
+  stopping=true;clearInterval(timer);unlock();
   clearTimeout(rollbackTimer);
   for(let i=0;i<4;i++){clearTimeout(rumbleTimers.get(i));native.rumble(i,0,0);}
-  try{if(source&&!source.isDestroyed()){await source.webContents.executeJavaScript('window.__game?.stop?.();window.__hub?.close?.();');source.webContents.session.flushStorageData();source.destroy();}}
-  catch(e){log({saveOnCloseError:e.message});}
+  if(source&&!source.isDestroyed())source.destroy();
   if(presenter){native.destroy(presenter);presenter=null;}native.close();app.quit();
 }
 function input(){
@@ -52,7 +75,10 @@ function input(){
     if(signature!==lastPads){lastPads=signature;source.webContents.send('game-event',{type:'pads',pads});}}
   const m=[0],w=[0],l=[0];let count=0;while(count++<256&&native.events(m,w,l)){
   const msg=m[0],vk=Number(w[0]),lp=Number(l[0]);if(msg===16){void stop();return;}
-  if(msg===5||msg===736){if(msg===5)source.webContents.setFrameRate(vk===1?5:frameRate);resize();continue;}
+  if(msg===5||msg===736){
+    if(msg===5&&minimized!==(vk===1)){minimized=vk===1;source.webContents.setFrameRate(minimized?5:frameRate);}
+    resize();continue;
+  }
   if(msg===8){unlock();modifiers.clear();source.webContents.send('game-event',{type:'blur'});continue;}
   if(msg===7){source.webContents.send('game-event',{type:'focus'});continue;}
   if(msg===255){if(locked)source.webContents.send('game-event',{type:'mouse',dx:Number(BigInt.asIntN(64,BigInt(w[0]))),dy:lp});continue;}
@@ -64,13 +90,22 @@ function input(){
     source.webContents.sendInputEvent({type:down?'keyDown':'keyUp',keyCode:key,modifiers:[...modifiers,...(down&&(lp&0x40000000)?['isAutoRepeat']:[])]});continue;
   }
   if(msg===258){source.webContents.sendInputEvent({type:'char',keyCode:String.fromCharCode(vk),modifiers:[...modifiers]});continue;}
-  const types={512:['mouseMove'],513:['mouseDown','left'],514:['mouseUp','left'],516:['mouseDown','right'],517:['mouseUp','right'],519:['mouseDown','middle'],520:['mouseUp','middle']};
-  if(types[msg]){const [type,button]=types[msg],dpi=native.dpi();source.webContents.sendInputEvent({type,x:Math.round(signed16(lp)/dpi),y:Math.round((lp>>16)/dpi),...(button?{button,clickCount:1}:{}),modifiers:[...modifiers]});}
-  if(msg===522){source.webContents.sendInputEvent({type:'mouseWheel',x:0,y:0,deltaY:signed16(vk>>16),deltaX:0,canScroll:true});}
+  if(mouseTypes[msg]){const [type,button]=mouseTypes[msg];source.webContents.sendInputEvent({type,...mousePoint(lp,native.dpi()),...(button?{button,clickCount:1}:{}),modifiers:[...modifiers]});}
+  if(msg===522){source.webContents.sendInputEvent({type:'mouseWheel',...mousePoint(lp,native.dpi()),deltaY:signed16(vk>>16),deltaX:0,canScroll:true,modifiers:[...modifiers]});}
 }}
-ipcMain.handle('game-command',(event,command,args={})=>{
+ipcMain.handle('game-command',async(event,command,args={})=>{
   if(event.sender!==source?.webContents||!event.senderFrame?.url.startsWith('game://local/'))throw new Error('Untrusted renderer command');
   if(command==='game_display')return status();
+  if(command==='export_profile'){
+    if(event.senderFrame!==source.webContents.mainFrame||savingOnClose||stopping||exportingProfile)
+      throw new Error('Profile export is not available right now.');
+    exportingProfile=true;
+    try{
+      unlock();
+      if(status().mode==='exclusive')setMode('windowed');
+      return await exportProfileFile(args?.code,dialog);
+    }finally{exportingProfile=false;if(!stopping)native.focus();}
+  }
   if(command==='open_credit_link'){
     if(args.link==='book')return shell.openExternal('https://www.amazon.com/dp/1951298144');
     if(args.link==='publisher')return shell.openExternal('https://melodiumhouse.com/');
@@ -78,7 +113,9 @@ ipcMain.handle('game-command',(event,command,args={})=>{
   }
   if(command==='set_game_frame_limit'){
     if(![0,30,60,120].includes(args.limit))throw new Error('Unsupported frame limit');
-    frameRate=args.limit||120;source.webContents.setFrameRate(frameRate);return frameRate;
+    const next=args.limit||120;
+    if(next!==frameRate){frameRate=next;if(!minimized)source.webContents.setFrameRate(frameRate);}
+    return frameRate;
   }
   if(command==='set_game_display'){
     clearTimeout(rollbackTimer);const previous=status().mode,result=setMode(args.mode);
@@ -120,13 +157,24 @@ app.whenReady().then(async()=>{
   source.webContents.setFrameRate(frameRate);source.webContents.setWindowOpenHandler(()=>({action:'deny'}));
   source.webContents.on('will-navigate',(event,url)=>{if(!url.startsWith('game://local/'))event.preventDefault();});
   source.webContents.on('paint',event=>{const texture=event.texture;if(!texture)return;if(stopping||native.width()<=0||native.height()<=0){texture.release();return;}
-    try{const hr=native.paint(presenter,texture.textureInfo.handle.ntHandle.readBigUInt64LE());if(hr){errors++;if(errors<5)log({paintError:native.error()});}else frames++;}
+    try{
+      const start=performance.now(),hr=native.paint(presenter,texture.textureInfo.handle.ntHandle.readBigUInt64LE());
+      const elapsed=performance.now()-start;
+      paintCount++;paintMaxMs=Math.max(elapsed,paintMaxMs);
+      if(elapsed>1000/frameRate)paintOverBudget++;
+      if(hr){errors++;if(errors<5)log({paintError:native.error()});}else frames++;
+    }
     finally{texture.release();}
   });
-  source.webContents.on('render-process-gone',(_event,details)=>{log({rendererGone:details.reason});void stop();});
+  source.webContents.on('render-process-gone',(_event,details)=>{log({rendererGone:details.reason});void stop(true);});
   source.webContents.on('console-message',e=>{if(e.level==='error')log({console:e.message});});
   timer=setInterval(input,4);await source.loadURL('game://local/');source.webContents.focus();native.focus();
-  log({ready:true,display:status()});setInterval(()=>{if(!stopping)log({frames,errors,display:status()});},10000);
+  log({ready:true,display:status()});setInterval(()=>{
+    if(stopping)return;
+    // Wall time inside native.paint includes shared-frame synchronization and vsync.
+    log({frames,errors,display:status(),frameRate,paintCount,paintOverBudget,paintMaxMs:Math.round(paintMaxMs*100)/100});
+    paintCount=paintOverBudget=paintMaxMs=0;
+  },10000);
   app.on('second-instance',()=>native.focus());
 }).catch(error=>{log({fatal:error.stack});dialog.showErrorBox('Banner of the Broken Cross — native renderer',error.message);void stop();});
 app.on('before-quit',event=>{if(!stopping){event.preventDefault();void stop();}});

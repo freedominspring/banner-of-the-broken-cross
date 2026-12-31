@@ -83,9 +83,11 @@ describe('one progression system and durable campaign rewards', () => {
   it('uses identical shared hero state when Horde rewards are banked', () => {
     const p = newProfile(); grantCharacterXp(p, 'christian', 490);
     const oldGold = p.silver;
-    bankRun(p, { hero: 'christian', rounds: 1, kills: 5, extracted: false, difficulty: 'warden', bestCombo: 0, pack: [], salvaged: 0 });
+    const result = bankRun(p, { hero: 'christian', rounds: 1, kills: 5, extracted: false, difficulty: 'warden', bestCombo: 0, pack: [], salvaged: 0 });
     expect(p.heroes.christian.level).toBe(2); expect(p.heroes.christian.attributePoints).toBe(1); expect(simOptionsFor(p, 'christian').heroLevel).toBe(2);
-    expect(p.heroes.christian.silver).toBeGreaterThan(0); expect(p.silver).toBe(oldGold);
+    expect(p.heroes.christian.silver).toBeGreaterThan(0);
+    expect(result.goldBreakdown).toEqual({ newRecords: 60, difficulty: 4, pilgrimage: 0, market: 0 });
+    expect(result.gold).toBe(64); expect(p.silver).toBe(oldGold + 64);
   });
 });
 

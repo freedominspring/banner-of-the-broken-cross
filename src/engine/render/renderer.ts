@@ -61,6 +61,9 @@ export class Renderer {
   spriteCulling = true;
   private viewPlanes: number[][] = [];
   private viewRightX=1; private viewRightZ=0;
+  private viewPlaneRight = new Float64Array(6);
+  private pendingDetail?: { library: SpriteLibrary; level: GraphicsOptions['spriteResolution']; rollback?: (level: GraphicsOptions['spriteResolution']) => void };
+  private sentFrameLimit?: GraphicsOptions['frameLimit'];
   private worldChunks: WorldChunk[] = [];
   private locations = new Map<WebGLProgram, Map<string, WebGLUniformLocation | null>>();
   private lightPositions = new Float32Array(MAX_LIGHTS * 4);
@@ -91,7 +94,9 @@ export class Renderer {
   private decalVao: WebGLVertexArrayObject; decals: InstanceBuffer;
   private spriteBatches: { textures: WebGLTexture[]; start: number; count: number }[] = [];
   lights: LightU[] = []; time = 0; worldTime?: number; stats = { draws: 0, tris: 0, worldVertices: 0, worldTotal: 0, worldChunks: 0 };
-  constructor(public canvas: HTMLCanvasElement, options: { roomWallAtlas?: boolean } = {}) {
+  constructor(public canvas: HTMLCanvasElement, options: { roomWallAtlas?: boolean; spriteQuality?: GraphicsOptions['spriteQuality'] } = {}) {
+    // Filter textures correctly on the loading screen, including early uploads.
+    if (options.spriteQuality) this.graphics.spriteQuality = options.spriteQuality;
     // Every rendered view clears its buffer. Retaining it and multisampling the
     // already scaled retro scene incurred extra bandwidth on integrated GPUs.
     const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, preserveDrawingBuffer: false, powerPreference: 'high-performance' });
@@ -222,25 +227,45 @@ export class Renderer {
     if (this.anisotropy) gl.texParameterf(gl.TEXTURE_2D, this.anisotropy.TEXTURE_MAX_ANISOTROPY_EXT, this.graphics.spriteQuality === 'high' && !nearest ? Math.min(8, this.maxAnisotropy) : 1);
     record.quality = this.graphics.spriteQuality;
   }
-  applyGraphics(graphics: GraphicsOptions) {
+  applyGraphics(graphics: GraphicsOptions, rollback?: (level: GraphicsOptions['spriteResolution']) => void) {
     const previous = this.graphics;
     if (graphics.resolution !== previous.resolution || graphics.renderScale !== previous.renderScale ||
         graphics.frameLimit !== previous.frameLimit || graphics.adaptiveCombatResolution !== previous.adaptiveCombatResolution) {
       this.combatRenderScale.reset();
     }
-    this.graphics = { ...graphics }; for (const tex of this.textures.keys()) { if (this.gl.isTexture(tex)) this.filterTexture(tex); else this.textures.delete(tex); } this.resize();
-    const characters=this.characters;
+    this.graphics = { ...graphics };
+    // Audio and input controls also apply settings. Avoid re-querying every
+    // WebGL texture or restarting native frame pacing on unrelated changes.
+    if (graphics.spriteQuality !== previous.spriteQuality) {
+      for (const tex of this.textures.keys()) { if (this.gl.isTexture(tex)) this.filterTexture(tex); else this.textures.delete(tex); }
+    }
+    this.resize();
+    if (this.sentFrameLimit !== graphics.frameLimit) {
+      const limit = this.sentFrameLimit = graphics.frameLimit;
+      void nativeDesktop()?.invoke('set_game_frame_limit',{limit}).catch(()=>{if(this.sentFrameLimit===limit)this.sentFrameLimit=undefined;});
+    }
+    const characters=this.characters,level=graphics.spriteResolution;
+    if(!characters || (this.pendingDetail?.library===characters && this.pendingDetail.level===level)
+      || (!this.pendingDetail && characters.ready && characters.resolution===level))return;
+    // A repeated change back to the current level still cancels an in-flight
+    // decode. Only the latest request may change the saved preference.
+    const request=this.pendingDetail={library:characters,level,rollback};
     const report=(message:string,error=false)=>{
       if(typeof window!=='undefined' && typeof window.dispatchEvent==='function')window.dispatchEvent(new CustomEvent('barbelo-sprite-resolution-status',{detail:{resolution:characters?.resolution,message,error}}));
     };
-    if(characters?.ready && characters.resolution!==graphics.spriteResolution)report('Loading sprite textures… The current textures stay visible until ready.');
-    void characters?.setResolution(graphics.spriteResolution).then(()=>{
-      if(characters.ready && characters.resolution===graphics.spriteResolution)report(`Sprite textures ready · ${characters.resolution==='original'?'original detail':characters.resolution==='low'?'half resolution':'quarter resolution'}.`);
-    }).catch(error=>{
+    if(characters.ready && characters.resolution!==level)report('Loading sprite textures… The current textures stay visible until ready.');
+    void characters.setResolution(level).then(()=>{
+      if(this.pendingDetail!==request)return;
+      this.pendingDetail=undefined;
+      if(this.characters===characters && characters.ready && characters.resolution===level)report(`Sprite textures ready · ${characters.resolution==='original'?'original detail':characters.resolution==='low'?'half resolution':'quarter resolution'}.`);
+    },error=>{
+      if(this.pendingDetail!==request || this.characters!==characters)return;
+      this.pendingDetail=undefined;
+      this.graphics.spriteResolution=characters.resolution;
+      rollback?.(characters.resolution);
       console.error('Unable to change sprite resolution',error);
       report('Unable to load sprite textures: '+String(error)+'. The previous detail remains in use.',true);
     });
-    void nativeDesktop()?.invoke('set_game_frame_limit',{limit:graphics.frameLimit}).catch(()=>{});
   }
   /** Exact support radius of the rotated billboard, including off-centre palms.
    * No centre-only culling: even a large weapon crossing a screen edge stays. */
@@ -248,8 +273,8 @@ export class Renderer {
     if(!this.spriteCulling)return true;
     const c=Math.cos(rotation),s=Math.sin(rotation),qx=(.5-px)*w,qy=(py-.5)*h;
     const side=c*qx+s*qy,cx=x+this.viewRightX*side,cy=y-s*qx+c*qy,cz=z+this.viewRightZ*side;
-    for(const p of this.viewPlanes) {
-      const right=p[0]*this.viewRightX+p[2]*this.viewRightZ;
+    for(let i=0;i<this.viewPlanes.length;i++) {
+      const p=this.viewPlanes[i],right=this.viewPlaneRight[i];
       const radius=Math.abs(right*c-p[1]*s)*w*.5+Math.abs(right*s+p[1]*c)*h*.5;
       if(p[0]*cx+p[1]*cy+p[2]*cz+p[3]+radius<-.01)return false;
     }
@@ -275,7 +300,7 @@ export class Renderer {
     if (w !== this.canvas.width || h !== this.canvas.height) { this.canvas.width = w; this.canvas.height = h; }
     this.w = w; this.h = h;
   }
-  beginSprites() { this.sprites.count = 0; this.spriteBatches = []; }
+  beginSprites() { this.sprites.count = 0; this.spriteBatches.length = 0; }
   beginSpells() { this.spellSprites.count = 0; this.spellOrder.length = 0; }
   spellSprite(tex: WebGLTexture, x: number, y: number, z: number, size: number, uv: readonly number[], alpha: number, angle = 0) {
     if(this.spellSprites.count >= this.spellSprites.max) return;
@@ -306,15 +331,24 @@ export class Renderer {
     gl.uniform3fv(U('uFogCol'), scene.fogCol); gl.uniform1f(U('uFogDensity'), scene.fogDensity); gl.uniform1f(U('uFogHeight'), scene.fogHeight);
     gl.uniform1f(U('uLibraryWorld'), scene.library === false ? 0 : 1);
     gl.uniform1f(U('uSceneryDetail'), this.graphics.sceneryDetail==='low'?0:1);
-    const lp = this.lightPositions, lc = this.lightColors; lp.fill(0); lc.fill(0); const n = Math.min(this.graphics.lights, this.lights.length);
-    for (let i = 0; i < n; i++) { const l = this.lights[i]; lp.set([l.x, l.y, l.z, l.r], i * 4); lc.set([l.cr, l.cg, l.cb, l.i], i * 4); }
-    gl.uniform4fv(U('uLightPos'), lp); gl.uniform4fv(U('uLightCol'), lc); gl.uniform1i(U('uLightCount'), n);
+    gl.uniform4fv(U('uLightPos'), this.lightPositions); gl.uniform4fv(U('uLightCol'), this.lightColors); gl.uniform1i(U('uLightCount'), Math.min(this.graphics.lights,this.lights.length));
   }
   render(vp: Mat4, eye: number[], camRight: number[], camUp: number[], camFwd: number[], scene: SceneU, viewport?: RenderViewport, firstPerson?: FirstPersonPass) {
     const gl = this.gl; this.stats.draws = 0; this.stats.worldVertices = 0; this.stats.worldTotal = this.worldCount; this.stats.worldChunks = this.worldChunks.length;
     const v = viewport ?? { x: 0, y: 0, w: this.w, h: this.h, clear: true };
     this.viewPlanes=frustumPlanes(vp);const rightLength=Math.hypot(camRight[0],camRight[2])||1;
     this.viewRightX=camRight[0]/rightLength;this.viewRightZ=camRight[2]/rightLength;
+    for(let i=0;i<this.viewPlanes.length;i++){
+      const p=this.viewPlanes[i];this.viewPlaneRight[i]=p[0]*this.viewRightX+p[2]*this.viewRightZ;
+    }
+    // All programs in this view use the same light selection.
+    const lp=this.lightPositions,lc=this.lightColors,n=Math.min(this.graphics.lights,this.lights.length);
+    lp.fill(0,n*4);lc.fill(0,n*4);
+    for(let i=0;i<n;i++){
+      const l=this.lights[i],j=i*4;
+      lp[j]=l.x;lp[j+1]=l.y;lp[j+2]=l.z;lp[j+3]=l.r;
+      lc[j]=l.cr;lc[j+1]=l.cg;lc[j+2]=l.cb;lc[j+3]=l.i;
+    }
     if (this.characters) {
       this.beginSprites();
       this.characters.emit(this, Math.atan2(camFwd[0], camFwd[2]), eye, viewport?.id ?? `${v.x}:${v.y}`, camRight, firstPerson?.hideEntity);
@@ -430,6 +464,10 @@ export class Renderer {
   }
   /** Mode changes reuse the canvas/context; release old GPU resources first. */
   dispose() {
+    const pending=this.pendingDetail;
+    this.pendingDetail=undefined;
+    if(pending && pending.library===this.characters && pending.level!==pending.library.resolution)
+      pending.rollback?.(pending.library.resolution);
     const gl = this.gl;
     if (this.roomWallAtlas) gl.deleteTexture(this.roomWallAtlas);
     this.roomWallAtlas = undefined; this.roomWallReady = false;

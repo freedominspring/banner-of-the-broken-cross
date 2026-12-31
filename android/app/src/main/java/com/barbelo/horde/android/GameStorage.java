@@ -8,6 +8,10 @@ import java.util.Map;
 final class GameStorage {
     private final SharedPreferences preferences;
     private boolean failed;
+    // SharedPreferences mutates its process cache even on a failed disk write.
+    // Restore the uncommitted key in the next transaction and force disk I/O
+    // even on an identical retry. Failed migrations/clears remain fail-closed.
+    private String dirtyKey, oldValue;
     GameStorage(SharedPreferences preferences){this.preferences=preferences;}
     private boolean commit(SharedPreferences.Editor editor){
         if(failed)return false;
@@ -15,7 +19,7 @@ final class GameStorage {
         failed=true;return false;
     }
     synchronized String snapshot(){
-        if(failed)return "{}";
+        if(failed||dirtyKey!=null)return "{}";
         try {
             JSONObject values=new JSONObject();
             for(Map.Entry<String,?> entry:preferences.getAll().entrySet())
@@ -45,13 +49,24 @@ final class GameStorage {
     }
     synchronized boolean write(String key,String value){
         if(failed||!preferences.getBoolean("initialized",false)||!GameStoragePolicy.key(key)||!GameStoragePolicy.value(value))return false;
-        if(value.equals(preferences.getString("v:"+key,null)))return true; // No repeated disk writes for unchanged settings.
-        return commit(preferences.edit().putString("v:"+key,value));
+        String name="v:"+key;
+        String previous=name.equals(dirtyKey)?oldValue:preferences.getString(name,null);
+        if(dirtyKey==null && value.equals(previous))return true;
+        SharedPreferences.Editor editor=preferences.edit();
+        if(dirtyKey!=null) {
+            editor.putString(dirtyKey,oldValue);
+            editor.putLong("retry",preferences.getLong("retry",0L)+1);
+        }
+        try {
+            if(editor.putString(name,value).commit()){dirtyKey=null;oldValue=null;return true;}
+        }catch(Exception uncertain){failed=true;return false;}
+        dirtyKey=name;oldValue=previous;
+        return false;
     }
     synchronized boolean remove(String key){
-        if(failed||!preferences.getBoolean("initialized",false)||!GameStoragePolicy.key(key))return false;
+        if(failed||dirtyKey!=null||!preferences.getBoolean("initialized",false)||!GameStoragePolicy.key(key))return false;
         if(!preferences.contains("v:"+key))return true;
         return commit(preferences.edit().remove("v:"+key));
     }
-    synchronized boolean clear(){if(failed)return false;return commit(preferences.edit().clear().putBoolean("initialized",true));}
+    synchronized boolean clear(){if(failed||dirtyKey!=null)return false;return commit(preferences.edit().clear().putBoolean("initialized",true));}
 }

@@ -47,6 +47,9 @@ import java.nio.charset.StandardCharsets;
 public class MainActivity extends Activity implements InputManager.InputDeviceListener {
     private static final String ORIGIN = "https://appassets.androidplatform.net";
     private WebView web;
+    private static final int EXPORT_PROFILE = 82, IMPORT_PROFILE = 83;
+    private final java.util.concurrent.atomic.AtomicReference<String> exporting = new java.util.concurrent.atomic.AtomicReference<>();
+    private android.webkit.ValueCallback<Uri[]> importing;
     private GameStorage storage;
     private long lastStorageWarning;
     private boolean ready, motionQueued;
@@ -101,6 +104,14 @@ public class MainActivity extends Activity implements InputManager.InputDeviceLi
         });
         web.setWebChromeClient(new WebChromeClient() {
             @Override public boolean onConsoleMessage(ConsoleMessage message) { if(BuildConfig.DEBUG)Log.d("BrokenCrossWeb",message.message());return true; }
+            @Override public boolean onShowFileChooser(WebView view, android.webkit.ValueCallback<Uri[]> result, FileChooserParams params) {
+                if(importing!=null || params.getMode()!=FileChooserParams.MODE_OPEN || view.getUrl()==null || !view.getUrl().startsWith(ORIGIN+"/assets/"))return false;
+                importing=result;
+                Intent open=new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain");
+                try { startActivityForResult(open,IMPORT_PROFILE); }
+                catch(Exception unavailable){ importing=null;result.onReceiveValue(null); }
+                return true;
+            }
             @Override public void onPermissionRequest(PermissionRequest request) { request.deny(); }
         });
         web.addJavascriptInterface(new Bridge(),"BrokenCrossAndroid"); setContentView(web); immersive();
@@ -115,6 +126,30 @@ public class MainActivity extends Activity implements InputManager.InputDeviceLi
         String query=BuildConfig.DEBUG?getIntent().getStringExtra("test_query"):null;
         if(query!=null && !query.matches("[A-Za-z0-9%&=+._,-]{0,250}"))query=null;
         web.loadUrl(ORIGIN+"/assets/index.html"+(query==null?"":"?"+query));
+    }
+    private void exportResult(String status) {
+        exporting.set(null);
+        try { send(new JSONObject().put("type","profileExport").put("status",status)); } catch(Exception ignored){}
+    }
+    @Override protected void onActivityResult(int request,int result,Intent data) {
+        super.onActivityResult(request,result,data);
+        Uri uri=data==null?null:data.getData();
+        boolean selected=result==RESULT_OK && uri!=null && "content".equals(uri.getScheme());
+        if(request==IMPORT_PROFILE && importing!=null) {
+            android.webkit.ValueCallback<Uri[]> callback=importing; importing=null;
+            callback.onReceiveValue(selected?new Uri[]{uri}:null);
+        } else if(request==EXPORT_PROFILE) {
+            String code=exporting.get();
+            if(code==null || !selected){exportResult(result==RESULT_CANCELED?"cancelled":"failed");return;}
+            // Only write to the document just chosen by the player. No storage permission.
+            new Thread(()->{
+                try(java.io.OutputStream stream=getContentResolver().openOutputStream(uri,"wt")){
+                    if(stream==null)throw new java.io.IOException();
+                    stream.write(code.getBytes(StandardCharsets.US_ASCII));
+                } catch(Exception failure){ui.post(()->exportResult("failed"));return;}
+                ui.post(()->exportResult("saved"));
+            },"BannerProfileExport").start();
+        }
     }
     private void immersive() {
         if(Build.VERSION.SDK_INT>=30) {
@@ -216,6 +251,17 @@ public class MainActivity extends Activity implements InputManager.InputDeviceLi
         @JavascriptInterface public void debugController(String packet){if(BuildConfig.DEBUG)ui.post(()->applyDebugController(packet));}
         @JavascriptInterface public void ready(){ui.post(()->{ready=true;refreshControllers();sendPads();sendInsets(web.getRootWindowInsets());});}
         @JavascriptInterface public String information(){try{ActivityManager.MemoryInfo memory=new ActivityManager.MemoryInfo();((ActivityManager)getSystemService(ACTIVITY_SERVICE)).getMemoryInfo(memory);return new JSONObject().put("version",BuildConfig.VERSION_NAME).put("api",Build.VERSION.SDK_INT).put("memoryBytes",memory.totalMem).put("offline",true).toString();}catch(Exception e){return "{}";}}
+        @JavascriptInterface public boolean saveProfileText(String code) {
+            if(code==null || code.length()>24*1024*1024 || !code.startsWith("BARBELO1.") ||
+                !code.matches("BARBELO1[.][0-9a-z]{1,7}[.][A-Za-z0-9+/=]+") || !exporting.compareAndSet(null,code))return false;
+            ui.post(()->{
+                Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
+                    .setType("text/plain").putExtra(Intent.EXTRA_TITLE,"Banner-profile.txt");
+                try { startActivityForResult(intent,EXPORT_PROFILE); }
+                catch(Exception unavailable){exportResult("failed");}
+            });
+            return true;
+        }
         @JavascriptInterface public boolean copyText(String text){
             // ClipData crosses Binder as UTF-16; reserve room below its transaction limit.
             if(text==null||text.length()>400000)return false;

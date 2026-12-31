@@ -3,7 +3,11 @@ import type { EnemyId } from './data/enemies';
 import type { StoryChoice } from './campaign-story';
 import type { MeshBuilder } from '../engine/render/mesh';
 
-export interface HuntSave { cleared: string[]; actions: string[]; choice?: 'rescue' | 'scout'; checkpoint: [number, number]; defeated: boolean }
+export interface HuntSave {
+  cleared: string[]; actions: string[]; choice?: 'rescue' | 'scout'; checkpoint: [number, number]; defeated: boolean;
+  /** Original village roster slots still guarding a silenced alarm. */
+  villageGuards?: number[];
+}
 type Encounter = { id: string; x: number; z: number; enemies: EnemyId[]; branch?: 'rescue' | 'scout'; cue?: string };
 const squad = (count: number, id: EnemyId = 'hooded_servant') => Array.from({ length: count }, () => id);
 export const HUNT_ENCOUNTERS: readonly Encounter[] = [
@@ -19,7 +23,8 @@ export const HUNT_ENCOUNTERS: readonly Encounter[] = [
   { id: 'quarry', x: 220, z: 495, enemies: [...squad(6), ...squad(4, 'orc_shieldbearer'), ...squad(4, 'orc_spearman'), ...squad(2, 'orc_brute')] },
   { id: 'abbey', x: 30, z: 565, enemies: [...squad(8), ...squad(4, 'orc_spearman')], cue: 'witch-phase' },
 ];
-type EncounterSpawn = { enemy: EnemyId; rewardKey: string };
+const WAVE_SIZE = 6;
+type EncounterSpawn = { enemy: EnemyId; rewardKey: string; index: number };
 type Team = { pending: EncounterSpawn[]; live: { entity: number; spawn: EncounterSpawn }[] };
 export const HUNT_ACTIONS = [
   { id: 'sluice-west', title: 'Open the western sluice catch', x: 238, z: 219 }, { id: 'sluice-east', title: 'Open the eastern sluice catch', x: 252, z: 219 }, { id: 'sluice-main', title: 'Open the millrace gate', x: 245, z: 225 },
@@ -34,6 +39,7 @@ export class MissionTwoHunt {
   choice: 'rescue' | 'scout' | undefined; pendingChoice?: StoryChoice;
   checkpoint: [number, number] = [0, 5]; defeated = false; boss = -1; bossPhase = 0;
   private teams = new Map<string, Team>();
+  private villageGuards?: number[];
   private gateOpen?: boolean;
   private allyCooldown = 0; private allySwing = 0; private allyTarget = -1;
   constructor(private sim: CampaignSim) {}
@@ -41,10 +47,15 @@ export class MissionTwoHunt {
   get wardBroken() { return this.actions.has('quarry-winch') || ['sluice-west', 'sluice-east', 'sluice-main'].every(id => this.actions.has(id)); }
   get signalsStopped() { return this.actions.has('bell-rope') || this.actions.has('beacon'); }
   get prince() { return this.sim.storyActors.find(a => a.id === 'wayward'); }
-  snapshot(): HuntSave { return { cleared: [...this.cleared], actions: [...this.actions], choice: this.choice, checkpoint: [...this.checkpoint], defeated: this.defeated }; }
+  snapshot(): HuntSave {
+    const villageGuards = this.villageGuards?.filter(index => !this.sim.encounterRewardSettled(`hunt:village:${index}`));
+    return { cleared: [...this.cleared], actions: [...this.actions], choice: this.choice, checkpoint: [...this.checkpoint], defeated: this.defeated,
+      ...(villageGuards ? { villageGuards } : {}) };
+  }
   reset(saved?: HuntSave) {
     this.cleared.clear(); this.actions.clear(); this.teams.clear(); this.pendingChoice = undefined; this.choice = undefined; this.defeated = false; this.boss = -1; this.bossPhase = this.allyCooldown = this.allySwing = 0;
     this.checkpoint = [0, 5];
+    this.villageGuards = saved?.villageGuards?.slice();
     this.gateOpen = undefined;
     if (saved) { saved.cleared.forEach(id => this.cleared.add(id)); saved.actions.forEach(id => this.actions.add(id)); this.choice = saved.choice; this.checkpoint = [...saved.checkpoint]; this.defeated = saved.defeated; }
     if (this.sim.storyScene.zone === 'm2-marches') this.gate(this.wardBroken && this.signalsStopped);
@@ -81,10 +92,24 @@ export class MissionTwoHunt {
     en.speed *= .82; if (witch) en.model = 'ash_witch'; else if (id === 'gray_hound') en.model = 'thorn_bound';
     return e;
   }
+  private roster(encounter: Encounter) {
+    const roster = encounter.enemies.map((enemy, index) => ({ enemy, index, rewardKey: `hunt:${encounter.id}:${index}` }));
+    if (encounter.id !== 'village' || !this.actions.has('bell-rope')) return roster;
+    const remaining = roster.filter(spawn => !this.sim.encounterRewardSettled(spawn.rewardKey));
+    if (!this.villageGuards) {
+      // Older checkpoints only record the rope and kill receipts. Recover the
+      // unfinished wave without re-enabling reinforcements or reusing rewards.
+      const wave = Math.floor((remaining[0]?.index ?? 0) / WAVE_SIZE);
+      this.villageGuards = remaining.filter(spawn => Math.floor(spawn.index / WAVE_SIZE) === wave).map(spawn => spawn.index);
+    }
+    const guards = this.villageGuards;
+    return remaining.filter(spawn => guards.includes(spawn.index));
+  }
   step(dt: number) {
     if (!this.active) return;
     const s = this.sim, p = s.playerTf;
     if (this.defeated) { s.advanceStory(); return; }
+    if (this.boss >= 0 && s.world.get(this.boss, 'actor')?.dead) { this.stepBoss(); return; }
     if (!this.choice && !this.pendingChoice && (Math.hypot(p.x + 150, p.z - 160) < 28 || Math.hypot(p.x - 285, p.z - 390) < 28)) {
       this.pendingChoice = { prompt: 'One detour before the abbey assault. Choosing either reward waives the other for this attempt; replay Mission Two to obtain it.', options: [
         { id: 'rescue', title: 'Granary rescue · Ropekeeper’s Clasp', description: '+6% health accessory. Forgo Scout’s Edge this attempt.', beats: [] },
@@ -95,7 +120,7 @@ export class MissionTwoHunt {
       if (this.cleared.has(encounter.id) || encounter.branch && this.choice !== encounter.branch || encounter.id === 'abbey' && !(this.wardBroken && this.signalsStopped)) continue;
       let team = this.teams.get(encounter.id); const distance = Math.hypot(p.x - encounter.x, p.z - encounter.z);
       if (!team && distance < 27) {
-        team = { pending: encounter.enemies.map((enemy, index) => ({ enemy, rewardKey: `hunt:${encounter.id}:${index}` })), live: [] }; this.teams.set(encounter.id, team);
+        team = { pending: this.roster(encounter), live: [] }; this.teams.set(encounter.id, team);
         s.emit({ t: 'message', text: `${encounter.id === 'wood' ? 'Branches snap. The clearing is surrounded.' : `Minions at the ${encounter.id}.`} Keep your guard and use the open flanks.`, kind: 'warn' });
         if (encounter.cue) { s.choreography.start(encounter.cue, `hunt-cue:${encounter.id}`, false); return; }
       }
@@ -105,12 +130,14 @@ export class MissionTwoHunt {
         // Retreat suspends only surviving enemies; defeated enemies are never
         // recreated for another reward. No distant frozen army gates a quest.
         team.pending.unshift(...team.live.map(({ spawn }) => spawn));
-        for (const { entity } of team.live) s.discardStoryEnemy(entity);
+        for (const { entity } of team.live) { s.releaseTokens(entity); s.discardStoryEnemy(entity); }
+        // No AI, burn tick or reward may run on a suspended encounter.
+        s.world.flush();
         team.live = []; continue;
       }
       if (distance > 55) continue;
       if (!team.live.length && team.pending.length && s.aliveEnemies().length < 8) {
-        const count = Math.min(6, 8 - s.aliveEnemies().length, team.pending.length);
+        const count = Math.min(WAVE_SIZE, 8 - s.aliveEnemies().length, team.pending.length);
         for (let i = 0; i < count; i++) {
           const spawn = team.pending.shift()!, angle = i * Math.PI * 2 / count;
           const entity = this.spawn(spawn.enemy, encounter.x + Math.sin(angle) * 11, encounter.z + Math.cos(angle) * 11, spawn.rewardKey);
@@ -157,8 +184,11 @@ export class MissionTwoHunt {
     const s = this.sim, actor = s.world.get(this.boss, 'actor'); if (!actor) return;
     if (actor.dead) {
       this.defeated = true; s.reward('mission-2:witch-defeat', 'The witch’s command broken', 100);
-      for (const e of s.aliveEnemies()) s.discardStoryEnemy(e);
+      for (const e of s.aliveEnemies()) { s.releaseTokens(e); s.discardStoryEnemy(e); }
       for (const e of s.world.query('proj')) s.world.destroy(e);
+      // The director runs before combat. Remove defeated summons and arrows
+      // now, before this frame can turn a won encounter into a game over.
+      s.world.flush();
       s.saveCheckpoint(); return;
     }
     const phase = actor.hp / actor.maxHp > .7 ? 1 : actor.hp / actor.maxHp > .35 ? 2 : 3;
@@ -171,7 +201,7 @@ export class MissionTwoHunt {
     }
   }
   interact() {
-    if (!this.active || this.pendingChoice) return;
+    if (!this.active || this.defeated || this.pendingChoice) return;
     const s = this.sim, p = s.playerTf;
     const target = HUNT_ACTIONS.filter(a => !this.actions.has(a.id) && Math.hypot(p.x - a.x, p.z - a.z) < 5).sort((a, b) => Math.hypot(p.x - a.x, p.z - a.z) - Math.hypot(p.x - b.x, p.z - b.z))[0];
     if (!target) { s.emit({ t: 'message', text: 'Follow a gold route or explore another approach. Interact beside a mechanism, cache or rescue latch.', kind: 'info' }); return; }
@@ -180,7 +210,13 @@ export class MissionTwoHunt {
     if (!['bell-rope', 'orchard-load', 'wood-log'].includes(id) && this.threats(p.x, p.z, 20).length) { s.emit({ t: 'message', text: 'Clear the nearby attackers before working here.', kind: 'warn' }); return; }
     this.actions.add(id);
     if (this.wardBroken && this.signalsStopped) this.gate(true);
-    if (id === 'bell-rope') { const team = this.teams.get('village'); if (team) team.pending = []; }
+    if (id === 'bell-rope') {
+      const team = this.teams.get('village');
+      if (team) {
+        this.villageGuards = team.live.map(({ spawn }) => spawn.index);
+        team.pending = [];
+      }
+    }
     if (id === 'orchard-load' || id === 'wood-log') for (const e of this.threats(target.x, target.z, 14)) s.damageEnemy(e, 42, { source: 'other', heavy: true, guardBreak: true, knock: 6, fromX: target.x, fromZ: target.z });
     if (id === 'gate-vial' || id === 'abbey-vial') s.playerActor.hp = Math.min(s.playerActor.maxHp, s.playerActor.hp + s.playerActor.maxHp * .55);
     if (id === 'granary-latch' || id === 'scout-cache' || id === 'chapel-pages') this.item(id);

@@ -162,11 +162,37 @@ describe('per-character canonical Campaign money and attempt isolation', () => {
     expect(buyCampaignItem(p, 'bard', 'work-wrap', inventory.storyPoint())).toBe(true);
     sim.saveCheckpoint(); if (reason === 'demoComplete') sim.completed = true; sim.finish(reason);
     expect(balances(p)).toEqual(before); expect(campaignInventory(p, 'bard').canonicalPoint).toEqual(frontier);
+    expect(p.campaign!.completed).toEqual([]);
     const loaded = importProfile(exportProfile(p))!, resumed = beginCampaignSession(loaded, 1, 'continue');
     expect(resumed.id).toBe(id); expect(resumed.replay).toBe(true);
     expect(campaignInventory(loaded, 'bard').silver).toBe(reason === 'demoComplete' ? 140 : 80); expect(campaignInventory(loaded, 'natalie').silver).toBe(11);
     endCampaignSession(loaded); expect(balances(loaded)).toEqual(before);
     beginCampaignSession(loaded, 2, 'beginning'); expect(campaignInventory(loaded, 'bard').silver).toBe(42); expect(campaignInventory(loaded, 'natalie').silver).toBe(17);
+  });
+  it('commits a cleared replay without duplicating Gold or removing another mission’s checkpoint', () => {
+    const { p } = forwardProfile(), before = balances(p), commits: string[] = [];
+    const receipt = 'completion-gold:1:pilgrim';
+    p.campaign!.rewarded = [receipt];
+    const inventory = new GameplayInventory({ profile: p, hero: 'bard', campaign: { mission: 1, start: 'beginning' },
+      save: profile => { commits.push(exportProfile(profile)); } });
+    const sim = new CampaignSim({ hero: 'bard', ...inventory.options(), difficulty: 'pilgrim',
+      campaignMission: 1, campaignProfile: p, campaignStart: 'beginning' });
+    inventory.bind(sim, sim.rewards);
+    sim.saveCheckpoint();
+    expect(p.inventory.session!.replay).toBe(true);
+    expect(p.campaign!.checkpoints?.[1]).toBeDefined();
+    commits.length = 0;
+    sim.completed = true; sim.finish('extracted');
+    expect(inventory.finish(true)).toMatchObject({ gold: 0, silver: 60 });
+    expect(commits).toHaveLength(1);
+    expect(p.campaign!.rewarded!.filter(key => key === receipt)).toEqual([receipt]);
+    const loaded = importProfile(commits[0])!;
+    expect(balances(loaded)).toEqual(before);
+    expect(loaded.campaign!.rewarded!.filter(key => key === receipt)).toEqual([receipt]);
+    expect(loaded.campaign!.completed).toEqual([1]);
+    expect(loaded.campaign!.checkpoints?.[1]).toBeUndefined();
+    expect(loaded.campaign!.checkpoints?.[2]).toMatchObject({ scene: second.scene, beat: second.beat });
+    expect(loaded.inventory.session).toBeUndefined();
   });
   it.each(['dead', 'abandoned', 'extracted', 'demoComplete'] as const)('real replay end %s cannot change either canonical purse after Mission Two', reason => {
     const { p } = forwardProfile(), before = balances(p), xp = p.heroes.bard.xp;
