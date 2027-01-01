@@ -1,6 +1,6 @@
 # Banner of the Broken Cross
 
-**v0.33.15 · Browser and Android alpha**
+**v0.33.15 · Windows, Android and browser alpha**
 
 [Get the game](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.15) · [Patch notes](CHANGELOG.md) · [Developer guide](docs/development.md) · [Coding agents](docs/agent-guide.md) · [Contributing](CONTRIBUTING.md) · [Sharing terms](COPYRIGHT-AND-SHARING.txt)
 
@@ -12,9 +12,9 @@ Play through three story missions or defend the Library of Barbelo in endless Ho
 
 ## Downloads
 
-Export your profile before updating. Choose the signed Android APK or extract the browser ZIP and follow `START-HERE.txt`. Windows users can launch the browser edition with `start-browser.cmd`. Browser saves belong to that browser profile and local address. Use profile export and import to move saves between editions.
+Export your profile before updating. Choose the signed Android APK, native Windows Setup ZIP, portable itch.io ZIP or browser ZIP. Each Windows ZIP is split into two parts. Follow the [release instructions](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.15) to join and check one complete ZIP before extracting it. Both include the full source and expanded Blender library. GitHub’s automatic source downloads may contain an LFS pointer.
 
-The [v0.33.14 Windows release](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.14) has the previous native Setup and itch.io packages. The automatically generated GitHub source archives are for developers and may contain an LFS pointer in place of the Blender library.
+For browser play, extract the browser ZIP and follow `START-HERE.txt`. Browser saves belong to that browser profile and local address. Use profile export and import when moving between editions.
 
 ## Work on the game
 

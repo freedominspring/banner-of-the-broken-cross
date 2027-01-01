@@ -1,5 +1,24 @@
 # Developer handoff
 
+## v0.33.15 native Windows and Android handoff
+
+Use the [release downloads](https://github.com/freedominspring/banner-of-the-broken-cross/releases/tag/v0.33.15) for the managed Windows installer, portable itch.io build, Android APK or browser ZIP. The annotated tag resolves to `cb0d1bd2b3dcd91d0bf5a6461beb33b7c3b82d96`. Native Windows ships the same corrections in the existing release. The platform list in the tagged source records the initial browser and Android publication. The `baseExport` object records v0.33.14 provenance.
+
+### Start here
+
+1. Develop on Windows for a full release. Follow [Windows development](docs/windows-development.md) for the launcher, Electron runtime, D3D11 presenter and installer. A browser build alone cannot qualify those components. Run `git lfs pull` before using the editable Blender library. Alternatively, both Windows distributions contain the expanded source ZIP. Preserve the [novel sharing terms](novels/README.md).
+2. Use one frontend from the same tagged revision across all targets. Verify the embedded `build-version.json`, generated JavaScript and CSS, models, voices, UI sounds and license notices. Compare relative file names, sizes and SHA-256, allowing for platform-specific launchers, debug maps and license files. Inspect both native `resources/app/dist` and the separate browser payload. One version label cannot establish that the fixes shipped.
+3. Follow [Android development](docs/android-development.md). This APK is `com.barbelo.horde.android.recovery`, version code `33015`, SHA-256 `fc807b908ab2b2d21b7339c3df937e6af0547d9eb75306454ee51f96a5410a48`. Verify the signer with the SDK against [the release identity](android/release-identity.json). Keep signing files and passwords out of Git and packages. For the next release, advance the version code, preserve the app ID and signer and use a normal upgrade. Never clear a player's data to resolve an installation conflict.
+4. Exercise both a clean installation and an upgrade from the last release using throwaway profiles and dedicated test locations. Verify optional source extraction, separate installations, uninstall ownership and save retention. Keep the APK and full source in the setup distribution and the same source in the portable ZIP. Join split downloads in numeric order and compare the complete SHA-256 before testing.
+
+### Regression map
+
+- For inventory ownership and failed saves, start in `src/game/ui/character-transactions.ts` and `src/game/meta/`. Test player two, empty filters, Back navigation, failed purchases and sales, and separate campaign and Horde balances. Check `src/game/mission-two-rewards.ts` for replay credit.
+- For finishers, inspect `src/game/data/hero-forms.ts` and `src/game/meta/combat-loadout.ts`. Compare Training with locked, learned and equipped states in a real run.
+- For the results screen, check `src/game/battle-tally.ts` and `src/game/ui/results.ts`. Skipping animation must leave rewards and unspent points intact. Exercise reduced motion and two-player results.
+
+The local Windows run covered 617 passing cases in 32 suites. The settings suite passed again on its own after a browser shutdown timeout. All 18 production menu checks passed. Both native Storm cases rendered the animated sea serpent with its original texture. The native test exceeded the eight-second exit grace period, then closed unaided. All 4,976 common files matched across the Windows payloads, browser download and APK. All 90 installer fixture checks and the isolated installer lifecycle passed. The original Android signing and browser release are unchanged. These checks do not establish sustained frame rate or a complete playthrough. Keep the earlier timing investigation below open.
+
 ## v0.33.15 gameplay and menu update
 
 Read the [patch notes](CHANGELOG.md) and use the Git tag for the current source revision. The `baseExport` field in `SOURCE-RELEASE.json` preserves the earlier source export record. The native Windows packages and timing investigation below refer to v0.33.14.
